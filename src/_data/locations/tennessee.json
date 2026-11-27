@@ -1,0 +1,2288 @@
+[
+  {
+    "slug": "adams",
+    "name": "Adams",
+    "zip": "37010",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "adamsville",
+    "name": "Adamsville",
+    "zip": "38310",
+    "county": "McNairy Co."
+  },
+  {
+    "slug": "alamo",
+    "name": "Alamo",
+    "zip": "38001",
+    "county": "Crockett Co."
+  },
+  {
+    "slug": "alcoa",
+    "name": "Alcoa",
+    "zip": "37701",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "alexandria",
+    "name": "Alexandria",
+    "zip": "37012",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "algood",
+    "name": "Algood",
+    "zip": "38506",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "allardt",
+    "name": "Allardt",
+    "zip": "38556",
+    "county": "Fentress Co."
+  },
+  {
+    "slug": "altamont",
+    "name": "Altamont",
+    "zip": "37301",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "apison",
+    "name": "Apison",
+    "zip": "37302",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "ardmore",
+    "name": "Ardmore",
+    "zip": "38449",
+    "county": "Giles Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "38002",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "ashland-city",
+    "name": "Ashland City",
+    "zip": "37015",
+    "county": "Cheatham Co."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "zip": "37303",
+    "county": "McMinn Co."
+  },
+  {
+    "slug": "atoka",
+    "name": "Atoka",
+    "zip": "38004",
+    "county": "Tipton Co."
+  },
+  {
+    "slug": "atwood",
+    "name": "Atwood",
+    "zip": "38220",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "baneberry",
+    "name": "Baneberry",
+    "zip": "37890",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "banner-hill",
+    "name": "Banner Hill",
+    "zip": "37650",
+    "county": "Unicoi Co."
+  },
+  {
+    "slug": "bartlett",
+    "name": "Bartlett",
+    "zip": "38002",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "baxter",
+    "name": "Baxter",
+    "zip": "38544",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "bean-station",
+    "name": "Bean Station",
+    "zip": "37708",
+    "county": "Grainger Co."
+  },
+  {
+    "slug": "beersheba-springs",
+    "name": "Beersheba Springs",
+    "zip": "37305",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "bell-buckle",
+    "name": "Bell Buckle",
+    "zip": "37020",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "belle-meade",
+    "name": "Belle Meade",
+    "zip": "37215",
+    "county": "Davidson Co."
+  },
+  {
+    "slug": "bells",
+    "name": "Bells",
+    "zip": "38006",
+    "county": "Crockett Co."
+  },
+  {
+    "slug": "benton",
+    "name": "Benton",
+    "zip": "37307",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "berry-hill",
+    "name": "Berry Hill",
+    "zip": "37211",
+    "county": "Davidson Co."
+  },
+  {
+    "slug": "bethel-springs",
+    "name": "Bethel Springs",
+    "zip": "38315",
+    "county": "McNairy Co."
+  },
+  {
+    "slug": "biltmore",
+    "name": "Biltmore",
+    "zip": "37643",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "blaine",
+    "name": "Blaine",
+    "zip": "37709",
+    "county": "Grainger Co."
+  },
+  {
+    "slug": "bloomingdale",
+    "name": "Bloomingdale",
+    "zip": "37660",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "blountville",
+    "name": "Blountville",
+    "zip": "37617",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "bluff-city",
+    "name": "Bluff City",
+    "zip": "37618",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "bolivar",
+    "name": "Bolivar",
+    "zip": "38008",
+    "county": "Hardeman Co."
+  },
+  {
+    "slug": "bon-aqua-junction",
+    "name": "Bon Aqua Junction",
+    "zip": "37098",
+    "county": "Hickman Co."
+  },
+  {
+    "slug": "bradford",
+    "name": "Bradford",
+    "zip": "38316",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "brentwood",
+    "name": "Brentwood",
+    "zip": "37027",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "brighton",
+    "name": "Brighton",
+    "zip": "38011",
+    "county": "Tipton Co."
+  },
+  {
+    "slug": "bristol",
+    "name": "Bristol",
+    "zip": "37620",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "38012",
+    "county": "Haywood Co."
+  },
+  {
+    "slug": "bruceton",
+    "name": "Bruceton",
+    "zip": "38317",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "bulls-gap",
+    "name": "Bulls Gap",
+    "zip": "37711",
+    "county": "Hawkins Co."
+  },
+  {
+    "slug": "burns",
+    "name": "Burns",
+    "zip": "37029",
+    "county": "Dickson Co."
+  },
+  {
+    "slug": "byrdstown",
+    "name": "Byrdstown",
+    "zip": "38549",
+    "county": "Pickett Co."
+  },
+  {
+    "slug": "calhoun",
+    "name": "Calhoun",
+    "zip": "37309",
+    "county": "McMinn Co."
+  },
+  {
+    "slug": "camden",
+    "name": "Camden",
+    "zip": "38320",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "carthage",
+    "name": "Carthage",
+    "zip": "37030",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "caryville",
+    "name": "Caryville",
+    "zip": "37714",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "castalian-springs",
+    "name": "Castalian Springs",
+    "zip": "37031",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "celina",
+    "name": "Celina",
+    "zip": "38551",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "centerville",
+    "name": "Centerville",
+    "zip": "37033",
+    "county": "Hickman Co."
+  },
+  {
+    "slug": "central",
+    "name": "Central",
+    "zip": "37601",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "chapel-hill",
+    "name": "Chapel Hill",
+    "zip": "37034",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "charleston",
+    "name": "Charleston",
+    "zip": "37310",
+    "county": "Bradley Co."
+  },
+  {
+    "slug": "charlotte",
+    "name": "Charlotte",
+    "zip": "37036",
+    "county": "Dickson Co."
+  },
+  {
+    "slug": "chattanooga",
+    "name": "Chattanooga",
+    "zip": "37415",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "chesterfield",
+    "name": "Chesterfield",
+    "zip": "38351",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "christiana",
+    "name": "Christiana",
+    "zip": "37037",
+    "county": "Rutherford Co."
+  },
+  {
+    "slug": "church-hill",
+    "name": "Church Hill",
+    "zip": "37642",
+    "county": "Hawkins Co."
+  },
+  {
+    "slug": "clarkrange",
+    "name": "Clarkrange",
+    "zip": "38553",
+    "county": "Fentress Co."
+  },
+  {
+    "slug": "clarksburg",
+    "name": "Clarksburg",
+    "zip": "38390",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "clarksville",
+    "name": "Clarksville",
+    "zip": "42223",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "37312",
+    "county": "Bradley Co."
+  },
+  {
+    "slug": "clifton",
+    "name": "Clifton",
+    "zip": "38425",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "37716",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "coalfield",
+    "name": "Coalfield",
+    "zip": "37719",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "coalmont",
+    "name": "Coalmont",
+    "zip": "37313",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "collegedale",
+    "name": "Collegedale",
+    "zip": "37302",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "collierville",
+    "name": "Collierville",
+    "zip": "38017",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "collinwood",
+    "name": "Collinwood",
+    "zip": "38450",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "colonial-heights",
+    "name": "Colonial Heights",
+    "zip": "37663",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "columbia",
+    "name": "Columbia",
+    "zip": "38401",
+    "county": "Maury Co."
+  },
+  {
+    "slug": "cookeville",
+    "name": "Cookeville",
+    "zip": "38503",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "coopertown",
+    "name": "Coopertown",
+    "zip": "37073",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "copperhill",
+    "name": "Copperhill",
+    "zip": "37317",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "cornersville",
+    "name": "Cornersville",
+    "zip": "37047",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "cosby",
+    "name": "Cosby",
+    "zip": "37722",
+    "county": "Cocke Co."
+  },
+  {
+    "slug": "covington",
+    "name": "Covington",
+    "zip": "38019",
+    "county": "Tipton Co."
+  },
+  {
+    "slug": "cowan",
+    "name": "Cowan",
+    "zip": "37318",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "crab-orchard",
+    "name": "Crab Orchard",
+    "zip": "37723",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "cross-plains",
+    "name": "Cross Plains",
+    "zip": "37049",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "crossville",
+    "name": "Crossville",
+    "zip": "38571",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "crump",
+    "name": "Crump",
+    "zip": "38310",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "dandridge",
+    "name": "Dandridge",
+    "zip": "37725",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "37321",
+    "county": "Rhea Co."
+  },
+  {
+    "slug": "decatur",
+    "name": "Decatur",
+    "zip": "37322",
+    "county": "Meigs Co."
+  },
+  {
+    "slug": "decaturville",
+    "name": "Decaturville",
+    "zip": "38329",
+    "county": "Decatur Co."
+  },
+  {
+    "slug": "decherd",
+    "name": "Decherd",
+    "zip": "37398",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "delano",
+    "name": "Delano",
+    "zip": "37325",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "dickson",
+    "name": "Dickson",
+    "zip": "37055",
+    "county": "Dickson Co."
+  },
+  {
+    "slug": "dodson-branch",
+    "name": "Dodson Branch",
+    "zip": "38501",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "zip": "37058",
+    "county": "Stewart Co."
+  },
+  {
+    "slug": "doyle",
+    "name": "Doyle",
+    "zip": "38583",
+    "county": "White Co."
+  },
+  {
+    "slug": "dresden",
+    "name": "Dresden",
+    "zip": "38225",
+    "county": "Weakley Co."
+  },
+  {
+    "slug": "ducktown",
+    "name": "Ducktown",
+    "zip": "37317",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "dunlap",
+    "name": "Dunlap",
+    "zip": "37327",
+    "county": "Sequatchie Co."
+  },
+  {
+    "slug": "dyer",
+    "name": "Dyer",
+    "zip": "38330",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "dyersburg",
+    "name": "Dyersburg",
+    "zip": "38024",
+    "county": "Dyer Co."
+  },
+  {
+    "slug": "eagleton-village",
+    "name": "Eagleton Village",
+    "zip": "37804",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "eagleville",
+    "name": "Eagleville",
+    "zip": "37060",
+    "county": "Rutherford Co."
+  },
+  {
+    "slug": "east-cleveland",
+    "name": "East Cleveland",
+    "zip": "37311",
+    "county": "Bradley Co."
+  },
+  {
+    "slug": "east-ridge",
+    "name": "East Ridge",
+    "zip": "37412",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "eastview",
+    "name": "Eastview",
+    "zip": "38367",
+    "county": "McNairy Co."
+  },
+  {
+    "slug": "elizabethton",
+    "name": "Elizabethton",
+    "zip": "37643",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "embreeville",
+    "name": "Embreeville",
+    "zip": "37650",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "englewood",
+    "name": "Englewood",
+    "zip": "37329",
+    "county": "McMinn Co."
+  },
+  {
+    "slug": "erin",
+    "name": "Erin",
+    "zip": "37061",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "erwin",
+    "name": "Erwin",
+    "zip": "37650",
+    "county": "Unicoi Co."
+  },
+  {
+    "slug": "estill-springs",
+    "name": "Estill Springs",
+    "zip": "37330",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "ethridge",
+    "name": "Ethridge",
+    "zip": "38456",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "etowah",
+    "name": "Etowah",
+    "zip": "37331",
+    "county": "McMinn Co."
+  },
+  {
+    "slug": "fairfield-glade",
+    "name": "Fairfield Glade",
+    "zip": "38558",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "fairgarden",
+    "name": "Fairgarden",
+    "zip": "37876",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "fairmount",
+    "name": "Fairmount",
+    "zip": "37377",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "fairview",
+    "name": "Fairview",
+    "zip": "37062",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "fall-branch",
+    "name": "Fall Branch",
+    "zip": "37656",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "falling-water",
+    "name": "Falling Water",
+    "zip": "37343",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "farragut",
+    "name": "Farragut",
+    "zip": "37934",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "fayetteville",
+    "name": "Fayetteville",
+    "zip": "37334",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "fincastle",
+    "name": "Fincastle",
+    "zip": "37766",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "finley",
+    "name": "Finley",
+    "zip": "38030",
+    "county": "Dyer Co."
+  },
+  {
+    "slug": "flat-top-mountain",
+    "name": "Flat Top Mountain",
+    "zip": "37379",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "forest-hills",
+    "name": "Forest Hills",
+    "zip": "37027",
+    "county": "Davidson Co."
+  },
+  {
+    "slug": "fowlkes",
+    "name": "Fowlkes",
+    "zip": "38024",
+    "county": "Dyer Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "37069",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "friendship",
+    "name": "Friendship",
+    "zip": "38034",
+    "county": "Crockett Co."
+  },
+  {
+    "slug": "friendsville",
+    "name": "Friendsville",
+    "zip": "37737",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "gainesboro",
+    "name": "Gainesboro",
+    "zip": "38562",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "gallatin",
+    "name": "Gallatin",
+    "zip": "37066",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "gallaway",
+    "name": "Gallaway",
+    "zip": "38036",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "gatlinburg",
+    "name": "Gatlinburg",
+    "zip": "37738",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "germantown",
+    "name": "Germantown",
+    "zip": "38138",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "gibson",
+    "name": "Gibson",
+    "zip": "38338",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "gladeville",
+    "name": "Gladeville",
+    "zip": "37122",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "gleason",
+    "name": "Gleason",
+    "zip": "38229",
+    "county": "Weakley Co."
+  },
+  {
+    "slug": "goodlettsville",
+    "name": "Goodlettsville",
+    "zip": "37072",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "gordonsville",
+    "name": "Gordonsville",
+    "zip": "38563",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "gray",
+    "name": "Gray",
+    "zip": "37615",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "graysville",
+    "name": "Graysville",
+    "zip": "37338",
+    "county": "Rhea Co."
+  },
+  {
+    "slug": "green-hill",
+    "name": "Green Hill",
+    "zip": "37138",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "greenback",
+    "name": "Greenback",
+    "zip": "37742",
+    "county": "Loudon Co."
+  },
+  {
+    "slug": "greenbrier",
+    "name": "Greenbrier",
+    "zip": "37073",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "greeneville",
+    "name": "Greeneville",
+    "zip": "37745",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "greenfield",
+    "name": "Greenfield",
+    "zip": "38230",
+    "county": "Weakley Co."
+  },
+  {
+    "slug": "grimsley",
+    "name": "Grimsley",
+    "zip": "38565",
+    "county": "Fentress Co."
+  },
+  {
+    "slug": "gruetli-laager",
+    "name": "Gruetli-Laager",
+    "zip": "37339",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "halls",
+    "name": "Halls",
+    "zip": "37918",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "hampton",
+    "name": "Hampton",
+    "zip": "37658",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "harriman",
+    "name": "Harriman",
+    "zip": "37748",
+    "county": "Roane Co."
+  },
+  {
+    "slug": "harrison",
+    "name": "Harrison",
+    "zip": "37416",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "harrogate",
+    "name": "Harrogate",
+    "zip": "37752",
+    "county": "Claiborne Co."
+  },
+  {
+    "slug": "hartsville",
+    "name": "Hartsville",
+    "zip": "37022",
+    "county": "Trousdale Co."
+  },
+  {
+    "slug": "helenwood",
+    "name": "Helenwood",
+    "zip": "37755",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "henderson",
+    "name": "Henderson",
+    "zip": "38340",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "hendersonville",
+    "name": "Hendersonville",
+    "zip": "37075",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "henning",
+    "name": "Henning",
+    "zip": "38063",
+    "county": "Lauderdale Co."
+  },
+  {
+    "slug": "hohenwald",
+    "name": "Hohenwald",
+    "zip": "38462",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "hollow-rock",
+    "name": "Hollow Rock",
+    "zip": "38342",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "hopewell",
+    "name": "Hopewell",
+    "zip": "37312",
+    "county": "Bradley Co."
+  },
+  {
+    "slug": "hornbeak",
+    "name": "Hornbeak",
+    "zip": "38232",
+    "county": "Obion Co."
+  },
+  {
+    "slug": "humboldt",
+    "name": "Humboldt",
+    "zip": "38343",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "hunter",
+    "name": "Hunter",
+    "zip": "37643",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "huntingdon",
+    "name": "Huntingdon",
+    "zip": "38344",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "huntland",
+    "name": "Huntland",
+    "zip": "37345",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "huntsville",
+    "name": "Huntsville",
+    "zip": "37756",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "jacksboro",
+    "name": "Jacksboro",
+    "zip": "37757",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "38305",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "jamestown",
+    "name": "Jamestown",
+    "zip": "38556",
+    "county": "Fentress Co."
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "zip": "37347",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "jefferson-city",
+    "name": "Jefferson City",
+    "zip": "37760",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "jellico",
+    "name": "Jellico",
+    "zip": "37847",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "john-sevier",
+    "name": "John Sevier",
+    "zip": "37924",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "johnson-city",
+    "name": "Johnson City",
+    "zip": "37614",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "jonesborough",
+    "name": "Jonesborough",
+    "zip": "37659",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "kahite",
+    "name": "Kahite",
+    "zip": "37885",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "karns",
+    "name": "Karns",
+    "zip": "37931",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "kenton",
+    "name": "Kenton",
+    "zip": "38233",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "kimball",
+    "name": "Kimball",
+    "zip": "37347",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "kingsport",
+    "name": "Kingsport",
+    "zip": "37665",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "kingston",
+    "name": "Kingston",
+    "zip": "37763",
+    "county": "Roane Co."
+  },
+  {
+    "slug": "kingston-springs",
+    "name": "Kingston Springs",
+    "zip": "37082",
+    "county": "Cheatham Co."
+  },
+  {
+    "slug": "knoxville",
+    "name": "Knoxville",
+    "zip": "37909",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "la-follette",
+    "name": "La Follette",
+    "zip": "37766",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "la-vergne",
+    "name": "La Vergne",
+    "zip": "37086",
+    "county": "Rutherford Co."
+  },
+  {
+    "slug": "lafayette",
+    "name": "Lafayette",
+    "zip": "37083",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "lake-tansi",
+    "name": "Lake Tansi",
+    "zip": "38572",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "lakeland",
+    "name": "Lakeland",
+    "zip": "38002",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "lakesite",
+    "name": "Lakesite",
+    "zip": "37343",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "lakewood-park",
+    "name": "Lakewood Park",
+    "zip": "37026",
+    "county": "Coffee Co."
+  },
+  {
+    "slug": "lawrenceburg",
+    "name": "Lawrenceburg",
+    "zip": "38464",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "lebanon",
+    "name": "Lebanon",
+    "zip": "37087",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "lenoir-city",
+    "name": "Lenoir City",
+    "zip": "37772",
+    "county": "Loudon Co."
+  },
+  {
+    "slug": "lenox",
+    "name": "Lenox",
+    "zip": "38024",
+    "county": "Dyer Co."
+  },
+  {
+    "slug": "lewisburg",
+    "name": "Lewisburg",
+    "zip": "37091",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "38351",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "linden",
+    "name": "Linden",
+    "zip": "37096",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "livingston",
+    "name": "Livingston",
+    "zip": "38570",
+    "county": "Overton Co."
+  },
+  {
+    "slug": "lobelville",
+    "name": "Lobelville",
+    "zip": "37097",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "lone-oak",
+    "name": "Lone Oak",
+    "zip": "37377",
+    "county": "Sequatchie Co."
+  },
+  {
+    "slug": "lookout-mountain",
+    "name": "Lookout Mountain",
+    "zip": "37350",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "loretto",
+    "name": "Loretto",
+    "zip": "38469",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "loudon",
+    "name": "Loudon",
+    "zip": "37774",
+    "county": "Loudon Co."
+  },
+  {
+    "slug": "louisville",
+    "name": "Louisville",
+    "zip": "37777",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "luttrell",
+    "name": "Luttrell",
+    "zip": "37779",
+    "county": "Union Co."
+  },
+  {
+    "slug": "lyles",
+    "name": "Lyles",
+    "zip": "37098",
+    "county": "Hickman Co."
+  },
+  {
+    "slug": "lynchburg",
+    "name": "Lynchburg",
+    "zip": "37334",
+    "county": "Moore Co."
+  },
+  {
+    "slug": "madisonville",
+    "name": "Madisonville",
+    "zip": "37354",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "zip": "37355",
+    "county": "Coffee Co."
+  },
+  {
+    "slug": "martin",
+    "name": "Martin",
+    "zip": "38237",
+    "county": "Weakley Co."
+  },
+  {
+    "slug": "maryville",
+    "name": "Maryville",
+    "zip": "37804",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "mascot",
+    "name": "Mascot",
+    "zip": "37924",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "mason",
+    "name": "Mason",
+    "zip": "38049",
+    "county": "Tipton Co."
+  },
+  {
+    "slug": "maury-city",
+    "name": "Maury City",
+    "zip": "38050",
+    "county": "Crockett Co."
+  },
+  {
+    "slug": "maynardville",
+    "name": "Maynardville",
+    "zip": "37807",
+    "county": "Union Co."
+  },
+  {
+    "slug": "mcdonald",
+    "name": "McDonald",
+    "zip": "37353",
+    "county": "Bradley Co."
+  },
+  {
+    "slug": "mcewen",
+    "name": "McEwen",
+    "zip": "37101",
+    "county": "Humphreys Co."
+  },
+  {
+    "slug": "mckenzie",
+    "name": "McKenzie",
+    "zip": "38201",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "mcminnville",
+    "name": "McMinnville",
+    "zip": "37110",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "medina",
+    "name": "Medina",
+    "zip": "38355",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "memphis",
+    "name": "Memphis",
+    "zip": "38120",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "michie",
+    "name": "Michie",
+    "zip": "38357",
+    "county": "McNairy Co."
+  },
+  {
+    "slug": "middle-valley",
+    "name": "Middle Valley",
+    "zip": "37343",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "middleton",
+    "name": "Middleton",
+    "zip": "38052",
+    "county": "Hardeman Co."
+  },
+  {
+    "slug": "midtown",
+    "name": "Midtown",
+    "zip": "37748",
+    "county": "Roane Co."
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "zip": "38358",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "millersville",
+    "name": "Millersville",
+    "zip": "37072",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "millington",
+    "name": "Millington",
+    "zip": "38053",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "minor-hill",
+    "name": "Minor Hill",
+    "zip": "38473",
+    "county": "Giles Co."
+  },
+  {
+    "slug": "monteagle",
+    "name": "Monteagle",
+    "zip": "37375",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "monterey",
+    "name": "Monterey",
+    "zip": "38574",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "mooresburg",
+    "name": "Mooresburg",
+    "zip": "37811",
+    "county": "Hawkins Co."
+  },
+  {
+    "slug": "morrison",
+    "name": "Morrison",
+    "zip": "37357",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "morristown",
+    "name": "Morristown",
+    "zip": "37813",
+    "county": "Hamblen Co."
+  },
+  {
+    "slug": "moscow",
+    "name": "Moscow",
+    "zip": "38057",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "mosheim",
+    "name": "Mosheim",
+    "zip": "37711",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "mount-carmel",
+    "name": "Mount Carmel",
+    "zip": "37645",
+    "county": "Hawkins Co."
+  },
+  {
+    "slug": "mount-juliet",
+    "name": "Mount Juliet",
+    "zip": "37122",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "mount-pleasant",
+    "name": "Mount Pleasant",
+    "zip": "38401",
+    "county": "Maury Co."
+  },
+  {
+    "slug": "mountain-city",
+    "name": "Mountain City",
+    "zip": "37683",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "mowbray-mountain",
+    "name": "Mowbray Mountain",
+    "zip": "37379",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "munford",
+    "name": "Munford",
+    "zip": "38058",
+    "county": "Tipton Co."
+  },
+  {
+    "slug": "murfreesboro",
+    "name": "Murfreesboro",
+    "zip": "37132",
+    "county": "Rutherford Co."
+  },
+  {
+    "slug": "nashville",
+    "name": "Nashville",
+    "zip": "37027",
+    "county": "Davidson Co."
+  },
+  {
+    "slug": "new-hope",
+    "name": "New Hope",
+    "zip": "37380",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "new-johnsonville",
+    "name": "New Johnsonville",
+    "zip": "37134",
+    "county": "Humphreys Co."
+  },
+  {
+    "slug": "new-market",
+    "name": "New Market",
+    "zip": "37820",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "new-tazewell",
+    "name": "New Tazewell",
+    "zip": "37825",
+    "county": "Claiborne Co."
+  },
+  {
+    "slug": "new-union",
+    "name": "New Union",
+    "zip": "37355",
+    "county": "Coffee Co."
+  },
+  {
+    "slug": "newbern",
+    "name": "Newbern",
+    "zip": "38059",
+    "county": "Dyer Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "37821",
+    "county": "Cocke Co."
+  },
+  {
+    "slug": "niota",
+    "name": "Niota",
+    "zip": "37826",
+    "county": "McMinn Co."
+  },
+  {
+    "slug": "nolensville",
+    "name": "Nolensville",
+    "zip": "37135",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "norris",
+    "name": "Norris",
+    "zip": "37705",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "oak-grove",
+    "name": "Oak Grove",
+    "zip": "37615",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "oak-hill",
+    "name": "Oak Hill",
+    "zip": "37204",
+    "county": "Davidson Co."
+  },
+  {
+    "slug": "oak-ridge",
+    "name": "Oak Ridge",
+    "zip": "37830",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "38060",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "obion",
+    "name": "Obion",
+    "zip": "38240",
+    "county": "Obion Co."
+  },
+  {
+    "slug": "oliver-springs",
+    "name": "Oliver Springs",
+    "zip": "37840",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "olivet",
+    "name": "Olivet",
+    "zip": "38372",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "oneida",
+    "name": "Oneida",
+    "zip": "37841",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "orebank",
+    "name": "Orebank",
+    "zip": "37664",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "orlinda",
+    "name": "Orlinda",
+    "zip": "37049",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "palmer",
+    "name": "Palmer",
+    "zip": "37365",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "zip": "38242",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "park-city",
+    "name": "Park City",
+    "zip": "37334",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "parkers-crossroads",
+    "name": "Parker's Crossroads",
+    "zip": "38390",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "parsons",
+    "name": "Parsons",
+    "zip": "38363",
+    "county": "Decatur Co."
+  },
+  {
+    "slug": "pegram",
+    "name": "Pegram",
+    "zip": "37143",
+    "county": "Cheatham Co."
+  },
+  {
+    "slug": "petersburg",
+    "name": "Petersburg",
+    "zip": "37144",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "philadelphia",
+    "name": "Philadelphia",
+    "zip": "37846",
+    "county": "Loudon Co."
+  },
+  {
+    "slug": "pigeon-forge",
+    "name": "Pigeon Forge",
+    "zip": "37863",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "pikeville",
+    "name": "Pikeville",
+    "zip": "37367",
+    "county": "Bledsoe Co."
+  },
+  {
+    "slug": "pine-crest",
+    "name": "Pine Crest",
+    "zip": "37601",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "piperton",
+    "name": "Piperton",
+    "zip": "38066",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "pittman-center",
+    "name": "Pittman Center",
+    "zip": "37738",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "plainview",
+    "name": "Plainview",
+    "zip": "37779",
+    "county": "Union Co."
+  },
+  {
+    "slug": "pleasant-hill",
+    "name": "Pleasant Hill",
+    "zip": "38578",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "pleasant-view",
+    "name": "Pleasant View",
+    "zip": "37015",
+    "county": "Cheatham Co."
+  },
+  {
+    "slug": "portland",
+    "name": "Portland",
+    "zip": "37148",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "powell",
+    "name": "Powell",
+    "zip": "37849",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "powells-crossroads",
+    "name": "Powells Crossroads",
+    "zip": "37397",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "pulaski",
+    "name": "Pulaski",
+    "zip": "38478",
+    "county": "Giles Co."
+  },
+  {
+    "slug": "puryear",
+    "name": "Puryear",
+    "zip": "38251",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "red-bank",
+    "name": "Red Bank",
+    "zip": "37415",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "red-boiling-springs",
+    "name": "Red Boiling Springs",
+    "zip": "37150",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "riceville",
+    "name": "Riceville",
+    "zip": "37370",
+    "county": "McMinn Co."
+  },
+  {
+    "slug": "ridgely",
+    "name": "Ridgely",
+    "zip": "38080",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "ridgeside",
+    "name": "Ridgeside",
+    "zip": "37411",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "ridgetop",
+    "name": "Ridgetop",
+    "zip": "37072",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "ripley",
+    "name": "Ripley",
+    "zip": "38063",
+    "county": "Lauderdale Co."
+  },
+  {
+    "slug": "roan-mountain",
+    "name": "Roan Mountain",
+    "zip": "37687",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "rockford",
+    "name": "Rockford",
+    "zip": "37853",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "rockvale",
+    "name": "Rockvale",
+    "zip": "37153",
+    "county": "Rutherford Co."
+  },
+  {
+    "slug": "rockwood",
+    "name": "Rockwood",
+    "zip": "37854",
+    "county": "Roane Co."
+  },
+  {
+    "slug": "rocky-top",
+    "name": "Rocky Top",
+    "zip": "37769",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "rogersville",
+    "name": "Rogersville",
+    "zip": "37857",
+    "county": "Hawkins Co."
+  },
+  {
+    "slug": "rossville",
+    "name": "Rossville",
+    "zip": "38066",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "rural-hill",
+    "name": "Rural Hill",
+    "zip": "37076",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "russellville",
+    "name": "Russellville",
+    "zip": "37860",
+    "county": "Hamblen Co."
+  },
+  {
+    "slug": "rutherford",
+    "name": "Rutherford",
+    "zip": "38369",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "rutledge",
+    "name": "Rutledge",
+    "zip": "37861",
+    "county": "Grainger Co."
+  },
+  {
+    "slug": "sale-creek",
+    "name": "Sale Creek",
+    "zip": "37373",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "saltillo",
+    "name": "Saltillo",
+    "zip": "38370",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "savannah",
+    "name": "Savannah",
+    "zip": "38372",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "scotts-hill",
+    "name": "Scotts Hill",
+    "zip": "38374",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "selmer",
+    "name": "Selmer",
+    "zip": "38375",
+    "county": "McNairy Co."
+  },
+  {
+    "slug": "sequatchie",
+    "name": "Sequatchie",
+    "zip": "37374",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "sevierville",
+    "name": "Sevierville",
+    "zip": "37862",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "sewanee",
+    "name": "Sewanee",
+    "zip": "37375",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "seymour",
+    "name": "Seymour",
+    "zip": "37865",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "shackle-island",
+    "name": "Shackle Island",
+    "zip": "37075",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "sharon",
+    "name": "Sharon",
+    "zip": "38255",
+    "county": "Weakley Co."
+  },
+  {
+    "slug": "shelbyville",
+    "name": "Shelbyville",
+    "zip": "37160",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "signal-mountain",
+    "name": "Signal Mountain",
+    "zip": "37377",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "smithville",
+    "name": "Smithville",
+    "zip": "37166",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "smyrna",
+    "name": "Smyrna",
+    "zip": "37167",
+    "county": "Rutherford Co."
+  },
+  {
+    "slug": "sneedville",
+    "name": "Sneedville",
+    "zip": "37869",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "soddy-daisy",
+    "name": "Soddy-Daisy",
+    "zip": "37343",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "somerville",
+    "name": "Somerville",
+    "zip": "38068",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "south-carthage",
+    "name": "South Carthage",
+    "zip": "37030",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "south-cleveland",
+    "name": "South Cleveland",
+    "zip": "37311",
+    "county": "Bradley Co."
+  },
+  {
+    "slug": "south-fulton",
+    "name": "South Fulton",
+    "zip": "38257",
+    "county": "Obion Co."
+  },
+  {
+    "slug": "south-pittsburg",
+    "name": "South Pittsburg",
+    "zip": "37380",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "sparta",
+    "name": "Sparta",
+    "zip": "38583",
+    "county": "White Co."
+  },
+  {
+    "slug": "spencer",
+    "name": "Spencer",
+    "zip": "38585",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "spring-city",
+    "name": "Spring City",
+    "zip": "37381",
+    "county": "Rhea Co."
+  },
+  {
+    "slug": "spring-hill",
+    "name": "Spring Hill",
+    "zip": "37174",
+    "county": "Maury Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "37172",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "spurgeon",
+    "name": "Spurgeon",
+    "zip": "37615",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "st-joseph",
+    "name": "St. Joseph",
+    "zip": "38481",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "stanton",
+    "name": "Stanton",
+    "zip": "38069",
+    "county": "Haywood Co."
+  },
+  {
+    "slug": "strawberry-plains",
+    "name": "Strawberry Plains",
+    "zip": "37871",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "sullivan-gardens",
+    "name": "Sullivan Gardens",
+    "zip": "37660",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "summertown",
+    "name": "Summertown",
+    "zip": "38483",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "sunbright",
+    "name": "Sunbright",
+    "zip": "37872",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "surgoinsville",
+    "name": "Surgoinsville",
+    "zip": "37857",
+    "county": "Hawkins Co."
+  },
+  {
+    "slug": "sweetwater",
+    "name": "Sweetwater",
+    "zip": "37874",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "tazewell",
+    "name": "Tazewell",
+    "zip": "37879",
+    "county": "Claiborne Co."
+  },
+  {
+    "slug": "telford",
+    "name": "Telford",
+    "zip": "37690",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "tellico-plains",
+    "name": "Tellico Plains",
+    "zip": "37385",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "tellico-village",
+    "name": "Tellico Village",
+    "zip": "37774",
+    "county": "Loudon Co."
+  },
+  {
+    "slug": "tennessee-ridge",
+    "name": "Tennessee Ridge",
+    "zip": "37061",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "thompsons-station",
+    "name": "Thompson's Station",
+    "zip": "37064",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "three-way",
+    "name": "Three Way",
+    "zip": "38343",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "tiptonville",
+    "name": "Tiptonville",
+    "zip": "38079",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "townsend",
+    "name": "Townsend",
+    "zip": "37882",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "tracy-city",
+    "name": "Tracy City",
+    "zip": "37387",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "trenton",
+    "name": "Trenton",
+    "zip": "38382",
+    "county": "Gibson Co."
+  },
+  {
+    "slug": "trezevant",
+    "name": "Trezevant",
+    "zip": "38258",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "trimble",
+    "name": "Trimble",
+    "zip": "38259",
+    "county": "Dyer Co."
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "zip": "38260",
+    "county": "Obion Co."
+  },
+  {
+    "slug": "tullahoma",
+    "name": "Tullahoma",
+    "zip": "37388",
+    "county": "Coffee Co."
+  },
+  {
+    "slug": "tusculum",
+    "name": "Tusculum",
+    "zip": "37616",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "unicoi",
+    "name": "Unicoi",
+    "zip": "37692",
+    "county": "Unicoi Co."
+  },
+  {
+    "slug": "union-city",
+    "name": "Union City",
+    "zip": "38261",
+    "county": "Obion Co."
+  },
+  {
+    "slug": "unionville",
+    "name": "Unionville",
+    "zip": "37160",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "valley-forge",
+    "name": "Valley Forge",
+    "zip": "37643",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "vanleer",
+    "name": "Vanleer",
+    "zip": "37181",
+    "county": "Dickson Co."
+  },
+  {
+    "slug": "vonore",
+    "name": "Vonore",
+    "zip": "37885",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "walden",
+    "name": "Walden",
+    "zip": "37377",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "walnut-grove",
+    "name": "Walnut Grove",
+    "zip": "37048",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "walnut-hill",
+    "name": "Walnut Hill",
+    "zip": "37620",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "wartburg",
+    "name": "Wartburg",
+    "zip": "37887",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "wartrace",
+    "name": "Wartrace",
+    "zip": "37183",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "watauga",
+    "name": "Watauga",
+    "zip": "37694",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "watertown",
+    "name": "Watertown",
+    "zip": "37184",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "37185",
+    "county": "Humphreys Co."
+  },
+  {
+    "slug": "waynesboro",
+    "name": "Waynesboro",
+    "zip": "38485",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "westmoreland",
+    "name": "Westmoreland",
+    "zip": "37186",
+    "county": "Sumner Co."
+  },
+  {
+    "slug": "white-bluff",
+    "name": "White Bluff",
+    "zip": "37187",
+    "county": "Dickson Co."
+  },
+  {
+    "slug": "white-house",
+    "name": "White House",
+    "zip": "37188",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "white-pine",
+    "name": "White Pine",
+    "zip": "37890",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "whiteville",
+    "name": "Whiteville",
+    "zip": "38075",
+    "county": "Hardeman Co."
+  },
+  {
+    "slug": "whitwell",
+    "name": "Whitwell",
+    "zip": "37397",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "wildwood",
+    "name": "Wildwood",
+    "zip": "37804",
+    "county": "Blount Co."
+  },
+  {
+    "slug": "wildwood-lake",
+    "name": "Wildwood Lake",
+    "zip": "37323",
+    "county": "Bradley Co."
+  },
+  {
+    "slug": "williston",
+    "name": "Williston",
+    "zip": "38068",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "winchester",
+    "name": "Winchester",
+    "zip": "37398",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "winfield",
+    "name": "Winfield",
+    "zip": "37892",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "woodbury",
+    "name": "Woodbury",
+    "zip": "37190",
+    "county": "Cannon Co."
+  },
+  {
+    "slug": "woodland-mills",
+    "name": "Woodland Mills",
+    "zip": "38261",
+    "county": "Obion Co."
+  }
+]

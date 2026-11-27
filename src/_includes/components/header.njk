@@ -1,0 +1,43 @@
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <div class="logo-icon"><i class="ph ph-lightning" style="font-size:24px;color:#fff"></i></div>
+        <div class="logo-text"><div class="brand">{{ site.name }}</div></div>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/services/">Our Services</a></li>
+          <li><a href="/about/">About Us</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li>
+            <a href="tel:{{ site.phoneTel }}" class="header-phone">
+              <i class="ph ph-phone-call"></i> <span>{{ site.phoneFormatted }}</span>
+            </a>
+          </li>
+        </ul>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:block">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="/"><i class="ph ph-house" style="font-size:18px"></i>Home</a></li>
+      <li><a href="/services/"><i class="ph ph-lightning" style="font-size:18px"></i>Our Services</a></li>
+      <li><a href="/about/"><i class="ph ph-info" style="font-size:18px"></i>About Us</a></li>
+      <li><a href="/contact/"><i class="ph ph-chat-circle" style="font-size:18px"></i>Contact</a></li>
+      <li>
+        <a href="tel:{{ site.phoneTel }}" class="mobile-header-phone">
+          <i class="ph ph-phone-call" style="font-size:20px"></i> Call {{ site.phoneFormatted }}
+        </a>
+      </li>
+    </ul>
+  </div>
+</header>

@@ -1,0 +1,1352 @@
+[
+  {
+    "slug": "alpine",
+    "name": "Alpine",
+    "zip": "84004",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "amalga",
+    "name": "Amalga",
+    "zip": "84335",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "american-fork",
+    "name": "American Fork",
+    "zip": "84003",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "annabella",
+    "name": "Annabella",
+    "zip": "84711",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "apple-valley",
+    "name": "Apple Valley",
+    "zip": "84737",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "zip": "84620",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "ballard",
+    "name": "Ballard",
+    "zip": "84066",
+    "county": "Uintah Co."
+  },
+  {
+    "slug": "bear-river-city",
+    "name": "Bear River City",
+    "zip": "84301",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "beaver",
+    "name": "Beaver",
+    "zip": "84713",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "benjamin",
+    "name": "Benjamin",
+    "zip": "84660",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "benson",
+    "name": "Benson",
+    "zip": "84321",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "big-water",
+    "name": "Big Water",
+    "zip": "84741",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "blanding",
+    "name": "Blanding",
+    "zip": "84511",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "bluffdale",
+    "name": "Bluffdale",
+    "zip": "84065",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "bountiful",
+    "name": "Bountiful",
+    "zip": "84010",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "brigham-city",
+    "name": "Brigham City",
+    "zip": "84302",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "carbonville",
+    "name": "Carbonville",
+    "zip": "84526",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "castle-dale",
+    "name": "Castle Dale",
+    "zip": "84513",
+    "county": "Emery Co."
+  },
+  {
+    "slug": "cedar-city",
+    "name": "Cedar City",
+    "zip": "84720",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "cedar-hills",
+    "name": "Cedar Hills",
+    "zip": "84062",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "centerfield",
+    "name": "Centerfield",
+    "zip": "84622",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "centerville",
+    "name": "Centerville",
+    "zip": "84014",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "central",
+    "name": "Central",
+    "zip": "84722",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "central-valley",
+    "name": "Central Valley",
+    "zip": "84754",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "charleston",
+    "name": "Charleston",
+    "zip": "84032",
+    "county": "Wasatch Co."
+  },
+  {
+    "slug": "circleville",
+    "name": "Circleville",
+    "zip": "84723",
+    "county": "Piute Co."
+  },
+  {
+    "slug": "clarkston",
+    "name": "Clarkston",
+    "zip": "84305",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "clearfield",
+    "name": "Clearfield",
+    "zip": "84015",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "84518",
+    "county": "Emery Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "84015",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "coalville",
+    "name": "Coalville",
+    "zip": "84017",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "copperton",
+    "name": "Copperton",
+    "zip": "84006",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "corinne",
+    "name": "Corinne",
+    "zip": "84307",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "cottonwood-heights",
+    "name": "Cottonwood Heights",
+    "zip": "84093",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "dammeron-valley",
+    "name": "Dammeron Valley",
+    "zip": "84783",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "daniel",
+    "name": "Daniel",
+    "zip": "84032",
+    "county": "Wasatch Co."
+  },
+  {
+    "slug": "delta",
+    "name": "Delta",
+    "zip": "84624",
+    "county": "Millard Co."
+  },
+  {
+    "slug": "draper",
+    "name": "Draper",
+    "zip": "84020",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "duchesne",
+    "name": "Duchesne",
+    "zip": "84021",
+    "county": "Duchesne Co."
+  },
+  {
+    "slug": "eagle-mountain",
+    "name": "Eagle Mountain",
+    "zip": "84013",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "east-basin",
+    "name": "East Basin",
+    "zip": "84098",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "eden",
+    "name": "Eden",
+    "zip": "84310",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "elk-ridge",
+    "name": "Elk Ridge",
+    "zip": "84651",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "elsinore",
+    "name": "Elsinore",
+    "zip": "84724",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "elwood",
+    "name": "Elwood",
+    "zip": "84337",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "emigration-canyon",
+    "name": "Emigration Canyon",
+    "zip": "84108",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "enoch",
+    "name": "Enoch",
+    "zip": "84721",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "enterprise",
+    "name": "Enterprise",
+    "zip": "84725",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "ephraim",
+    "name": "Ephraim",
+    "zip": "84627",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "erda",
+    "name": "Erda",
+    "zip": "84029",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "escalante",
+    "name": "Escalante",
+    "zip": "84726",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "eureka",
+    "name": "Eureka",
+    "zip": "84628",
+    "county": "Juab Co."
+  },
+  {
+    "slug": "fairview",
+    "name": "Fairview",
+    "zip": "84629",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "farmington",
+    "name": "Farmington",
+    "zip": "84025",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "farr-west",
+    "name": "Farr West",
+    "zip": "84404",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "ferron",
+    "name": "Ferron",
+    "zip": "84523",
+    "county": "Emery Co."
+  },
+  {
+    "slug": "fielding",
+    "name": "Fielding",
+    "zip": "84311",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "fillmore",
+    "name": "Fillmore",
+    "zip": "84631",
+    "county": "Millard Co."
+  },
+  {
+    "slug": "fountain-green",
+    "name": "Fountain Green",
+    "zip": "84632",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "francis",
+    "name": "Francis",
+    "zip": "84036",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "fruit-heights",
+    "name": "Fruit Heights",
+    "zip": "84037",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "garland",
+    "name": "Garland",
+    "zip": "84312",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "genola",
+    "name": "Genola",
+    "zip": "84655",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "glenwood",
+    "name": "Glenwood",
+    "zip": "84730",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "goshen",
+    "name": "Goshen",
+    "zip": "84633",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "granite",
+    "name": "Granite",
+    "zip": "84092",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "grantsville",
+    "name": "Grantsville",
+    "zip": "84029",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "green-river",
+    "name": "Green River",
+    "zip": "84525",
+    "county": "Emery Co."
+  },
+  {
+    "slug": "gunnison",
+    "name": "Gunnison",
+    "zip": "84634",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "harrisville",
+    "name": "Harrisville",
+    "zip": "84404",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "heber",
+    "name": "Heber",
+    "zip": "84032",
+    "county": "Wasatch Co."
+  },
+  {
+    "slug": "helper",
+    "name": "Helper",
+    "zip": "84526",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "henefer",
+    "name": "Henefer",
+    "zip": "84033",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "herriman",
+    "name": "Herriman",
+    "zip": "84096",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "hideout",
+    "name": "Hideout",
+    "zip": "84036",
+    "county": "Wasatch Co."
+  },
+  {
+    "slug": "highland",
+    "name": "Highland",
+    "zip": "84003",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "hildale",
+    "name": "Hildale",
+    "zip": "84784",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "hinckley",
+    "name": "Hinckley",
+    "zip": "84635",
+    "county": "Millard Co."
+  },
+  {
+    "slug": "holladay",
+    "name": "Holladay",
+    "zip": "84117",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "honeyville",
+    "name": "Honeyville",
+    "zip": "84302",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "hooper",
+    "name": "Hooper",
+    "zip": "84315",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "hoytsville",
+    "name": "Hoytsville",
+    "zip": "84017",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "huntington",
+    "name": "Huntington",
+    "zip": "84528",
+    "county": "Emery Co."
+  },
+  {
+    "slug": "hurricane",
+    "name": "Hurricane",
+    "zip": "84737",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "hyde-park",
+    "name": "Hyde Park",
+    "zip": "84318",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "hyrum",
+    "name": "Hyrum",
+    "zip": "84319",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "ivins",
+    "name": "Ivins",
+    "zip": "84738",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "joseph",
+    "name": "Joseph",
+    "zip": "84739",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "kamas",
+    "name": "Kamas",
+    "zip": "84036",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "kanab",
+    "name": "Kanab",
+    "zip": "84741",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "kanosh",
+    "name": "Kanosh",
+    "zip": "84637",
+    "county": "Millard Co."
+  },
+  {
+    "slug": "kaysville",
+    "name": "Kaysville",
+    "zip": "84037",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "kearns",
+    "name": "Kearns",
+    "zip": "84118",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "la-verkin",
+    "name": "La Verkin",
+    "zip": "84774",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "lake-point",
+    "name": "Lake Point",
+    "zip": "84074",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "lake-shore",
+    "name": "Lake Shore",
+    "zip": "84660",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "layton",
+    "name": "Layton",
+    "zip": "84041",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "leeds",
+    "name": "Leeds",
+    "zip": "84746",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "lehi",
+    "name": "Lehi",
+    "zip": "84043",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "levan",
+    "name": "Levan",
+    "zip": "84639",
+    "county": "Juab Co."
+  },
+  {
+    "slug": "lewiston",
+    "name": "Lewiston",
+    "zip": "84320",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "liberty",
+    "name": "Liberty",
+    "zip": "84310",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "lindon",
+    "name": "Lindon",
+    "zip": "84042",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "loa",
+    "name": "Loa",
+    "zip": "84747",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "logan",
+    "name": "Logan",
+    "zip": "84321",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "maeser",
+    "name": "Maeser",
+    "zip": "84078",
+    "county": "Uintah Co."
+  },
+  {
+    "slug": "magna",
+    "name": "Magna",
+    "zip": "84044",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "manti",
+    "name": "Manti",
+    "zip": "84642",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "mantua",
+    "name": "Mantua",
+    "zip": "84324",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "mapleton",
+    "name": "Mapleton",
+    "zip": "84664",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "84036",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "marriott-slaterville",
+    "name": "Marriott-Slaterville",
+    "zip": "84404",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "marysvale",
+    "name": "Marysvale",
+    "zip": "84750",
+    "county": "Piute Co."
+  },
+  {
+    "slug": "mendon",
+    "name": "Mendon",
+    "zip": "84325",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "midvale",
+    "name": "Midvale",
+    "zip": "84047",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "midway",
+    "name": "Midway",
+    "zip": "84049",
+    "county": "Wasatch Co."
+  },
+  {
+    "slug": "milford",
+    "name": "Milford",
+    "zip": "84751",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "millcreek",
+    "name": "Millcreek",
+    "zip": "84117",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "millville",
+    "name": "Millville",
+    "zip": "84321",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "minersville",
+    "name": "Minersville",
+    "zip": "84752",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "moab",
+    "name": "Moab",
+    "zip": "84532",
+    "county": "Grand Co."
+  },
+  {
+    "slug": "mona",
+    "name": "Mona",
+    "zip": "84645",
+    "county": "Juab Co."
+  },
+  {
+    "slug": "monroe",
+    "name": "Monroe",
+    "zip": "84754",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "monticello",
+    "name": "Monticello",
+    "zip": "84535",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "morgan",
+    "name": "Morgan",
+    "zip": "84050",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "moroni",
+    "name": "Moroni",
+    "zip": "84646",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "mount-pleasant",
+    "name": "Mount Pleasant",
+    "zip": "84647",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "mountain-green",
+    "name": "Mountain Green",
+    "zip": "84050",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "murray",
+    "name": "Murray",
+    "zip": "84117",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "myton",
+    "name": "Myton",
+    "zip": "84052",
+    "county": "Duchesne Co."
+  },
+  {
+    "slug": "naples",
+    "name": "Naples",
+    "zip": "84078",
+    "county": "Uintah Co."
+  },
+  {
+    "slug": "navajo-mountain",
+    "name": "Navajo Mountain",
+    "zip": "86044",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "nephi",
+    "name": "Nephi",
+    "zip": "84648",
+    "county": "Juab Co."
+  },
+  {
+    "slug": "newton",
+    "name": "Newton",
+    "zip": "84327",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "nibley",
+    "name": "Nibley",
+    "zip": "84321",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "north-logan",
+    "name": "North Logan",
+    "zip": "84341",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "north-ogden",
+    "name": "North Ogden",
+    "zip": "84414",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "north-salt-lake",
+    "name": "North Salt Lake",
+    "zip": "84054",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "oak-city",
+    "name": "Oak City",
+    "zip": "84649",
+    "county": "Millard Co."
+  },
+  {
+    "slug": "oakley",
+    "name": "Oakley",
+    "zip": "84036",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "ogden",
+    "name": "Ogden",
+    "zip": "84404",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "oljato-monument-valley",
+    "name": "Oljato-Monument Valley",
+    "zip": "84536",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "orangeville",
+    "name": "Orangeville",
+    "zip": "84537",
+    "county": "Emery Co."
+  },
+  {
+    "slug": "orderville",
+    "name": "Orderville",
+    "zip": "84758",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "orem",
+    "name": "Orem",
+    "zip": "84097",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "panguitch",
+    "name": "Panguitch",
+    "zip": "84759",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "paradise",
+    "name": "Paradise",
+    "zip": "84328",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "paragonah",
+    "name": "Paragonah",
+    "zip": "84760",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "park-city",
+    "name": "Park City",
+    "zip": "84060",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "parowan",
+    "name": "Parowan",
+    "zip": "84761",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "payson",
+    "name": "Payson",
+    "zip": "84651",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "perry",
+    "name": "Perry",
+    "zip": "84302",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "plain-city",
+    "name": "Plain City",
+    "zip": "84404",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "pleasant-grove",
+    "name": "Pleasant Grove",
+    "zip": "84062",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "pleasant-view",
+    "name": "Pleasant View",
+    "zip": "84404",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "price",
+    "name": "Price",
+    "zip": "84501",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "providence",
+    "name": "Providence",
+    "zip": "84332",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "provo",
+    "name": "Provo",
+    "zip": "84606",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "randolph",
+    "name": "Randolph",
+    "zip": "84064",
+    "county": "Rich Co."
+  },
+  {
+    "slug": "redmond",
+    "name": "Redmond",
+    "zip": "84652",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "richfield",
+    "name": "Richfield",
+    "zip": "84701",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "zip": "84333",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "river-heights",
+    "name": "River Heights",
+    "zip": "84321",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "riverdale",
+    "name": "Riverdale",
+    "zip": "84405",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "84311",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "riverton",
+    "name": "Riverton",
+    "zip": "84065",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "rocky-ridge",
+    "name": "Rocky Ridge",
+    "zip": "84645",
+    "county": "Juab Co."
+  },
+  {
+    "slug": "roosevelt",
+    "name": "Roosevelt",
+    "zip": "84066",
+    "county": "Duchesne Co."
+  },
+  {
+    "slug": "roy",
+    "name": "Roy",
+    "zip": "84067",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "rush-valley",
+    "name": "Rush Valley",
+    "zip": "84069",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "salem",
+    "name": "Salem",
+    "zip": "84653",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "salina",
+    "name": "Salina",
+    "zip": "84654",
+    "county": "Sevier Co."
+  },
+  {
+    "slug": "salt-lake-city",
+    "name": "Salt Lake City",
+    "zip": "84116",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "sandy",
+    "name": "Sandy",
+    "zip": "84092",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "santa-clara",
+    "name": "Santa Clara",
+    "zip": "84770",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "santaquin",
+    "name": "Santaquin",
+    "zip": "84655",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "saratoga-springs",
+    "name": "Saratoga Springs",
+    "zip": "84045",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "silver-summit",
+    "name": "Silver Summit",
+    "zip": "84098",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "smithfield",
+    "name": "Smithfield",
+    "zip": "84335",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "snyderville",
+    "name": "Snyderville",
+    "zip": "84098",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "south-jordan",
+    "name": "South Jordan",
+    "zip": "84095",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "south-ogden",
+    "name": "South Ogden",
+    "zip": "84405",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "south-salt-lake",
+    "name": "South Salt Lake",
+    "zip": "84119",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "south-weber",
+    "name": "South Weber",
+    "zip": "84405",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "south-willard",
+    "name": "South Willard",
+    "zip": "84340",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "spanish-fork",
+    "name": "Spanish Fork",
+    "zip": "84660",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "spring-city",
+    "name": "Spring City",
+    "zip": "84662",
+    "county": "Sanpete Co."
+  },
+  {
+    "slug": "spring-glen",
+    "name": "Spring Glen",
+    "zip": "84526",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "springdale",
+    "name": "Springdale",
+    "zip": "84767",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "springville",
+    "name": "Springville",
+    "zip": "84663",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "st-george",
+    "name": "St. George",
+    "zip": "84770",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "stansbury-park",
+    "name": "Stansbury Park",
+    "zip": "84074",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "stockton",
+    "name": "Stockton",
+    "zip": "84071",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "summit-park",
+    "name": "Summit Park",
+    "zip": "84098",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "sunset",
+    "name": "Sunset",
+    "zip": "84015",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "syracuse",
+    "name": "Syracuse",
+    "zip": "84075",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "taylorsville",
+    "name": "Taylorsville",
+    "zip": "84123",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "thatcher",
+    "name": "Thatcher",
+    "zip": "84337",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "timber-lakes",
+    "name": "Timber Lakes",
+    "zip": "84032",
+    "county": "Wasatch Co."
+  },
+  {
+    "slug": "tooele",
+    "name": "Tooele",
+    "zip": "84074",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "toquerville",
+    "name": "Toquerville",
+    "zip": "84774",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "tremonton",
+    "name": "Tremonton",
+    "zip": "84337",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "trenton",
+    "name": "Trenton",
+    "zip": "84338",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "uintah",
+    "name": "Uintah",
+    "zip": "84405",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "vernal",
+    "name": "Vernal",
+    "zip": "84078",
+    "county": "Uintah Co."
+  },
+  {
+    "slug": "vineyard",
+    "name": "Vineyard",
+    "zip": "84059",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "virgin",
+    "name": "Virgin",
+    "zip": "84779",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "wanship",
+    "name": "Wanship",
+    "zip": "84017",
+    "county": "Summit Co."
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "zip": "84780",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "washington-terrace",
+    "name": "Washington Terrace",
+    "zip": "84405",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "wellington",
+    "name": "Wellington",
+    "zip": "84542",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "wellsville",
+    "name": "Wellsville",
+    "zip": "84339",
+    "county": "Cache Co."
+  },
+  {
+    "slug": "wendover",
+    "name": "Wendover",
+    "zip": "84083",
+    "county": "Tooele Co."
+  },
+  {
+    "slug": "west-bountiful",
+    "name": "West Bountiful",
+    "zip": "84087",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "west-haven",
+    "name": "West Haven",
+    "zip": "84401",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "west-jordan",
+    "name": "West Jordan",
+    "zip": "84088",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "west-mountain",
+    "name": "West Mountain",
+    "zip": "84651",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "west-point",
+    "name": "West Point",
+    "zip": "84015",
+    "county": "Davis Co."
+  },
+  {
+    "slug": "west-valley-city",
+    "name": "West Valley City",
+    "zip": "84119",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "west-wood",
+    "name": "West Wood",
+    "zip": "84501",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "white-city",
+    "name": "White City",
+    "zip": "84094",
+    "county": "Salt Lake Co."
+  },
+  {
+    "slug": "willard",
+    "name": "Willard",
+    "zip": "84340",
+    "county": "Box Elder Co."
+  },
+  {
+    "slug": "wolf-creek",
+    "name": "Wolf Creek",
+    "zip": "84310",
+    "county": "Weber Co."
+  },
+  {
+    "slug": "woodland-hills",
+    "name": "Woodland Hills",
+    "zip": "84653",
+    "county": "Utah Co."
+  },
+  {
+    "slug": "woods-cross",
+    "name": "Woods Cross",
+    "zip": "84087",
+    "county": "Davis Co."
+  }
+]

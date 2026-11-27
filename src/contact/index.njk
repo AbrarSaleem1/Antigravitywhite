@@ -1,0 +1,309 @@
+---
+layout: layouts/base.njk
+title: "Contact Us | Schedule a Licensed Electrician | Local Electrical Repair Pros"
+metaDesc: "Need an electrician? Contact Local Electrical Repair Pros to schedule prompt, friendly electrical service. Request your upfront flat-rate estimate today."
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.domain }}/" },
+    { "@type": "ListItem", "position": 2, "name": "Contact Us", "item": "{{ site.domain }}/contact/" }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Electrician", "LocalBusiness"],
+  "name": "{{ site.name }}",
+  "url": "{{ site.domain }}/contact/",
+  "image": "{{ site.domain }}{{ site.heroImage }}",
+  "telephone": "{{ site.phoneFormatted }}",
+  "priceRange": "{{ site.priceRange }}",
+  "areaServed": "US",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+}
+</script>
+
+<div class="contact-page-wrapper">
+  <div class="container">
+    <div class="contact-header">
+      <h1>Get in Touch With a Licensed Electrician</h1>
+      <p>Have an electrical emergency? Need a breaker panel upgrade, house rewiring, or lighting installation? Our certified local electricians are available 24 hours a day, 7 days a week to assist you.</p>
+    </div>
+    
+    <div class="contact-card-container">
+      <div class="contact-info-side">
+        <h3>Contact Information</h3>
+        <p class="info-desc">For urgent electrical emergencies, please call us directly for immediate priority dispatch. Our friendly support team is always ready to assist you.</p>
+        
+        <div class="info-item">
+          <i class="ph ph-phone-call"></i>
+          <div>
+            <h4>Call Us 24/7</h4>
+            <a href="tel:{{ site.phoneTel }}">{{ site.phoneFormatted }}</a>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="ph ph-envelope-simple"></i>
+          <div>
+            <h4>Email Inquiries</h4>
+            <span>{{ site.email }}</span>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="ph ph-clock"></i>
+          <div>
+            <h4>Hours of Operation</h4>
+            <span>Mon–Sun: 7:00 AM – 9:00 PM<br><strong>24/7 Emergency Dispatch</strong></span>
+          </div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 20px; background: rgba(255,255,255,0.08); border-radius: 8px; border-left: 4px solid var(--primary);">
+          <strong style="color: #fff; display: block; margin-bottom: 6px; font-size: 15px;">
+            <i class="ph ph-lightning" style="margin-right: 4px;"></i> 24/7 Emergency Support
+          </strong>
+          <span style="font-size: 13.5px; color: rgba(255,255,255,0.85); line-height: 1.5; display: block;">
+            If you smell burning plastic, observe sparks from an electrical panel, or experience total loss of power during extreme weather, do not wait. Call our priority dispatch line immediately.
+          </span>
+        </div>
+      </div>
+      
+      <div class="contact-form-side">
+        <div id="contactFormContainer">
+          <h3>Request a Service Call</h3>
+          <p class="form-desc">Fill out the brief form below and our dispatch coordinator will contact you promptly to confirm your appointment window.</p>
+          
+          <form id="serviceRequestForm" onsubmit="return handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+            </div>
+            
+            <div class="form-group">
+              <label for="phoneNumber">Phone Number *</label>
+              <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="{{ site.phoneFormatted }}">
+            </div>
+            
+            <div class="form-group">
+              <label for="zipCode">City or ZIP Code *</label>
+              <input type="text" id="zipCode" name="zipCode" required placeholder="e.g. 90210 or Dallas">
+            </div>
+            
+            <div class="form-group">
+              <label for="serviceDetails">How can our electricians help you? *</label>
+              <textarea id="serviceDetails" name="serviceDetails" rows="4" required placeholder="Please describe the issue (e.g. breaker tripping, dead wall outlets, EV charger installation, panel upgrade)..."></textarea>
+            </div>
+            
+            <button type="submit" id="submitBtn" class="submit-button">
+              <span>Send Service Request</span> <i class="ph ph-paper-plane-tilt"></i>
+            </button>
+          </form>
+        </div>
+        
+        <div id="formSuccessBox" style="display:none; text-align:center; padding: 40px 20px;">
+          <div class="success-icon"><i class="ph ph-check-circle" style="font-size:48px;color:var(--green)"></i></div>
+          <h3 style="margin: 16px 0 8px;">Request Received!</h3>
+          <p>
+            Thank you for reaching out. A {{ site.name }} dispatch coordinator will call your phone number shortly to confirm your scheduled appointment window. 
+            <strong>If you are facing an urgent electrical emergency, please call us directly at <a href="tel:{{ site.phoneTel }}" style="color:var(--primary); font-weight:bold; text-decoration:underline;">{{ site.phoneFormatted }}</a>.</strong>
+          </p>
+          <button type="button" class="submit-button" onclick="resetFormState()" style="margin-top:24px;">Submit Another Request</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="padding: 70px 0; background: var(--gray-bg);">
+  <div class="container">
+    <div style="max-width: 900px; margin: 0 auto;">
+      <div class="sec-title4" style="text-align: center; margin-bottom: 45px;">
+        <div class="sub-line" style="margin: 0 auto 12px;"></div>
+        <span class="sub-text"><i class="ph ph-list-numbers" style="font-size:14px"></i> Clear Dispatch Workflow</span>
+        <h2>What to Expect When You Contact Us</h2>
+        <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+          We understand that welcoming a service contractor into your home requires confidence and trust. Here is the seamless four-step process that begins the moment you reach out to our team:
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+        <div style="background: var(--white); padding: 26px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="color: var(--primary); font-size: 26px; margin-bottom: 12px;"><i class="ph ph-headset"></i></div>
+          <h4 style="font-size: 17px; color: var(--text-dark); margin-bottom: 8px;">1. Immediate Consultation</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Our customer care representative listens carefully to your specific symptoms, determines whether emergency response is needed, and schedules a guaranteed arrival window.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 26px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="color: var(--primary); font-size: 26px; margin-bottom: 12px;"><i class="ph ph-truck"></i></div>
+          <h4 style="font-size: 17px; color: var(--text-dark); margin-bottom: 8px;">2. Courtesy En Route Notice</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Before arrival, our licensed electrician sends a courtesy call or text message with an exact ETA, arriving in a fully stocked company service vehicle and clean uniform.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 26px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="color: var(--primary); font-size: 26px; margin-bottom: 12px;"><i class="ph ph-magnifying-glass"></i></div>
+          <h4 style="font-size: 17px; color: var(--text-dark); margin-bottom: 8px;">3. Upfront Flat-Rate Estimate</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            The electrician inspects the circuits, determines the root cause, explains the repair options, and provides a clear, guaranteed flat-rate price before any work begins.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 26px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="color: var(--primary); font-size: 26px; margin-bottom: 12px;"><i class="ph ph-shield-check"></i></div>
+          <h4 style="font-size: 17px; color: var(--text-dark); margin-bottom: 8px;">4. Certified Code-Compliant Work</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            We complete the repairs to full National Electrical Code standards, test the system thoroughly under load, clean up the work area, and back the work with our warranty.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="padding: 70px 0;">
+  <div class="container">
+    <div style="max-width: 860px; margin: 0 auto;">
+      <div class="sec-title4" style="text-align: center; margin-bottom: 35px;">
+        <div class="sub-line" style="margin: 0 auto 12px;"></div>
+        <span class="sub-text"><i class="ph ph-first-aid" style="font-size:14px"></i> Emergency Preparedness</span>
+        <h2>Emergency Electrical Triage Checklist</h2>
+        <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+          If you are experiencing an electrical crisis while waiting for our service van to arrive, follow these critical safety precautions:
+        </p>
+      </div>
+
+      <div style="background: var(--white); border: 2px solid #fed7aa; border-radius: var(--radius-md); padding: 30px; box-shadow: var(--shadow-sm);">
+        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px;">
+          <li style="display: flex; gap: 14px; align-items: flex-start;">
+            <i class="ph ph-warning-octagon" style="color: var(--orange); font-size: 22px; flex-shrink: 0; margin-top: 2px;"></i>
+            <span style="font-size: 14.5px; color: var(--text-body); line-height: 1.6;">
+              <strong>Never touch bare or frayed wires:</strong> Assume every conductor is energized and lethal, even if surrounding wall switches or fixtures appear turned off.
+            </span>
+          </li>
+          <li style="display: flex; gap: 14px; align-items: flex-start;">
+            <i class="ph ph-power" style="color: var(--orange); font-size: 22px; flex-shrink: 0; margin-top: 2px;"></i>
+            <span style="font-size: 14.5px; color: var(--text-body); line-height: 1.6;">
+              <strong>Shut down the main breaker if safe:</strong> If an outlet is smoking or sparking and you can access your breaker panel safely without stepping in standing water, switch the large MAIN breaker to OFF.
+            </span>
+          </li>
+          <li style="display: flex; gap: 14px; align-items: flex-start;">
+            <i class="ph ph-drop" style="color: var(--orange); font-size: 22px; flex-shrink: 0; margin-top: 2px;"></i>
+            <span style="font-size: 14.5px; color: var(--text-body); line-height: 1.6;">
+              <strong>Stay away from water puddles:</strong> Water conducts electricity with extreme efficiency. Never walk into a flooded basement or near wet floors where electrical cords or outlets are submerged.
+            </span>
+          </li>
+          <li style="display: flex; gap: 14px; align-items: flex-start;">
+            <i class="ph ph-fire" style="color: var(--orange); font-size: 22px; flex-shrink: 0; margin-top: 2px;"></i>
+            <span style="font-size: 14.5px; color: var(--text-body); line-height: 1.6;">
+              <strong>Never use water on electrical fires:</strong> If flames appear, evacuate everyone immediately and dial 911. Only use an approved Class C (carbon dioxide or dry chemical) fire extinguisher.
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="background: var(--gray-bg); padding: 70px 0;">
+  <div class="container">
+    <div style="max-width: 860px; margin: 0 auto;">
+      <div class="sec-title4" style="text-align: center; margin-bottom: 35px;">
+        <div class="sub-line" style="margin: 0 auto 12px;"></div>
+        <span class="sub-text"><i class="ph ph-chat-circle-dots" style="font-size:14px"></i> Customer Questions</span>
+        <h2>Frequently Asked Questions About Service Visits</h2>
+        <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+          Helpful details regarding our diagnostic process, appointment scheduling, and warranty protections:
+        </p>
+      </div>
+
+      <div class="accordion">
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="true">
+            What details should I have prepared when requesting electrical service? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>To help us prepare our mobile service van with the correct parts, let us know: the approximate age of your home, the brand name on your electrical panel (e.g., Square D, Cutler-Hammer, GE, Federal Pacific), and whether the problem affects a single plug or your entire home.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            How do appointment arrival windows work? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>We provide convenient 2-hour arrival windows so you don't have to wait around all day. Furthermore, our electrician will call or text you approximately 20 to 30 minutes before arriving so you know exactly when to expect us at your door.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            Do you offer guarantees on parts and labor? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>Yes. All electrical repair services, circuit breaker replacements, and panel installations performed by Local Electrical Repair Pros are backed by our full 100% parts and labor warranty, along with a lifetime workmanship guarantee.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+async function handleFormSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.innerHTML = '<i class="ph ph-spinner ph-spin"></i> <span>Submitting Request...</span>';
+
+  const formElement = document.getElementById('serviceRequestForm');
+  const formData = new FormData(formElement);
+  formData.append('url', window.location.href);
+
+  try {
+    const response = await fetch('{{ site.formEndpoint }}', {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    });
+    
+    if (response.ok) {
+      document.getElementById('contactFormContainer').style.display = 'none';
+      document.getElementById('formSuccessBox').style.display = 'block';
+    } else {
+      alert('There was an issue submitting your request. Please call us directly at {{ site.phoneFormatted }}.');
+      btn.disabled = false;
+      btn.innerHTML = '<span>Send Service Request</span> <i class="ph ph-paper-plane-tilt"></i>';
+    }
+  } catch (err) {
+    alert('Network error. Please try calling us directly at {{ site.phoneFormatted }}.');
+    btn.disabled = false;
+    btn.innerHTML = '<span>Send Service Request</span> <i class="ph ph-paper-plane-tilt"></i>';
+  }
+}
+
+function resetFormState() {
+  document.getElementById('serviceRequestForm').reset();
+  document.getElementById('formSuccessBox').style.display = 'none';
+  document.getElementById('contactFormContainer').style.display = 'block';
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = false;
+  btn.innerHTML = '<span>Send Service Request</span> <i class="ph ph-paper-plane-tilt"></i>';
+}
+</script>

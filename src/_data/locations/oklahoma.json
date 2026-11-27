@@ -1,0 +1,2204 @@
+[
+  {
+    "slug": "ada",
+    "name": "Ada",
+    "zip": "74820",
+    "county": "Pontotoc Co."
+  },
+  {
+    "slug": "adair",
+    "name": "Adair",
+    "zip": "74330",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "afton",
+    "name": "Afton",
+    "zip": "74331",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "akins",
+    "name": "Akins",
+    "zip": "74955",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "alex",
+    "name": "Alex",
+    "zip": "73011",
+    "county": "Grady Co."
+  },
+  {
+    "slug": "allen",
+    "name": "Allen",
+    "zip": "74825",
+    "county": "Pontotoc Co."
+  },
+  {
+    "slug": "altus",
+    "name": "Altus",
+    "zip": "73521",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "alva",
+    "name": "Alva",
+    "zip": "73717",
+    "county": "Woods Co."
+  },
+  {
+    "slug": "anadarko",
+    "name": "Anadarko",
+    "zip": "73005",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "antlers",
+    "name": "Antlers",
+    "zip": "74523",
+    "county": "Pushmataha Co."
+  },
+  {
+    "slug": "apache",
+    "name": "Apache",
+    "zip": "73006",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "arapaho",
+    "name": "Arapaho",
+    "zip": "73620",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "ardmore",
+    "name": "Ardmore",
+    "zip": "73401",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "arkoma",
+    "name": "Arkoma",
+    "zip": "74901",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "arnett",
+    "name": "Arnett",
+    "zip": "73832",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "asher",
+    "name": "Asher",
+    "zip": "74826",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "atoka",
+    "name": "Atoka",
+    "zip": "74525",
+    "county": "Atoka Co."
+  },
+  {
+    "slug": "barnsdall",
+    "name": "Barnsdall",
+    "zip": "74002",
+    "county": "Osage Co."
+  },
+  {
+    "slug": "bartlesville",
+    "name": "Bartlesville",
+    "zip": "74006",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "beaver",
+    "name": "Beaver",
+    "zip": "73932",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "beggs",
+    "name": "Beggs",
+    "zip": "74421",
+    "county": "Okmulgee Co."
+  },
+  {
+    "slug": "bethany",
+    "name": "Bethany",
+    "zip": "73008",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "bethel-acres",
+    "name": "Bethel Acres",
+    "zip": "74851",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "binger",
+    "name": "Binger",
+    "zip": "73009",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "bixby",
+    "name": "Bixby",
+    "zip": "74008",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "blackwell",
+    "name": "Blackwell",
+    "zip": "74631",
+    "county": "Kay Co."
+  },
+  {
+    "slug": "blair",
+    "name": "Blair",
+    "zip": "73526",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "blanchard",
+    "name": "Blanchard",
+    "zip": "73010",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "boise-city",
+    "name": "Boise City",
+    "zip": "73933",
+    "county": "Cimarron Co."
+  },
+  {
+    "slug": "bokchito",
+    "name": "Bokchito",
+    "zip": "74726",
+    "county": "Bryan Co."
+  },
+  {
+    "slug": "boley",
+    "name": "Boley",
+    "zip": "74829",
+    "county": "Okfuskee Co."
+  },
+  {
+    "slug": "boswell",
+    "name": "Boswell",
+    "zip": "74727",
+    "county": "Choctaw Co."
+  },
+  {
+    "slug": "bray",
+    "name": "Bray",
+    "zip": "73055",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "brent",
+    "name": "Brent",
+    "zip": "74936",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "briggs",
+    "name": "Briggs",
+    "zip": "74464",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "bristow",
+    "name": "Bristow",
+    "zip": "74010",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "broken-arrow",
+    "name": "Broken Arrow",
+    "zip": "74014",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "broken-bow",
+    "name": "Broken Bow",
+    "zip": "74728",
+    "county": "McCurtain Co."
+  },
+  {
+    "slug": "brushy",
+    "name": "Brushy",
+    "zip": "74955",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "zip": "73834",
+    "county": "Harper Co."
+  },
+  {
+    "slug": "burneyville",
+    "name": "Burneyville",
+    "zip": "73430",
+    "county": "Love Co."
+  },
+  {
+    "slug": "burns-flat",
+    "name": "Burns Flat",
+    "zip": "73624",
+    "county": "Washita Co."
+  },
+  {
+    "slug": "bushyhead",
+    "name": "Bushyhead",
+    "zip": "74017",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "byng",
+    "name": "Byng",
+    "zip": "74820",
+    "county": "Pontotoc Co."
+  },
+  {
+    "slug": "cache",
+    "name": "Cache",
+    "zip": "73527",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "caddo",
+    "name": "Caddo",
+    "zip": "74729",
+    "county": "Bryan Co."
+  },
+  {
+    "slug": "calera",
+    "name": "Calera",
+    "zip": "74730",
+    "county": "Bryan Co."
+  },
+  {
+    "slug": "canute",
+    "name": "Canute",
+    "zip": "73626",
+    "county": "Washita Co."
+  },
+  {
+    "slug": "carlisle",
+    "name": "Carlisle",
+    "zip": "74962",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "carnegie",
+    "name": "Carnegie",
+    "zip": "73015",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "carney",
+    "name": "Carney",
+    "zip": "74832",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "cartwright",
+    "name": "Cartwright",
+    "zip": "74731",
+    "county": "Bryan Co."
+  },
+  {
+    "slug": "cashion",
+    "name": "Cashion",
+    "zip": "73016",
+    "county": "Kingfisher Co."
+  },
+  {
+    "slug": "catoosa",
+    "name": "Catoosa",
+    "zip": "74015",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "cedar-valley",
+    "name": "Cedar Valley",
+    "zip": "73044",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "cement",
+    "name": "Cement",
+    "zip": "73017",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "central-high",
+    "name": "Central High",
+    "zip": "73533",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "chandler",
+    "name": "Chandler",
+    "zip": "74834",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "checotah",
+    "name": "Checotah",
+    "zip": "74426",
+    "county": "McIntosh Co."
+  },
+  {
+    "slug": "chelsea",
+    "name": "Chelsea",
+    "zip": "74016",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "cherokee",
+    "name": "Cherokee",
+    "zip": "73728",
+    "county": "Alfalfa Co."
+  },
+  {
+    "slug": "cherry-tree",
+    "name": "Cherry Tree",
+    "zip": "74960",
+    "county": "Adair Co."
+  },
+  {
+    "slug": "cheyenne",
+    "name": "Cheyenne",
+    "zip": "73628",
+    "county": "Roger Mills Co."
+  },
+  {
+    "slug": "chickasha",
+    "name": "Chickasha",
+    "zip": "73018",
+    "county": "Grady Co."
+  },
+  {
+    "slug": "choctaw",
+    "name": "Choctaw",
+    "zip": "73020",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "chouteau",
+    "name": "Chouteau",
+    "zip": "74337",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "claremore",
+    "name": "Claremore",
+    "zip": "74019",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "clayton",
+    "name": "Clayton",
+    "zip": "74536",
+    "county": "Pushmataha Co."
+  },
+  {
+    "slug": "cleora",
+    "name": "Cleora",
+    "zip": "74331",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "74020",
+    "county": "Pawnee Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "73601",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "coalgate",
+    "name": "Coalgate",
+    "zip": "74538",
+    "county": "Coal Co."
+  },
+  {
+    "slug": "colbert",
+    "name": "Colbert",
+    "zip": "74733",
+    "county": "Bryan Co."
+  },
+  {
+    "slug": "colcord",
+    "name": "Colcord",
+    "zip": "74338",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "cole",
+    "name": "Cole",
+    "zip": "73010",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "collinsville",
+    "name": "Collinsville",
+    "zip": "74021",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "comanche",
+    "name": "Comanche",
+    "zip": "73529",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "commerce",
+    "name": "Commerce",
+    "zip": "74339",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "cookson",
+    "name": "Cookson",
+    "zip": "74427",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "copan",
+    "name": "Copan",
+    "zip": "74022",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "copeland",
+    "name": "Copeland",
+    "zip": "74331",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "corn",
+    "name": "Corn",
+    "zip": "73024",
+    "county": "Washita Co."
+  },
+  {
+    "slug": "coweta",
+    "name": "Coweta",
+    "zip": "74429",
+    "county": "Wagoner Co."
+  },
+  {
+    "slug": "coyle",
+    "name": "Coyle",
+    "zip": "73027",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "crescent",
+    "name": "Crescent",
+    "zip": "73028",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "cumberland",
+    "name": "Cumberland",
+    "zip": "73446",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "cushing",
+    "name": "Cushing",
+    "zip": "74023",
+    "county": "Payne Co."
+  },
+  {
+    "slug": "custer-city",
+    "name": "Custer City",
+    "zip": "73639",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "cyril",
+    "name": "Cyril",
+    "zip": "73029",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "davenport",
+    "name": "Davenport",
+    "zip": "74026",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "davis",
+    "name": "Davis",
+    "zip": "73030",
+    "county": "Murray Co."
+  },
+  {
+    "slug": "del-city",
+    "name": "Del City",
+    "zip": "73115",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "dewar",
+    "name": "Dewar",
+    "zip": "74431",
+    "county": "Okmulgee Co."
+  },
+  {
+    "slug": "dewey",
+    "name": "Dewey",
+    "zip": "74006",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "dibble",
+    "name": "Dibble",
+    "zip": "73010",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "dickson",
+    "name": "Dickson",
+    "zip": "73401",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "drumright",
+    "name": "Drumright",
+    "zip": "74030",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "duncan",
+    "name": "Duncan",
+    "zip": "73533",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "durant",
+    "name": "Durant",
+    "zip": "74701",
+    "county": "Bryan Co."
+  },
+  {
+    "slug": "earlsboro",
+    "name": "Earlsboro",
+    "zip": "74804",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "edmond",
+    "name": "Edmond",
+    "zip": "73013",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "el-reno",
+    "name": "El Reno",
+    "zip": "73014",
+    "county": "Canadian Co."
+  },
+  {
+    "slug": "eldorado",
+    "name": "Eldorado",
+    "zip": "73537",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "73538",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "elk-city",
+    "name": "Elk City",
+    "zip": "73644",
+    "county": "Beckham Co."
+  },
+  {
+    "slug": "elmore-city",
+    "name": "Elmore City",
+    "zip": "73433",
+    "county": "Garvin Co."
+  },
+  {
+    "slug": "empire-city",
+    "name": "Empire City",
+    "zip": "73529",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "enid",
+    "name": "Enid",
+    "zip": "73701",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "erick",
+    "name": "Erick",
+    "zip": "73645",
+    "county": "Beckham Co."
+  },
+  {
+    "slug": "eufaula",
+    "name": "Eufaula",
+    "zip": "74432",
+    "county": "McIntosh Co."
+  },
+  {
+    "slug": "fairfax",
+    "name": "Fairfax",
+    "zip": "74637",
+    "county": "Osage Co."
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "zip": "74960",
+    "county": "Adair Co."
+  },
+  {
+    "slug": "fairland",
+    "name": "Fairland",
+    "zip": "74343",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "fairview",
+    "name": "Fairview",
+    "zip": "73737",
+    "county": "Major Co."
+  },
+  {
+    "slug": "fletcher",
+    "name": "Fletcher",
+    "zip": "73541",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "flint-creek",
+    "name": "Flint Creek",
+    "zip": "74347",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "forest-park",
+    "name": "Forest Park",
+    "zip": "73121",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "fort-cobb",
+    "name": "Fort Cobb",
+    "zip": "73038",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "fort-gibson",
+    "name": "Fort Gibson",
+    "zip": "74434",
+    "county": "Muskogee Co."
+  },
+  {
+    "slug": "fort-towson",
+    "name": "Fort Towson",
+    "zip": "74735",
+    "county": "Choctaw Co."
+  },
+  {
+    "slug": "foyil",
+    "name": "Foyil",
+    "zip": "74017",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "frederick",
+    "name": "Frederick",
+    "zip": "73542",
+    "county": "Tillman Co."
+  },
+  {
+    "slug": "garber",
+    "name": "Garber",
+    "zip": "73738",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "geary",
+    "name": "Geary",
+    "zip": "73014",
+    "county": "Canadian Co."
+  },
+  {
+    "slug": "geronimo",
+    "name": "Geronimo",
+    "zip": "73543",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "glencoe",
+    "name": "Glencoe",
+    "zip": "74032",
+    "county": "Payne Co."
+  },
+  {
+    "slug": "glenpool",
+    "name": "Glenpool",
+    "zip": "74047",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "goldsby",
+    "name": "Goldsby",
+    "zip": "73093",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "goodwell",
+    "name": "Goodwell",
+    "zip": "73939",
+    "county": "Texas Co."
+  },
+  {
+    "slug": "gore",
+    "name": "Gore",
+    "zip": "74435",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "grandfield",
+    "name": "Grandfield",
+    "zip": "73546",
+    "county": "Tillman Co."
+  },
+  {
+    "slug": "grandview",
+    "name": "Grandview",
+    "zip": "74464",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "granite",
+    "name": "Granite",
+    "zip": "73547",
+    "county": "Greer Co."
+  },
+  {
+    "slug": "grove",
+    "name": "Grove",
+    "zip": "74344",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "guthrie",
+    "name": "Guthrie",
+    "zip": "73044",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "guymon",
+    "name": "Guymon",
+    "zip": "73942",
+    "county": "Texas Co."
+  },
+  {
+    "slug": "haileyville",
+    "name": "Haileyville",
+    "zip": "74546",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "harrah",
+    "name": "Harrah",
+    "zip": "73020",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "hartshorne",
+    "name": "Hartshorne",
+    "zip": "74547",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "haskell",
+    "name": "Haskell",
+    "zip": "74436",
+    "county": "Muskogee Co."
+  },
+  {
+    "slug": "healdton",
+    "name": "Healdton",
+    "zip": "73438",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "heavener",
+    "name": "Heavener",
+    "zip": "74937",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "helena",
+    "name": "Helena",
+    "zip": "73741",
+    "county": "Alfalfa Co."
+  },
+  {
+    "slug": "hennessey",
+    "name": "Hennessey",
+    "zip": "73742",
+    "county": "Kingfisher Co."
+  },
+  {
+    "slug": "henryetta",
+    "name": "Henryetta",
+    "zip": "74437",
+    "county": "Okmulgee Co."
+  },
+  {
+    "slug": "hinton",
+    "name": "Hinton",
+    "zip": "73047",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "hobart",
+    "name": "Hobart",
+    "zip": "73651",
+    "county": "Kiowa Co."
+  },
+  {
+    "slug": "holdenville",
+    "name": "Holdenville",
+    "zip": "74848",
+    "county": "Hughes Co."
+  },
+  {
+    "slug": "hollis",
+    "name": "Hollis",
+    "zip": "73550",
+    "county": "Harmon Co."
+  },
+  {
+    "slug": "hominy",
+    "name": "Hominy",
+    "zip": "74035",
+    "county": "Osage Co."
+  },
+  {
+    "slug": "hooker",
+    "name": "Hooker",
+    "zip": "73945",
+    "county": "Texas Co."
+  },
+  {
+    "slug": "howe",
+    "name": "Howe",
+    "zip": "74940",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "hugo",
+    "name": "Hugo",
+    "zip": "74743",
+    "county": "Choctaw Co."
+  },
+  {
+    "slug": "hydro",
+    "name": "Hydro",
+    "zip": "73048",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "idabel",
+    "name": "Idabel",
+    "zip": "74745",
+    "county": "McCurtain Co."
+  },
+  {
+    "slug": "inola",
+    "name": "Inola",
+    "zip": "74036",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "jay",
+    "name": "Jay",
+    "zip": "74346",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "jenks",
+    "name": "Jenks",
+    "zip": "74008",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "johnson",
+    "name": "Johnson",
+    "zip": "74804",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "jones",
+    "name": "Jones",
+    "zip": "73049",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "justice",
+    "name": "Justice",
+    "zip": "74019",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "kansas",
+    "name": "Kansas",
+    "zip": "74347",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "keefton",
+    "name": "Keefton",
+    "zip": "74403",
+    "county": "Muskogee Co."
+  },
+  {
+    "slug": "kellyville",
+    "name": "Kellyville",
+    "zip": "74039",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "kenwood",
+    "name": "Kenwood",
+    "zip": "74365",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "keota",
+    "name": "Keota",
+    "zip": "74941",
+    "county": "Haskell Co."
+  },
+  {
+    "slug": "ketchum",
+    "name": "Ketchum",
+    "zip": "74301",
+    "county": "Craig Co."
+  },
+  {
+    "slug": "keys",
+    "name": "Keys",
+    "zip": "74451",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "kiefer",
+    "name": "Kiefer",
+    "zip": "74041",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "kingfisher",
+    "name": "Kingfisher",
+    "zip": "73750",
+    "county": "Kingfisher Co."
+  },
+  {
+    "slug": "kingston",
+    "name": "Kingston",
+    "zip": "73439",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "kiowa",
+    "name": "Kiowa",
+    "zip": "74553",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "konawa",
+    "name": "Konawa",
+    "zip": "74849",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "krebs",
+    "name": "Krebs",
+    "zip": "74554",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "lahoma",
+    "name": "Lahoma",
+    "zip": "73754",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "langley",
+    "name": "Langley",
+    "zip": "74301",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "langston",
+    "name": "Langston",
+    "zip": "73027",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "latta",
+    "name": "Latta",
+    "zip": "74820",
+    "county": "Pontotoc Co."
+  },
+  {
+    "slug": "laverne",
+    "name": "Laverne",
+    "zip": "73848",
+    "county": "Harper Co."
+  },
+  {
+    "slug": "lawton",
+    "name": "Lawton",
+    "zip": "73503",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "leedey",
+    "name": "Leedey",
+    "zip": "73654",
+    "county": "Dewey Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "73051",
+    "county": "Cleveland Co."
+  },
+  {
+    "slug": "limestone",
+    "name": "Limestone",
+    "zip": "74055",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "lindsay",
+    "name": "Lindsay",
+    "zip": "73052",
+    "county": "Garvin Co."
+  },
+  {
+    "slug": "locust-grove",
+    "name": "Locust Grove",
+    "zip": "74352",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "lone-chimney",
+    "name": "Lone Chimney",
+    "zip": "74058",
+    "county": "Pawnee Co."
+  },
+  {
+    "slug": "lone-grove",
+    "name": "Lone Grove",
+    "zip": "73443",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "longtown",
+    "name": "Longtown",
+    "zip": "74425",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "lost-city",
+    "name": "Lost City",
+    "zip": "74441",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "luther",
+    "name": "Luther",
+    "zip": "73054",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "lyons-switch",
+    "name": "Lyons Switch",
+    "zip": "74960",
+    "county": "Adair Co."
+  },
+  {
+    "slug": "madill",
+    "name": "Madill",
+    "zip": "73446",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "mangum",
+    "name": "Mangum",
+    "zip": "73554",
+    "county": "Greer Co."
+  },
+  {
+    "slug": "mannford",
+    "name": "Mannford",
+    "zip": "74044",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "mannsville",
+    "name": "Mannsville",
+    "zip": "73447",
+    "county": "Johnston Co."
+  },
+  {
+    "slug": "marietta",
+    "name": "Marietta",
+    "zip": "73448",
+    "county": "Love Co."
+  },
+  {
+    "slug": "marlow",
+    "name": "Marlow",
+    "zip": "73055",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "maud",
+    "name": "Maud",
+    "zip": "74854",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "maysville",
+    "name": "Maysville",
+    "zip": "73057",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "mcalester",
+    "name": "McAlester",
+    "zip": "74501",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "mccord",
+    "name": "McCord",
+    "zip": "74604",
+    "county": "Osage Co."
+  },
+  {
+    "slug": "mcloud",
+    "name": "McLoud",
+    "zip": "74851",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "medford",
+    "name": "Medford",
+    "zip": "73759",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "meeker",
+    "name": "Meeker",
+    "zip": "74855",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "miami",
+    "name": "Miami",
+    "zip": "74354",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "midwest-city",
+    "name": "Midwest City",
+    "zip": "73110",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "minco",
+    "name": "Minco",
+    "zip": "73059",
+    "county": "Grady Co."
+  },
+  {
+    "slug": "moodys",
+    "name": "Moodys",
+    "zip": "74464",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "moore",
+    "name": "Moore",
+    "zip": "73160",
+    "county": "Cleveland Co."
+  },
+  {
+    "slug": "mooreland",
+    "name": "Mooreland",
+    "zip": "73852",
+    "county": "Woodward Co."
+  },
+  {
+    "slug": "morris",
+    "name": "Morris",
+    "zip": "74447",
+    "county": "Okmulgee Co."
+  },
+  {
+    "slug": "morrison",
+    "name": "Morrison",
+    "zip": "73061",
+    "county": "Noble Co."
+  },
+  {
+    "slug": "mounds",
+    "name": "Mounds",
+    "zip": "74047",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "mountain-view",
+    "name": "Mountain View",
+    "zip": "73062",
+    "county": "Kiowa Co."
+  },
+  {
+    "slug": "muldrow",
+    "name": "Muldrow",
+    "zip": "74948",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "mule-barn",
+    "name": "Mule Barn",
+    "zip": "74020",
+    "county": "Pawnee Co."
+  },
+  {
+    "slug": "muskogee",
+    "name": "Muskogee",
+    "zip": "74403",
+    "county": "Muskogee Co."
+  },
+  {
+    "slug": "mustang",
+    "name": "Mustang",
+    "zip": "73064",
+    "county": "Canadian Co."
+  },
+  {
+    "slug": "new-cordell",
+    "name": "New Cordell",
+    "zip": "73632",
+    "county": "Washita Co."
+  },
+  {
+    "slug": "newcastle",
+    "name": "Newcastle",
+    "zip": "73072",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "newkirk",
+    "name": "Newkirk",
+    "zip": "74647",
+    "county": "Kay Co."
+  },
+  {
+    "slug": "nichols-hills",
+    "name": "Nichols Hills",
+    "zip": "73116",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "nicoma-park",
+    "name": "Nicoma Park",
+    "zip": "73020",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "ninnekah",
+    "name": "Ninnekah",
+    "zip": "73018",
+    "county": "Grady Co."
+  },
+  {
+    "slug": "noble",
+    "name": "Noble",
+    "zip": "73068",
+    "county": "Cleveland Co."
+  },
+  {
+    "slug": "norman",
+    "name": "Norman",
+    "zip": "73019",
+    "county": "Cleveland Co."
+  },
+  {
+    "slug": "north-enid",
+    "name": "North Enid",
+    "zip": "73701",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "norwood",
+    "name": "Norwood",
+    "zip": "74441",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "nowata",
+    "name": "Nowata",
+    "zip": "74048",
+    "county": "Nowata Co."
+  },
+  {
+    "slug": "oakhurst",
+    "name": "Oakhurst",
+    "zip": "74050",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "73446",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "ochelata",
+    "name": "Ochelata",
+    "zip": "74051",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "oilton",
+    "name": "Oilton",
+    "zip": "74052",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "okarche",
+    "name": "Okarche",
+    "zip": "73762",
+    "county": "Canadian Co."
+  },
+  {
+    "slug": "okeene",
+    "name": "Okeene",
+    "zip": "73763",
+    "county": "Blaine Co."
+  },
+  {
+    "slug": "okemah",
+    "name": "Okemah",
+    "zip": "74859",
+    "county": "Okfuskee Co."
+  },
+  {
+    "slug": "oklahoma-city",
+    "name": "Oklahoma City",
+    "zip": "73099",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "okmulgee",
+    "name": "Okmulgee",
+    "zip": "74447",
+    "county": "Okmulgee Co."
+  },
+  {
+    "slug": "olustee",
+    "name": "Olustee",
+    "zip": "73560",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "oologah",
+    "name": "Oologah",
+    "zip": "74053",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "owasso",
+    "name": "Owasso",
+    "zip": "74055",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "panama",
+    "name": "Panama",
+    "zip": "74951",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "paoli",
+    "name": "Paoli",
+    "zip": "73074",
+    "county": "Garvin Co."
+  },
+  {
+    "slug": "park-hill",
+    "name": "Park Hill",
+    "zip": "74451",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "pauls-valley",
+    "name": "Pauls Valley",
+    "zip": "73075",
+    "county": "Garvin Co."
+  },
+  {
+    "slug": "pawhuska",
+    "name": "Pawhuska",
+    "zip": "74056",
+    "county": "Osage Co."
+  },
+  {
+    "slug": "pawnee",
+    "name": "Pawnee",
+    "zip": "74058",
+    "county": "Pawnee Co."
+  },
+  {
+    "slug": "peggs",
+    "name": "Peggs",
+    "zip": "74441",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "perkins",
+    "name": "Perkins",
+    "zip": "74059",
+    "county": "Payne Co."
+  },
+  {
+    "slug": "perry",
+    "name": "Perry",
+    "zip": "73077",
+    "county": "Noble Co."
+  },
+  {
+    "slug": "pettit",
+    "name": "Pettit",
+    "zip": "74451",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "pickett",
+    "name": "Pickett",
+    "zip": "74820",
+    "county": "Pontotoc Co."
+  },
+  {
+    "slug": "piedmont",
+    "name": "Piedmont",
+    "zip": "73078",
+    "county": "Canadian Co."
+  },
+  {
+    "slug": "pin-oak-acres",
+    "name": "Pin Oak Acres",
+    "zip": "74337",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "pink",
+    "name": "Pink",
+    "zip": "74852",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "pocola",
+    "name": "Pocola",
+    "zip": "74902",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "ponca-city",
+    "name": "Ponca City",
+    "zip": "74601",
+    "county": "Kay Co."
+  },
+  {
+    "slug": "pond-creek",
+    "name": "Pond Creek",
+    "zip": "73766",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "porter",
+    "name": "Porter",
+    "zip": "74454",
+    "county": "Wagoner Co."
+  },
+  {
+    "slug": "porum",
+    "name": "Porum",
+    "zip": "74455",
+    "county": "Muskogee Co."
+  },
+  {
+    "slug": "poteau",
+    "name": "Poteau",
+    "zip": "74953",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "prague",
+    "name": "Prague",
+    "zip": "74864",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "pryor-creek",
+    "name": "Pryor Creek",
+    "zip": "74361",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "purcell",
+    "name": "Purcell",
+    "zip": "73095",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "quapaw",
+    "name": "Quapaw",
+    "zip": "74363",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "quinton",
+    "name": "Quinton",
+    "zip": "74561",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "ramona",
+    "name": "Ramona",
+    "zip": "74061",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "ravia",
+    "name": "Ravia",
+    "zip": "73455",
+    "county": "Johnston Co."
+  },
+  {
+    "slug": "red-oak",
+    "name": "Red Oak",
+    "zip": "74563",
+    "county": "Latimer Co."
+  },
+  {
+    "slug": "redbird-smith",
+    "name": "Redbird Smith",
+    "zip": "74962",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "remy",
+    "name": "Remy",
+    "zip": "74954",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "ringling",
+    "name": "Ringling",
+    "zip": "73456",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "rock-island",
+    "name": "Rock Island",
+    "zip": "74932",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "rocky-mountain",
+    "name": "Rocky Mountain",
+    "zip": "74960",
+    "county": "Adair Co."
+  },
+  {
+    "slug": "rocky-point",
+    "name": "Rocky Point",
+    "zip": "74467",
+    "county": "Wagoner Co."
+  },
+  {
+    "slug": "roff",
+    "name": "Roff",
+    "zip": "74865",
+    "county": "Pontotoc Co."
+  },
+  {
+    "slug": "roland",
+    "name": "Roland",
+    "zip": "74954",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "rush-springs",
+    "name": "Rush Springs",
+    "zip": "73082",
+    "county": "Grady Co."
+  },
+  {
+    "slug": "ryan",
+    "name": "Ryan",
+    "zip": "73565",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "salina",
+    "name": "Salina",
+    "zip": "74365",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "sallisaw",
+    "name": "Sallisaw",
+    "zip": "74955",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "sand-springs",
+    "name": "Sand Springs",
+    "zip": "74107",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "sapulpa",
+    "name": "Sapulpa",
+    "zip": "74131",
+    "county": "Creek Co."
+  },
+  {
+    "slug": "savanna",
+    "name": "Savanna",
+    "zip": "74565",
+    "county": "Pittsburg Co."
+  },
+  {
+    "slug": "sayre",
+    "name": "Sayre",
+    "zip": "73662",
+    "county": "Beckham Co."
+  },
+  {
+    "slug": "seiling",
+    "name": "Seiling",
+    "zip": "73663",
+    "county": "Dewey Co."
+  },
+  {
+    "slug": "seminole",
+    "name": "Seminole",
+    "zip": "74868",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "sentinel",
+    "name": "Sentinel",
+    "zip": "73664",
+    "county": "Washita Co."
+  },
+  {
+    "slug": "sequoyah",
+    "name": "Sequoyah",
+    "zip": "74017",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "shady-point",
+    "name": "Shady Point",
+    "zip": "74956",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "shattuck",
+    "name": "Shattuck",
+    "zip": "73858",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "shawnee",
+    "name": "Shawnee",
+    "zip": "74804",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "skiatook",
+    "name": "Skiatook",
+    "zip": "74070",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "slaughterville",
+    "name": "Slaughterville",
+    "zip": "73051",
+    "county": "Cleveland Co."
+  },
+  {
+    "slug": "snyder",
+    "name": "Snyder",
+    "zip": "73566",
+    "county": "Kiowa Co."
+  },
+  {
+    "slug": "south-coffeyville",
+    "name": "South Coffeyville",
+    "zip": "74072",
+    "county": "Nowata Co."
+  },
+  {
+    "slug": "spencer",
+    "name": "Spencer",
+    "zip": "73141",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "sperry",
+    "name": "Sperry",
+    "zip": "74073",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "spiro",
+    "name": "Spiro",
+    "zip": "74959",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "springer",
+    "name": "Springer",
+    "zip": "73401",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "sterling",
+    "name": "Sterling",
+    "zip": "73567",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "stigler",
+    "name": "Stigler",
+    "zip": "74462",
+    "county": "Haskell Co."
+  },
+  {
+    "slug": "stillwater",
+    "name": "Stillwater",
+    "zip": "74078",
+    "county": "Payne Co."
+  },
+  {
+    "slug": "stilwell",
+    "name": "Stilwell",
+    "zip": "74960",
+    "county": "Adair Co."
+  },
+  {
+    "slug": "stratford",
+    "name": "Stratford",
+    "zip": "74872",
+    "county": "Garvin Co."
+  },
+  {
+    "slug": "stroud",
+    "name": "Stroud",
+    "zip": "74079",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "sulphur",
+    "name": "Sulphur",
+    "zip": "73086",
+    "county": "Murray Co."
+  },
+  {
+    "slug": "sunray",
+    "name": "Sunray",
+    "zip": "73529",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "tahlequah",
+    "name": "Tahlequah",
+    "zip": "74464",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "talihina",
+    "name": "Talihina",
+    "zip": "74571",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "taylor-ferry",
+    "name": "Taylor Ferry",
+    "zip": "74467",
+    "county": "Wagoner Co."
+  },
+  {
+    "slug": "tecumseh",
+    "name": "Tecumseh",
+    "zip": "74801",
+    "county": "Pottawatomie Co."
+  },
+  {
+    "slug": "temple",
+    "name": "Temple",
+    "zip": "73568",
+    "county": "Cotton Co."
+  },
+  {
+    "slug": "texanna",
+    "name": "Texanna",
+    "zip": "74426",
+    "county": "McIntosh Co."
+  },
+  {
+    "slug": "texhoma",
+    "name": "Texhoma",
+    "zip": "73949",
+    "county": "Texas Co."
+  },
+  {
+    "slug": "the-village",
+    "name": "The Village",
+    "zip": "73120",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "thomas",
+    "name": "Thomas",
+    "zip": "73669",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "tipton",
+    "name": "Tipton",
+    "zip": "73570",
+    "county": "Tillman Co."
+  },
+  {
+    "slug": "tishomingo",
+    "name": "Tishomingo",
+    "zip": "73460",
+    "county": "Johnston Co."
+  },
+  {
+    "slug": "tonkawa",
+    "name": "Tonkawa",
+    "zip": "74653",
+    "county": "Kay Co."
+  },
+  {
+    "slug": "toppers",
+    "name": "Toppers",
+    "zip": "74467",
+    "county": "Wagoner Co."
+  },
+  {
+    "slug": "tryon",
+    "name": "Tryon",
+    "zip": "74875",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "tulsa",
+    "name": "Tulsa",
+    "zip": "74137",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "turley",
+    "name": "Turley",
+    "zip": "74130",
+    "county": "Tulsa Co."
+  },
+  {
+    "slug": "tuttle",
+    "name": "Tuttle",
+    "zip": "73089",
+    "county": "Grady Co."
+  },
+  {
+    "slug": "tyrone",
+    "name": "Tyrone",
+    "zip": "73951",
+    "county": "Texas Co."
+  },
+  {
+    "slug": "union-city",
+    "name": "Union City",
+    "zip": "73090",
+    "county": "Canadian Co."
+  },
+  {
+    "slug": "valley-brook",
+    "name": "Valley Brook",
+    "zip": "73149",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "valliant",
+    "name": "Valliant",
+    "zip": "74764",
+    "county": "McCurtain Co."
+  },
+  {
+    "slug": "velma",
+    "name": "Velma",
+    "zip": "73491",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "verden",
+    "name": "Verden",
+    "zip": "73092",
+    "county": "Grady Co."
+  },
+  {
+    "slug": "verdigris",
+    "name": "Verdigris",
+    "zip": "74019",
+    "county": "Rogers Co."
+  },
+  {
+    "slug": "vian",
+    "name": "Vian",
+    "zip": "74962",
+    "county": "Sequoyah Co."
+  },
+  {
+    "slug": "vici",
+    "name": "Vici",
+    "zip": "73859",
+    "county": "Dewey Co."
+  },
+  {
+    "slug": "vinita",
+    "name": "Vinita",
+    "zip": "74301",
+    "county": "Craig Co."
+  },
+  {
+    "slug": "wagoner",
+    "name": "Wagoner",
+    "zip": "74467",
+    "county": "Wagoner Co."
+  },
+  {
+    "slug": "walters",
+    "name": "Walters",
+    "zip": "73572",
+    "county": "Cotton Co."
+  },
+  {
+    "slug": "warner",
+    "name": "Warner",
+    "zip": "74469",
+    "county": "Muskogee Co."
+  },
+  {
+    "slug": "warr-acres",
+    "name": "Warr Acres",
+    "zip": "73132",
+    "county": "Oklahoma Co."
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "zip": "73093",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "watonga",
+    "name": "Watonga",
+    "zip": "73772",
+    "county": "Blaine Co."
+  },
+  {
+    "slug": "waukomis",
+    "name": "Waukomis",
+    "zip": "73773",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "waurika",
+    "name": "Waurika",
+    "zip": "73573",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "wayne",
+    "name": "Wayne",
+    "zip": "73095",
+    "county": "McClain Co."
+  },
+  {
+    "slug": "waynoka",
+    "name": "Waynoka",
+    "zip": "73860",
+    "county": "Woods Co."
+  },
+  {
+    "slug": "weatherford",
+    "name": "Weatherford",
+    "zip": "73096",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "welch",
+    "name": "Welch",
+    "zip": "74369",
+    "county": "Craig Co."
+  },
+  {
+    "slug": "weleetka",
+    "name": "Weleetka",
+    "zip": "74880",
+    "county": "Okfuskee Co."
+  },
+  {
+    "slug": "welling",
+    "name": "Welling",
+    "zip": "74471",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "wellston",
+    "name": "Wellston",
+    "zip": "74881",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "west-siloam-springs",
+    "name": "West Siloam Springs",
+    "zip": "74338",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "westville",
+    "name": "Westville",
+    "zip": "74965",
+    "county": "Adair Co."
+  },
+  {
+    "slug": "wetumka",
+    "name": "Wetumka",
+    "zip": "74883",
+    "county": "Hughes Co."
+  },
+  {
+    "slug": "wewoka",
+    "name": "Wewoka",
+    "zip": "74884",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "whitehorn-cove",
+    "name": "Whitehorn Cove",
+    "zip": "74477",
+    "county": "Wagoner Co."
+  },
+  {
+    "slug": "wickliffe",
+    "name": "Wickliffe",
+    "zip": "74365",
+    "county": "Mayes Co."
+  },
+  {
+    "slug": "wilburton",
+    "name": "Wilburton",
+    "zip": "74578",
+    "county": "Latimer Co."
+  },
+  {
+    "slug": "wilson",
+    "name": "Wilson",
+    "zip": "73463",
+    "county": "Carter Co."
+  },
+  {
+    "slug": "winchester",
+    "name": "Winchester",
+    "zip": "74421",
+    "county": "Okmulgee Co."
+  },
+  {
+    "slug": "wister",
+    "name": "Wister",
+    "zip": "74966",
+    "county": "Le Flore Co."
+  },
+  {
+    "slug": "woodall",
+    "name": "Woodall",
+    "zip": "74434",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "woodward",
+    "name": "Woodward",
+    "zip": "73801",
+    "county": "Woodward Co."
+  },
+  {
+    "slug": "wright-city",
+    "name": "Wright City",
+    "zip": "74766",
+    "county": "McCurtain Co."
+  },
+  {
+    "slug": "wynnewood",
+    "name": "Wynnewood",
+    "zip": "73098",
+    "county": "Garvin Co."
+  },
+  {
+    "slug": "yale",
+    "name": "Yale",
+    "zip": "74085",
+    "county": "Payne Co."
+  },
+  {
+    "slug": "yukon",
+    "name": "Yukon",
+    "zip": "73099",
+    "county": "Canadian Co."
+  },
+  {
+    "slug": "zeb",
+    "name": "Zeb",
+    "zip": "74464",
+    "county": "Cherokee Co."
+  }
+]

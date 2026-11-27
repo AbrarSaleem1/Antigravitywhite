@@ -1,0 +1,1490 @@
+[
+  {
+    "slug": "acomita-lake",
+    "name": "Acomita Lake",
+    "zip": "87034",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "adelino",
+    "name": "Adelino",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "agua-fria",
+    "name": "Agua Fria",
+    "zip": "87507",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "alamo",
+    "name": "Alamo",
+    "zip": "87825",
+    "county": "Socorro Co."
+  },
+  {
+    "slug": "alamogordo",
+    "name": "Alamogordo",
+    "zip": "88310",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "albuquerque",
+    "name": "Albuquerque",
+    "zip": "87123",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "algodones",
+    "name": "Algodones",
+    "zip": "87001",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "angel-fire",
+    "name": "Angel Fire",
+    "zip": "87710",
+    "county": "Colfax Co."
+  },
+  {
+    "slug": "angustura",
+    "name": "Angustura",
+    "zip": "87413",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "anthony",
+    "name": "Anthony",
+    "zip": "88021",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "arenas-valley",
+    "name": "Arenas Valley",
+    "zip": "88022",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "arroyo-seco",
+    "name": "Arroyo Seco",
+    "zip": "87529",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "artesia",
+    "name": "Artesia",
+    "zip": "88210",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "atoka",
+    "name": "Atoka",
+    "zip": "88210",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "aztec",
+    "name": "Aztec",
+    "zip": "87410",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "barton",
+    "name": "Barton",
+    "zip": "87015",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "bayard",
+    "name": "Bayard",
+    "zip": "88023",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "belen",
+    "name": "Belen",
+    "zip": "87002",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "berino",
+    "name": "Berino",
+    "zip": "88021",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "bernalillo",
+    "name": "Bernalillo",
+    "zip": "87004",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "black-rock",
+    "name": "Black Rock",
+    "zip": "87327",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "bloomfield",
+    "name": "Bloomfield",
+    "zip": "87413",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "boles-acres",
+    "name": "Boles Acres",
+    "zip": "88311",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "bosque-farms",
+    "name": "Bosque Farms",
+    "zip": "87068",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "butterfield-park",
+    "name": "Butterfield Park",
+    "zip": "88011",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "caada-de-los-alamos",
+    "name": "Cañada de los Alamos",
+    "zip": "87505",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "cannon-afb",
+    "name": "Cannon AFB",
+    "zip": "88101",
+    "county": "Curry Co."
+  },
+  {
+    "slug": "caoncito",
+    "name": "Cañoncito",
+    "zip": "87505",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "canova",
+    "name": "Canova",
+    "zip": "87582",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "capitan",
+    "name": "Capitan",
+    "zip": "88316",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "carlsbad",
+    "name": "Carlsbad",
+    "zip": "88220",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "carnuel",
+    "name": "Carnuel",
+    "zip": "87123",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "carrizozo",
+    "name": "Carrizozo",
+    "zip": "88301",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "cedar-crest",
+    "name": "Cedar Crest",
+    "zip": "87008",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "cedar-grove",
+    "name": "Cedar Grove",
+    "zip": "87015",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "cedar-hill",
+    "name": "Cedar Hill",
+    "zip": "87410",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "cedro",
+    "name": "Cedro",
+    "zip": "87059",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "center-point",
+    "name": "Center Point",
+    "zip": "87410",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "chama",
+    "name": "Chama",
+    "zip": "87520",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "chamberino",
+    "name": "Chamberino",
+    "zip": "88021",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "chamita",
+    "name": "Chamita",
+    "zip": "87566",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "chaparral",
+    "name": "Chaparral",
+    "zip": "88081",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "chimayo",
+    "name": "Chimayo",
+    "zip": "87522",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "church-rock",
+    "name": "Church Rock",
+    "zip": "87311",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "cimarron",
+    "name": "Cimarron",
+    "zip": "87714",
+    "county": "Colfax Co."
+  },
+  {
+    "slug": "clayton",
+    "name": "Clayton",
+    "zip": "88415",
+    "county": "Union Co."
+  },
+  {
+    "slug": "cloudcroft",
+    "name": "Cloudcroft",
+    "zip": "88317",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "clovis",
+    "name": "Clovis",
+    "zip": "88101",
+    "county": "Curry Co."
+  },
+  {
+    "slug": "columbus",
+    "name": "Columbus",
+    "zip": "88029",
+    "county": "Luna Co."
+  },
+  {
+    "slug": "corrales",
+    "name": "Corrales",
+    "zip": "87048",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "crouch-mesa",
+    "name": "Crouch Mesa",
+    "zip": "87401",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "crownpoint",
+    "name": "Crownpoint",
+    "zip": "87313",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "cuba",
+    "name": "Cuba",
+    "zip": "87013",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "deming",
+    "name": "Deming",
+    "zip": "88030",
+    "county": "Luna Co."
+  },
+  {
+    "slug": "dexter",
+    "name": "Dexter",
+    "zip": "88230",
+    "county": "Chaves Co."
+  },
+  {
+    "slug": "dixon",
+    "name": "Dixon",
+    "zip": "87527",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "doa-ana",
+    "name": "Doña Ana",
+    "zip": "88007",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "dulce",
+    "name": "Dulce",
+    "zip": "87528",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "east-pecos",
+    "name": "East Pecos",
+    "zip": "87552",
+    "county": "San Miguel Co."
+  },
+  {
+    "slug": "edgewood",
+    "name": "Edgewood",
+    "zip": "87047",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "el-cerro",
+    "name": "El Cerro",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "el-cerro-mission",
+    "name": "El Cerro Mission",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "el-duende",
+    "name": "El Duende",
+    "zip": "87537",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "el-rancho",
+    "name": "El Rancho",
+    "zip": "87506",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "el-rito",
+    "name": "El Rito",
+    "zip": "87530",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "el-valle-de-arroyo-seco",
+    "name": "El Valle de Arroyo Seco",
+    "zip": "87532",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "eldorado-at-santa-fe",
+    "name": "Eldorado at Santa Fe",
+    "zip": "87508",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "elephant-butte",
+    "name": "Elephant Butte",
+    "zip": "87935",
+    "county": "Sierra Co."
+  },
+  {
+    "slug": "espaola",
+    "name": "Española",
+    "zip": "87532",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "estancia",
+    "name": "Estancia",
+    "zip": "87016",
+    "county": "Torrance Co."
+  },
+  {
+    "slug": "eunice",
+    "name": "Eunice",
+    "zip": "88231",
+    "county": "Lea Co."
+  },
+  {
+    "slug": "fairacres",
+    "name": "Fairacres",
+    "zip": "88005",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "farmington",
+    "name": "Farmington",
+    "zip": "87401",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "flora-vista",
+    "name": "Flora Vista",
+    "zip": "87415",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "fort-sumner",
+    "name": "Fort Sumner",
+    "zip": "88119",
+    "county": "De Baca Co."
+  },
+  {
+    "slug": "gallup",
+    "name": "Gallup",
+    "zip": "87301",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "gamerco",
+    "name": "Gamerco",
+    "zip": "87301",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "glorieta",
+    "name": "Glorieta",
+    "zip": "87535",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "grants",
+    "name": "Grants",
+    "zip": "87020",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "hagerman",
+    "name": "Hagerman",
+    "zip": "88232",
+    "county": "Chaves Co."
+  },
+  {
+    "slug": "happy-valley",
+    "name": "Happy Valley",
+    "zip": "88220",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "hatch",
+    "name": "Hatch",
+    "zip": "87937",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "hernandez",
+    "name": "Hernandez",
+    "zip": "87537",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "high-rolls",
+    "name": "High Rolls",
+    "zip": "88325",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "hobbs",
+    "name": "Hobbs",
+    "zip": "88240",
+    "county": "Lea Co."
+  },
+  {
+    "slug": "holloman-afb",
+    "name": "Holloman AFB",
+    "zip": "88330",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "hurley",
+    "name": "Hurley",
+    "zip": "88043",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "indian-hills",
+    "name": "Indian Hills",
+    "zip": "87035",
+    "county": "Torrance Co."
+  },
+  {
+    "slug": "isleta",
+    "name": "Isleta",
+    "zip": "87105",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "iyanbito",
+    "name": "Iyanbito",
+    "zip": "87316",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "jal",
+    "name": "Jal",
+    "zip": "88252",
+    "county": "Lea Co."
+  },
+  {
+    "slug": "jarales",
+    "name": "Jarales",
+    "zip": "87002",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "jemez-pueblo",
+    "name": "Jemez Pueblo",
+    "zip": "87024",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "keeler-farm",
+    "name": "Keeler Farm",
+    "zip": "88030",
+    "county": "Luna Co."
+  },
+  {
+    "slug": "kirtland",
+    "name": "Kirtland",
+    "zip": "87417",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "kirtland-afb",
+    "name": "Kirtland AFB",
+    "zip": "87116",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "la-cienega",
+    "name": "La Cienega",
+    "zip": "87507",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "la-hacienda",
+    "name": "La Hacienda",
+    "zip": "88030",
+    "county": "Luna Co."
+  },
+  {
+    "slug": "la-huerta",
+    "name": "La Huerta",
+    "zip": "88220",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "la-luz",
+    "name": "La Luz",
+    "zip": "88310",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "la-mesa",
+    "name": "La Mesa",
+    "zip": "88044",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "la-mesilla",
+    "name": "La Mesilla",
+    "zip": "87532",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "la-plata",
+    "name": "La Plata",
+    "zip": "87401",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "la-puebla",
+    "name": "La Puebla",
+    "zip": "87567",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "la-union",
+    "name": "La Union",
+    "zip": "88021",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "la-villita",
+    "name": "La Villita",
+    "zip": "87511",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "laguna",
+    "name": "Laguna",
+    "zip": "87038",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "las-campanas",
+    "name": "Las Campanas",
+    "zip": "87506",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "las-cruces",
+    "name": "Las Cruces",
+    "zip": "88012",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "las-maravillas",
+    "name": "Las Maravillas",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "las-vegas",
+    "name": "Las Vegas",
+    "zip": "87701",
+    "county": "San Miguel Co."
+  },
+  {
+    "slug": "lee-acres",
+    "name": "Lee Acres",
+    "zip": "87401",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "lemitar",
+    "name": "Lemitar",
+    "zip": "87823",
+    "county": "Socorro Co."
+  },
+  {
+    "slug": "little-walnut-village",
+    "name": "Little Walnut Village",
+    "zip": "88061",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "livingston-wheeler",
+    "name": "Livingston Wheeler",
+    "zip": "88220",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "logan",
+    "name": "Logan",
+    "zip": "88426",
+    "county": "Quay Co."
+  },
+  {
+    "slug": "lordsburg",
+    "name": "Lordsburg",
+    "zip": "88045",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "los-alamos",
+    "name": "Los Alamos",
+    "zip": "87544",
+    "county": "Los Alamos Co."
+  },
+  {
+    "slug": "los-chaves",
+    "name": "Los Chaves",
+    "zip": "87002",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "los-luceros",
+    "name": "Los Luceros",
+    "zip": "87511",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "los-lunas",
+    "name": "Los Lunas",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "los-ranchos-de-albuquerque",
+    "name": "Los Ranchos de Albuquerque",
+    "zip": "87114",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "loving",
+    "name": "Loving",
+    "zip": "88256",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "lovington",
+    "name": "Lovington",
+    "zip": "88260",
+    "county": "Lea Co."
+  },
+  {
+    "slug": "magdalena",
+    "name": "Magdalena",
+    "zip": "87825",
+    "county": "Socorro Co."
+  },
+  {
+    "slug": "mccartys-village",
+    "name": "McCartys Village",
+    "zip": "87034",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "mcintosh",
+    "name": "McIntosh",
+    "zip": "87032",
+    "county": "Torrance Co."
+  },
+  {
+    "slug": "meadow-lake",
+    "name": "Meadow Lake",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "mescalero",
+    "name": "Mescalero",
+    "zip": "88340",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "mesilla",
+    "name": "Mesilla",
+    "zip": "88046",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "mesita",
+    "name": "Mesita",
+    "zip": "87026",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "mesquite",
+    "name": "Mesquite",
+    "zip": "88048",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "midway",
+    "name": "Midway",
+    "zip": "88230",
+    "county": "Chaves Co."
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "zip": "87020",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "mimbres",
+    "name": "Mimbres",
+    "zip": "88049",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "monterey-park",
+    "name": "Monterey Park",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "mora",
+    "name": "Mora",
+    "zip": "87732",
+    "county": "Mora Co."
+  },
+  {
+    "slug": "moriarty",
+    "name": "Moriarty",
+    "zip": "87035",
+    "county": "Torrance Co."
+  },
+  {
+    "slug": "morningside",
+    "name": "Morningside",
+    "zip": "88210",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "mountainair",
+    "name": "Mountainair",
+    "zip": "87036",
+    "county": "Torrance Co."
+  },
+  {
+    "slug": "nambe",
+    "name": "Nambe",
+    "zip": "87506",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "napi-headquarters",
+    "name": "Napi Headquarters",
+    "zip": "87401",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "navajo",
+    "name": "Navajo",
+    "zip": "87328",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "north-hobbs",
+    "name": "North Hobbs",
+    "zip": "88240",
+    "county": "Lea Co."
+  },
+  {
+    "slug": "north-light-plant",
+    "name": "North Light Plant",
+    "zip": "87410",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "north-valley",
+    "name": "North Valley",
+    "zip": "87113",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "ohkay-owingeh",
+    "name": "Ohkay Owingeh",
+    "zip": "87566",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "paa-ko",
+    "name": "Paa-Ko",
+    "zip": "87047",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "paguate",
+    "name": "Paguate",
+    "zip": "87040",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "paradise-hills",
+    "name": "Paradise Hills",
+    "zip": "87114",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "paraje",
+    "name": "Paraje",
+    "zip": "87007",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "pecos",
+    "name": "Pecos",
+    "zip": "87552",
+    "county": "San Miguel Co."
+  },
+  {
+    "slug": "pea-blanca",
+    "name": "Peña Blanca",
+    "zip": "87041",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "peasco",
+    "name": "Peñasco",
+    "zip": "87553",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "peralta",
+    "name": "Peralta",
+    "zip": "87042",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "picacho-hills",
+    "name": "Picacho Hills",
+    "zip": "88007",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "pinedale",
+    "name": "Pinedale",
+    "zip": "87311",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "placitas",
+    "name": "Placitas",
+    "zip": "87043",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "pojoaque",
+    "name": "Pojoaque",
+    "zip": "87506",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "polvadera",
+    "name": "Polvadera",
+    "zip": "87828",
+    "county": "Socorro Co."
+  },
+  {
+    "slug": "ponderosa-pine",
+    "name": "Ponderosa Pine",
+    "zip": "87059",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "portales",
+    "name": "Portales",
+    "zip": "88130",
+    "county": "Roosevelt Co."
+  },
+  {
+    "slug": "prewitt",
+    "name": "Prewitt",
+    "zip": "87045",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "pueblo-of-sandia-village",
+    "name": "Pueblo of Sandia Village",
+    "zip": "87004",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "questa",
+    "name": "Questa",
+    "zip": "87556",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "radium-springs",
+    "name": "Radium Springs",
+    "zip": "88007",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "ranchos-de-taos",
+    "name": "Ranchos de Taos",
+    "zip": "87557",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "raton",
+    "name": "Raton",
+    "zip": "87740",
+    "county": "Colfax Co."
+  },
+  {
+    "slug": "red-river",
+    "name": "Red River",
+    "zip": "87558",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "rio-communities",
+    "name": "Rio Communities",
+    "zip": "87002",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "rio-lucio",
+    "name": "Rio Lucio",
+    "zip": "87553",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "rio-rancho",
+    "name": "Rio Rancho",
+    "zip": "87121",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "rio-rancho-estates",
+    "name": "Rio Rancho Estates",
+    "zip": "87124",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "rock-springs",
+    "name": "Rock Springs",
+    "zip": "87375",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "rodey",
+    "name": "Rodey",
+    "zip": "87937",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "roswell",
+    "name": "Roswell",
+    "zip": "88203",
+    "county": "Chaves Co."
+  },
+  {
+    "slug": "rowe",
+    "name": "Rowe",
+    "zip": "87562",
+    "county": "San Miguel Co."
+  },
+  {
+    "slug": "ruidoso",
+    "name": "Ruidoso",
+    "zip": "88312",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "ruidoso-downs",
+    "name": "Ruidoso Downs",
+    "zip": "88346",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "salem",
+    "name": "Salem",
+    "zip": "87941",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "san-antonito",
+    "name": "San Antonito",
+    "zip": "87008",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "san-felipe-pueblo",
+    "name": "San Felipe Pueblo",
+    "zip": "87001",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "san-ildefonso-pueblo",
+    "name": "San Ildefonso Pueblo",
+    "zip": "87506",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "san-jose",
+    "name": "San Jose",
+    "zip": "87532",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "san-miguel",
+    "name": "San Miguel",
+    "zip": "88044",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "san-pablo",
+    "name": "San Pablo",
+    "zip": "88005",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "san-rafael",
+    "name": "San Rafael",
+    "zip": "87020",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "san-ysidro",
+    "name": "San Ysidro",
+    "zip": "88007",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "sandia-heights",
+    "name": "Sandia Heights",
+    "zip": "87122",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "sandia-knolls",
+    "name": "Sandia Knolls",
+    "zip": "87047",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "santa-ana-pueblo",
+    "name": "Santa Ana Pueblo",
+    "zip": "87004",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "santa-clara",
+    "name": "Santa Clara",
+    "zip": "88022",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "santa-clara-pueblo",
+    "name": "Santa Clara Pueblo",
+    "zip": "87532",
+    "county": "Rio Arriba Co."
+  },
+  {
+    "slug": "santa-fe",
+    "name": "Santa Fe",
+    "zip": "87505",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "santa-fe-foothills",
+    "name": "Santa Fe Foothills",
+    "zip": "87505",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "santa-rosa",
+    "name": "Santa Rosa",
+    "zip": "88435",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "santa-teresa",
+    "name": "Santa Teresa",
+    "zip": "88021",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "santo-domingo-pueblo",
+    "name": "Santo Domingo Pueblo",
+    "zip": "87052",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "sausal",
+    "name": "Sausal",
+    "zip": "87002",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "sedillo",
+    "name": "Sedillo",
+    "zip": "87059",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "shiprock",
+    "name": "Shiprock",
+    "zip": "87420",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "silver-city",
+    "name": "Silver City",
+    "zip": "88061",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "skyline-ganipa",
+    "name": "Skyline-Ganipa",
+    "zip": "87034",
+    "county": "Cibola Co."
+  },
+  {
+    "slug": "socorro",
+    "name": "Socorro",
+    "zip": "87801",
+    "county": "Socorro Co."
+  },
+  {
+    "slug": "south-river",
+    "name": "South River",
+    "zip": "87410",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "south-valley",
+    "name": "South Valley",
+    "zip": "87105",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "spencerville",
+    "name": "Spencerville",
+    "zip": "87410",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "springer",
+    "name": "Springer",
+    "zip": "87747",
+    "county": "Colfax Co."
+  },
+  {
+    "slug": "sullivan",
+    "name": "Sullivan",
+    "zip": "87413",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "sundance",
+    "name": "Sundance",
+    "zip": "87322",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "sunland-park",
+    "name": "Sunland Park",
+    "zip": "88063",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "sunlit-hills",
+    "name": "Sunlit Hills",
+    "zip": "87508",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "talpa",
+    "name": "Talpa",
+    "zip": "87557",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "tano-road",
+    "name": "Tano Road",
+    "zip": "87506",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "taos",
+    "name": "Taos",
+    "zip": "87571",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "taos-pueblo",
+    "name": "Taos Pueblo",
+    "zip": "87571",
+    "county": "Taos Co."
+  },
+  {
+    "slug": "tatum",
+    "name": "Tatum",
+    "zip": "88267",
+    "county": "Lea Co."
+  },
+  {
+    "slug": "tecolotito",
+    "name": "Tecolotito",
+    "zip": "87711",
+    "county": "San Miguel Co."
+  },
+  {
+    "slug": "tesuque",
+    "name": "Tesuque",
+    "zip": "87506",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "texico",
+    "name": "Texico",
+    "zip": "88135",
+    "county": "Curry Co."
+  },
+  {
+    "slug": "thoreau",
+    "name": "Thoreau",
+    "zip": "87323",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "thunder-mountain",
+    "name": "Thunder Mountain",
+    "zip": "87015",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "tijeras",
+    "name": "Tijeras",
+    "zip": "87059",
+    "county": "Bernalillo Co."
+  },
+  {
+    "slug": "tohatchi",
+    "name": "Tohatchi",
+    "zip": "87325",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "tome",
+    "name": "Tome",
+    "zip": "87031",
+    "county": "Valencia Co."
+  },
+  {
+    "slug": "tortugas",
+    "name": "Tortugas",
+    "zip": "88001",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "totah-vista",
+    "name": "Totah Vista",
+    "zip": "87401",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "tres-arroyos",
+    "name": "Tres Arroyos",
+    "zip": "87507",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "truth-or-consequences",
+    "name": "Truth or Consequences",
+    "zip": "87901",
+    "county": "Sierra Co."
+  },
+  {
+    "slug": "tucumcari",
+    "name": "Tucumcari",
+    "zip": "88401",
+    "county": "Quay Co."
+  },
+  {
+    "slug": "tularosa",
+    "name": "Tularosa",
+    "zip": "88352",
+    "county": "Otero Co."
+  },
+  {
+    "slug": "twin-lakes",
+    "name": "Twin Lakes",
+    "zip": "87375",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "tyrone",
+    "name": "Tyrone",
+    "zip": "88065",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "university-park",
+    "name": "University Park",
+    "zip": "88001",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "upper-fruitland",
+    "name": "Upper Fruitland",
+    "zip": "87401",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "vado",
+    "name": "Vado",
+    "zip": "88072",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "valle-vista",
+    "name": "Valle Vista",
+    "zip": "87508",
+    "county": "Santa Fe Co."
+  },
+  {
+    "slug": "ventura",
+    "name": "Ventura",
+    "zip": "88030",
+    "county": "Luna Co."
+  },
+  {
+    "slug": "waterflow",
+    "name": "Waterflow",
+    "zip": "87421",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "west-hammond",
+    "name": "West Hammond",
+    "zip": "87413",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "white-cliffs",
+    "name": "White Cliffs",
+    "zip": "87311",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "white-rock",
+    "name": "White Rock",
+    "zip": "87544",
+    "county": "Los Alamos Co."
+  },
+  {
+    "slug": "white-sands",
+    "name": "White Sands",
+    "zip": "88002",
+    "county": "Doña Ana Co."
+  },
+  {
+    "slug": "williams-acres",
+    "name": "Williams Acres",
+    "zip": "87301",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "williamsburg",
+    "name": "Williamsburg",
+    "zip": "87901",
+    "county": "Sierra Co."
+  },
+  {
+    "slug": "yah-ta-hey",
+    "name": "Yah-ta-hey",
+    "zip": "87375",
+    "county": "McKinley Co."
+  },
+  {
+    "slug": "zia-pueblo",
+    "name": "Zia Pueblo",
+    "zip": "87053",
+    "county": "Sandoval Co."
+  },
+  {
+    "slug": "zuni-pueblo",
+    "name": "Zuni Pueblo",
+    "zip": "87327",
+    "county": "McKinley Co."
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "slug": "afton",
+    "name": "Afton",
+    "zip": "83110",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "alpine",
+    "name": "Alpine",
+    "zip": "83128",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "arapahoe",
+    "name": "Arapahoe",
+    "zip": "82510",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "83111",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "bar-nunn",
+    "name": "Bar Nunn",
+    "zip": "82601",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "basin",
+    "name": "Basin",
+    "zip": "82410",
+    "county": "Big Horn Co."
+  },
+  {
+    "slug": "bear-river",
+    "name": "Bear River",
+    "zip": "82930",
+    "county": "Uinta Co."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "zip": "82834",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "byron",
+    "name": "Byron",
+    "zip": "82412",
+    "county": "Big Horn Co."
+  },
+  {
+    "slug": "casper",
+    "name": "Casper",
+    "zip": "82609",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "casper-mountain",
+    "name": "Casper Mountain",
+    "zip": "82601",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "cheyenne",
+    "name": "Cheyenne",
+    "zip": "82009",
+    "county": "Laramie Co."
+  },
+  {
+    "slug": "clearview-acres",
+    "name": "Clearview Acres",
+    "zip": "82901",
+    "county": "Sweetwater Co."
+  },
+  {
+    "slug": "cody",
+    "name": "Cody",
+    "zip": "82414",
+    "county": "Park Co."
+  },
+  {
+    "slug": "cokeville",
+    "name": "Cokeville",
+    "zip": "83114",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "cowley",
+    "name": "Cowley",
+    "zip": "82420",
+    "county": "Big Horn Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "82836",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "diamondville",
+    "name": "Diamondville",
+    "zip": "83101",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "douglas",
+    "name": "Douglas",
+    "zip": "82633",
+    "county": "Converse Co."
+  },
+  {
+    "slug": "dubois",
+    "name": "Dubois",
+    "zip": "82513",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "ethete",
+    "name": "Ethete",
+    "zip": "82510",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "evanston",
+    "name": "Evanston",
+    "zip": "82930",
+    "county": "Uinta Co."
+  },
+  {
+    "slug": "evansville",
+    "name": "Evansville",
+    "zip": "82636",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "fort-washakie",
+    "name": "Fort Washakie",
+    "zip": "82514",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "fox-farm-college",
+    "name": "Fox Farm-College",
+    "zip": "82007",
+    "county": "Laramie Co."
+  },
+  {
+    "slug": "gillette",
+    "name": "Gillette",
+    "zip": "82718",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "glenrock",
+    "name": "Glenrock",
+    "zip": "82637",
+    "county": "Converse Co."
+  },
+  {
+    "slug": "green-river",
+    "name": "Green River",
+    "zip": "82935",
+    "county": "Sweetwater Co."
+  },
+  {
+    "slug": "greybull",
+    "name": "Greybull",
+    "zip": "82426",
+    "county": "Big Horn Co."
+  },
+  {
+    "slug": "grover",
+    "name": "Grover",
+    "zip": "83122",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "guernsey",
+    "name": "Guernsey",
+    "zip": "82214",
+    "county": "Platte Co."
+  },
+  {
+    "slug": "hanna",
+    "name": "Hanna",
+    "zip": "82327",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "hartrandt",
+    "name": "Hartrandt",
+    "zip": "82601",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "hoback",
+    "name": "Hoback",
+    "zip": "83001",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "83001",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "kemmerer",
+    "name": "Kemmerer",
+    "zip": "83101",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "lander",
+    "name": "Lander",
+    "zip": "82520",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "laramie",
+    "name": "Laramie",
+    "zip": "82072",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "lovell",
+    "name": "Lovell",
+    "zip": "82431",
+    "county": "Big Horn Co."
+  },
+  {
+    "slug": "lucerne",
+    "name": "Lucerne",
+    "zip": "82443",
+    "county": "Hot Springs Co."
+  },
+  {
+    "slug": "lusk",
+    "name": "Lusk",
+    "zip": "82225",
+    "county": "Niobrara Co."
+  },
+  {
+    "slug": "lyman",
+    "name": "Lyman",
+    "zip": "82937",
+    "county": "Uinta Co."
+  },
+  {
+    "slug": "marbleton",
+    "name": "Marbleton",
+    "zip": "83113",
+    "county": "Sublette Co."
+  },
+  {
+    "slug": "meeteetse",
+    "name": "Meeteetse",
+    "zip": "82433",
+    "county": "Park Co."
+  },
+  {
+    "slug": "mills",
+    "name": "Mills",
+    "zip": "82644",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "moorcroft",
+    "name": "Moorcroft",
+    "zip": "82721",
+    "county": "Crook Co."
+  },
+  {
+    "slug": "moose-wilson-road",
+    "name": "Moose Wilson Road",
+    "zip": "83014",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "mountain-view",
+    "name": "Mountain View",
+    "zip": "82939",
+    "county": "Uinta Co."
+  },
+  {
+    "slug": "newcastle",
+    "name": "Newcastle",
+    "zip": "82701",
+    "county": "Weston Co."
+  },
+  {
+    "slug": "north-rock-springs",
+    "name": "North Rock Springs",
+    "zip": "82901",
+    "county": "Sweetwater Co."
+  },
+  {
+    "slug": "osmond",
+    "name": "Osmond",
+    "zip": "83110",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "pine-bluffs",
+    "name": "Pine Bluffs",
+    "zip": "82082",
+    "county": "Laramie Co."
+  },
+  {
+    "slug": "pine-haven",
+    "name": "Pine Haven",
+    "zip": "82721",
+    "county": "Crook Co."
+  },
+  {
+    "slug": "pinedale",
+    "name": "Pinedale",
+    "zip": "82941",
+    "county": "Sublette Co."
+  },
+  {
+    "slug": "powder-horn",
+    "name": "Powder Horn",
+    "zip": "82801",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "powell",
+    "name": "Powell",
+    "zip": "82435",
+    "county": "Park Co."
+  },
+  {
+    "slug": "purple-sage",
+    "name": "Purple Sage",
+    "zip": "82901",
+    "county": "Sweetwater Co."
+  },
+  {
+    "slug": "rafter-j-ranch",
+    "name": "Rafter J Ranch",
+    "zip": "83001",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "ranchester",
+    "name": "Ranchester",
+    "zip": "82839",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "ranchettes",
+    "name": "Ranchettes",
+    "zip": "82009",
+    "county": "Laramie Co."
+  },
+  {
+    "slug": "rawlins",
+    "name": "Rawlins",
+    "zip": "82301",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "red-butte",
+    "name": "Red Butte",
+    "zip": "82604",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "riverton",
+    "name": "Riverton",
+    "zip": "82501",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "rock-springs",
+    "name": "Rock Springs",
+    "zip": "82901",
+    "county": "Sweetwater Co."
+  },
+  {
+    "slug": "rolling-hills",
+    "name": "Rolling Hills",
+    "zip": "82637",
+    "county": "Converse Co."
+  },
+  {
+    "slug": "saratoga",
+    "name": "Saratoga",
+    "zip": "82331",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "sheridan",
+    "name": "Sheridan",
+    "zip": "82801",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "shoshoni",
+    "name": "Shoshoni",
+    "zip": "82649",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "sleepy-hollow",
+    "name": "Sleepy Hollow",
+    "zip": "82718",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "south-greeley",
+    "name": "South Greeley",
+    "zip": "82007",
+    "county": "Laramie Co."
+  },
+  {
+    "slug": "south-park",
+    "name": "South Park",
+    "zip": "83001",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "star-valley-ranch",
+    "name": "Star Valley Ranch",
+    "zip": "83127",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "story",
+    "name": "Story",
+    "zip": "82832",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "sundance",
+    "name": "Sundance",
+    "zip": "82729",
+    "county": "Crook Co."
+  },
+  {
+    "slug": "teton-village",
+    "name": "Teton Village",
+    "zip": "83025",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "thayne",
+    "name": "Thayne",
+    "zip": "83127",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "thermopolis",
+    "name": "Thermopolis",
+    "zip": "82443",
+    "county": "Hot Springs Co."
+  },
+  {
+    "slug": "torrington",
+    "name": "Torrington",
+    "zip": "82240",
+    "county": "Goshen Co."
+  },
+  {
+    "slug": "upton",
+    "name": "Upton",
+    "zip": "82730",
+    "county": "Weston Co."
+  },
+  {
+    "slug": "vista-west",
+    "name": "Vista West",
+    "zip": "82604",
+    "county": "Natrona Co."
+  },
+  {
+    "slug": "warren-afb",
+    "name": "Warren AFB",
+    "zip": "82001",
+    "county": "Laramie Co."
+  },
+  {
+    "slug": "wheatland",
+    "name": "Wheatland",
+    "zip": "82201",
+    "county": "Platte Co."
+  },
+  {
+    "slug": "wilson",
+    "name": "Wilson",
+    "zip": "83014",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "worland",
+    "name": "Worland",
+    "zip": "82401",
+    "county": "Washakie Co."
+  },
+  {
+    "slug": "wright",
+    "name": "Wright",
+    "zip": "82732",
+    "county": "Campbell Co."
+  }
+]

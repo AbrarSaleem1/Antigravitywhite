@@ -1,0 +1,1244 @@
+[
+  {
+    "slug": "adams",
+    "name": "Adams",
+    "zip": "68301",
+    "county": "Gage Co."
+  },
+  {
+    "slug": "ainsworth",
+    "name": "Ainsworth",
+    "zip": "69210",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "albion",
+    "name": "Albion",
+    "zip": "68620",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "alda",
+    "name": "Alda",
+    "zip": "68810",
+    "county": "Hall Co."
+  },
+  {
+    "slug": "alliance",
+    "name": "Alliance",
+    "zip": "69301",
+    "county": "Box Butte Co."
+  },
+  {
+    "slug": "alma",
+    "name": "Alma",
+    "zip": "68920",
+    "county": "Harlan Co."
+  },
+  {
+    "slug": "ansley",
+    "name": "Ansley",
+    "zip": "68814",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "arapahoe",
+    "name": "Arapahoe",
+    "zip": "68922",
+    "county": "Furnas Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "68002",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "arnold",
+    "name": "Arnold",
+    "zip": "69120",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "ashland",
+    "name": "Ashland",
+    "zip": "68003",
+    "county": "Saunders Co."
+  },
+  {
+    "slug": "atkinson",
+    "name": "Atkinson",
+    "zip": "68713",
+    "county": "Holt Co."
+  },
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "68305",
+    "county": "Nemaha Co."
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "zip": "68818",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "axtell",
+    "name": "Axtell",
+    "zip": "68924",
+    "county": "Kearney Co."
+  },
+  {
+    "slug": "bancroft",
+    "name": "Bancroft",
+    "zip": "68004",
+    "county": "Cuming Co."
+  },
+  {
+    "slug": "bassett",
+    "name": "Bassett",
+    "zip": "68714",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "battle-creek",
+    "name": "Battle Creek",
+    "zip": "68715",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "bayard",
+    "name": "Bayard",
+    "zip": "69334",
+    "county": "Morrill Co."
+  },
+  {
+    "slug": "beatrice",
+    "name": "Beatrice",
+    "zip": "68310",
+    "county": "Gage Co."
+  },
+  {
+    "slug": "beaver-lake",
+    "name": "Beaver Lake",
+    "zip": "68048",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "beemer",
+    "name": "Beemer",
+    "zip": "68716",
+    "county": "Cuming Co."
+  },
+  {
+    "slug": "bellevue",
+    "name": "Bellevue",
+    "zip": "68147",
+    "county": "Sarpy Co."
+  },
+  {
+    "slug": "benkelman",
+    "name": "Benkelman",
+    "zip": "69021",
+    "county": "Dundy Co."
+  },
+  {
+    "slug": "bennet",
+    "name": "Bennet",
+    "zip": "68317",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "bennington",
+    "name": "Bennington",
+    "zip": "68007",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "bertrand",
+    "name": "Bertrand",
+    "zip": "68927",
+    "county": "Phelps Co."
+  },
+  {
+    "slug": "blair",
+    "name": "Blair",
+    "zip": "68008",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bloomfield",
+    "name": "Bloomfield",
+    "zip": "68718",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "blue-hill",
+    "name": "Blue Hill",
+    "zip": "68930",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "boys-town",
+    "name": "Boys Town",
+    "zip": "68010",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "69336",
+    "county": "Morrill Co."
+  },
+  {
+    "slug": "broken-bow",
+    "name": "Broken Bow",
+    "zip": "68822",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "buccaneer-bay",
+    "name": "Buccaneer Bay",
+    "zip": "68048",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "burwell",
+    "name": "Burwell",
+    "zip": "68823",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "cairo",
+    "name": "Cairo",
+    "zip": "68824",
+    "county": "Hall Co."
+  },
+  {
+    "slug": "callaway",
+    "name": "Callaway",
+    "zip": "68825",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "cambridge",
+    "name": "Cambridge",
+    "zip": "69022",
+    "county": "Furnas Co."
+  },
+  {
+    "slug": "cedar-bluffs",
+    "name": "Cedar Bluffs",
+    "zip": "68015",
+    "county": "Saunders Co."
+  },
+  {
+    "slug": "cedar-rapids",
+    "name": "Cedar Rapids",
+    "zip": "68627",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "central-city",
+    "name": "Central City",
+    "zip": "68826",
+    "county": "Merrick Co."
+  },
+  {
+    "slug": "ceresco",
+    "name": "Ceresco",
+    "zip": "68017",
+    "county": "Saunders Co."
+  },
+  {
+    "slug": "chadron",
+    "name": "Chadron",
+    "zip": "69337",
+    "county": "Dawes Co."
+  },
+  {
+    "slug": "chalco",
+    "name": "Chalco",
+    "zip": "68138",
+    "county": "Sarpy Co."
+  },
+  {
+    "slug": "chappell",
+    "name": "Chappell",
+    "zip": "69129",
+    "county": "Deuel Co."
+  },
+  {
+    "slug": "clarkson",
+    "name": "Clarkson",
+    "zip": "68629",
+    "county": "Colfax Co."
+  },
+  {
+    "slug": "clay-center",
+    "name": "Clay Center",
+    "zip": "68933",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "columbus",
+    "name": "Columbus",
+    "zip": "68601",
+    "county": "Platte Co."
+  },
+  {
+    "slug": "cortland",
+    "name": "Cortland",
+    "zip": "68331",
+    "county": "Gage Co."
+  },
+  {
+    "slug": "cozad",
+    "name": "Cozad",
+    "zip": "69130",
+    "county": "Dawson Co."
+  },
+  {
+    "slug": "crawford",
+    "name": "Crawford",
+    "zip": "69339",
+    "county": "Dawes Co."
+  },
+  {
+    "slug": "creighton",
+    "name": "Creighton",
+    "zip": "68729",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "crete",
+    "name": "Crete",
+    "zip": "68333",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "crofton",
+    "name": "Crofton",
+    "zip": "68730",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "curtis",
+    "name": "Curtis",
+    "zip": "69025",
+    "county": "Frontier Co."
+  },
+  {
+    "slug": "dakota-city",
+    "name": "Dakota City",
+    "zip": "68776",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "david-city",
+    "name": "David City",
+    "zip": "68632",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "de-witt",
+    "name": "De Witt",
+    "zip": "68341",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "decatur",
+    "name": "Decatur",
+    "zip": "68020",
+    "county": "Burt Co."
+  },
+  {
+    "slug": "deshler",
+    "name": "Deshler",
+    "zip": "68340",
+    "county": "Thayer Co."
+  },
+  {
+    "slug": "doniphan",
+    "name": "Doniphan",
+    "zip": "68832",
+    "county": "Hall Co."
+  },
+  {
+    "slug": "duncan",
+    "name": "Duncan",
+    "zip": "68634",
+    "county": "Platte Co."
+  },
+  {
+    "slug": "eagle",
+    "name": "Eagle",
+    "zip": "68347",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "68636",
+    "county": "Antelope Co."
+  },
+  {
+    "slug": "elm-creek",
+    "name": "Elm Creek",
+    "zip": "68836",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "elmwood",
+    "name": "Elmwood",
+    "zip": "68349",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "elwood",
+    "name": "Elwood",
+    "zip": "68937",
+    "county": "Gosper Co."
+  },
+  {
+    "slug": "emerson",
+    "name": "Emerson",
+    "zip": "68733",
+    "county": "Dixon Co."
+  },
+  {
+    "slug": "exeter",
+    "name": "Exeter",
+    "zip": "68351",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "fairbury",
+    "name": "Fairbury",
+    "zip": "68352",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "fairmont",
+    "name": "Fairmont",
+    "zip": "68354",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "falls-city",
+    "name": "Falls City",
+    "zip": "68355",
+    "county": "Richardson Co."
+  },
+  {
+    "slug": "fort-calhoun",
+    "name": "Fort Calhoun",
+    "zip": "68023",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "68939",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "fremont",
+    "name": "Fremont",
+    "zip": "68025",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "friend",
+    "name": "Friend",
+    "zip": "68359",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "fullerton",
+    "name": "Fullerton",
+    "zip": "68638",
+    "county": "Nance Co."
+  },
+  {
+    "slug": "geneva",
+    "name": "Geneva",
+    "zip": "68361",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "genoa",
+    "name": "Genoa",
+    "zip": "68640",
+    "county": "Nance Co."
+  },
+  {
+    "slug": "gering",
+    "name": "Gering",
+    "zip": "69341",
+    "county": "Scotts Bluff Co."
+  },
+  {
+    "slug": "gibbon",
+    "name": "Gibbon",
+    "zip": "68840",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "glenwood",
+    "name": "Glenwood",
+    "zip": "68847",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "gordon",
+    "name": "Gordon",
+    "zip": "69343",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "gothenburg",
+    "name": "Gothenburg",
+    "zip": "69138",
+    "county": "Dawson Co."
+  },
+  {
+    "slug": "grand-island",
+    "name": "Grand Island",
+    "zip": "68803",
+    "county": "Hall Co."
+  },
+  {
+    "slug": "grant",
+    "name": "Grant",
+    "zip": "69140",
+    "county": "Perkins Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "68366",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "gretna",
+    "name": "Gretna",
+    "zip": "68028",
+    "county": "Sarpy Co."
+  },
+  {
+    "slug": "hartington",
+    "name": "Hartington",
+    "zip": "68739",
+    "county": "Cedar Co."
+  },
+  {
+    "slug": "harvard",
+    "name": "Harvard",
+    "zip": "68944",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "hastings",
+    "name": "Hastings",
+    "zip": "68901",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "hay-springs",
+    "name": "Hay Springs",
+    "zip": "69347",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "hebron",
+    "name": "Hebron",
+    "zip": "68370",
+    "county": "Thayer Co."
+  },
+  {
+    "slug": "hemingford",
+    "name": "Hemingford",
+    "zip": "69348",
+    "county": "Box Butte Co."
+  },
+  {
+    "slug": "henderson",
+    "name": "Henderson",
+    "zip": "68371",
+    "county": "York Co."
+  },
+  {
+    "slug": "hershey",
+    "name": "Hershey",
+    "zip": "69143",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "hickman",
+    "name": "Hickman",
+    "zip": "68372",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "holdrege",
+    "name": "Holdrege",
+    "zip": "68949",
+    "county": "Phelps Co."
+  },
+  {
+    "slug": "hooper",
+    "name": "Hooper",
+    "zip": "68031",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "howells",
+    "name": "Howells",
+    "zip": "68641",
+    "county": "Colfax Co."
+  },
+  {
+    "slug": "humboldt",
+    "name": "Humboldt",
+    "zip": "68376",
+    "county": "Richardson Co."
+  },
+  {
+    "slug": "humphrey",
+    "name": "Humphrey",
+    "zip": "68642",
+    "county": "Platte Co."
+  },
+  {
+    "slug": "imperial",
+    "name": "Imperial",
+    "zip": "69033",
+    "county": "Chase Co."
+  },
+  {
+    "slug": "inglewood",
+    "name": "Inglewood",
+    "zip": "68025",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "juniata",
+    "name": "Juniata",
+    "zip": "68955",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "kearney",
+    "name": "Kearney",
+    "zip": "68847",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "kenesaw",
+    "name": "Kenesaw",
+    "zip": "68956",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "kimball",
+    "name": "Kimball",
+    "zip": "69145",
+    "county": "Kimball Co."
+  },
+  {
+    "slug": "la-vista",
+    "name": "La Vista",
+    "zip": "68128",
+    "county": "Sarpy Co."
+  },
+  {
+    "slug": "laurel",
+    "name": "Laurel",
+    "zip": "68745",
+    "county": "Cedar Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "68850",
+    "county": "Dawson Co."
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "zip": "68528",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "louisville",
+    "name": "Louisville",
+    "zip": "68037",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "loup-city",
+    "name": "Loup City",
+    "zip": "68853",
+    "county": "Sherman Co."
+  },
+  {
+    "slug": "lyons",
+    "name": "Lyons",
+    "zip": "68038",
+    "county": "Burt Co."
+  },
+  {
+    "slug": "macy",
+    "name": "Macy",
+    "zip": "68039",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "madison",
+    "name": "Madison",
+    "zip": "68748",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "mccook",
+    "name": "McCook",
+    "zip": "69001",
+    "county": "Red Willow Co."
+  },
+  {
+    "slug": "mccool-junction",
+    "name": "McCool Junction",
+    "zip": "68401",
+    "county": "York Co."
+  },
+  {
+    "slug": "mead",
+    "name": "Mead",
+    "zip": "68041",
+    "county": "Saunders Co."
+  },
+  {
+    "slug": "milford",
+    "name": "Milford",
+    "zip": "68405",
+    "county": "Seward Co."
+  },
+  {
+    "slug": "minatare",
+    "name": "Minatare",
+    "zip": "69356",
+    "county": "Scotts Bluff Co."
+  },
+  {
+    "slug": "minden",
+    "name": "Minden",
+    "zip": "68924",
+    "county": "Kearney Co."
+  },
+  {
+    "slug": "mitchell",
+    "name": "Mitchell",
+    "zip": "69357",
+    "county": "Scotts Bluff Co."
+  },
+  {
+    "slug": "morrill",
+    "name": "Morrill",
+    "zip": "69358",
+    "county": "Scotts Bluff Co."
+  },
+  {
+    "slug": "nebraska-city",
+    "name": "Nebraska City",
+    "zip": "68410",
+    "county": "Otoe Co."
+  },
+  {
+    "slug": "neligh",
+    "name": "Neligh",
+    "zip": "68756",
+    "county": "Antelope Co."
+  },
+  {
+    "slug": "newman-grove",
+    "name": "Newman Grove",
+    "zip": "68758",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "nickerson",
+    "name": "Nickerson",
+    "zip": "68044",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "norfolk",
+    "name": "Norfolk",
+    "zip": "68701",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "north-bend",
+    "name": "North Bend",
+    "zip": "68649",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "north-platte",
+    "name": "North Platte",
+    "zip": "69101",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "oneill",
+    "name": "O'Neill",
+    "zip": "68763",
+    "county": "Holt Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "68045",
+    "county": "Burt Co."
+  },
+  {
+    "slug": "offutt-afb",
+    "name": "Offutt AFB",
+    "zip": "68123",
+    "county": "Sarpy Co."
+  },
+  {
+    "slug": "ogallala",
+    "name": "Ogallala",
+    "zip": "69153",
+    "county": "Keith Co."
+  },
+  {
+    "slug": "omaha",
+    "name": "Omaha",
+    "zip": "68112",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "ord",
+    "name": "Ord",
+    "zip": "68862",
+    "county": "Valley Co."
+  },
+  {
+    "slug": "osceola",
+    "name": "Osceola",
+    "zip": "68651",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "oshkosh",
+    "name": "Oshkosh",
+    "zip": "69154",
+    "county": "Garden Co."
+  },
+  {
+    "slug": "osmond",
+    "name": "Osmond",
+    "zip": "68765",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "overton",
+    "name": "Overton",
+    "zip": "68863",
+    "county": "Dawson Co."
+  },
+  {
+    "slug": "oxford",
+    "name": "Oxford",
+    "zip": "68967",
+    "county": "Furnas Co."
+  },
+  {
+    "slug": "palmyra",
+    "name": "Palmyra",
+    "zip": "68418",
+    "county": "Otoe Co."
+  },
+  {
+    "slug": "papillion",
+    "name": "Papillion",
+    "zip": "68046",
+    "county": "Sarpy Co."
+  },
+  {
+    "slug": "pawnee-city",
+    "name": "Pawnee City",
+    "zip": "68420",
+    "county": "Pawnee Co."
+  },
+  {
+    "slug": "paxton",
+    "name": "Paxton",
+    "zip": "69155",
+    "county": "Keith Co."
+  },
+  {
+    "slug": "pender",
+    "name": "Pender",
+    "zip": "68047",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "peru",
+    "name": "Peru",
+    "zip": "68421",
+    "county": "Nemaha Co."
+  },
+  {
+    "slug": "pierce",
+    "name": "Pierce",
+    "zip": "68767",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "plainview",
+    "name": "Plainview",
+    "zip": "68769",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "plattsmouth",
+    "name": "Plattsmouth",
+    "zip": "68048",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "ponca",
+    "name": "Ponca",
+    "zip": "68770",
+    "county": "Dixon Co."
+  },
+  {
+    "slug": "ralston",
+    "name": "Ralston",
+    "zip": "68127",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "randolph",
+    "name": "Randolph",
+    "zip": "68771",
+    "county": "Cedar Co."
+  },
+  {
+    "slug": "ravenna",
+    "name": "Ravenna",
+    "zip": "68869",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "red-cloud",
+    "name": "Red Cloud",
+    "zip": "68970",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "rushville",
+    "name": "Rushville",
+    "zip": "69360",
+    "county": "Sheridan Co."
+  },
+  {
+    "slug": "sargent",
+    "name": "Sargent",
+    "zip": "68874",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "schuyler",
+    "name": "Schuyler",
+    "zip": "68661",
+    "county": "Colfax Co."
+  },
+  {
+    "slug": "scottsbluff",
+    "name": "Scottsbluff",
+    "zip": "69361",
+    "county": "Scotts Bluff Co."
+  },
+  {
+    "slug": "scribner",
+    "name": "Scribner",
+    "zip": "68057",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "seward",
+    "name": "Seward",
+    "zip": "68434",
+    "county": "Seward Co."
+  },
+  {
+    "slug": "shelby",
+    "name": "Shelby",
+    "zip": "68662",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "shelton",
+    "name": "Shelton",
+    "zip": "68876",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "sidney",
+    "name": "Sidney",
+    "zip": "69162",
+    "county": "Cheyenne Co."
+  },
+  {
+    "slug": "south-sioux-city",
+    "name": "South Sioux City",
+    "zip": "68776",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "68059",
+    "county": "Sarpy Co."
+  },
+  {
+    "slug": "st-edward",
+    "name": "St. Edward",
+    "zip": "68660",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "st-paul",
+    "name": "St. Paul",
+    "zip": "68873",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "stanton",
+    "name": "Stanton",
+    "zip": "68779",
+    "county": "Stanton Co."
+  },
+  {
+    "slug": "sterling",
+    "name": "Sterling",
+    "zip": "68443",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "stromsburg",
+    "name": "Stromsburg",
+    "zip": "68666",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "stuart",
+    "name": "Stuart",
+    "zip": "68780",
+    "county": "Holt Co."
+  },
+  {
+    "slug": "superior",
+    "name": "Superior",
+    "zip": "68978",
+    "county": "Nuckolls Co."
+  },
+  {
+    "slug": "sutherland",
+    "name": "Sutherland",
+    "zip": "69165",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "sutton",
+    "name": "Sutton",
+    "zip": "68979",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "syracuse",
+    "name": "Syracuse",
+    "zip": "68446",
+    "county": "Otoe Co."
+  },
+  {
+    "slug": "tecumseh",
+    "name": "Tecumseh",
+    "zip": "68450",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "tekamah",
+    "name": "Tekamah",
+    "zip": "68061",
+    "county": "Burt Co."
+  },
+  {
+    "slug": "terrytown",
+    "name": "Terrytown",
+    "zip": "69341",
+    "county": "Scotts Bluff Co."
+  },
+  {
+    "slug": "tilden",
+    "name": "Tilden",
+    "zip": "68781",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "trenton",
+    "name": "Trenton",
+    "zip": "69044",
+    "county": "Hitchcock Co."
+  },
+  {
+    "slug": "utica",
+    "name": "Utica",
+    "zip": "68456",
+    "county": "Seward Co."
+  },
+  {
+    "slug": "valentine",
+    "name": "Valentine",
+    "zip": "69201",
+    "county": "Cherry Co."
+  },
+  {
+    "slug": "valley",
+    "name": "Valley",
+    "zip": "68064",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "valparaiso",
+    "name": "Valparaiso",
+    "zip": "68065",
+    "county": "Saunders Co."
+  },
+  {
+    "slug": "verdigre",
+    "name": "Verdigre",
+    "zip": "68783",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "wahoo",
+    "name": "Wahoo",
+    "zip": "68066",
+    "county": "Saunders Co."
+  },
+  {
+    "slug": "wakefield",
+    "name": "Wakefield",
+    "zip": "68784",
+    "county": "Dixon Co."
+  },
+  {
+    "slug": "walthill",
+    "name": "Walthill",
+    "zip": "68067",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "waterloo",
+    "name": "Waterloo",
+    "zip": "68069",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "wauneta",
+    "name": "Wauneta",
+    "zip": "69045",
+    "county": "Chase Co."
+  },
+  {
+    "slug": "wausa",
+    "name": "Wausa",
+    "zip": "68786",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "68462",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "wayne",
+    "name": "Wayne",
+    "zip": "68787",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "weeping-water",
+    "name": "Weeping Water",
+    "zip": "68463",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "west-point",
+    "name": "West Point",
+    "zip": "68788",
+    "county": "Cuming Co."
+  },
+  {
+    "slug": "wilber",
+    "name": "Wilber",
+    "zip": "68465",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "winnebago",
+    "name": "Winnebago",
+    "zip": "68071",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "winside",
+    "name": "Winside",
+    "zip": "68790",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "wisner",
+    "name": "Wisner",
+    "zip": "68791",
+    "county": "Cuming Co."
+  },
+  {
+    "slug": "wood-river",
+    "name": "Wood River",
+    "zip": "68883",
+    "county": "Hall Co."
+  },
+  {
+    "slug": "woodland-park",
+    "name": "Woodland Park",
+    "zip": "68701",
+    "county": "Stanton Co."
+  },
+  {
+    "slug": "wymore",
+    "name": "Wymore",
+    "zip": "68466",
+    "county": "Gage Co."
+  },
+  {
+    "slug": "york",
+    "name": "York",
+    "zip": "68467",
+    "county": "York Co."
+  },
+  {
+    "slug": "yutan",
+    "name": "Yutan",
+    "zip": "68073",
+    "county": "Saunders Co."
+  }
+]

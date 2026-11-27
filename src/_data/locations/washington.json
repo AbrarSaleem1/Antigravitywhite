@@ -1,0 +1,2798 @@
+[
+  {
+    "slug": "aberdeen",
+    "name": "Aberdeen",
+    "zip": "98520",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "ahtanum",
+    "name": "Ahtanum",
+    "zip": "98903",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "airway-heights",
+    "name": "Airway Heights",
+    "zip": "99224",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "albion",
+    "name": "Albion",
+    "zip": "99163",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "alderton",
+    "name": "Alderton",
+    "zip": "98390",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "alderwood-manor",
+    "name": "Alderwood Manor",
+    "zip": "98036",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "algona",
+    "name": "Algona",
+    "zip": "98001",
+    "county": "King Co."
+  },
+  {
+    "slug": "allyn",
+    "name": "Allyn",
+    "zip": "98524",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "amboy",
+    "name": "Amboy",
+    "zip": "98601",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "ames-lake",
+    "name": "Ames Lake",
+    "zip": "98014",
+    "county": "King Co."
+  },
+  {
+    "slug": "anacortes",
+    "name": "Anacortes",
+    "zip": "98221",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "anderson-island",
+    "name": "Anderson Island",
+    "zip": "98303",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "98223",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "arlington-heights",
+    "name": "Arlington Heights",
+    "zip": "98223",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "artondale",
+    "name": "Artondale",
+    "zip": "98335",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "ashford",
+    "name": "Ashford",
+    "zip": "98304",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "asotin",
+    "name": "Asotin",
+    "zip": "99402",
+    "county": "Asotin Co."
+  },
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "98001",
+    "county": "King Co."
+  },
+  {
+    "slug": "bainbridge-island",
+    "name": "Bainbridge Island",
+    "zip": "98110",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "bangor-base",
+    "name": "Bangor Base",
+    "zip": "98315",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "barberton",
+    "name": "Barberton",
+    "zip": "98662",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "basin-city",
+    "name": "Basin City",
+    "zip": "99343",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "battle-ground",
+    "name": "Battle Ground",
+    "zip": "98604",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "bay-view",
+    "name": "Bay View",
+    "zip": "98273",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "beacon-hill",
+    "name": "Beacon Hill",
+    "zip": "98626",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "belfair",
+    "name": "Belfair",
+    "zip": "98528",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "bell-hill",
+    "name": "Bell Hill",
+    "zip": "98382",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "bellevue",
+    "name": "Bellevue",
+    "zip": "98004",
+    "county": "King Co."
+  },
+  {
+    "slug": "bellingham",
+    "name": "Bellingham",
+    "zip": "98225",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "benton-city",
+    "name": "Benton City",
+    "zip": "99320",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "bethel",
+    "name": "Bethel",
+    "zip": "98367",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "big-lake",
+    "name": "Big Lake",
+    "zip": "98274",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "bingen",
+    "name": "Bingen",
+    "zip": "98605",
+    "county": "Klickitat Co."
+  },
+  {
+    "slug": "birch-bay",
+    "name": "Birch Bay",
+    "zip": "98230",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "black-diamond",
+    "name": "Black Diamond",
+    "zip": "98010",
+    "county": "King Co."
+  },
+  {
+    "slug": "blaine",
+    "name": "Blaine",
+    "zip": "98230",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "bonney-lake",
+    "name": "Bonney Lake",
+    "zip": "98391",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "bothell",
+    "name": "Bothell",
+    "zip": "98021",
+    "county": "King Co."
+  },
+  {
+    "slug": "bothell-east",
+    "name": "Bothell East",
+    "zip": "98021",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "bothell-west",
+    "name": "Bothell West",
+    "zip": "98021",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "boulevard-park",
+    "name": "Boulevard Park",
+    "zip": "98108",
+    "county": "King Co."
+  },
+  {
+    "slug": "brady",
+    "name": "Brady",
+    "zip": "98563",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "bremerton",
+    "name": "Bremerton",
+    "zip": "98312",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "brewster",
+    "name": "Brewster",
+    "zip": "98812",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "98813",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "brier",
+    "name": "Brier",
+    "zip": "98036",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "brinnon",
+    "name": "Brinnon",
+    "zip": "98320",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "browns-point",
+    "name": "Browns Point",
+    "zip": "98422",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "brush-prairie",
+    "name": "Brush Prairie",
+    "zip": "98606",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "bryant",
+    "name": "Bryant",
+    "zip": "98223",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "bryn-mawr-skyway",
+    "name": "Bryn Mawr-Skyway",
+    "zip": "98178",
+    "county": "King Co."
+  },
+  {
+    "slug": "buckley",
+    "name": "Buckley",
+    "zip": "98321",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "bucoda",
+    "name": "Bucoda",
+    "zip": "98530",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "buena",
+    "name": "Buena",
+    "zip": "98921",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "bunk-foss",
+    "name": "Bunk Foss",
+    "zip": "98258",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "burbank",
+    "name": "Burbank",
+    "zip": "99323",
+    "county": "Walla Walla Co."
+  },
+  {
+    "slug": "burien",
+    "name": "Burien",
+    "zip": "98146",
+    "county": "King Co."
+  },
+  {
+    "slug": "burley",
+    "name": "Burley",
+    "zip": "98359",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "burlington",
+    "name": "Burlington",
+    "zip": "98233",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "camano",
+    "name": "Camano",
+    "zip": "98282",
+    "county": "Island Co."
+  },
+  {
+    "slug": "camas",
+    "name": "Camas",
+    "zip": "98607",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "canterwood",
+    "name": "Canterwood",
+    "zip": "98332",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "canyon-creek",
+    "name": "Canyon Creek",
+    "zip": "98223",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "carbonado",
+    "name": "Carbonado",
+    "zip": "98323",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "carlsborg",
+    "name": "Carlsborg",
+    "zip": "98382",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "carnation",
+    "name": "Carnation",
+    "zip": "98014",
+    "county": "King Co."
+  },
+  {
+    "slug": "carson",
+    "name": "Carson",
+    "zip": "98610",
+    "county": "Skamania Co."
+  },
+  {
+    "slug": "cascade-valley",
+    "name": "Cascade Valley",
+    "zip": "98837",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "cashmere",
+    "name": "Cashmere",
+    "zip": "98815",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "castle-rock",
+    "name": "Castle Rock",
+    "zip": "98611",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "cathcart",
+    "name": "Cathcart",
+    "zip": "98296",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "cathlamet",
+    "name": "Cathlamet",
+    "zip": "98612",
+    "county": "Wahkiakum Co."
+  },
+  {
+    "slug": "cavalero",
+    "name": "Cavalero",
+    "zip": "98258",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "central-park",
+    "name": "Central Park",
+    "zip": "98520",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "centralia",
+    "name": "Centralia",
+    "zip": "98531",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "chain-lake",
+    "name": "Chain Lake",
+    "zip": "98290",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "chehalis",
+    "name": "Chehalis",
+    "zip": "98532",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "chelan",
+    "name": "Chelan",
+    "zip": "98816",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "cheney",
+    "name": "Cheney",
+    "zip": "99004",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "cherry-grove",
+    "name": "Cherry Grove",
+    "zip": "98604",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "chewelah",
+    "name": "Chewelah",
+    "zip": "99109",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "chico",
+    "name": "Chico",
+    "zip": "98312",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "clallam-bay",
+    "name": "Clallam Bay",
+    "zip": "98326",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "clarkston",
+    "name": "Clarkston",
+    "zip": "99403",
+    "county": "Asotin Co."
+  },
+  {
+    "slug": "clarkston-heights-vineland",
+    "name": "Clarkston Heights-Vineland",
+    "zip": "99403",
+    "county": "Asotin Co."
+  },
+  {
+    "slug": "cle-elum",
+    "name": "Cle Elum",
+    "zip": "98922",
+    "county": "Kittitas Co."
+  },
+  {
+    "slug": "clear-lake",
+    "name": "Clear Lake",
+    "zip": "98328",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "clearview",
+    "name": "Clearview",
+    "zip": "98296",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "98236",
+    "county": "Island Co."
+  },
+  {
+    "slug": "clover-creek",
+    "name": "Clover Creek",
+    "zip": "98445",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "clyde-hill",
+    "name": "Clyde Hill",
+    "zip": "98004",
+    "county": "King Co."
+  },
+  {
+    "slug": "colfax",
+    "name": "Colfax",
+    "zip": "99111",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "college-place",
+    "name": "College Place",
+    "zip": "99324",
+    "county": "Walla Walla Co."
+  },
+  {
+    "slug": "colville",
+    "name": "Colville",
+    "zip": "99114",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "concrete",
+    "name": "Concrete",
+    "zip": "98237",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "connell",
+    "name": "Connell",
+    "zip": "99326",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "cosmopolis",
+    "name": "Cosmopolis",
+    "zip": "98520",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "cottage-lake",
+    "name": "Cottage Lake",
+    "zip": "98072",
+    "county": "King Co."
+  },
+  {
+    "slug": "coulee-city",
+    "name": "Coulee City",
+    "zip": "99115",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "coulee-dam",
+    "name": "Coulee Dam",
+    "zip": "99116",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "country-homes",
+    "name": "Country Homes",
+    "zip": "99208",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "coupeville",
+    "name": "Coupeville",
+    "zip": "98239",
+    "county": "Island Co."
+  },
+  {
+    "slug": "covington",
+    "name": "Covington",
+    "zip": "98042",
+    "county": "King Co."
+  },
+  {
+    "slug": "crocker",
+    "name": "Crocker",
+    "zip": "98360",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "curlew-lake",
+    "name": "Curlew Lake",
+    "zip": "99166",
+    "county": "Ferry Co."
+  },
+  {
+    "slug": "dallesport",
+    "name": "Dallesport",
+    "zip": "98617",
+    "county": "Klickitat Co."
+  },
+  {
+    "slug": "darrington",
+    "name": "Darrington",
+    "zip": "98241",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "dash-point",
+    "name": "Dash Point",
+    "zip": "98422",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "davenport",
+    "name": "Davenport",
+    "zip": "99122",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "99328",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "deer-park",
+    "name": "Deer Park",
+    "zip": "99006",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "des-moines",
+    "name": "Des Moines",
+    "zip": "98148",
+    "county": "King Co."
+  },
+  {
+    "slug": "desert-aire",
+    "name": "Desert Aire",
+    "zip": "99349",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "duluth",
+    "name": "Duluth",
+    "zip": "98642",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "dupont",
+    "name": "DuPont",
+    "zip": "98327",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "duvall",
+    "name": "Duvall",
+    "zip": "98019",
+    "county": "King Co."
+  },
+  {
+    "slug": "east-cathlamet",
+    "name": "East Cathlamet",
+    "zip": "98612",
+    "county": "Wahkiakum Co."
+  },
+  {
+    "slug": "east-port-orchard",
+    "name": "East Port Orchard",
+    "zip": "98366",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "east-renton-highlands",
+    "name": "East Renton Highlands",
+    "zip": "98027",
+    "county": "King Co."
+  },
+  {
+    "slug": "east-wenatchee",
+    "name": "East Wenatchee",
+    "zip": "98802",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "eastmont",
+    "name": "Eastmont",
+    "zip": "98208",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "eatonville",
+    "name": "Eatonville",
+    "zip": "98328",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "edgewood",
+    "name": "Edgewood",
+    "zip": "98371",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "edmonds",
+    "name": "Edmonds",
+    "zip": "98026",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "electric-city",
+    "name": "Electric City",
+    "zip": "99123",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "elk-plain",
+    "name": "Elk Plain",
+    "zip": "98387",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "ellensburg",
+    "name": "Ellensburg",
+    "zip": "98926",
+    "county": "Kittitas Co."
+  },
+  {
+    "slug": "elma",
+    "name": "Elma",
+    "zip": "98541",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "enetai",
+    "name": "Enetai",
+    "zip": "98310",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "entiat",
+    "name": "Entiat",
+    "zip": "98822",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "enumclaw",
+    "name": "Enumclaw",
+    "zip": "98022",
+    "county": "King Co."
+  },
+  {
+    "slug": "ephrata",
+    "name": "Ephrata",
+    "zip": "98823",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "erlands-point",
+    "name": "Erlands Point",
+    "zip": "98312",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "esperance",
+    "name": "Esperance",
+    "zip": "98026",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "everett",
+    "name": "Everett",
+    "zip": "98207",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "everson",
+    "name": "Everson",
+    "zip": "98247",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "fairchild-afb",
+    "name": "Fairchild AFB",
+    "zip": "99011",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "zip": "99012",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "fairwood",
+    "name": "Fairwood",
+    "zip": "98058",
+    "county": "King Co."
+  },
+  {
+    "slug": "fall-city",
+    "name": "Fall City",
+    "zip": "98024",
+    "county": "King Co."
+  },
+  {
+    "slug": "federal-way",
+    "name": "Federal Way",
+    "zip": "98023",
+    "county": "King Co."
+  },
+  {
+    "slug": "felida",
+    "name": "Felida",
+    "zip": "98685",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "fern-prairie",
+    "name": "Fern Prairie",
+    "zip": "98607",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "ferndale",
+    "name": "Ferndale",
+    "zip": "98248",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "fife",
+    "name": "Fife",
+    "zip": "98424",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "fife-heights",
+    "name": "Fife Heights",
+    "zip": "98422",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "finley",
+    "name": "Finley",
+    "zip": "99337",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "fircrest",
+    "name": "Fircrest",
+    "zip": "98466",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "five-corners",
+    "name": "Five Corners",
+    "zip": "98662",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "fobes-hill",
+    "name": "Fobes Hill",
+    "zip": "98290",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "fords-prairie",
+    "name": "Fords Prairie",
+    "zip": "98531",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "forks",
+    "name": "Forks",
+    "zip": "98331",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "fort-lewis",
+    "name": "Fort Lewis",
+    "zip": "98433",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "four-lakes",
+    "name": "Four Lakes",
+    "zip": "99014",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "fox-island",
+    "name": "Fox Island",
+    "zip": "98333",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "frederickson",
+    "name": "Frederickson",
+    "zip": "98387",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "freeland",
+    "name": "Freeland",
+    "zip": "98249",
+    "county": "Island Co."
+  },
+  {
+    "slug": "friday-harbor",
+    "name": "Friday Harbor",
+    "zip": "98250",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "garfield",
+    "name": "Garfield",
+    "zip": "99130",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "garrett",
+    "name": "Garrett",
+    "zip": "99362",
+    "county": "Walla Walla Co."
+  },
+  {
+    "slug": "geneva",
+    "name": "Geneva",
+    "zip": "98229",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "george",
+    "name": "George",
+    "zip": "98848",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "gig-harbor",
+    "name": "Gig Harbor",
+    "zip": "98332",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "gleed",
+    "name": "Gleed",
+    "zip": "98937",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "gold-bar",
+    "name": "Gold Bar",
+    "zip": "98251",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "goldendale",
+    "name": "Goldendale",
+    "zip": "98620",
+    "county": "Klickitat Co."
+  },
+  {
+    "slug": "graham",
+    "name": "Graham",
+    "zip": "98338",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "grand-coulee",
+    "name": "Grand Coulee",
+    "zip": "99116",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "grand-mound",
+    "name": "Grand Mound",
+    "zip": "98579",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "grandview",
+    "name": "Grandview",
+    "zip": "98935",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "granger",
+    "name": "Granger",
+    "zip": "98932",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "granite-falls",
+    "name": "Granite Falls",
+    "zip": "98252",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "grapeview",
+    "name": "Grapeview",
+    "zip": "98524",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "grayland",
+    "name": "Grayland",
+    "zip": "98547",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "hansville",
+    "name": "Hansville",
+    "zip": "98340",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "harrah",
+    "name": "Harrah",
+    "zip": "98933",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "hazel-dell",
+    "name": "Hazel Dell",
+    "zip": "98665",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "high-bridge",
+    "name": "High Bridge",
+    "zip": "98296",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "hobart",
+    "name": "Hobart",
+    "zip": "98038",
+    "county": "King Co."
+  },
+  {
+    "slug": "hockinson",
+    "name": "Hockinson",
+    "zip": "98606",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "home",
+    "name": "Home",
+    "zip": "98349",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "hoquiam",
+    "name": "Hoquiam",
+    "zip": "98550",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "ilwaco",
+    "name": "Ilwaco",
+    "zip": "98624",
+    "county": "Pacific Co."
+  },
+  {
+    "slug": "indianola",
+    "name": "Indianola",
+    "zip": "98342",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "issaquah",
+    "name": "Issaquah",
+    "zip": "98029",
+    "county": "King Co."
+  },
+  {
+    "slug": "kalama",
+    "name": "Kalama",
+    "zip": "98625",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "kayak-point",
+    "name": "Kayak Point",
+    "zip": "98292",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "kelso",
+    "name": "Kelso",
+    "zip": "98626",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "kendall",
+    "name": "Kendall",
+    "zip": "98244",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "kenmore",
+    "name": "Kenmore",
+    "zip": "98028",
+    "county": "King Co."
+  },
+  {
+    "slug": "kennewick",
+    "name": "Kennewick",
+    "zip": "99337",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "kent",
+    "name": "Kent",
+    "zip": "98031",
+    "county": "King Co."
+  },
+  {
+    "slug": "kettle-falls",
+    "name": "Kettle Falls",
+    "zip": "99141",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "key-center",
+    "name": "Key Center",
+    "zip": "98349",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "kingston",
+    "name": "Kingston",
+    "zip": "98346",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "kirkland",
+    "name": "Kirkland",
+    "zip": "98039",
+    "county": "King Co."
+  },
+  {
+    "slug": "kitsap-lake",
+    "name": "Kitsap Lake",
+    "zip": "98312",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "kittitas",
+    "name": "Kittitas",
+    "zip": "98934",
+    "county": "Kittitas Co."
+  },
+  {
+    "slug": "la-center",
+    "name": "La Center",
+    "zip": "98642",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "la-conner",
+    "name": "La Conner",
+    "zip": "98257",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "lacey",
+    "name": "Lacey",
+    "zip": "98513",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "lake-bosworth",
+    "name": "Lake Bosworth",
+    "zip": "98290",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lake-cassidy",
+    "name": "Lake Cassidy",
+    "zip": "98258",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lake-forest-park",
+    "name": "Lake Forest Park",
+    "zip": "98155",
+    "county": "King Co."
+  },
+  {
+    "slug": "lake-goodwin",
+    "name": "Lake Goodwin",
+    "zip": "98223",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lake-holm",
+    "name": "Lake Holm",
+    "zip": "98092",
+    "county": "King Co."
+  },
+  {
+    "slug": "lake-ketchum",
+    "name": "Lake Ketchum",
+    "zip": "98292",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lake-marcel-stillwater",
+    "name": "Lake Marcel-Stillwater",
+    "zip": "98014",
+    "county": "King Co."
+  },
+  {
+    "slug": "lake-morton-berrydale",
+    "name": "Lake Morton-Berrydale",
+    "zip": "98092",
+    "county": "King Co."
+  },
+  {
+    "slug": "lake-roesiger",
+    "name": "Lake Roesiger",
+    "zip": "98290",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lake-shore",
+    "name": "Lake Shore",
+    "zip": "98665",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "lake-stevens",
+    "name": "Lake Stevens",
+    "zip": "98258",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lake-stickney",
+    "name": "Lake Stickney",
+    "zip": "98087",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lake-tapps",
+    "name": "Lake Tapps",
+    "zip": "98391",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "lakeland-north",
+    "name": "Lakeland North",
+    "zip": "98001",
+    "county": "King Co."
+  },
+  {
+    "slug": "lakeland-south",
+    "name": "Lakeland South",
+    "zip": "98001",
+    "county": "King Co."
+  },
+  {
+    "slug": "lakeview",
+    "name": "Lakeview",
+    "zip": "98851",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "lakewood",
+    "name": "Lakewood",
+    "zip": "98499",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "langley",
+    "name": "Langley",
+    "zip": "98260",
+    "county": "Island Co."
+  },
+  {
+    "slug": "larch-way",
+    "name": "Larch Way",
+    "zip": "98087",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "leavenworth",
+    "name": "Leavenworth",
+    "zip": "98826",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "lewisville",
+    "name": "Lewisville",
+    "zip": "98604",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "98626",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "liberty-lake",
+    "name": "Liberty Lake",
+    "zip": "99019",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "lochsloy",
+    "name": "Lochsloy",
+    "zip": "98258",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "lofall",
+    "name": "Lofall",
+    "zip": "98370",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "long-beach",
+    "name": "Long Beach",
+    "zip": "98631",
+    "county": "Pacific Co."
+  },
+  {
+    "slug": "longbranch",
+    "name": "Longbranch",
+    "zip": "98349",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "longview",
+    "name": "Longview",
+    "zip": "98632",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "longview-heights",
+    "name": "Longview Heights",
+    "zip": "98632",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "loon-lake",
+    "name": "Loon Lake",
+    "zip": "99148",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "lynden",
+    "name": "Lynden",
+    "zip": "98264",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "lynnwood",
+    "name": "Lynnwood",
+    "zip": "98037",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "mabton",
+    "name": "Mabton",
+    "zip": "98935",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "machias",
+    "name": "Machias",
+    "zip": "98258",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "malott",
+    "name": "Malott",
+    "zip": "98840",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "maltby",
+    "name": "Maltby",
+    "zip": "98021",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "zip": "98366",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "manson",
+    "name": "Manson",
+    "zip": "98831",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "maple-heights-lake-desire",
+    "name": "Maple Heights-Lake Desire",
+    "zip": "98058",
+    "county": "King Co."
+  },
+  {
+    "slug": "maple-valley",
+    "name": "Maple Valley",
+    "zip": "98038",
+    "county": "King Co."
+  },
+  {
+    "slug": "maplewood",
+    "name": "Maplewood",
+    "zip": "98332",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "marietta-alderwood",
+    "name": "Marietta-Alderwood",
+    "zip": "98225",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "marrowstone",
+    "name": "Marrowstone",
+    "zip": "98358",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "martha-lake",
+    "name": "Martha Lake",
+    "zip": "98087",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "marysville",
+    "name": "Marysville",
+    "zip": "98271",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "mattawa",
+    "name": "Mattawa",
+    "zip": "99349",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "may-creek",
+    "name": "May Creek",
+    "zip": "98251",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "mcchord-afb",
+    "name": "McChord AFB",
+    "zip": "98439",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "mccleary",
+    "name": "McCleary",
+    "zip": "98557",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "mckenna",
+    "name": "McKenna",
+    "zip": "98580",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "mcmillin",
+    "name": "McMillin",
+    "zip": "98374",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "mead",
+    "name": "Mead",
+    "zip": "99021",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "meadow-glade",
+    "name": "Meadow Glade",
+    "zip": "98604",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "meadowdale",
+    "name": "Meadowdale",
+    "zip": "98026",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "medical-lake",
+    "name": "Medical Lake",
+    "zip": "99022",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "medina",
+    "name": "Medina",
+    "zip": "98039",
+    "county": "King Co."
+  },
+  {
+    "slug": "mercer-island",
+    "name": "Mercer Island",
+    "zip": "98040",
+    "county": "King Co."
+  },
+  {
+    "slug": "mesa",
+    "name": "Mesa",
+    "zip": "99343",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "midland",
+    "name": "Midland",
+    "zip": "98404",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "mill-creek",
+    "name": "Mill Creek",
+    "zip": "98012",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "mill-creek-east",
+    "name": "Mill Creek East",
+    "zip": "98012",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "millwood",
+    "name": "Millwood",
+    "zip": "99206",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "98354",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "minnehaha",
+    "name": "Minnehaha",
+    "zip": "98661",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "mirrormont",
+    "name": "Mirrormont",
+    "zip": "98027",
+    "county": "King Co."
+  },
+  {
+    "slug": "monroe",
+    "name": "Monroe",
+    "zip": "98272",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "monroe-north",
+    "name": "Monroe North",
+    "zip": "98290",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "montesano",
+    "name": "Montesano",
+    "zip": "98563",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "morton",
+    "name": "Morton",
+    "zip": "98356",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "moses-lake",
+    "name": "Moses Lake",
+    "zip": "98837",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "moses-lake-north",
+    "name": "Moses Lake North",
+    "zip": "98837",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "mossyrock",
+    "name": "Mossyrock",
+    "zip": "98564",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "mount-vernon",
+    "name": "Mount Vernon",
+    "zip": "98274",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "mount-vista",
+    "name": "Mount Vista",
+    "zip": "98642",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "mountlake-terrace",
+    "name": "Mountlake Terrace",
+    "zip": "98043",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "moxee",
+    "name": "Moxee",
+    "zip": "98936",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "mukilteo",
+    "name": "Mukilteo",
+    "zip": "98275",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "naches",
+    "name": "Naches",
+    "zip": "98937",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "napavine",
+    "name": "Napavine",
+    "zip": "98565",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "naselle",
+    "name": "Naselle",
+    "zip": "98638",
+    "county": "Pacific Co."
+  },
+  {
+    "slug": "navy-yard-city",
+    "name": "Navy Yard City",
+    "zip": "98312",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "neah-bay",
+    "name": "Neah Bay",
+    "zip": "98357",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "newcastle",
+    "name": "Newcastle",
+    "zip": "98059",
+    "county": "King Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "99156",
+    "county": "Pend Oreille Co."
+  },
+  {
+    "slug": "nisqually-indian-community",
+    "name": "Nisqually Indian Community",
+    "zip": "98513",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "nooksack",
+    "name": "Nooksack",
+    "zip": "98247",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "normandy-park",
+    "name": "Normandy Park",
+    "zip": "98166",
+    "county": "King Co."
+  },
+  {
+    "slug": "north-bend",
+    "name": "North Bend",
+    "zip": "98045",
+    "county": "King Co."
+  },
+  {
+    "slug": "north-bonneville",
+    "name": "North Bonneville",
+    "zip": "98648",
+    "county": "Skamania Co."
+  },
+  {
+    "slug": "north-fort-lewis",
+    "name": "North Fort Lewis",
+    "zip": "98433",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "north-lynnwood",
+    "name": "North Lynnwood",
+    "zip": "98087",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "north-puyallup",
+    "name": "North Puyallup",
+    "zip": "98372",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "north-yelm",
+    "name": "North Yelm",
+    "zip": "98597",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "oak-harbor",
+    "name": "Oak Harbor",
+    "zip": "98277",
+    "county": "Island Co."
+  },
+  {
+    "slug": "oakville",
+    "name": "Oakville",
+    "zip": "98568",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "ocean-park",
+    "name": "Ocean Park",
+    "zip": "98640",
+    "county": "Pacific Co."
+  },
+  {
+    "slug": "ocean-shores",
+    "name": "Ocean Shores",
+    "zip": "98569",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "odessa",
+    "name": "Odessa",
+    "zip": "99159",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "okanogan",
+    "name": "Okanogan",
+    "zip": "98840",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "olympia",
+    "name": "Olympia",
+    "zip": "98502",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "omak",
+    "name": "Omak",
+    "zip": "98841",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "onalaska",
+    "name": "Onalaska",
+    "zip": "98570",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "orchards",
+    "name": "Orchards",
+    "zip": "98682",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "oroville",
+    "name": "Oroville",
+    "zip": "98844",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "orting",
+    "name": "Orting",
+    "zip": "98360",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "othello",
+    "name": "Othello",
+    "zip": "99344",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "otis-orchards-east-farms",
+    "name": "Otis Orchards-East Farms",
+    "zip": "99025",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "pacific",
+    "name": "Pacific",
+    "zip": "98001",
+    "county": "King Co."
+  },
+  {
+    "slug": "palouse",
+    "name": "Palouse",
+    "zip": "99161",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "parkland",
+    "name": "Parkland",
+    "zip": "98444",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "parkwood",
+    "name": "Parkwood",
+    "zip": "98366",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "pasco",
+    "name": "Pasco",
+    "zip": "99301",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "pateros",
+    "name": "Pateros",
+    "zip": "98846",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "pe-ell",
+    "name": "Pe Ell",
+    "zip": "98572",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "peaceful-valley",
+    "name": "Peaceful Valley",
+    "zip": "98266",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "picnic-point",
+    "name": "Picnic Point",
+    "zip": "98026",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "point-roberts",
+    "name": "Point Roberts",
+    "zip": "98281",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "pomeroy",
+    "name": "Pomeroy",
+    "zip": "99347",
+    "county": "Garfield Co."
+  },
+  {
+    "slug": "port-angeles",
+    "name": "Port Angeles",
+    "zip": "98363",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "port-angeles-east",
+    "name": "Port Angeles East",
+    "zip": "98362",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "port-gamble-tribal-community",
+    "name": "Port Gamble Tribal Community",
+    "zip": "98346",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "port-hadlock-irondale",
+    "name": "Port Hadlock-Irondale",
+    "zip": "98325",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "port-ludlow",
+    "name": "Port Ludlow",
+    "zip": "98365",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "port-orchard",
+    "name": "Port Orchard",
+    "zip": "98366",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "port-townsend",
+    "name": "Port Townsend",
+    "zip": "98368",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "poulsbo",
+    "name": "Poulsbo",
+    "zip": "98370",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "prairie-heights",
+    "name": "Prairie Heights",
+    "zip": "98321",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "prairie-ridge",
+    "name": "Prairie Ridge",
+    "zip": "98391",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "prosser",
+    "name": "Prosser",
+    "zip": "99350",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "puget-island",
+    "name": "Puget Island",
+    "zip": "98612",
+    "county": "Wahkiakum Co."
+  },
+  {
+    "slug": "pullman",
+    "name": "Pullman",
+    "zip": "99163",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "purdy",
+    "name": "Purdy",
+    "zip": "98332",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "puyallup",
+    "name": "Puyallup",
+    "zip": "98374",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "quilcene",
+    "name": "Quilcene",
+    "zip": "98376",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "quincy",
+    "name": "Quincy",
+    "zip": "98848",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "rainier",
+    "name": "Rainier",
+    "zip": "98576",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "ravensdale",
+    "name": "Ravensdale",
+    "zip": "98051",
+    "county": "King Co."
+  },
+  {
+    "slug": "raymond",
+    "name": "Raymond",
+    "zip": "98577",
+    "county": "Pacific Co."
+  },
+  {
+    "slug": "reardan",
+    "name": "Reardan",
+    "zip": "99029",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "redmond",
+    "name": "Redmond",
+    "zip": "98052",
+    "county": "King Co."
+  },
+  {
+    "slug": "renton",
+    "name": "Renton",
+    "zip": "98059",
+    "county": "King Co."
+  },
+  {
+    "slug": "republic",
+    "name": "Republic",
+    "zip": "99166",
+    "county": "Ferry Co."
+  },
+  {
+    "slug": "richland",
+    "name": "Richland",
+    "zip": "99352",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "ridgefield",
+    "name": "Ridgefield",
+    "zip": "98642",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "ritzville",
+    "name": "Ritzville",
+    "zip": "99169",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "river-road",
+    "name": "River Road",
+    "zip": "98382",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "riverbend",
+    "name": "Riverbend",
+    "zip": "98045",
+    "county": "King Co."
+  },
+  {
+    "slug": "riverpoint",
+    "name": "Riverpoint",
+    "zip": "98045",
+    "county": "King Co."
+  },
+  {
+    "slug": "roche-harbor",
+    "name": "Roche Harbor",
+    "zip": "98250",
+    "county": "San Juan Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "98579",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "rock-island",
+    "name": "Rock Island",
+    "zip": "98850",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "rocky-point",
+    "name": "Rocky Point",
+    "zip": "98312",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "rosalia",
+    "name": "Rosalia",
+    "zip": "99170",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "rosedale",
+    "name": "Rosedale",
+    "zip": "98332",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "roslyn",
+    "name": "Roslyn",
+    "zip": "98941",
+    "county": "Kittitas Co."
+  },
+  {
+    "slug": "roy",
+    "name": "Roy",
+    "zip": "98580",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "royal-city",
+    "name": "Royal City",
+    "zip": "99357",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "ruston",
+    "name": "Ruston",
+    "zip": "98407",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "salmon-creek",
+    "name": "Salmon Creek",
+    "zip": "98686",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "sammamish",
+    "name": "Sammamish",
+    "zip": "98029",
+    "county": "King Co."
+  },
+  {
+    "slug": "satsop",
+    "name": "Satsop",
+    "zip": "98583",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "schwana",
+    "name": "Schwana",
+    "zip": "99321",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "seabeck",
+    "name": "Seabeck",
+    "zip": "98380",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "seatac",
+    "name": "SeaTac",
+    "zip": "98158",
+    "county": "King Co."
+  },
+  {
+    "slug": "seattle",
+    "name": "Seattle",
+    "zip": "98109",
+    "county": "King Co."
+  },
+  {
+    "slug": "sedro-woolley",
+    "name": "Sedro-Woolley",
+    "zip": "98284",
+    "county": "Skagit Co."
+  },
+  {
+    "slug": "selah",
+    "name": "Selah",
+    "zip": "98942",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "sequim",
+    "name": "Sequim",
+    "zip": "98382",
+    "county": "Clallam Co."
+  },
+  {
+    "slug": "shadow-lake",
+    "name": "Shadow Lake",
+    "zip": "98058",
+    "county": "King Co."
+  },
+  {
+    "slug": "shelton",
+    "name": "Shelton",
+    "zip": "98584",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "shoreline",
+    "name": "Shoreline",
+    "zip": "98155",
+    "county": "King Co."
+  },
+  {
+    "slug": "silver-firs",
+    "name": "Silver Firs",
+    "zip": "98296",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "silverdale",
+    "name": "Silverdale",
+    "zip": "98311",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "sisco-heights",
+    "name": "Sisco Heights",
+    "zip": "98223",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "skokomish",
+    "name": "Skokomish",
+    "zip": "98584",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "snohomish",
+    "name": "Snohomish",
+    "zip": "98290",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "snoqualmie",
+    "name": "Snoqualmie",
+    "zip": "98065",
+    "county": "King Co."
+  },
+  {
+    "slug": "soap-lake",
+    "name": "Soap Lake",
+    "zip": "98851",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "south-bend",
+    "name": "South Bend",
+    "zip": "98586",
+    "county": "Pacific Co."
+  },
+  {
+    "slug": "south-cle-elum",
+    "name": "South Cle Elum",
+    "zip": "98943",
+    "county": "Kittitas Co."
+  },
+  {
+    "slug": "south-creek",
+    "name": "South Creek",
+    "zip": "98580",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "south-hill",
+    "name": "South Hill",
+    "zip": "98374",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "south-wenatchee",
+    "name": "South Wenatchee",
+    "zip": "98801",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "southworth",
+    "name": "Southworth",
+    "zip": "98366",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "spanaway",
+    "name": "Spanaway",
+    "zip": "98387",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "spokane",
+    "name": "Spokane",
+    "zip": "99201",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "spokane-valley",
+    "name": "Spokane Valley",
+    "zip": "99206",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "sprague",
+    "name": "Sprague",
+    "zip": "99032",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "springdale",
+    "name": "Springdale",
+    "zip": "99173",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "st-john",
+    "name": "St. John",
+    "zip": "99171",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "stansberry-lake",
+    "name": "Stansberry Lake",
+    "zip": "98329",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "stanwood",
+    "name": "Stanwood",
+    "zip": "98292",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "startup",
+    "name": "Startup",
+    "zip": "98294",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "steilacoom",
+    "name": "Steilacoom",
+    "zip": "98388",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "stevenson",
+    "name": "Stevenson",
+    "zip": "98648",
+    "county": "Skamania Co."
+  },
+  {
+    "slug": "sudden-valley",
+    "name": "Sudden Valley",
+    "zip": "98229",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "sultan",
+    "name": "Sultan",
+    "zip": "98294",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "sumas",
+    "name": "Sumas",
+    "zip": "98295",
+    "county": "Whatcom Co."
+  },
+  {
+    "slug": "summit",
+    "name": "Summit",
+    "zip": "98371",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "summit-view",
+    "name": "Summit View",
+    "zip": "98375",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "sumner",
+    "name": "Sumner",
+    "zip": "98390",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "suncrest",
+    "name": "Suncrest",
+    "zip": "99026",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "sunday-lake",
+    "name": "Sunday Lake",
+    "zip": "98292",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "sunnyside",
+    "name": "Sunnyside",
+    "zip": "98944",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "sunnyslope",
+    "name": "Sunnyslope",
+    "zip": "98801",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "suquamish",
+    "name": "Suquamish",
+    "zip": "98392",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "swede-heaven",
+    "name": "Swede Heaven",
+    "zip": "98223",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "tacoma",
+    "name": "Tacoma",
+    "zip": "98422",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "taholah",
+    "name": "Taholah",
+    "zip": "98587",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "tanglewilde",
+    "name": "Tanglewilde",
+    "zip": "98516",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "tehaleh",
+    "name": "Tehaleh",
+    "zip": "98391",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "tekoa",
+    "name": "Tekoa",
+    "zip": "99033",
+    "county": "Whitman Co."
+  },
+  {
+    "slug": "tenino",
+    "name": "Tenino",
+    "zip": "98589",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "terrace-heights",
+    "name": "Terrace Heights",
+    "zip": "98901",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "three-lakes",
+    "name": "Three Lakes",
+    "zip": "98290",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "tieton",
+    "name": "Tieton",
+    "zip": "98947",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "tonasket",
+    "name": "Tonasket",
+    "zip": "98855",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "toppenish",
+    "name": "Toppenish",
+    "zip": "98948",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "town-and-country",
+    "name": "Town and Country",
+    "zip": "99208",
+    "county": "Spokane Co."
+  },
+  {
+    "slug": "tracyton",
+    "name": "Tracyton",
+    "zip": "98310",
+    "county": "Kitsap Co."
+  },
+  {
+    "slug": "trout-lake",
+    "name": "Trout Lake",
+    "zip": "98650",
+    "county": "Klickitat Co."
+  },
+  {
+    "slug": "tukwila",
+    "name": "Tukwila",
+    "zip": "98108",
+    "county": "King Co."
+  },
+  {
+    "slug": "tumwater",
+    "name": "Tumwater",
+    "zip": "98501",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "twisp",
+    "name": "Twisp",
+    "zip": "98856",
+    "county": "Okanogan Co."
+  },
+  {
+    "slug": "union-gap",
+    "name": "Union Gap",
+    "zip": "98903",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "union-hill-novelty-hill",
+    "name": "Union Hill-Novelty Hill",
+    "zip": "98053",
+    "county": "King Co."
+  },
+  {
+    "slug": "university-place",
+    "name": "University Place",
+    "zip": "98466",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "vader",
+    "name": "Vader",
+    "zip": "98593",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "vancouver",
+    "name": "Vancouver",
+    "zip": "98684",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "vashon",
+    "name": "Vashon",
+    "zip": "98070",
+    "county": "King Co."
+  },
+  {
+    "slug": "vaughn",
+    "name": "Vaughn",
+    "zip": "98329",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "venersborg",
+    "name": "Venersborg",
+    "zip": "98604",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "verlot",
+    "name": "Verlot",
+    "zip": "98252",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "waitsburg",
+    "name": "Waitsburg",
+    "zip": "99361",
+    "county": "Walla Walla Co."
+  },
+  {
+    "slug": "walla-walla",
+    "name": "Walla Walla",
+    "zip": "99362",
+    "county": "Walla Walla Co."
+  },
+  {
+    "slug": "walla-walla-east",
+    "name": "Walla Walla East",
+    "zip": "99362",
+    "county": "Walla Walla Co."
+  },
+  {
+    "slug": "waller",
+    "name": "Waller",
+    "zip": "98371",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "wapato",
+    "name": "Wapato",
+    "zip": "98951",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "warden",
+    "name": "Warden",
+    "zip": "98857",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "warm-beach",
+    "name": "Warm Beach",
+    "zip": "98292",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "washougal",
+    "name": "Washougal",
+    "zip": "98671",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "waterville",
+    "name": "Waterville",
+    "zip": "98858",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "wauna",
+    "name": "Wauna",
+    "zip": "98329",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "wenatchee",
+    "name": "Wenatchee",
+    "zip": "98801",
+    "county": "Chelan Co."
+  },
+  {
+    "slug": "west-clarkston-highland",
+    "name": "West Clarkston-Highland",
+    "zip": "99403",
+    "county": "Asotin Co."
+  },
+  {
+    "slug": "west-pasco",
+    "name": "West Pasco",
+    "zip": "99301",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "west-richland",
+    "name": "West Richland",
+    "zip": "99320",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "westport",
+    "name": "Westport",
+    "zip": "98595",
+    "county": "Grays Harbor Co."
+  },
+  {
+    "slug": "whidbey-island-station",
+    "name": "Whidbey Island Station",
+    "zip": "98277",
+    "county": "Island Co."
+  },
+  {
+    "slug": "white-center",
+    "name": "White Center",
+    "zip": "98106",
+    "county": "King Co."
+  },
+  {
+    "slug": "white-salmon",
+    "name": "White Salmon",
+    "zip": "98672",
+    "county": "Klickitat Co."
+  },
+  {
+    "slug": "white-swan",
+    "name": "White Swan",
+    "zip": "98952",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "wilbur",
+    "name": "Wilbur",
+    "zip": "99185",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "wilderness-rim",
+    "name": "Wilderness Rim",
+    "zip": "98045",
+    "county": "King Co."
+  },
+  {
+    "slug": "winlock",
+    "name": "Winlock",
+    "zip": "98596",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "wollochet",
+    "name": "Wollochet",
+    "zip": "98335",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "woodinville",
+    "name": "Woodinville",
+    "zip": "98072",
+    "county": "King Co."
+  },
+  {
+    "slug": "woodland",
+    "name": "Woodland",
+    "zip": "98674",
+    "county": "Cowlitz Co."
+  },
+  {
+    "slug": "woods-creek",
+    "name": "Woods Creek",
+    "zip": "98272",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "woodway",
+    "name": "Woodway",
+    "zip": "98020",
+    "county": "Snohomish Co."
+  },
+  {
+    "slug": "yacolt",
+    "name": "Yacolt",
+    "zip": "98675",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "yakima",
+    "name": "Yakima",
+    "zip": "98901",
+    "county": "Yakima Co."
+  },
+  {
+    "slug": "yarrow-point",
+    "name": "Yarrow Point",
+    "zip": "98004",
+    "county": "King Co."
+  },
+  {
+    "slug": "yelm",
+    "name": "Yelm",
+    "zip": "98576",
+    "county": "Thurston Co."
+  },
+  {
+    "slug": "zillah",
+    "name": "Zillah",
+    "zip": "98953",
+    "county": "Yakima Co."
+  }
+]

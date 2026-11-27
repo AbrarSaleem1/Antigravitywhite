@@ -1,0 +1,248 @@
+[
+  {
+    "slug": "ascutney",
+    "name": "Ascutney",
+    "zip": "05030",
+    "county": "Windsor Co."
+  },
+  {
+    "slug": "barre",
+    "name": "Barre",
+    "zip": "05641",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bellows-falls",
+    "name": "Bellows Falls",
+    "zip": "05101",
+    "county": "Windham Co."
+  },
+  {
+    "slug": "burlington",
+    "name": "Burlington",
+    "zip": "05405",
+    "county": "Chittenden Co."
+  },
+  {
+    "slug": "castleton-four-corners",
+    "name": "Castleton Four Corners",
+    "zip": "05735",
+    "county": "Rutland Co."
+  },
+  {
+    "slug": "derby-center",
+    "name": "Derby Center",
+    "zip": "05829",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "derby-line",
+    "name": "Derby Line",
+    "zip": "05830",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "east-barre",
+    "name": "East Barre",
+    "zip": "05649",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "enosburg-falls",
+    "name": "Enosburg Falls",
+    "zip": "05450",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "essex-junction",
+    "name": "Essex Junction",
+    "zip": "05452",
+    "county": "Chittenden Co."
+  },
+  {
+    "slug": "graniteville",
+    "name": "Graniteville",
+    "zip": "05654",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "hartford-village",
+    "name": "Hartford Village",
+    "zip": "05001",
+    "county": "Windsor Co."
+  },
+  {
+    "slug": "huntington",
+    "name": "Huntington",
+    "zip": "05462",
+    "county": "Chittenden Co."
+  },
+  {
+    "slug": "island-pond",
+    "name": "Island Pond",
+    "zip": "05846",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "jeffersonville",
+    "name": "Jeffersonville",
+    "zip": "05464",
+    "county": "Lamoille Co."
+  },
+  {
+    "slug": "jericho-center",
+    "name": "Jericho Center",
+    "zip": "05465",
+    "county": "Chittenden Co."
+  },
+  {
+    "slug": "lyndonville",
+    "name": "Lyndonville",
+    "zip": "05851",
+    "county": "Caledonia Co."
+  },
+  {
+    "slug": "manchester-center",
+    "name": "Manchester Center",
+    "zip": "05255",
+    "county": "Bennington Co."
+  },
+  {
+    "slug": "montpelier",
+    "name": "Montpelier",
+    "zip": "05602",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "morrisville",
+    "name": "Morrisville",
+    "zip": "05661",
+    "county": "Lamoille Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "05855",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "north-bennington",
+    "name": "North Bennington",
+    "zip": "05257",
+    "county": "Bennington Co."
+  },
+  {
+    "slug": "north-springfield",
+    "name": "North Springfield",
+    "zip": "05150",
+    "county": "Windsor Co."
+  },
+  {
+    "slug": "north-troy",
+    "name": "North Troy",
+    "zip": "05859",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "orleans",
+    "name": "Orleans",
+    "zip": "05860",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "pownal",
+    "name": "Pownal",
+    "zip": "05261",
+    "county": "Bennington Co."
+  },
+  {
+    "slug": "pownal-center",
+    "name": "Pownal Center",
+    "zip": "05261",
+    "county": "Bennington Co."
+  },
+  {
+    "slug": "proctor",
+    "name": "Proctor",
+    "zip": "05765",
+    "county": "Rutland Co."
+  },
+  {
+    "slug": "rutland",
+    "name": "Rutland",
+    "zip": "05701",
+    "county": "Rutland Co."
+  },
+  {
+    "slug": "saxtons-river",
+    "name": "Saxtons River",
+    "zip": "05101",
+    "county": "Windham Co."
+  },
+  {
+    "slug": "south-barre",
+    "name": "South Barre",
+    "zip": "05641",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "south-burlington",
+    "name": "South Burlington",
+    "zip": "05403",
+    "county": "Chittenden Co."
+  },
+  {
+    "slug": "south-shaftsbury",
+    "name": "South Shaftsbury",
+    "zip": "05262",
+    "county": "Bennington Co."
+  },
+  {
+    "slug": "st-albans",
+    "name": "St. Albans",
+    "zip": "05478",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "stamford",
+    "name": "Stamford",
+    "zip": "05352",
+    "county": "Bennington Co."
+  },
+  {
+    "slug": "underhill-flats",
+    "name": "Underhill Flats",
+    "zip": "05465",
+    "county": "Chittenden Co."
+  },
+  {
+    "slug": "vergennes",
+    "name": "Vergennes",
+    "zip": "05491",
+    "county": "Addison Co."
+  },
+  {
+    "slug": "west-brattleboro",
+    "name": "West Brattleboro",
+    "zip": "05301",
+    "county": "Windham Co."
+  },
+  {
+    "slug": "white-river-junction",
+    "name": "White River Junction",
+    "zip": "05001",
+    "county": "Windsor Co."
+  },
+  {
+    "slug": "wilder",
+    "name": "Wilder",
+    "zip": "05088",
+    "county": "Windsor Co."
+  },
+  {
+    "slug": "winooski",
+    "name": "Winooski",
+    "zip": "05404",
+    "county": "Chittenden Co."
+  }
+]

@@ -1,0 +1,3164 @@
+[
+  {
+    "slug": "abbotsford",
+    "name": "Abbotsford",
+    "zip": "54405",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "adams",
+    "name": "Adams",
+    "zip": "53910",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "adell",
+    "name": "Adell",
+    "zip": "53001",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "53502",
+    "county": "Green Co."
+  },
+  {
+    "slug": "algoma",
+    "name": "Algoma",
+    "zip": "54201",
+    "county": "Kewaunee Co."
+  },
+  {
+    "slug": "allenton",
+    "name": "Allenton",
+    "zip": "53002",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "allouez",
+    "name": "Allouez",
+    "zip": "54307",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "alma",
+    "name": "Alma",
+    "zip": "54756",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "alma-center",
+    "name": "Alma Center",
+    "zip": "54611",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "almena",
+    "name": "Almena",
+    "zip": "54805",
+    "county": "Barron Co."
+  },
+  {
+    "slug": "altoona",
+    "name": "Altoona",
+    "zip": "54720",
+    "county": "Eau Claire Co."
+  },
+  {
+    "slug": "amery",
+    "name": "Amery",
+    "zip": "54001",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "amherst",
+    "name": "Amherst",
+    "zip": "54406",
+    "county": "Portage Co."
+  },
+  {
+    "slug": "antigo",
+    "name": "Antigo",
+    "zip": "54409",
+    "county": "Langlade Co."
+  },
+  {
+    "slug": "appleton",
+    "name": "Appleton",
+    "zip": "54914",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "arcadia",
+    "name": "Arcadia",
+    "zip": "54612",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "arena",
+    "name": "Arena",
+    "zip": "53503",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "argyle",
+    "name": "Argyle",
+    "zip": "53504",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "53911",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "ashippun",
+    "name": "Ashippun",
+    "zip": "53036",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "ashland",
+    "name": "Ashland",
+    "zip": "54806",
+    "county": "Ashland Co."
+  },
+  {
+    "slug": "ashwaubenon",
+    "name": "Ashwaubenon",
+    "zip": "54304",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "zip": "54411",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "auburndale",
+    "name": "Auburndale",
+    "zip": "54412",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "augusta",
+    "name": "Augusta",
+    "zip": "54722",
+    "county": "Eau Claire Co."
+  },
+  {
+    "slug": "avoca",
+    "name": "Avoca",
+    "zip": "53506",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "baldwin",
+    "name": "Baldwin",
+    "zip": "54002",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "balsam-lake",
+    "name": "Balsam Lake",
+    "zip": "54810",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "bancroft",
+    "name": "Bancroft",
+    "zip": "54921",
+    "county": "Portage Co."
+  },
+  {
+    "slug": "bangor",
+    "name": "Bangor",
+    "zip": "54614",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "baraboo",
+    "name": "Baraboo",
+    "zip": "53913",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "barneveld",
+    "name": "Barneveld",
+    "zip": "53507",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "barron",
+    "name": "Barron",
+    "zip": "54812",
+    "county": "Barron Co."
+  },
+  {
+    "slug": "bayfield",
+    "name": "Bayfield",
+    "zip": "54814",
+    "county": "Bayfield Co."
+  },
+  {
+    "slug": "bayside",
+    "name": "Bayside",
+    "zip": "53217",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "beaver-dam",
+    "name": "Beaver Dam",
+    "zip": "53916",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "belgium",
+    "name": "Belgium",
+    "zip": "53004",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "belleville",
+    "name": "Belleville",
+    "zip": "53508",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "bellevue",
+    "name": "Bellevue",
+    "zip": "54311",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "belmont",
+    "name": "Belmont",
+    "zip": "53510",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "beloit",
+    "name": "Beloit",
+    "zip": "53511",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "benton",
+    "name": "Benton",
+    "zip": "53803",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "berlin",
+    "name": "Berlin",
+    "zip": "54923",
+    "county": "Green Lake Co."
+  },
+  {
+    "slug": "big-bend",
+    "name": "Big Bend",
+    "zip": "53189",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "birnamwood",
+    "name": "Birnamwood",
+    "zip": "54414",
+    "county": "Shawano Co."
+  },
+  {
+    "slug": "biron",
+    "name": "Biron",
+    "zip": "54494",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "black-creek",
+    "name": "Black Creek",
+    "zip": "54106",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "black-earth",
+    "name": "Black Earth",
+    "zip": "53515",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "black-river-falls",
+    "name": "Black River Falls",
+    "zip": "54615",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "blair",
+    "name": "Blair",
+    "zip": "54773",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "blanchardville",
+    "name": "Blanchardville",
+    "zip": "53516",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "bloomer",
+    "name": "Bloomer",
+    "zip": "54724",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "bloomington",
+    "name": "Bloomington",
+    "zip": "53804",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "blue-mounds",
+    "name": "Blue Mounds",
+    "zip": "53517",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "blue-river",
+    "name": "Blue River",
+    "zip": "53518",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "bluffview",
+    "name": "Bluffview",
+    "zip": "53951",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "bohners-lake",
+    "name": "Bohners Lake",
+    "zip": "53105",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "bonduel",
+    "name": "Bonduel",
+    "zip": "54107",
+    "county": "Shawano Co."
+  },
+  {
+    "slug": "boscobel",
+    "name": "Boscobel",
+    "zip": "53805",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "boyceville",
+    "name": "Boyceville",
+    "zip": "54725",
+    "county": "Dunn Co."
+  },
+  {
+    "slug": "boyd",
+    "name": "Boyd",
+    "zip": "54726",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "brandon",
+    "name": "Brandon",
+    "zip": "53919",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "brice-prairie",
+    "name": "Brice Prairie",
+    "zip": "54650",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "brillion",
+    "name": "Brillion",
+    "zip": "54110",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "bristol",
+    "name": "Bristol",
+    "zip": "53142",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "brodhead",
+    "name": "Brodhead",
+    "zip": "53520",
+    "county": "Green Co."
+  },
+  {
+    "slug": "brookfield",
+    "name": "Brookfield",
+    "zip": "53005",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "brooklyn",
+    "name": "Brooklyn",
+    "zip": "53521",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "brown-deer",
+    "name": "Brown Deer",
+    "zip": "53209",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "browns-lake",
+    "name": "Browns Lake",
+    "zip": "53105",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "53006",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "buffalo-city",
+    "name": "Buffalo City",
+    "zip": "54622",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "burlington",
+    "name": "Burlington",
+    "zip": "53105",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "butler",
+    "name": "Butler",
+    "zip": "53007",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "butte-des-morts",
+    "name": "Butte des Morts",
+    "zip": "54927",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "cadott",
+    "name": "Cadott",
+    "zip": "54727",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "caledonia",
+    "name": "Caledonia",
+    "zip": "53405",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "cambria",
+    "name": "Cambria",
+    "zip": "53923",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "cambridge",
+    "name": "Cambridge",
+    "zip": "53523",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "cameron",
+    "name": "Cameron",
+    "zip": "54822",
+    "county": "Barron Co."
+  },
+  {
+    "slug": "camp-douglas",
+    "name": "Camp Douglas",
+    "zip": "54618",
+    "county": "Juneau Co."
+  },
+  {
+    "slug": "campbellsport",
+    "name": "Campbellsport",
+    "zip": "53010",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "cascade",
+    "name": "Cascade",
+    "zip": "53011",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "casco",
+    "name": "Casco",
+    "zip": "54205",
+    "county": "Kewaunee Co."
+  },
+  {
+    "slug": "cashton",
+    "name": "Cashton",
+    "zip": "54619",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "cassville",
+    "name": "Cassville",
+    "zip": "53806",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "cecil",
+    "name": "Cecil",
+    "zip": "54111",
+    "county": "Shawano Co."
+  },
+  {
+    "slug": "cedar-grove",
+    "name": "Cedar Grove",
+    "zip": "53013",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "cedarburg",
+    "name": "Cedarburg",
+    "zip": "53012",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "centuria",
+    "name": "Centuria",
+    "zip": "54824",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "chain-o-lakes",
+    "name": "Chain O' Lakes",
+    "zip": "54981",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "chenequa",
+    "name": "Chenequa",
+    "zip": "53058",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "chetek",
+    "name": "Chetek",
+    "zip": "54728",
+    "county": "Barron Co."
+  },
+  {
+    "slug": "chief-lake",
+    "name": "Chief Lake",
+    "zip": "54843",
+    "county": "Sawyer Co."
+  },
+  {
+    "slug": "chilton",
+    "name": "Chilton",
+    "zip": "53014",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "chippewa-falls",
+    "name": "Chippewa Falls",
+    "zip": "54729",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "clear-lake",
+    "name": "Clear Lake",
+    "zip": "54005",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "53015",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "53525",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "clintonville",
+    "name": "Clintonville",
+    "zip": "54929",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "colby",
+    "name": "Colby",
+    "zip": "54421",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "coleman",
+    "name": "Coleman",
+    "zip": "54112",
+    "county": "Marinette Co."
+  },
+  {
+    "slug": "colfax",
+    "name": "Colfax",
+    "zip": "54730",
+    "county": "Dunn Co."
+  },
+  {
+    "slug": "coloma",
+    "name": "Coloma",
+    "zip": "54930",
+    "county": "Waushara Co."
+  },
+  {
+    "slug": "columbus",
+    "name": "Columbus",
+    "zip": "53925",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "combined-locks",
+    "name": "Combined Locks",
+    "zip": "54113",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "como",
+    "name": "Como",
+    "zip": "53147",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "coon-valley",
+    "name": "Coon Valley",
+    "zip": "54623",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "cornell",
+    "name": "Cornell",
+    "zip": "54732",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "cottage-grove",
+    "name": "Cottage Grove",
+    "zip": "53527",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "crandon",
+    "name": "Crandon",
+    "zip": "54520",
+    "county": "Forest Co."
+  },
+  {
+    "slug": "crivitz",
+    "name": "Crivitz",
+    "zip": "54114",
+    "county": "Marinette Co."
+  },
+  {
+    "slug": "cross-plains",
+    "name": "Cross Plains",
+    "zip": "53528",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "cuba-city",
+    "name": "Cuba City",
+    "zip": "53807",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "cudahy",
+    "name": "Cudahy",
+    "zip": "53110",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "cumberland",
+    "name": "Cumberland",
+    "zip": "54829",
+    "county": "Barron Co."
+  },
+  {
+    "slug": "dale",
+    "name": "Dale",
+    "zip": "54944",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "dane",
+    "name": "Dane",
+    "zip": "53529",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "darien",
+    "name": "Darien",
+    "zip": "53114",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "darlington",
+    "name": "Darlington",
+    "zip": "53530",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "de-pere",
+    "name": "De Pere",
+    "zip": "54115",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "de-soto",
+    "name": "De Soto",
+    "zip": "54624",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "deerfield",
+    "name": "Deerfield",
+    "zip": "53531",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "deforest",
+    "name": "DeForest",
+    "zip": "53532",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "delafield",
+    "name": "Delafield",
+    "zip": "53018",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "delavan",
+    "name": "Delavan",
+    "zip": "53115",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "delavan-lake",
+    "name": "Delavan Lake",
+    "zip": "53115",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "dellwood",
+    "name": "Dellwood",
+    "zip": "53934",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "denmark",
+    "name": "Denmark",
+    "zip": "54208",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "dickeyville",
+    "name": "Dickeyville",
+    "zip": "53807",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "dodgeville",
+    "name": "Dodgeville",
+    "zip": "53533",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "dorchester",
+    "name": "Dorchester",
+    "zip": "54425",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "dousman",
+    "name": "Dousman",
+    "zip": "53118",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "dresser",
+    "name": "Dresser",
+    "zip": "54009",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "durand",
+    "name": "Durand",
+    "zip": "54736",
+    "county": "Pepin Co."
+  },
+  {
+    "slug": "eagle",
+    "name": "Eagle",
+    "zip": "53119",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "eagle-lake",
+    "name": "Eagle Lake",
+    "zip": "53139",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "eagle-river",
+    "name": "Eagle River",
+    "zip": "54521",
+    "county": "Vilas Co."
+  },
+  {
+    "slug": "east-troy",
+    "name": "East Troy",
+    "zip": "53120",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "eau-claire",
+    "name": "Eau Claire",
+    "zip": "54703",
+    "county": "Eau Claire Co."
+  },
+  {
+    "slug": "eden",
+    "name": "Eden",
+    "zip": "53019",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "edgar",
+    "name": "Edgar",
+    "zip": "54426",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "edgerton",
+    "name": "Edgerton",
+    "zip": "53534",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "eleva",
+    "name": "Eleva",
+    "zip": "54738",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "elk-mound",
+    "name": "Elk Mound",
+    "zip": "54739",
+    "county": "Dunn Co."
+  },
+  {
+    "slug": "elkhart-lake",
+    "name": "Elkhart Lake",
+    "zip": "53020",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "elkhorn",
+    "name": "Elkhorn",
+    "zip": "53121",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "ellsworth",
+    "name": "Ellsworth",
+    "zip": "54011",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "elm-grove",
+    "name": "Elm Grove",
+    "zip": "53122",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "elmwood",
+    "name": "Elmwood",
+    "zip": "54740",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "elmwood-park",
+    "name": "Elmwood Park",
+    "zip": "53405",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "elroy",
+    "name": "Elroy",
+    "zip": "53929",
+    "county": "Juneau Co."
+  },
+  {
+    "slug": "embarrass",
+    "name": "Embarrass",
+    "zip": "54929",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "endeavor",
+    "name": "Endeavor",
+    "zip": "53930",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "ettrick",
+    "name": "Ettrick",
+    "zip": "54627",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "evansville",
+    "name": "Evansville",
+    "zip": "53536",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "fairchild",
+    "name": "Fairchild",
+    "zip": "54741",
+    "county": "Eau Claire Co."
+  },
+  {
+    "slug": "fall-creek",
+    "name": "Fall Creek",
+    "zip": "54742",
+    "county": "Eau Claire Co."
+  },
+  {
+    "slug": "fall-river",
+    "name": "Fall River",
+    "zip": "53932",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "fennimore",
+    "name": "Fennimore",
+    "zip": "53809",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "fitchburg",
+    "name": "Fitchburg",
+    "zip": "53575",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "zip": "54121",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "fond-du-lac",
+    "name": "Fond du Lac",
+    "zip": "54937",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "footville",
+    "name": "Footville",
+    "zip": "53548",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "forest-junction",
+    "name": "Forest Junction",
+    "zip": "54110",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "forestville",
+    "name": "Forestville",
+    "zip": "54213",
+    "county": "Door Co."
+  },
+  {
+    "slug": "fort-atkinson",
+    "name": "Fort Atkinson",
+    "zip": "53538",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "fountain-city",
+    "name": "Fountain City",
+    "zip": "54629",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "fox-crossing",
+    "name": "Fox Crossing",
+    "zip": "54952",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "fox-lake",
+    "name": "Fox Lake",
+    "zip": "53933",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "fox-point",
+    "name": "Fox Point",
+    "zip": "53217",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "francis-creek",
+    "name": "Francis Creek",
+    "zip": "54220",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "53132",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "frederic",
+    "name": "Frederic",
+    "zip": "54837",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "fredonia",
+    "name": "Fredonia",
+    "zip": "53004",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "fremont",
+    "name": "Fremont",
+    "zip": "54940",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "french-island",
+    "name": "French Island",
+    "zip": "54603",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "friendship",
+    "name": "Friendship",
+    "zip": "53934",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "galesville",
+    "name": "Galesville",
+    "zip": "54630",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "genoa-city",
+    "name": "Genoa City",
+    "zip": "53128",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "germantown",
+    "name": "Germantown",
+    "zip": "53076",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "gillett",
+    "name": "Gillett",
+    "zip": "54124",
+    "county": "Oconto Co."
+  },
+  {
+    "slug": "glendale",
+    "name": "Glendale",
+    "zip": "53209",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "glenwood-city",
+    "name": "Glenwood City",
+    "zip": "54013",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "grafton",
+    "name": "Grafton",
+    "zip": "53024",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "grantsburg",
+    "name": "Grantsburg",
+    "zip": "54840",
+    "county": "Burnett Co."
+  },
+  {
+    "slug": "green-bay",
+    "name": "Green Bay",
+    "zip": "54304",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "green-lake",
+    "name": "Green Lake",
+    "zip": "54941",
+    "county": "Green Lake Co."
+  },
+  {
+    "slug": "greendale",
+    "name": "Greendale",
+    "zip": "53129",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "greenfield",
+    "name": "Greenfield",
+    "zip": "53221",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "greenleaf",
+    "name": "Greenleaf",
+    "zip": "54126",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "54437",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "gresham",
+    "name": "Gresham",
+    "zip": "54128",
+    "county": "Shawano Co."
+  },
+  {
+    "slug": "hales-corners",
+    "name": "Hales Corners",
+    "zip": "53130",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "hammond",
+    "name": "Hammond",
+    "zip": "54015",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "harrison",
+    "name": "Harrison",
+    "zip": "54952",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "hartford",
+    "name": "Hartford",
+    "zip": "53027",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "hartland",
+    "name": "Hartland",
+    "zip": "53029",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "hatley",
+    "name": "Hatley",
+    "zip": "54440",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "hayward",
+    "name": "Hayward",
+    "zip": "54843",
+    "county": "Sawyer Co."
+  },
+  {
+    "slug": "hazel-green",
+    "name": "Hazel Green",
+    "zip": "53811",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "hewitt",
+    "name": "Hewitt",
+    "zip": "54441",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "highland",
+    "name": "Highland",
+    "zip": "53543",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "hilbert",
+    "name": "Hilbert",
+    "zip": "54129",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "hillsboro",
+    "name": "Hillsboro",
+    "zip": "54634",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "hingham",
+    "name": "Hingham",
+    "zip": "53031",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "hobart",
+    "name": "Hobart",
+    "zip": "54155",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "holmen",
+    "name": "Holmen",
+    "zip": "54636",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "horicon",
+    "name": "Horicon",
+    "zip": "53032",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "hortonville",
+    "name": "Hortonville",
+    "zip": "54944",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "howard",
+    "name": "Howard",
+    "zip": "54303",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "howards-grove",
+    "name": "Howards Grove",
+    "zip": "53083",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "hudson",
+    "name": "Hudson",
+    "zip": "54016",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "hurley",
+    "name": "Hurley",
+    "zip": "54534",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "hustisford",
+    "name": "Hustisford",
+    "zip": "53034",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "independence",
+    "name": "Independence",
+    "zip": "54773",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "iola",
+    "name": "Iola",
+    "zip": "54945",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "iron-ridge",
+    "name": "Iron Ridge",
+    "zip": "53035",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "iron-river",
+    "name": "Iron River",
+    "zip": "54847",
+    "county": "Bayfield Co."
+  },
+  {
+    "slug": "ixonia",
+    "name": "Ixonia",
+    "zip": "53036",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "53037",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "janesville",
+    "name": "Janesville",
+    "zip": "53545",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "jefferson",
+    "name": "Jefferson",
+    "zip": "53549",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "johnson-creek",
+    "name": "Johnson Creek",
+    "zip": "53094",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "juneau",
+    "name": "Juneau",
+    "zip": "53039",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "kaukauna",
+    "name": "Kaukauna",
+    "zip": "54130",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "kekoskee",
+    "name": "Kekoskee",
+    "zip": "53032",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "kenosha",
+    "name": "Kenosha",
+    "zip": "53144",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "keshena",
+    "name": "Keshena",
+    "zip": "54135",
+    "county": "Menominee Co."
+  },
+  {
+    "slug": "kewaskum",
+    "name": "Kewaskum",
+    "zip": "53040",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "kewaunee",
+    "name": "Kewaunee",
+    "zip": "54216",
+    "county": "Kewaunee Co."
+  },
+  {
+    "slug": "kiel",
+    "name": "Kiel",
+    "zip": "53042",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "kieler",
+    "name": "Kieler",
+    "zip": "53807",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "kimberly",
+    "name": "Kimberly",
+    "zip": "54136",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "king",
+    "name": "King",
+    "zip": "54946",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "knapp",
+    "name": "Knapp",
+    "zip": "54749",
+    "county": "Dunn Co."
+  },
+  {
+    "slug": "kohler",
+    "name": "Kohler",
+    "zip": "53044",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "kronenwetter",
+    "name": "Kronenwetter",
+    "zip": "54455",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "la-crosse",
+    "name": "La Crosse",
+    "zip": "54603",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "la-farge",
+    "name": "La Farge",
+    "zip": "54639",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "lac-du-flambeau",
+    "name": "Lac du Flambeau",
+    "zip": "54538",
+    "county": "Vilas Co."
+  },
+  {
+    "slug": "ladysmith",
+    "name": "Ladysmith",
+    "zip": "54848",
+    "county": "Rusk Co."
+  },
+  {
+    "slug": "lake-arrowhead",
+    "name": "Lake Arrowhead",
+    "zip": "54457",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "lake-camelot",
+    "name": "Lake Camelot",
+    "zip": "54457",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "lake-delton",
+    "name": "Lake Delton",
+    "zip": "53965",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "lake-geneva",
+    "name": "Lake Geneva",
+    "zip": "53147",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "lake-hallie",
+    "name": "Lake Hallie",
+    "zip": "54729",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "lake-koshkonong",
+    "name": "Lake Koshkonong",
+    "zip": "53538",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "lake-mills",
+    "name": "Lake Mills",
+    "zip": "53551",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "lake-nebagamon",
+    "name": "Lake Nebagamon",
+    "zip": "54849",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "lake-ripley",
+    "name": "Lake Ripley",
+    "zip": "53523",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "lake-wazeecha",
+    "name": "Lake Wazeecha",
+    "zip": "54494",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "lake-wisconsin",
+    "name": "Lake Wisconsin",
+    "zip": "53955",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "lake-wissota",
+    "name": "Lake Wissota",
+    "zip": "54729",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "lancaster",
+    "name": "Lancaster",
+    "zip": "53813",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "lannon",
+    "name": "Lannon",
+    "zip": "53046",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "laona",
+    "name": "Laona",
+    "zip": "54541",
+    "county": "Forest Co."
+  },
+  {
+    "slug": "lauderdale-lakes",
+    "name": "Lauderdale Lakes",
+    "zip": "53121",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "legend-lake",
+    "name": "Legend Lake",
+    "zip": "54135",
+    "county": "Menominee Co."
+  },
+  {
+    "slug": "lena",
+    "name": "Lena",
+    "zip": "54139",
+    "county": "Oconto Co."
+  },
+  {
+    "slug": "lily-lake",
+    "name": "Lily Lake",
+    "zip": "53105",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "linden",
+    "name": "Linden",
+    "zip": "53553",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "little-chute",
+    "name": "Little Chute",
+    "zip": "54140",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "little-round-lake",
+    "name": "Little Round Lake",
+    "zip": "54843",
+    "county": "Sawyer Co."
+  },
+  {
+    "slug": "livingston",
+    "name": "Livingston",
+    "zip": "53554",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "lodi",
+    "name": "Lodi",
+    "zip": "53555",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "lomira",
+    "name": "Lomira",
+    "zip": "53048",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "lone-rock",
+    "name": "Lone Rock",
+    "zip": "53556",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "loyal",
+    "name": "Loyal",
+    "zip": "54446",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "luck",
+    "name": "Luck",
+    "zip": "54853",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "luxemburg",
+    "name": "Luxemburg",
+    "zip": "54217",
+    "county": "Kewaunee Co."
+  },
+  {
+    "slug": "lyndon-station",
+    "name": "Lyndon Station",
+    "zip": "53944",
+    "county": "Juneau Co."
+  },
+  {
+    "slug": "lyons",
+    "name": "Lyons",
+    "zip": "53105",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "madison",
+    "name": "Madison",
+    "zip": "53706",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "maine",
+    "name": "Maine",
+    "zip": "54401",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "manawa",
+    "name": "Manawa",
+    "zip": "54949",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "manitowoc",
+    "name": "Manitowoc",
+    "zip": "54220",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "maple-bluff",
+    "name": "Maple Bluff",
+    "zip": "53704",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "marinette",
+    "name": "Marinette",
+    "zip": "54143",
+    "county": "Marinette Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "54950",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "markesan",
+    "name": "Markesan",
+    "zip": "53946",
+    "county": "Green Lake Co."
+  },
+  {
+    "slug": "marshall",
+    "name": "Marshall",
+    "zip": "53559",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "marshfield",
+    "name": "Marshfield",
+    "zip": "54449",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "mauston",
+    "name": "Mauston",
+    "zip": "53948",
+    "county": "Juneau Co."
+  },
+  {
+    "slug": "mayville",
+    "name": "Mayville",
+    "zip": "53050",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "mazomanie",
+    "name": "Mazomanie",
+    "zip": "53560",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "mcfarland",
+    "name": "McFarland",
+    "zip": "53558",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "medford",
+    "name": "Medford",
+    "zip": "54451",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "mellen",
+    "name": "Mellen",
+    "zip": "54546",
+    "county": "Ashland Co."
+  },
+  {
+    "slug": "melrose",
+    "name": "Melrose",
+    "zip": "54642",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "menasha",
+    "name": "Menasha",
+    "zip": "54952",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "menomonee-falls",
+    "name": "Menomonee Falls",
+    "zip": "53051",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "menomonie",
+    "name": "Menomonie",
+    "zip": "54751",
+    "county": "Dunn Co."
+  },
+  {
+    "slug": "mequon",
+    "name": "Mequon",
+    "zip": "53097",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "merrill",
+    "name": "Merrill",
+    "zip": "54452",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "merrillan",
+    "name": "Merrillan",
+    "zip": "54754",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "merrimac",
+    "name": "Merrimac",
+    "zip": "53561",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "merton",
+    "name": "Merton",
+    "zip": "53089",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "middleton",
+    "name": "Middleton",
+    "zip": "53562",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "milltown",
+    "name": "Milltown",
+    "zip": "54858",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "53563",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "milwaukee",
+    "name": "Milwaukee",
+    "zip": "53203",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "mineral-point",
+    "name": "Mineral Point",
+    "zip": "53565",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "minong",
+    "name": "Minong",
+    "zip": "54859",
+    "county": "Washburn Co."
+  },
+  {
+    "slug": "mishicot",
+    "name": "Mishicot",
+    "zip": "54228",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "mole-lake",
+    "name": "Mole Lake",
+    "zip": "54520",
+    "county": "Forest Co."
+  },
+  {
+    "slug": "mondovi",
+    "name": "Mondovi",
+    "zip": "54755",
+    "county": "Buffalo Co."
+  },
+  {
+    "slug": "monona",
+    "name": "Monona",
+    "zip": "53716",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "monroe",
+    "name": "Monroe",
+    "zip": "53566",
+    "county": "Green Co."
+  },
+  {
+    "slug": "montello",
+    "name": "Montello",
+    "zip": "53949",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "montfort",
+    "name": "Montfort",
+    "zip": "53569",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "monticello",
+    "name": "Monticello",
+    "zip": "53570",
+    "county": "Green Co."
+  },
+  {
+    "slug": "montreal",
+    "name": "Montreal",
+    "zip": "54525",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "mosinee",
+    "name": "Mosinee",
+    "zip": "54455",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "mount-calvary",
+    "name": "Mount Calvary",
+    "zip": "53057",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "mount-horeb",
+    "name": "Mount Horeb",
+    "zip": "53572",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "mount-pleasant",
+    "name": "Mount Pleasant",
+    "zip": "53405",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "mukwonago",
+    "name": "Mukwonago",
+    "zip": "53149",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "muscoda",
+    "name": "Muscoda",
+    "zip": "53573",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "muskego",
+    "name": "Muskego",
+    "zip": "53150",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "nashotah",
+    "name": "Nashotah",
+    "zip": "53058",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "necedah",
+    "name": "Necedah",
+    "zip": "54646",
+    "county": "Juneau Co."
+  },
+  {
+    "slug": "neenah",
+    "name": "Neenah",
+    "zip": "54956",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "neillsville",
+    "name": "Neillsville",
+    "zip": "54456",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "nekoosa",
+    "name": "Nekoosa",
+    "zip": "54457",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "neopit",
+    "name": "Neopit",
+    "zip": "54150",
+    "county": "Menominee Co."
+  },
+  {
+    "slug": "neosho",
+    "name": "Neosho",
+    "zip": "53059",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "new-berlin",
+    "name": "New Berlin",
+    "zip": "53146",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "new-glarus",
+    "name": "New Glarus",
+    "zip": "53574",
+    "county": "Green Co."
+  },
+  {
+    "slug": "new-holstein",
+    "name": "New Holstein",
+    "zip": "53061",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "new-lisbon",
+    "name": "New Lisbon",
+    "zip": "53950",
+    "county": "Juneau Co."
+  },
+  {
+    "slug": "new-london",
+    "name": "New London",
+    "zip": "54961",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "new-richmond",
+    "name": "New Richmond",
+    "zip": "54017",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "newburg",
+    "name": "Newburg",
+    "zip": "53090",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "niagara",
+    "name": "Niagara",
+    "zip": "54151",
+    "county": "Marinette Co."
+  },
+  {
+    "slug": "north-fond-du-lac",
+    "name": "North Fond du Lac",
+    "zip": "54937",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "north-freedom",
+    "name": "North Freedom",
+    "zip": "53951",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "north-hudson",
+    "name": "North Hudson",
+    "zip": "54016",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "north-prairie",
+    "name": "North Prairie",
+    "zip": "53153",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "norwalk",
+    "name": "Norwalk",
+    "zip": "54648",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "oak-creek",
+    "name": "Oak Creek",
+    "zip": "53154",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "oakfield",
+    "name": "Oakfield",
+    "zip": "53065",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "oconomowoc",
+    "name": "Oconomowoc",
+    "zip": "53066",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "oconomowoc-lake",
+    "name": "Oconomowoc Lake",
+    "zip": "53066",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "oconto",
+    "name": "Oconto",
+    "zip": "54153",
+    "county": "Oconto Co."
+  },
+  {
+    "slug": "oconto-falls",
+    "name": "Oconto Falls",
+    "zip": "54154",
+    "county": "Oconto Co."
+  },
+  {
+    "slug": "okauchee-lake",
+    "name": "Okauchee Lake",
+    "zip": "53069",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "omro",
+    "name": "Omro",
+    "zip": "54963",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "onalaska",
+    "name": "Onalaska",
+    "zip": "54650",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "oostburg",
+    "name": "Oostburg",
+    "zip": "53070",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "oregon",
+    "name": "Oregon",
+    "zip": "53575",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "orfordville",
+    "name": "Orfordville",
+    "zip": "53576",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "osceola",
+    "name": "Osceola",
+    "zip": "54020",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "oshkosh",
+    "name": "Oshkosh",
+    "zip": "54985",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "osseo",
+    "name": "Osseo",
+    "zip": "54758",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "owen",
+    "name": "Owen",
+    "zip": "54460",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "oxford",
+    "name": "Oxford",
+    "zip": "53952",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "paddock-lake",
+    "name": "Paddock Lake",
+    "zip": "53168",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "palmyra",
+    "name": "Palmyra",
+    "zip": "53156",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "pardeeville",
+    "name": "Pardeeville",
+    "zip": "53954",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "park-falls",
+    "name": "Park Falls",
+    "zip": "54552",
+    "county": "Price Co."
+  },
+  {
+    "slug": "pepin",
+    "name": "Pepin",
+    "zip": "54759",
+    "county": "Pepin Co."
+  },
+  {
+    "slug": "peshtigo",
+    "name": "Peshtigo",
+    "zip": "54157",
+    "county": "Marinette Co."
+  },
+  {
+    "slug": "phillips",
+    "name": "Phillips",
+    "zip": "54555",
+    "county": "Price Co."
+  },
+  {
+    "slug": "pittsville",
+    "name": "Pittsville",
+    "zip": "54466",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "plain",
+    "name": "Plain",
+    "zip": "53577",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "plainfield",
+    "name": "Plainfield",
+    "zip": "54966",
+    "county": "Waushara Co."
+  },
+  {
+    "slug": "platteville",
+    "name": "Platteville",
+    "zip": "53818",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "pleasant-prairie",
+    "name": "Pleasant Prairie",
+    "zip": "53142",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "plover",
+    "name": "Plover",
+    "zip": "54467",
+    "county": "Portage Co."
+  },
+  {
+    "slug": "plum-city",
+    "name": "Plum City",
+    "zip": "54761",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "plymouth",
+    "name": "Plymouth",
+    "zip": "53073",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "polonia",
+    "name": "Polonia",
+    "zip": "54473",
+    "county": "Portage Co."
+  },
+  {
+    "slug": "poplar",
+    "name": "Poplar",
+    "zip": "54864",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "port-edwards",
+    "name": "Port Edwards",
+    "zip": "54469",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "port-washington",
+    "name": "Port Washington",
+    "zip": "53074",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "portage",
+    "name": "Portage",
+    "zip": "53901",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "potosi",
+    "name": "Potosi",
+    "zip": "53820",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "potter-lake",
+    "name": "Potter Lake",
+    "zip": "53120",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "powers-lake",
+    "name": "Powers Lake",
+    "zip": "53128",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "poynette",
+    "name": "Poynette",
+    "zip": "53955",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "prairie-du-chien",
+    "name": "Prairie du Chien",
+    "zip": "53821",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "prairie-du-sac",
+    "name": "Prairie du Sac",
+    "zip": "53578",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "prescott",
+    "name": "Prescott",
+    "zip": "54021",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "princeton",
+    "name": "Princeton",
+    "zip": "54968",
+    "county": "Green Lake Co."
+  },
+  {
+    "slug": "pulaski",
+    "name": "Pulaski",
+    "zip": "54162",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "racine",
+    "name": "Racine",
+    "zip": "53405",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "randolph",
+    "name": "Randolph",
+    "zip": "53956",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "random-lake",
+    "name": "Random Lake",
+    "zip": "53075",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "raymond",
+    "name": "Raymond",
+    "zip": "53126",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "redgranite",
+    "name": "Redgranite",
+    "zip": "54970",
+    "county": "Waushara Co."
+  },
+  {
+    "slug": "reedsburg",
+    "name": "Reedsburg",
+    "zip": "53959",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "reedsville",
+    "name": "Reedsville",
+    "zip": "54230",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "reeseville",
+    "name": "Reeseville",
+    "zip": "53579",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "rhinelander",
+    "name": "Rhinelander",
+    "zip": "54501",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "rib-lake",
+    "name": "Rib Lake",
+    "zip": "54470",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "rib-mountain",
+    "name": "Rib Mountain",
+    "zip": "54401",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "rice-lake",
+    "name": "Rice Lake",
+    "zip": "54868",
+    "county": "Barron Co."
+  },
+  {
+    "slug": "richfield",
+    "name": "Richfield",
+    "zip": "53076",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "ridgeway",
+    "name": "Ridgeway",
+    "zip": "53582",
+    "county": "Iowa Co."
+  },
+  {
+    "slug": "rio",
+    "name": "Rio",
+    "zip": "53960",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "ripon",
+    "name": "Ripon",
+    "zip": "54971",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "river-falls",
+    "name": "River Falls",
+    "zip": "54022",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "river-hills",
+    "name": "River Hills",
+    "zip": "53217",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "roberts",
+    "name": "Roberts",
+    "zip": "54023",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "53167",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "rockland",
+    "name": "Rockland",
+    "zip": "54653",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "rome",
+    "name": "Rome",
+    "zip": "53137",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "rosendale",
+    "name": "Rosendale",
+    "zip": "54974",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "rothschild",
+    "name": "Rothschild",
+    "zip": "54474",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "salem-lakes",
+    "name": "Salem Lakes",
+    "zip": "53168",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "sauk-city",
+    "name": "Sauk City",
+    "zip": "53583",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "saukville",
+    "name": "Saukville",
+    "zip": "53080",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "schofield",
+    "name": "Schofield",
+    "zip": "54476",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "seymour",
+    "name": "Seymour",
+    "zip": "54165",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "sharon",
+    "name": "Sharon",
+    "zip": "53585",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "shawano",
+    "name": "Shawano",
+    "zip": "54166",
+    "county": "Shawano Co."
+  },
+  {
+    "slug": "sheboygan",
+    "name": "Sheboygan",
+    "zip": "53083",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "sheboygan-falls",
+    "name": "Sheboygan Falls",
+    "zip": "53085",
+    "county": "Sheboygan Co."
+  },
+  {
+    "slug": "shell-lake",
+    "name": "Shell Lake",
+    "zip": "54871",
+    "county": "Washburn Co."
+  },
+  {
+    "slug": "sherwood",
+    "name": "Sherwood",
+    "zip": "54169",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "shiocton",
+    "name": "Shiocton",
+    "zip": "54170",
+    "county": "Outagamie Co."
+  },
+  {
+    "slug": "shorewood",
+    "name": "Shorewood",
+    "zip": "53211",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "shorewood-hills",
+    "name": "Shorewood Hills",
+    "zip": "53705",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "shullsburg",
+    "name": "Shullsburg",
+    "zip": "53586",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "siren",
+    "name": "Siren",
+    "zip": "54872",
+    "county": "Burnett Co."
+  },
+  {
+    "slug": "sister-bay",
+    "name": "Sister Bay",
+    "zip": "54234",
+    "county": "Door Co."
+  },
+  {
+    "slug": "slinger",
+    "name": "Slinger",
+    "zip": "53086",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "soldiers-grove",
+    "name": "Soldiers Grove",
+    "zip": "54655",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "solon-springs",
+    "name": "Solon Springs",
+    "zip": "54873",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "somers",
+    "name": "Somers",
+    "zip": "53144",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "somerset",
+    "name": "Somerset",
+    "zip": "54025",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "south-milwaukee",
+    "name": "South Milwaukee",
+    "zip": "53172",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "sparta",
+    "name": "Sparta",
+    "zip": "54656",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "spencer",
+    "name": "Spencer",
+    "zip": "54479",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "spooner",
+    "name": "Spooner",
+    "zip": "54801",
+    "county": "Washburn Co."
+  },
+  {
+    "slug": "spring-green",
+    "name": "Spring Green",
+    "zip": "53588",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "spring-valley",
+    "name": "Spring Valley",
+    "zip": "54767",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "st-croix-falls",
+    "name": "St. Croix Falls",
+    "zip": "54024",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "st-francis",
+    "name": "St. Francis",
+    "zip": "53235",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "st-joseph",
+    "name": "St. Joseph",
+    "zip": "54601",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "st-nazianz",
+    "name": "St. Nazianz",
+    "zip": "54232",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "st-peter",
+    "name": "St. Peter",
+    "zip": "54937",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "stanley",
+    "name": "Stanley",
+    "zip": "54768",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "star-prairie",
+    "name": "Star Prairie",
+    "zip": "54026",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "stetsonville",
+    "name": "Stetsonville",
+    "zip": "54480",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "stevens-point",
+    "name": "Stevens Point",
+    "zip": "54481",
+    "county": "Portage Co."
+  },
+  {
+    "slug": "stockbridge",
+    "name": "Stockbridge",
+    "zip": "53014",
+    "county": "Calumet Co."
+  },
+  {
+    "slug": "stoddard",
+    "name": "Stoddard",
+    "zip": "54658",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "stoughton",
+    "name": "Stoughton",
+    "zip": "53589",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "stratford",
+    "name": "Stratford",
+    "zip": "54484",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "strum",
+    "name": "Strum",
+    "zip": "54770",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "sturgeon-bay",
+    "name": "Sturgeon Bay",
+    "zip": "54235",
+    "county": "Door Co."
+  },
+  {
+    "slug": "sturtevant",
+    "name": "Sturtevant",
+    "zip": "53177",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "suamico",
+    "name": "Suamico",
+    "zip": "54173",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "sullivan",
+    "name": "Sullivan",
+    "zip": "53178",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "sun-prairie",
+    "name": "Sun Prairie",
+    "zip": "53590",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "superior",
+    "name": "Superior",
+    "zip": "54880",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "sussex",
+    "name": "Sussex",
+    "zip": "53089",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "tainter-lake",
+    "name": "Tainter Lake",
+    "zip": "54751",
+    "county": "Dunn Co."
+  },
+  {
+    "slug": "taycheedah",
+    "name": "Taycheedah",
+    "zip": "54937",
+    "county": "Fond du Lac Co."
+  },
+  {
+    "slug": "theresa",
+    "name": "Theresa",
+    "zip": "53091",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "thiensville",
+    "name": "Thiensville",
+    "zip": "53092",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "thorp",
+    "name": "Thorp",
+    "zip": "54771",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "tichigan",
+    "name": "Tichigan",
+    "zip": "53185",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "tigerton",
+    "name": "Tigerton",
+    "zip": "54486",
+    "county": "Shawano Co."
+  },
+  {
+    "slug": "tomah",
+    "name": "Tomah",
+    "zip": "54660",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "tomahawk",
+    "name": "Tomahawk",
+    "zip": "54487",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "trempealeau",
+    "name": "Trempealeau",
+    "zip": "54661",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "turtle-lake",
+    "name": "Turtle Lake",
+    "zip": "54889",
+    "county": "Barron Co."
+  },
+  {
+    "slug": "twin-lakes",
+    "name": "Twin Lakes",
+    "zip": "53181",
+    "county": "Kenosha Co."
+  },
+  {
+    "slug": "two-rivers",
+    "name": "Two Rivers",
+    "zip": "54241",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "union-grove",
+    "name": "Union Grove",
+    "zip": "53182",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "valders",
+    "name": "Valders",
+    "zip": "54245",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "vernon",
+    "name": "Vernon",
+    "zip": "53149",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "verona",
+    "name": "Verona",
+    "zip": "53593",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "village-of-waukesha",
+    "name": "Village of Waukesha",
+    "zip": "53189",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "viola",
+    "name": "Viola",
+    "zip": "54664",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "viroqua",
+    "name": "Viroqua",
+    "zip": "54665",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "wales",
+    "name": "Wales",
+    "zip": "53183",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "walworth",
+    "name": "Walworth",
+    "zip": "53184",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "washburn",
+    "name": "Washburn",
+    "zip": "54891",
+    "county": "Bayfield Co."
+  },
+  {
+    "slug": "waterford",
+    "name": "Waterford",
+    "zip": "53185",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "waterloo",
+    "name": "Waterloo",
+    "zip": "53594",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "watertown",
+    "name": "Watertown",
+    "zip": "53098",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "waubeka",
+    "name": "Waubeka",
+    "zip": "53080",
+    "county": "Ozaukee Co."
+  },
+  {
+    "slug": "waukesha",
+    "name": "Waukesha",
+    "zip": "53186",
+    "county": "Waukesha Co."
+  },
+  {
+    "slug": "waunakee",
+    "name": "Waunakee",
+    "zip": "53597",
+    "county": "Dane Co."
+  },
+  {
+    "slug": "waupaca",
+    "name": "Waupaca",
+    "zip": "54981",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "waupun",
+    "name": "Waupun",
+    "zip": "53963",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "wausau",
+    "name": "Wausau",
+    "zip": "54401",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "wausaukee",
+    "name": "Wausaukee",
+    "zip": "54177",
+    "county": "Marinette Co."
+  },
+  {
+    "slug": "wautoma",
+    "name": "Wautoma",
+    "zip": "54982",
+    "county": "Waushara Co."
+  },
+  {
+    "slug": "wauwatosa",
+    "name": "Wauwatosa",
+    "zip": "53213",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "wauzeka",
+    "name": "Wauzeka",
+    "zip": "53826",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "webster",
+    "name": "Webster",
+    "zip": "54893",
+    "county": "Burnett Co."
+  },
+  {
+    "slug": "west-allis",
+    "name": "West Allis",
+    "zip": "53219",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "west-baraboo",
+    "name": "West Baraboo",
+    "zip": "53913",
+    "county": "Sauk Co."
+  },
+  {
+    "slug": "west-bend",
+    "name": "West Bend",
+    "zip": "53090",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "west-milwaukee",
+    "name": "West Milwaukee",
+    "zip": "53219",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "west-salem",
+    "name": "West Salem",
+    "zip": "54669",
+    "county": "La Crosse Co."
+  },
+  {
+    "slug": "westby",
+    "name": "Westby",
+    "zip": "54667",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "westfield",
+    "name": "Westfield",
+    "zip": "53964",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "weston",
+    "name": "Weston",
+    "zip": "54476",
+    "county": "Marathon Co."
+  },
+  {
+    "slug": "weyauwega",
+    "name": "Weyauwega",
+    "zip": "54983",
+    "county": "Waupaca Co."
+  },
+  {
+    "slug": "whitefish-bay",
+    "name": "Whitefish Bay",
+    "zip": "53217",
+    "county": "Milwaukee Co."
+  },
+  {
+    "slug": "whitehall",
+    "name": "Whitehall",
+    "zip": "54773",
+    "county": "Trempealeau Co."
+  },
+  {
+    "slug": "whitelaw",
+    "name": "Whitelaw",
+    "zip": "54247",
+    "county": "Manitowoc Co."
+  },
+  {
+    "slug": "whitewater",
+    "name": "Whitewater",
+    "zip": "53190",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "whiting",
+    "name": "Whiting",
+    "zip": "54481",
+    "county": "Portage Co."
+  },
+  {
+    "slug": "wild-rose",
+    "name": "Wild Rose",
+    "zip": "54984",
+    "county": "Waushara Co."
+  },
+  {
+    "slug": "williams-bay",
+    "name": "Williams Bay",
+    "zip": "53191",
+    "county": "Walworth Co."
+  },
+  {
+    "slug": "wilton",
+    "name": "Wilton",
+    "zip": "54670",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "winchester",
+    "name": "Winchester",
+    "zip": "54947",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "wind-lake",
+    "name": "Wind Lake",
+    "zip": "53185",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "wind-point",
+    "name": "Wind Point",
+    "zip": "53402",
+    "county": "Racine Co."
+  },
+  {
+    "slug": "winneconne",
+    "name": "Winneconne",
+    "zip": "54986",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "wisconsin-dells",
+    "name": "Wisconsin Dells",
+    "zip": "53965",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "wisconsin-rapids",
+    "name": "Wisconsin Rapids",
+    "zip": "54495",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "withee",
+    "name": "Withee",
+    "zip": "54498",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "wittenberg",
+    "name": "Wittenberg",
+    "zip": "54499",
+    "county": "Shawano Co."
+  },
+  {
+    "slug": "wonewoc",
+    "name": "Wonewoc",
+    "zip": "53968",
+    "county": "Juneau Co."
+  },
+  {
+    "slug": "woodruff",
+    "name": "Woodruff",
+    "zip": "54568",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "woodville",
+    "name": "Woodville",
+    "zip": "54028",
+    "county": "St. Croix Co."
+  },
+  {
+    "slug": "wrightstown",
+    "name": "Wrightstown",
+    "zip": "54180",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "wyocena",
+    "name": "Wyocena",
+    "zip": "53954",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "yorkville",
+    "name": "Yorkville",
+    "zip": "53177",
+    "county": "Racine Co."
+  }
+]

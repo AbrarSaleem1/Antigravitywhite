@@ -1,0 +1,5630 @@
+[
+  {
+    "slug": "abingdon",
+    "name": "Abingdon",
+    "zip": "61410",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "addison",
+    "name": "Addison",
+    "zip": "60101",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "61230",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "albers",
+    "name": "Albers",
+    "zip": "62215",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "albion",
+    "name": "Albion",
+    "zip": "62806",
+    "county": "Edwards Co."
+  },
+  {
+    "slug": "aledo",
+    "name": "Aledo",
+    "zip": "61231",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "alexis",
+    "name": "Alexis",
+    "zip": "61412",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "algonquin",
+    "name": "Algonquin",
+    "zip": "60102",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "alhambra",
+    "name": "Alhambra",
+    "zip": "62001",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "allendale",
+    "name": "Allendale",
+    "zip": "62410",
+    "county": "Wabash Co."
+  },
+  {
+    "slug": "alpha",
+    "name": "Alpha",
+    "zip": "61413",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "alsip",
+    "name": "Alsip",
+    "zip": "60803",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "altamont",
+    "name": "Altamont",
+    "zip": "62411",
+    "county": "Effingham Co."
+  },
+  {
+    "slug": "alton",
+    "name": "Alton",
+    "zip": "62018",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "altona",
+    "name": "Altona",
+    "zip": "61414",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "amboy",
+    "name": "Amboy",
+    "zip": "61310",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "andalusia",
+    "name": "Andalusia",
+    "zip": "61232",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "anna",
+    "name": "Anna",
+    "zip": "62906",
+    "county": "Union Co."
+  },
+  {
+    "slug": "annawan",
+    "name": "Annawan",
+    "zip": "61234",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "antioch",
+    "name": "Antioch",
+    "zip": "60002",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "apple-canyon-lake",
+    "name": "Apple Canyon Lake",
+    "zip": "61001",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "arbury-hills",
+    "name": "Arbury Hills",
+    "zip": "60448",
+    "county": "Will Co."
+  },
+  {
+    "slug": "arcola",
+    "name": "Arcola",
+    "zip": "61910",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "argenta",
+    "name": "Argenta",
+    "zip": "62501",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "arlington-heights",
+    "name": "Arlington Heights",
+    "zip": "60005",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "aroma-park",
+    "name": "Aroma Park",
+    "zip": "60901",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "arthur",
+    "name": "Arthur",
+    "zip": "61911",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "ashkum",
+    "name": "Ashkum",
+    "zip": "60911",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "ashland",
+    "name": "Ashland",
+    "zip": "62612",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "ashmore",
+    "name": "Ashmore",
+    "zip": "61912",
+    "county": "Coles Co."
+  },
+  {
+    "slug": "ashton",
+    "name": "Ashton",
+    "zip": "61006",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "assumption",
+    "name": "Assumption",
+    "zip": "62510",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "astoria",
+    "name": "Astoria",
+    "zip": "61501",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "zip": "62613",
+    "county": "Menard Co."
+  },
+  {
+    "slug": "atkinson",
+    "name": "Atkinson",
+    "zip": "61235",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "atlanta",
+    "name": "Atlanta",
+    "zip": "61723",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "atwood",
+    "name": "Atwood",
+    "zip": "61913",
+    "county": "Piatt Co."
+  },
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "62615",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "augusta",
+    "name": "Augusta",
+    "zip": "62311",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "zip": "60505",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "ava",
+    "name": "Ava",
+    "zip": "62907",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "aviston",
+    "name": "Aviston",
+    "zip": "62216",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "avon",
+    "name": "Avon",
+    "zip": "61415",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "bannockburn",
+    "name": "Bannockburn",
+    "zip": "60015",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "barrington",
+    "name": "Barrington",
+    "zip": "60010",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "barrington-hills",
+    "name": "Barrington Hills",
+    "zip": "60010",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "barry",
+    "name": "Barry",
+    "zip": "62312",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "bartelso",
+    "name": "Bartelso",
+    "zip": "62218",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "bartlett",
+    "name": "Bartlett",
+    "zip": "60103",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "bartonville",
+    "name": "Bartonville",
+    "zip": "61607",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "batavia",
+    "name": "Batavia",
+    "zip": "60539",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "beach-park",
+    "name": "Beach Park",
+    "zip": "60099",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "beardstown",
+    "name": "Beardstown",
+    "zip": "62618",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "beckemeyer",
+    "name": "Beckemeyer",
+    "zip": "62219",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "bedford-park",
+    "name": "Bedford Park",
+    "zip": "60638",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "beecher",
+    "name": "Beecher",
+    "zip": "60401",
+    "county": "Will Co."
+  },
+  {
+    "slug": "belleville",
+    "name": "Belleville",
+    "zip": "62221",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "bellevue",
+    "name": "Bellevue",
+    "zip": "61604",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "bellwood",
+    "name": "Bellwood",
+    "zip": "60104",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "belvidere",
+    "name": "Belvidere",
+    "zip": "61008",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "bement",
+    "name": "Bement",
+    "zip": "61813",
+    "county": "Piatt Co."
+  },
+  {
+    "slug": "benld",
+    "name": "Benld",
+    "zip": "62009",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "bensenville",
+    "name": "Bensenville",
+    "zip": "60106",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "benton",
+    "name": "Benton",
+    "zip": "62812",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "berkeley",
+    "name": "Berkeley",
+    "zip": "60164",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "berwyn",
+    "name": "Berwyn",
+    "zip": "60402",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "bethalto",
+    "name": "Bethalto",
+    "zip": "62010",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "bethany",
+    "name": "Bethany",
+    "zip": "61914",
+    "county": "Moultrie Co."
+  },
+  {
+    "slug": "big-rock",
+    "name": "Big Rock",
+    "zip": "60554",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "bismarck",
+    "name": "Bismarck",
+    "zip": "61814",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "blandinsville",
+    "name": "Blandinsville",
+    "zip": "61420",
+    "county": "McDonough Co."
+  },
+  {
+    "slug": "bloomingdale",
+    "name": "Bloomingdale",
+    "zip": "60108",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "bloomington",
+    "name": "Bloomington",
+    "zip": "61701",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "blue-island",
+    "name": "Blue Island",
+    "zip": "60406",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "blue-mound",
+    "name": "Blue Mound",
+    "zip": "62513",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "bluffs",
+    "name": "Bluffs",
+    "zip": "62621",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "bluford",
+    "name": "Bluford",
+    "zip": "62814",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "bolingbrook",
+    "name": "Bolingbrook",
+    "zip": "60440",
+    "county": "Will Co."
+  },
+  {
+    "slug": "bonfield",
+    "name": "Bonfield",
+    "zip": "60913",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "bonnie-brae",
+    "name": "Bonnie Brae",
+    "zip": "60441",
+    "county": "Will Co."
+  },
+  {
+    "slug": "boulder-hill",
+    "name": "Boulder Hill",
+    "zip": "60538",
+    "county": "Kendall Co."
+  },
+  {
+    "slug": "bourbonnais",
+    "name": "Bourbonnais",
+    "zip": "60914",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "bowen",
+    "name": "Bowen",
+    "zip": "62316",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "braceville",
+    "name": "Braceville",
+    "zip": "60407",
+    "county": "Will Co."
+  },
+  {
+    "slug": "bradford",
+    "name": "Bradford",
+    "zip": "61421",
+    "county": "Stark Co."
+  },
+  {
+    "slug": "bradley",
+    "name": "Bradley",
+    "zip": "60915",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "braidwood",
+    "name": "Braidwood",
+    "zip": "60408",
+    "county": "Will Co."
+  },
+  {
+    "slug": "breese",
+    "name": "Breese",
+    "zip": "62230",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "62417",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "bridgeview",
+    "name": "Bridgeview",
+    "zip": "60455",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "brighton",
+    "name": "Brighton",
+    "zip": "62012",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "brimfield",
+    "name": "Brimfield",
+    "zip": "61517",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "broadview",
+    "name": "Broadview",
+    "zip": "60155",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "brookfield",
+    "name": "Brookfield",
+    "zip": "60513",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "brooklyn",
+    "name": "Brooklyn",
+    "zip": "62059",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "brookport",
+    "name": "Brookport",
+    "zip": "62910",
+    "county": "Massac Co."
+  },
+  {
+    "slug": "brownstown",
+    "name": "Brownstown",
+    "zip": "62418",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "buda",
+    "name": "Buda",
+    "zip": "61314",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "buffalo-grove",
+    "name": "Buffalo Grove",
+    "zip": "60089",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "bull-valley",
+    "name": "Bull Valley",
+    "zip": "60098",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "bunker-hill",
+    "name": "Bunker Hill",
+    "zip": "62014",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "burbank",
+    "name": "Burbank",
+    "zip": "60459",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "burnham",
+    "name": "Burnham",
+    "zip": "60633",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "burr-ridge",
+    "name": "Burr Ridge",
+    "zip": "60527",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "bushnell",
+    "name": "Bushnell",
+    "zip": "61422",
+    "county": "McDonough Co."
+  },
+  {
+    "slug": "byron",
+    "name": "Byron",
+    "zip": "61010",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "cahokia-heights",
+    "name": "Cahokia Heights",
+    "zip": "62207",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "cairo",
+    "name": "Cairo",
+    "zip": "62914",
+    "county": "Alexander Co."
+  },
+  {
+    "slug": "calumet-city",
+    "name": "Calumet City",
+    "zip": "60409",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "calumet-park",
+    "name": "Calumet Park",
+    "zip": "60827",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "camargo",
+    "name": "Camargo",
+    "zip": "61919",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "cambria",
+    "name": "Cambria",
+    "zip": "62918",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "cambridge",
+    "name": "Cambridge",
+    "zip": "61238",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "camp-point",
+    "name": "Camp Point",
+    "zip": "62320",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "campton-hills",
+    "name": "Campton Hills",
+    "zip": "60119",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "candlewick-lake",
+    "name": "Candlewick Lake",
+    "zip": "61065",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "canton",
+    "name": "Canton",
+    "zip": "61520",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "capron",
+    "name": "Capron",
+    "zip": "61012",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "carbon-cliff",
+    "name": "Carbon Cliff",
+    "zip": "61244",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "carbondale",
+    "name": "Carbondale",
+    "zip": "62901",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "carlinville",
+    "name": "Carlinville",
+    "zip": "62626",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "carlock",
+    "name": "Carlock",
+    "zip": "61725",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "carlyle",
+    "name": "Carlyle",
+    "zip": "62231",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "carmi",
+    "name": "Carmi",
+    "zip": "62821",
+    "county": "White Co."
+  },
+  {
+    "slug": "carol-stream",
+    "name": "Carol Stream",
+    "zip": "60188",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "carpentersville",
+    "name": "Carpentersville",
+    "zip": "60110",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "carrier-mills",
+    "name": "Carrier Mills",
+    "zip": "62917",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "carrollton",
+    "name": "Carrollton",
+    "zip": "62016",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "carterville",
+    "name": "Carterville",
+    "zip": "62918",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "carthage",
+    "name": "Carthage",
+    "zip": "62321",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "cary",
+    "name": "Cary",
+    "zip": "60013",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "casey",
+    "name": "Casey",
+    "zip": "62420",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "caseyville",
+    "name": "Caseyville",
+    "zip": "62232",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "catlin",
+    "name": "Catlin",
+    "zip": "61817",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "cedarville",
+    "name": "Cedarville",
+    "zip": "61013",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "central-city",
+    "name": "Central City",
+    "zip": "62801",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "centralia",
+    "name": "Centralia",
+    "zip": "62801",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "cerro-gordo",
+    "name": "Cerro Gordo",
+    "zip": "61818",
+    "county": "Piatt Co."
+  },
+  {
+    "slug": "chadwick",
+    "name": "Chadwick",
+    "zip": "61014",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "champaign",
+    "name": "Champaign",
+    "zip": "61822",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "chandlerville",
+    "name": "Chandlerville",
+    "zip": "62627",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "channahon",
+    "name": "Channahon",
+    "zip": "60450",
+    "county": "Will Co."
+  },
+  {
+    "slug": "channel-lake",
+    "name": "Channel Lake",
+    "zip": "60002",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "chapin",
+    "name": "Chapin",
+    "zip": "62628",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "charleston",
+    "name": "Charleston",
+    "zip": "61920",
+    "county": "Coles Co."
+  },
+  {
+    "slug": "chatham",
+    "name": "Chatham",
+    "zip": "62629",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "chatsworth",
+    "name": "Chatsworth",
+    "zip": "60921",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "chebanse",
+    "name": "Chebanse",
+    "zip": "60922",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "chemung",
+    "name": "Chemung",
+    "zip": "60033",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "chenoa",
+    "name": "Chenoa",
+    "zip": "61726",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "cherry-valley",
+    "name": "Cherry Valley",
+    "zip": "61112",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "62233",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "chicago",
+    "name": "Chicago",
+    "zip": "60018",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "chicago-heights",
+    "name": "Chicago Heights",
+    "zip": "60411",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "chicago-ridge",
+    "name": "Chicago Ridge",
+    "zip": "60415",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "chillicothe",
+    "name": "Chillicothe",
+    "zip": "61523",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "chrisman",
+    "name": "Chrisman",
+    "zip": "61924",
+    "county": "Edgar Co."
+  },
+  {
+    "slug": "christopher",
+    "name": "Christopher",
+    "zip": "62865",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "cicero",
+    "name": "Cicero",
+    "zip": "60804",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "cisne",
+    "name": "Cisne",
+    "zip": "62823",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "cissna-park",
+    "name": "Cissna Park",
+    "zip": "60924",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "clarendon-hills",
+    "name": "Clarendon Hills",
+    "zip": "60514",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "clay-city",
+    "name": "Clay City",
+    "zip": "62824",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "clayton",
+    "name": "Clayton",
+    "zip": "62324",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "clifton",
+    "name": "Clifton",
+    "zip": "60927",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "61727",
+    "county": "De Witt Co."
+  },
+  {
+    "slug": "coal-city",
+    "name": "Coal City",
+    "zip": "60407",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "coal-valley",
+    "name": "Coal Valley",
+    "zip": "61240",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "cobden",
+    "name": "Cobden",
+    "zip": "62920",
+    "county": "Union Co."
+  },
+  {
+    "slug": "coffeen",
+    "name": "Coffeen",
+    "zip": "62017",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "colchester",
+    "name": "Colchester",
+    "zip": "62326",
+    "county": "McDonough Co."
+  },
+  {
+    "slug": "colfax",
+    "name": "Colfax",
+    "zip": "61728",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "collinsville",
+    "name": "Collinsville",
+    "zip": "62234",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "colona",
+    "name": "Colona",
+    "zip": "61241",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "columbia",
+    "name": "Columbia",
+    "zip": "62236",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "como",
+    "name": "Como",
+    "zip": "61081",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "congerville",
+    "name": "Congerville",
+    "zip": "61729",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "cordova",
+    "name": "Cordova",
+    "zip": "61242",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "cortland",
+    "name": "Cortland",
+    "zip": "60112",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "coulterville",
+    "name": "Coulterville",
+    "zip": "62237",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "country-club-hills",
+    "name": "Country Club Hills",
+    "zip": "60478",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "countryside",
+    "name": "Countryside",
+    "zip": "60525",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "coyne-center",
+    "name": "Coyne Center",
+    "zip": "61264",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "crainville",
+    "name": "Crainville",
+    "zip": "62918",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "crest-hill",
+    "name": "Crest Hill",
+    "zip": "60403",
+    "county": "Will Co."
+  },
+  {
+    "slug": "creston",
+    "name": "Creston",
+    "zip": "60113",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "crestwood",
+    "name": "Crestwood",
+    "zip": "60418",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "crete",
+    "name": "Crete",
+    "zip": "60417",
+    "county": "Will Co."
+  },
+  {
+    "slug": "creve-coeur",
+    "name": "Creve Coeur",
+    "zip": "61610",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "crossville",
+    "name": "Crossville",
+    "zip": "62827",
+    "county": "White Co."
+  },
+  {
+    "slug": "crystal-lake",
+    "name": "Crystal Lake",
+    "zip": "60014",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "crystal-lawns",
+    "name": "Crystal Lawns",
+    "zip": "60431",
+    "county": "Will Co."
+  },
+  {
+    "slug": "cuba",
+    "name": "Cuba",
+    "zip": "61427",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "cullom",
+    "name": "Cullom",
+    "zip": "60929",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "dahlgren",
+    "name": "Dahlgren",
+    "zip": "62828",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "dakota",
+    "name": "Dakota",
+    "zip": "61018",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "dallas-city",
+    "name": "Dallas City",
+    "zip": "62330",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "dalton-city",
+    "name": "Dalton City",
+    "zip": "61925",
+    "county": "Moultrie Co."
+  },
+  {
+    "slug": "dalzell",
+    "name": "Dalzell",
+    "zip": "61362",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "damiansville",
+    "name": "Damiansville",
+    "zip": "62215",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "danforth",
+    "name": "Danforth",
+    "zip": "60930",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "danvers",
+    "name": "Danvers",
+    "zip": "61732",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "danville",
+    "name": "Danville",
+    "zip": "61834",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "darien",
+    "name": "Darien",
+    "zip": "60561",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "davis-junction",
+    "name": "Davis Junction",
+    "zip": "61020",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "dawson",
+    "name": "Dawson",
+    "zip": "62520",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "de-pue",
+    "name": "De Pue",
+    "zip": "61322",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "de-soto",
+    "name": "De Soto",
+    "zip": "62924",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "decatur",
+    "name": "Decatur",
+    "zip": "62522",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "deer-creek",
+    "name": "Deer Creek",
+    "zip": "61733",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "deer-park",
+    "name": "Deer Park",
+    "zip": "60010",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "deerfield",
+    "name": "Deerfield",
+    "zip": "60015",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "dekalb",
+    "name": "DeKalb",
+    "zip": "60115",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "delavan",
+    "name": "Delavan",
+    "zip": "61734",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "des-plaines",
+    "name": "Des Plaines",
+    "zip": "60018",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "diamond",
+    "name": "Diamond",
+    "zip": "60481",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "dieterich",
+    "name": "Dieterich",
+    "zip": "62424",
+    "county": "Effingham Co."
+  },
+  {
+    "slug": "divernon",
+    "name": "Divernon",
+    "zip": "62530",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "dix",
+    "name": "Dix",
+    "zip": "62830",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "dixmoor",
+    "name": "Dixmoor",
+    "zip": "60426",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "dixon",
+    "name": "Dixon",
+    "zip": "61021",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "dolton",
+    "name": "Dolton",
+    "zip": "60419",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "dongola",
+    "name": "Dongola",
+    "zip": "62926",
+    "county": "Union Co."
+  },
+  {
+    "slug": "downers-grove",
+    "name": "Downers Grove",
+    "zip": "60515",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "downs",
+    "name": "Downs",
+    "zip": "61705",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "du-quoin",
+    "name": "Du Quoin",
+    "zip": "62832",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "dunlap",
+    "name": "Dunlap",
+    "zip": "61525",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "dupo",
+    "name": "Dupo",
+    "zip": "62240",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "durand",
+    "name": "Durand",
+    "zip": "61024",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "dwight",
+    "name": "Dwight",
+    "zip": "60420",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "earlville",
+    "name": "Earlville",
+    "zip": "60518",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "east-alton",
+    "name": "East Alton",
+    "zip": "62024",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "east-dubuque",
+    "name": "East Dubuque",
+    "zip": "61025",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "east-dundee",
+    "name": "East Dundee",
+    "zip": "60118",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "east-galesburg",
+    "name": "East Galesburg",
+    "zip": "61430",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "east-hazel-crest",
+    "name": "East Hazel Crest",
+    "zip": "60429",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "east-moline",
+    "name": "East Moline",
+    "zip": "61244",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "east-peoria",
+    "name": "East Peoria",
+    "zip": "61611",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "east-st-louis",
+    "name": "East St. Louis",
+    "zip": "62207",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "edinburg",
+    "name": "Edinburg",
+    "zip": "62531",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "edwardsville",
+    "name": "Edwardsville",
+    "zip": "62026",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "effingham",
+    "name": "Effingham",
+    "zip": "62401",
+    "county": "Effingham Co."
+  },
+  {
+    "slug": "el-paso",
+    "name": "El Paso",
+    "zip": "61738",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "elburn",
+    "name": "Elburn",
+    "zip": "60119",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "eldorado",
+    "name": "Eldorado",
+    "zip": "62930",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "60120",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "elizabeth",
+    "name": "Elizabeth",
+    "zip": "61028",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "elk-grove-village",
+    "name": "Elk Grove Village",
+    "zip": "60007",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "elkhart",
+    "name": "Elkhart",
+    "zip": "62634",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "elkville",
+    "name": "Elkville",
+    "zip": "62932",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "elmhurst",
+    "name": "Elmhurst",
+    "zip": "60126",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "elmwood",
+    "name": "Elmwood",
+    "zip": "61529",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "elmwood-park",
+    "name": "Elmwood Park",
+    "zip": "60707",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "elsah",
+    "name": "Elsah",
+    "zip": "62028",
+    "county": "Jersey Co."
+  },
+  {
+    "slug": "elwood",
+    "name": "Elwood",
+    "zip": "60421",
+    "county": "Will Co."
+  },
+  {
+    "slug": "energy",
+    "name": "Energy",
+    "zip": "62933",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "enfield",
+    "name": "Enfield",
+    "zip": "62835",
+    "county": "White Co."
+  },
+  {
+    "slug": "erie",
+    "name": "Erie",
+    "zip": "61250",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "essex",
+    "name": "Essex",
+    "zip": "60935",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "eureka",
+    "name": "Eureka",
+    "zip": "61530",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "evanston",
+    "name": "Evanston",
+    "zip": "60201",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "evansville",
+    "name": "Evansville",
+    "zip": "62242",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "evergreen-park",
+    "name": "Evergreen Park",
+    "zip": "60805",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "fairbury",
+    "name": "Fairbury",
+    "zip": "61739",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "zip": "62837",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "fairmont",
+    "name": "Fairmont",
+    "zip": "60441",
+    "county": "Will Co."
+  },
+  {
+    "slug": "fairmont-city",
+    "name": "Fairmont City",
+    "zip": "62201",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "fairmount",
+    "name": "Fairmount",
+    "zip": "61841",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "fairview-heights",
+    "name": "Fairview Heights",
+    "zip": "62208",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "farina",
+    "name": "Farina",
+    "zip": "62838",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "farmer-city",
+    "name": "Farmer City",
+    "zip": "61842",
+    "county": "De Witt Co."
+  },
+  {
+    "slug": "farmersville",
+    "name": "Farmersville",
+    "zip": "62533",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "farmington",
+    "name": "Farmington",
+    "zip": "61531",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "findlay",
+    "name": "Findlay",
+    "zip": "62534",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "fisher",
+    "name": "Fisher",
+    "zip": "61843",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "fithian",
+    "name": "Fithian",
+    "zip": "61844",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "flanagan",
+    "name": "Flanagan",
+    "zip": "61740",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "flora",
+    "name": "Flora",
+    "zip": "62839",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "flossmoor",
+    "name": "Flossmoor",
+    "zip": "60422",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "ford-heights",
+    "name": "Ford Heights",
+    "zip": "60411",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "forest-lake",
+    "name": "Forest Lake",
+    "zip": "60047",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "forest-park",
+    "name": "Forest Park",
+    "zip": "60130",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "forest-view",
+    "name": "Forest View",
+    "zip": "60402",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "forrest",
+    "name": "Forrest",
+    "zip": "61741",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "forreston",
+    "name": "Forreston",
+    "zip": "61030",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "forsyth",
+    "name": "Forsyth",
+    "zip": "62535",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "fox-lake",
+    "name": "Fox Lake",
+    "zip": "60020",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "fox-lake-hills",
+    "name": "Fox Lake Hills",
+    "zip": "60046",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "fox-river-grove",
+    "name": "Fox River Grove",
+    "zip": "60021",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "frankfort",
+    "name": "Frankfort",
+    "zip": "60423",
+    "county": "Will Co."
+  },
+  {
+    "slug": "frankfort-square",
+    "name": "Frankfort Square",
+    "zip": "60423",
+    "county": "Will Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "62638",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "franklin-grove",
+    "name": "Franklin Grove",
+    "zip": "61031",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "franklin-park",
+    "name": "Franklin Park",
+    "zip": "60131",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "freeburg",
+    "name": "Freeburg",
+    "zip": "62221",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "freeport",
+    "name": "Freeport",
+    "zip": "61032",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "fulton",
+    "name": "Fulton",
+    "zip": "61252",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "gages-lake",
+    "name": "Gages Lake",
+    "zip": "60030",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "galatia",
+    "name": "Galatia",
+    "zip": "62935",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "galena",
+    "name": "Galena",
+    "zip": "61036",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "galesburg",
+    "name": "Galesburg",
+    "zip": "61401",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "galva",
+    "name": "Galva",
+    "zip": "61434",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "garden-prairie",
+    "name": "Garden Prairie",
+    "zip": "61038",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "gardner",
+    "name": "Gardner",
+    "zip": "60424",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "geneseo",
+    "name": "Geneseo",
+    "zip": "61254",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "geneva",
+    "name": "Geneva",
+    "zip": "60134",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "genoa",
+    "name": "Genoa",
+    "zip": "60135",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "zip": "61846",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "german-valley",
+    "name": "German Valley",
+    "zip": "61039",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "germantown",
+    "name": "Germantown",
+    "zip": "62245",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "germantown-hills",
+    "name": "Germantown Hills",
+    "zip": "61548",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "gibson-city",
+    "name": "Gibson City",
+    "zip": "60936",
+    "county": "Ford Co."
+  },
+  {
+    "slug": "gifford",
+    "name": "Gifford",
+    "zip": "61847",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "gilberts",
+    "name": "Gilberts",
+    "zip": "60118",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "gillespie",
+    "name": "Gillespie",
+    "zip": "62033",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "gilman",
+    "name": "Gilman",
+    "zip": "60938",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "girard",
+    "name": "Girard",
+    "zip": "62640",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "glasford",
+    "name": "Glasford",
+    "zip": "61533",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "glen-carbon",
+    "name": "Glen Carbon",
+    "zip": "62034",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "glen-ellyn",
+    "name": "Glen Ellyn",
+    "zip": "60137",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "glencoe",
+    "name": "Glencoe",
+    "zip": "60022",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "glendale-heights",
+    "name": "Glendale Heights",
+    "zip": "60139",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "glenview",
+    "name": "Glenview",
+    "zip": "60025",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "glenwood",
+    "name": "Glenwood",
+    "zip": "60425",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "godfrey",
+    "name": "Godfrey",
+    "zip": "62035",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "godley",
+    "name": "Godley",
+    "zip": "60407",
+    "county": "Will Co."
+  },
+  {
+    "slug": "golconda",
+    "name": "Golconda",
+    "zip": "62938",
+    "county": "Pope Co."
+  },
+  {
+    "slug": "golden",
+    "name": "Golden",
+    "zip": "62339",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "golf",
+    "name": "Golf",
+    "zip": "60029",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "goodfield",
+    "name": "Goodfield",
+    "zip": "61742",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "goreville",
+    "name": "Goreville",
+    "zip": "62972",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "grafton",
+    "name": "Grafton",
+    "zip": "62037",
+    "county": "Jersey Co."
+  },
+  {
+    "slug": "grand-ridge",
+    "name": "Grand Ridge",
+    "zip": "61325",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "grand-tower",
+    "name": "Grand Tower",
+    "zip": "62942",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "grandview",
+    "name": "Grandview",
+    "zip": "62702",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "grandwood-park",
+    "name": "Grandwood Park",
+    "zip": "60031",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "granite-city",
+    "name": "Granite City",
+    "zip": "62048",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "grant-park",
+    "name": "Grant Park",
+    "zip": "60940",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "granville",
+    "name": "Granville",
+    "zip": "61326",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "grayslake",
+    "name": "Grayslake",
+    "zip": "60030",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "grayville",
+    "name": "Grayville",
+    "zip": "62844",
+    "county": "White Co."
+  },
+  {
+    "slug": "green-oaks",
+    "name": "Green Oaks",
+    "zip": "60048",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "green-valley",
+    "name": "Green Valley",
+    "zip": "61534",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "greenfield",
+    "name": "Greenfield",
+    "zip": "62044",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "greenup",
+    "name": "Greenup",
+    "zip": "62428",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "greenview",
+    "name": "Greenview",
+    "zip": "62642",
+    "county": "Menard Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "62246",
+    "county": "Bond Co."
+  },
+  {
+    "slug": "gridley",
+    "name": "Gridley",
+    "zip": "61744",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "griggsville",
+    "name": "Griggsville",
+    "zip": "62340",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "gurnee",
+    "name": "Gurnee",
+    "zip": "60031",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "hainesville",
+    "name": "Hainesville",
+    "zip": "60073",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "hamel",
+    "name": "Hamel",
+    "zip": "62046",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "hamilton",
+    "name": "Hamilton",
+    "zip": "62379",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "hammond",
+    "name": "Hammond",
+    "zip": "61929",
+    "county": "Piatt Co."
+  },
+  {
+    "slug": "hampshire",
+    "name": "Hampshire",
+    "zip": "60140",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "hampton",
+    "name": "Hampton",
+    "zip": "61256",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "hanna-city",
+    "name": "Hanna City",
+    "zip": "61536",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "hanover",
+    "name": "Hanover",
+    "zip": "61041",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "hanover-park",
+    "name": "Hanover Park",
+    "zip": "60133",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "hardin",
+    "name": "Hardin",
+    "zip": "62047",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "harrisburg",
+    "name": "Harrisburg",
+    "zip": "62946",
+    "county": "Saline Co."
+  },
+  {
+    "slug": "harrison",
+    "name": "Harrison",
+    "zip": "62966",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "harristown",
+    "name": "Harristown",
+    "zip": "62522",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "hartford",
+    "name": "Hartford",
+    "zip": "62087",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "harvard",
+    "name": "Harvard",
+    "zip": "60033",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "harvey",
+    "name": "Harvey",
+    "zip": "60426",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "harwood-heights",
+    "name": "Harwood Heights",
+    "zip": "60706",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "havana",
+    "name": "Havana",
+    "zip": "62644",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "hawthorn-woods",
+    "name": "Hawthorn Woods",
+    "zip": "60047",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "hazel-crest",
+    "name": "Hazel Crest",
+    "zip": "60429",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "hebron",
+    "name": "Hebron",
+    "zip": "60034",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "hecker",
+    "name": "Hecker",
+    "zip": "62248",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "hennepin",
+    "name": "Hennepin",
+    "zip": "61327",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "henry",
+    "name": "Henry",
+    "zip": "61537",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "heritage-lake",
+    "name": "Heritage Lake",
+    "zip": "61755",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "herrin",
+    "name": "Herrin",
+    "zip": "62948",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "herscher",
+    "name": "Herscher",
+    "zip": "60941",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "heyworth",
+    "name": "Heyworth",
+    "zip": "61745",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "hickory-hills",
+    "name": "Hickory Hills",
+    "zip": "60457",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "highland",
+    "name": "Highland",
+    "zip": "62249",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "highland-park",
+    "name": "Highland Park",
+    "zip": "60035",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "highwood",
+    "name": "Highwood",
+    "zip": "60040",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "hillcrest",
+    "name": "Hillcrest",
+    "zip": "61068",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "hillsboro",
+    "name": "Hillsboro",
+    "zip": "62051",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "hillsdale",
+    "name": "Hillsdale",
+    "zip": "61257",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "hillside",
+    "name": "Hillside",
+    "zip": "60162",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "hinckley",
+    "name": "Hinckley",
+    "zip": "60520",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "hinsdale",
+    "name": "Hinsdale",
+    "zip": "60521",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "hodgkins",
+    "name": "Hodgkins",
+    "zip": "60480",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "hoffman",
+    "name": "Hoffman",
+    "zip": "62250",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "hoffman-estates",
+    "name": "Hoffman Estates",
+    "zip": "60192",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "holiday-hills",
+    "name": "Holiday Hills",
+    "zip": "60051",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "holiday-shores",
+    "name": "Holiday Shores",
+    "zip": "62025",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "homer",
+    "name": "Homer",
+    "zip": "61849",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "homer-glen",
+    "name": "Homer Glen",
+    "zip": "60491",
+    "county": "Will Co."
+  },
+  {
+    "slug": "hometown",
+    "name": "Hometown",
+    "zip": "60456",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "homewood",
+    "name": "Homewood",
+    "zip": "60430",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "hoopeston",
+    "name": "Hoopeston",
+    "zip": "60942",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "hopedale",
+    "name": "Hopedale",
+    "zip": "61747",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "hopkins-park",
+    "name": "Hopkins Park",
+    "zip": "60958",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "hudson",
+    "name": "Hudson",
+    "zip": "61748",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "huntley",
+    "name": "Huntley",
+    "zip": "60142",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "hurst",
+    "name": "Hurst",
+    "zip": "62949",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "hutsonville",
+    "name": "Hutsonville",
+    "zip": "62433",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "illiopolis",
+    "name": "Illiopolis",
+    "zip": "62539",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "ina",
+    "name": "Ina",
+    "zip": "62846",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "indian-creek",
+    "name": "Indian Creek",
+    "zip": "60061",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "indian-head-park",
+    "name": "Indian Head Park",
+    "zip": "60525",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "industry",
+    "name": "Industry",
+    "zip": "61440",
+    "county": "McDonough Co."
+  },
+  {
+    "slug": "ingalls-park",
+    "name": "Ingalls Park",
+    "zip": "60433",
+    "county": "Will Co."
+  },
+  {
+    "slug": "inverness",
+    "name": "Inverness",
+    "zip": "60010",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "ipava",
+    "name": "Ipava",
+    "zip": "61441",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "irvington",
+    "name": "Irvington",
+    "zip": "62801",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "island-lake",
+    "name": "Island Lake",
+    "zip": "60042",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "itasca",
+    "name": "Itasca",
+    "zip": "60143",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "jacksonville",
+    "name": "Jacksonville",
+    "zip": "62650",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "jerome",
+    "name": "Jerome",
+    "zip": "62704",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "jerseyville",
+    "name": "Jerseyville",
+    "zip": "62052",
+    "county": "Jersey Co."
+  },
+  {
+    "slug": "johnsburg",
+    "name": "Johnsburg",
+    "zip": "60051",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "johnston-city",
+    "name": "Johnston City",
+    "zip": "62951",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "joliet",
+    "name": "Joliet",
+    "zip": "60421",
+    "county": "Will Co."
+  },
+  {
+    "slug": "jonesboro",
+    "name": "Jonesboro",
+    "zip": "62952",
+    "county": "Union Co."
+  },
+  {
+    "slug": "junction-city",
+    "name": "Junction City",
+    "zip": "62882",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "justice",
+    "name": "Justice",
+    "zip": "60458",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "kaneville",
+    "name": "Kaneville",
+    "zip": "60119",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "kankakee",
+    "name": "Kankakee",
+    "zip": "60901",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "kansas",
+    "name": "Kansas",
+    "zip": "61933",
+    "county": "Edgar Co."
+  },
+  {
+    "slug": "keithsburg",
+    "name": "Keithsburg",
+    "zip": "61442",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "kenilworth",
+    "name": "Kenilworth",
+    "zip": "60043",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "kewanee",
+    "name": "Kewanee",
+    "zip": "61443",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "keyesport",
+    "name": "Keyesport",
+    "zip": "62253",
+    "county": "Bond Co."
+  },
+  {
+    "slug": "kildeer",
+    "name": "Kildeer",
+    "zip": "60047",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "kincaid",
+    "name": "Kincaid",
+    "zip": "62540",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "kinmundy",
+    "name": "Kinmundy",
+    "zip": "62854",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "kirkland",
+    "name": "Kirkland",
+    "zip": "60146",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "kirkwood",
+    "name": "Kirkwood",
+    "zip": "61447",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "knollwood",
+    "name": "Knollwood",
+    "zip": "60044",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "knoxville",
+    "name": "Knoxville",
+    "zip": "61448",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "la-grange",
+    "name": "La Grange",
+    "zip": "60525",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "la-grange-park",
+    "name": "La Grange Park",
+    "zip": "60526",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "la-harpe",
+    "name": "La Harpe",
+    "zip": "61450",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "la-moille",
+    "name": "La Moille",
+    "zip": "61330",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "lacon",
+    "name": "Lacon",
+    "zip": "61540",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "ladd",
+    "name": "Ladd",
+    "zip": "61329",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "lake-barrington",
+    "name": "Lake Barrington",
+    "zip": "60010",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lake-bluff",
+    "name": "Lake Bluff",
+    "zip": "60044",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lake-camelot",
+    "name": "Lake Camelot",
+    "zip": "61547",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "lake-carroll",
+    "name": "Lake Carroll",
+    "zip": "61046",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "lake-catherine",
+    "name": "Lake Catherine",
+    "zip": "60002",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lake-forest",
+    "name": "Lake Forest",
+    "zip": "60045",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lake-holiday",
+    "name": "Lake Holiday",
+    "zip": "60548",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "lake-in-the-hills",
+    "name": "Lake in the Hills",
+    "zip": "60156",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "lake-of-the-woods",
+    "name": "Lake of the Woods",
+    "zip": "61853",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "lake-petersburg",
+    "name": "Lake Petersburg",
+    "zip": "62675",
+    "county": "Menard Co."
+  },
+  {
+    "slug": "lake-summerset",
+    "name": "Lake Summerset",
+    "zip": "61019",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "lake-villa",
+    "name": "Lake Villa",
+    "zip": "60046",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lake-zurich",
+    "name": "Lake Zurich",
+    "zip": "60047",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lakemoor",
+    "name": "Lakemoor",
+    "zip": "60051",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "lakewood-shores",
+    "name": "Lakewood Shores",
+    "zip": "60481",
+    "county": "Will Co."
+  },
+  {
+    "slug": "lanark",
+    "name": "Lanark",
+    "zip": "61046",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "lansing",
+    "name": "Lansing",
+    "zip": "60438",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "lasalle",
+    "name": "LaSalle",
+    "zip": "61301",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "lawrenceville",
+    "name": "Lawrenceville",
+    "zip": "62439",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "le-roy",
+    "name": "Le Roy",
+    "zip": "61752",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "lebanon",
+    "name": "Lebanon",
+    "zip": "62254",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "leland",
+    "name": "Leland",
+    "zip": "60531",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "leland-grove",
+    "name": "Leland Grove",
+    "zip": "62704",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "lemont",
+    "name": "Lemont",
+    "zip": "60439",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "lena",
+    "name": "Lena",
+    "zip": "61048",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "lewistown",
+    "name": "Lewistown",
+    "zip": "61542",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "61753",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "libertyville",
+    "name": "Libertyville",
+    "zip": "60048",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lily-lake",
+    "name": "Lily Lake",
+    "zip": "60151",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "limestone",
+    "name": "Limestone",
+    "zip": "60901",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "zip": "62656",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "lincolnshire",
+    "name": "Lincolnshire",
+    "zip": "60069",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lincolnwood",
+    "name": "Lincolnwood",
+    "zip": "60712",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "lindenhurst",
+    "name": "Lindenhurst",
+    "zip": "60046",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lisle",
+    "name": "Lisle",
+    "zip": "60532",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "litchfield",
+    "name": "Litchfield",
+    "zip": "62056",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "livingston",
+    "name": "Livingston",
+    "zip": "62058",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "loami",
+    "name": "Loami",
+    "zip": "62661",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "lockport",
+    "name": "Lockport",
+    "zip": "60441",
+    "county": "Will Co."
+  },
+  {
+    "slug": "lockport-heights",
+    "name": "Lockport Heights",
+    "zip": "60441",
+    "county": "Will Co."
+  },
+  {
+    "slug": "lombard",
+    "name": "Lombard",
+    "zip": "60148",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "long-creek",
+    "name": "Long Creek",
+    "zip": "62521",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "long-grove",
+    "name": "Long Grove",
+    "zip": "60047",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "long-lake",
+    "name": "Long Lake",
+    "zip": "60073",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lost-nation",
+    "name": "Lost Nation",
+    "zip": "61021",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "louisville",
+    "name": "Louisville",
+    "zip": "62858",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "loves-park",
+    "name": "Loves Park",
+    "zip": "61111",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "lovington",
+    "name": "Lovington",
+    "zip": "61937",
+    "county": "Moultrie Co."
+  },
+  {
+    "slug": "lyndon",
+    "name": "Lyndon",
+    "zip": "61261",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "lynwood",
+    "name": "Lynwood",
+    "zip": "60411",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "lyons",
+    "name": "Lyons",
+    "zip": "60534",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "machesney-park",
+    "name": "Machesney Park",
+    "zip": "61115",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "mackinaw",
+    "name": "Mackinaw",
+    "zip": "61755",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "macomb",
+    "name": "Macomb",
+    "zip": "61455",
+    "county": "McDonough Co."
+  },
+  {
+    "slug": "macon",
+    "name": "Macon",
+    "zip": "62544",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "madison",
+    "name": "Madison",
+    "zip": "62048",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "mahomet",
+    "name": "Mahomet",
+    "zip": "61822",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "makanda",
+    "name": "Makanda",
+    "zip": "62958",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "malta",
+    "name": "Malta",
+    "zip": "60150",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "manhattan",
+    "name": "Manhattan",
+    "zip": "60442",
+    "county": "Will Co."
+  },
+  {
+    "slug": "manito",
+    "name": "Manito",
+    "zip": "61546",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "mansfield",
+    "name": "Mansfield",
+    "zip": "61854",
+    "county": "Piatt Co."
+  },
+  {
+    "slug": "manteno",
+    "name": "Manteno",
+    "zip": "60950",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "maple-park",
+    "name": "Maple Park",
+    "zip": "60151",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "marengo",
+    "name": "Marengo",
+    "zip": "60152",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "marine",
+    "name": "Marine",
+    "zip": "62061",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "62959",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "marissa",
+    "name": "Marissa",
+    "zip": "62257",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "markham",
+    "name": "Markham",
+    "zip": "60428",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "maroa",
+    "name": "Maroa",
+    "zip": "61756",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "marquette-heights",
+    "name": "Marquette Heights",
+    "zip": "61554",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "marseilles",
+    "name": "Marseilles",
+    "zip": "61341",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "marshall",
+    "name": "Marshall",
+    "zip": "62441",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "martinsville",
+    "name": "Martinsville",
+    "zip": "62442",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "maryville",
+    "name": "Maryville",
+    "zip": "62062",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "mascoutah",
+    "name": "Mascoutah",
+    "zip": "62258",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "mason-city",
+    "name": "Mason City",
+    "zip": "62664",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "matherville",
+    "name": "Matherville",
+    "zip": "61263",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "matteson",
+    "name": "Matteson",
+    "zip": "60423",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "mattoon",
+    "name": "Mattoon",
+    "zip": "61938",
+    "county": "Coles Co."
+  },
+  {
+    "slug": "maywood",
+    "name": "Maywood",
+    "zip": "60153",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "mazon",
+    "name": "Mazon",
+    "zip": "60444",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "mccullom-lake",
+    "name": "McCullom Lake",
+    "zip": "60050",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "mchenry",
+    "name": "McHenry",
+    "zip": "60050",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "mclean",
+    "name": "McLean",
+    "zip": "61754",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "mcleansboro",
+    "name": "McLeansboro",
+    "zip": "62859",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "mechanicsburg",
+    "name": "Mechanicsburg",
+    "zip": "62545",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "melrose-park",
+    "name": "Melrose Park",
+    "zip": "60160",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "mendon",
+    "name": "Mendon",
+    "zip": "62351",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "mendota",
+    "name": "Mendota",
+    "zip": "61342",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "meredosia",
+    "name": "Meredosia",
+    "zip": "62665",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "merrionette-park",
+    "name": "Merrionette Park",
+    "zip": "60803",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "metamora",
+    "name": "Metamora",
+    "zip": "61548",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "metropolis",
+    "name": "Metropolis",
+    "zip": "62960",
+    "county": "Massac Co."
+  },
+  {
+    "slug": "mettawa",
+    "name": "Mettawa",
+    "zip": "60048",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "midlothian",
+    "name": "Midlothian",
+    "zip": "60445",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "zip": "61264",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "milford",
+    "name": "Milford",
+    "zip": "60953",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "milledgeville",
+    "name": "Milledgeville",
+    "zip": "61051",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "millington",
+    "name": "Millington",
+    "zip": "60537",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "millstadt",
+    "name": "Millstadt",
+    "zip": "62260",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "minier",
+    "name": "Minier",
+    "zip": "61759",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "minonk",
+    "name": "Minonk",
+    "zip": "61760",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "minooka",
+    "name": "Minooka",
+    "zip": "60447",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "mitchell",
+    "name": "Mitchell",
+    "zip": "62040",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "mokena",
+    "name": "Mokena",
+    "zip": "60448",
+    "county": "Will Co."
+  },
+  {
+    "slug": "moline",
+    "name": "Moline",
+    "zip": "61265",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "momence",
+    "name": "Momence",
+    "zip": "60954",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "monee",
+    "name": "Monee",
+    "zip": "60449",
+    "county": "Will Co."
+  },
+  {
+    "slug": "monmouth",
+    "name": "Monmouth",
+    "zip": "61462",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "montgomery",
+    "name": "Montgomery",
+    "zip": "60543",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "monticello",
+    "name": "Monticello",
+    "zip": "61856",
+    "county": "Piatt Co."
+  },
+  {
+    "slug": "morris",
+    "name": "Morris",
+    "zip": "60450",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "morrison",
+    "name": "Morrison",
+    "zip": "61270",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "morrisonville",
+    "name": "Morrisonville",
+    "zip": "62546",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "morton",
+    "name": "Morton",
+    "zip": "61550",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "morton-grove",
+    "name": "Morton Grove",
+    "zip": "60053",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "mound-city",
+    "name": "Mound City",
+    "zip": "62963",
+    "county": "Pulaski Co."
+  },
+  {
+    "slug": "mounds",
+    "name": "Mounds",
+    "zip": "62964",
+    "county": "Pulaski Co."
+  },
+  {
+    "slug": "mount-auburn",
+    "name": "Mount Auburn",
+    "zip": "62547",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "mount-carmel",
+    "name": "Mount Carmel",
+    "zip": "62863",
+    "county": "Wabash Co."
+  },
+  {
+    "slug": "mount-carroll",
+    "name": "Mount Carroll",
+    "zip": "61053",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "mount-morris",
+    "name": "Mount Morris",
+    "zip": "61054",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "mount-olive",
+    "name": "Mount Olive",
+    "zip": "62069",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "mount-prospect",
+    "name": "Mount Prospect",
+    "zip": "60056",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "mount-pulaski",
+    "name": "Mount Pulaski",
+    "zip": "62548",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "mount-sterling",
+    "name": "Mount Sterling",
+    "zip": "62353",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "mount-vernon",
+    "name": "Mount Vernon",
+    "zip": "62864",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "mount-zion",
+    "name": "Mount Zion",
+    "zip": "62521",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "moweaqua",
+    "name": "Moweaqua",
+    "zip": "62550",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "mulberry-grove",
+    "name": "Mulberry Grove",
+    "zip": "62262",
+    "county": "Bond Co."
+  },
+  {
+    "slug": "mundelein",
+    "name": "Mundelein",
+    "zip": "60060",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "murphysboro",
+    "name": "Murphysboro",
+    "zip": "62966",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "murrayville",
+    "name": "Murrayville",
+    "zip": "62668",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "naperville",
+    "name": "Naperville",
+    "zip": "60540",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "nashville",
+    "name": "Nashville",
+    "zip": "62263",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "nauvoo",
+    "name": "Nauvoo",
+    "zip": "62354",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "neoga",
+    "name": "Neoga",
+    "zip": "62447",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "new-athens",
+    "name": "New Athens",
+    "zip": "62264",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "new-baden",
+    "name": "New Baden",
+    "zip": "62265",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "new-berlin",
+    "name": "New Berlin",
+    "zip": "62670",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "new-boston",
+    "name": "New Boston",
+    "zip": "61272",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "new-lenox",
+    "name": "New Lenox",
+    "zip": "60451",
+    "county": "Will Co."
+  },
+  {
+    "slug": "new-milford",
+    "name": "New Milford",
+    "zip": "61109",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "newark",
+    "name": "Newark",
+    "zip": "60541",
+    "county": "Kendall Co."
+  },
+  {
+    "slug": "newman",
+    "name": "Newman",
+    "zip": "61942",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "newton",
+    "name": "Newton",
+    "zip": "62448",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "niantic",
+    "name": "Niantic",
+    "zip": "62551",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "niles",
+    "name": "Niles",
+    "zip": "60714",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "noble",
+    "name": "Noble",
+    "zip": "62868",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "nokomis",
+    "name": "Nokomis",
+    "zip": "62075",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "normal",
+    "name": "Normal",
+    "zip": "61761",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "norridge",
+    "name": "Norridge",
+    "zip": "60706",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "norris-city",
+    "name": "Norris City",
+    "zip": "62869",
+    "county": "White Co."
+  },
+  {
+    "slug": "north-aurora",
+    "name": "North Aurora",
+    "zip": "60542",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "north-barrington",
+    "name": "North Barrington",
+    "zip": "60010",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "north-chicago",
+    "name": "North Chicago",
+    "zip": "60088",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "north-city",
+    "name": "North City",
+    "zip": "62865",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "north-pekin",
+    "name": "North Pekin",
+    "zip": "61554",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "north-riverside",
+    "name": "North Riverside",
+    "zip": "60546",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "north-utica",
+    "name": "North Utica",
+    "zip": "61373",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "northbrook",
+    "name": "Northbrook",
+    "zip": "60062",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "northfield",
+    "name": "Northfield",
+    "zip": "60093",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "northlake",
+    "name": "Northlake",
+    "zip": "60164",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "ofallon",
+    "name": "O'Fallon",
+    "zip": "62269",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "oak-brook",
+    "name": "Oak Brook",
+    "zip": "60523",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "oak-forest",
+    "name": "Oak Forest",
+    "zip": "60452",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "oak-lawn",
+    "name": "Oak Lawn",
+    "zip": "60453",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "oak-park",
+    "name": "Oak Park",
+    "zip": "60301",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "oak-run",
+    "name": "Oak Run",
+    "zip": "61428",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "oakbrook-terrace",
+    "name": "Oakbrook Terrace",
+    "zip": "60181",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "61943",
+    "county": "Coles Co."
+  },
+  {
+    "slug": "oakwood",
+    "name": "Oakwood",
+    "zip": "61858",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "oakwood-hills",
+    "name": "Oakwood Hills",
+    "zip": "60013",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "oblong",
+    "name": "Oblong",
+    "zip": "62449",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "odell",
+    "name": "Odell",
+    "zip": "60460",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "odin",
+    "name": "Odin",
+    "zip": "62870",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "ogden",
+    "name": "Ogden",
+    "zip": "61859",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "oglesby",
+    "name": "Oglesby",
+    "zip": "61348",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "ohio",
+    "name": "Ohio",
+    "zip": "61349",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "okawville",
+    "name": "Okawville",
+    "zip": "62271",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "olive-branch",
+    "name": "Olive Branch",
+    "zip": "62988",
+    "county": "Alexander Co."
+  },
+  {
+    "slug": "olney",
+    "name": "Olney",
+    "zip": "62450",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "olympia-fields",
+    "name": "Olympia Fields",
+    "zip": "60461",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "onarga",
+    "name": "Onarga",
+    "zip": "60955",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "oneida",
+    "name": "Oneida",
+    "zip": "61467",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "oquawka",
+    "name": "Oquawka",
+    "zip": "61469",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "orangeville",
+    "name": "Orangeville",
+    "zip": "61060",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "oreana",
+    "name": "Oreana",
+    "zip": "62554",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "oregon",
+    "name": "Oregon",
+    "zip": "61061",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "orion",
+    "name": "Orion",
+    "zip": "61273",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "orland-hills",
+    "name": "Orland Hills",
+    "zip": "60487",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "orland-park",
+    "name": "Orland Park",
+    "zip": "60467",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "oswego",
+    "name": "Oswego",
+    "zip": "60543",
+    "county": "Kendall Co."
+  },
+  {
+    "slug": "ottawa",
+    "name": "Ottawa",
+    "zip": "61350",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "palatine",
+    "name": "Palatine",
+    "zip": "60074",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "palestine",
+    "name": "Palestine",
+    "zip": "62451",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "palmyra",
+    "name": "Palmyra",
+    "zip": "62674",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "palos-heights",
+    "name": "Palos Heights",
+    "zip": "60463",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "palos-hills",
+    "name": "Palos Hills",
+    "zip": "60465",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "palos-park",
+    "name": "Palos Park",
+    "zip": "60464",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "pana",
+    "name": "Pana",
+    "zip": "62557",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "zip": "61944",
+    "county": "Edgar Co."
+  },
+  {
+    "slug": "park-city",
+    "name": "Park City",
+    "zip": "60085",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "park-forest",
+    "name": "Park Forest",
+    "zip": "60466",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "park-ridge",
+    "name": "Park Ridge",
+    "zip": "60068",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "patoka",
+    "name": "Patoka",
+    "zip": "62875",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "paw-paw",
+    "name": "Paw Paw",
+    "zip": "61353",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "pawnee",
+    "name": "Pawnee",
+    "zip": "62558",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "paxton",
+    "name": "Paxton",
+    "zip": "60957",
+    "county": "Ford Co."
+  },
+  {
+    "slug": "payson",
+    "name": "Payson",
+    "zip": "62360",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "pearl-city",
+    "name": "Pearl City",
+    "zip": "61062",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "pecatonica",
+    "name": "Pecatonica",
+    "zip": "61063",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "pekin",
+    "name": "Pekin",
+    "zip": "61554",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "peoria",
+    "name": "Peoria",
+    "zip": "61625",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "peoria-heights",
+    "name": "Peoria Heights",
+    "zip": "61616",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "peotone",
+    "name": "Peotone",
+    "zip": "60468",
+    "county": "Will Co."
+  },
+  {
+    "slug": "percy",
+    "name": "Percy",
+    "zip": "62272",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "peru",
+    "name": "Peru",
+    "zip": "61354",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "petersburg",
+    "name": "Petersburg",
+    "zip": "62675",
+    "county": "Menard Co."
+  },
+  {
+    "slug": "philo",
+    "name": "Philo",
+    "zip": "61864",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "phoenix",
+    "name": "Phoenix",
+    "zip": "60426",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "pinckneyville",
+    "name": "Pinckneyville",
+    "zip": "62274",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "pingree-grove",
+    "name": "Pingree Grove",
+    "zip": "60140",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "piper-city",
+    "name": "Piper City",
+    "zip": "60959",
+    "county": "Ford Co."
+  },
+  {
+    "slug": "pistakee-highlands",
+    "name": "Pistakee Highlands",
+    "zip": "60050",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "pittsburg",
+    "name": "Pittsburg",
+    "zip": "62974",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "pittsfield",
+    "name": "Pittsfield",
+    "zip": "62363",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "plainfield",
+    "name": "Plainfield",
+    "zip": "60544",
+    "county": "Will Co."
+  },
+  {
+    "slug": "plano",
+    "name": "Plano",
+    "zip": "60545",
+    "county": "Kendall Co."
+  },
+  {
+    "slug": "pleasant-hill",
+    "name": "Pleasant Hill",
+    "zip": "62366",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "pleasant-plains",
+    "name": "Pleasant Plains",
+    "zip": "62677",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "pocahontas",
+    "name": "Pocahontas",
+    "zip": "62275",
+    "county": "Bond Co."
+  },
+  {
+    "slug": "polo",
+    "name": "Polo",
+    "zip": "61064",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "pontiac",
+    "name": "Pontiac",
+    "zip": "61764",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "pontoon-beach",
+    "name": "Pontoon Beach",
+    "zip": "62025",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "poplar-grove",
+    "name": "Poplar Grove",
+    "zip": "61065",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "port-barrington",
+    "name": "Port Barrington",
+    "zip": "60010",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "port-byron",
+    "name": "Port Byron",
+    "zip": "61275",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "posen",
+    "name": "Posen",
+    "zip": "60469",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "potomac",
+    "name": "Potomac",
+    "zip": "61865",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "prairie-grove",
+    "name": "Prairie Grove",
+    "zip": "60014",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "prestbury",
+    "name": "Prestbury",
+    "zip": "60554",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "preston-heights",
+    "name": "Preston Heights",
+    "zip": "60433",
+    "county": "Will Co."
+  },
+  {
+    "slug": "princeton",
+    "name": "Princeton",
+    "zip": "61356",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "princeville",
+    "name": "Princeville",
+    "zip": "61559",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "prophetstown",
+    "name": "Prophetstown",
+    "zip": "61277",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "prospect-heights",
+    "name": "Prospect Heights",
+    "zip": "60070",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "quincy",
+    "name": "Quincy",
+    "zip": "62305",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "ramsey",
+    "name": "Ramsey",
+    "zip": "62080",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "rankin",
+    "name": "Rankin",
+    "zip": "60960",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "rantoul",
+    "name": "Rantoul",
+    "zip": "61866",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "rapids-city",
+    "name": "Rapids City",
+    "zip": "61278",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "raymond",
+    "name": "Raymond",
+    "zip": "62560",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "red-bud",
+    "name": "Red Bud",
+    "zip": "62278",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "reynolds",
+    "name": "Reynolds",
+    "zip": "61264",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "zip": "60071",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "richton-park",
+    "name": "Richton Park",
+    "zip": "60471",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "ridge-farm",
+    "name": "Ridge Farm",
+    "zip": "61870",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "ridgewood",
+    "name": "Ridgewood",
+    "zip": "60432",
+    "county": "Will Co."
+  },
+  {
+    "slug": "ridgway",
+    "name": "Ridgway",
+    "zip": "62979",
+    "county": "Gallatin Co."
+  },
+  {
+    "slug": "ringwood",
+    "name": "Ringwood",
+    "zip": "60072",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "river-forest",
+    "name": "River Forest",
+    "zip": "60305",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "river-grove",
+    "name": "River Grove",
+    "zip": "60171",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "riverdale",
+    "name": "Riverdale",
+    "zip": "60827",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "60546",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "riverton",
+    "name": "Riverton",
+    "zip": "62561",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "riverwoods",
+    "name": "Riverwoods",
+    "zip": "60015",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "roanoke",
+    "name": "Roanoke",
+    "zip": "61561",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "robbins",
+    "name": "Robbins",
+    "zip": "60472",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "robinson",
+    "name": "Robinson",
+    "zip": "62454",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "rochelle",
+    "name": "Rochelle",
+    "zip": "61068",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "62563",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "rock-falls",
+    "name": "Rock Falls",
+    "zip": "61071",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "rock-island",
+    "name": "Rock Island",
+    "zip": "61201",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "rockdale",
+    "name": "Rockdale",
+    "zip": "60436",
+    "county": "Will Co."
+  },
+  {
+    "slug": "rockford",
+    "name": "Rockford",
+    "zip": "61101",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "rockton",
+    "name": "Rockton",
+    "zip": "61072",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "rolling-meadows",
+    "name": "Rolling Meadows",
+    "zip": "60008",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "rome",
+    "name": "Rome",
+    "zip": "61523",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "romeoville",
+    "name": "Romeoville",
+    "zip": "60446",
+    "county": "Will Co."
+  },
+  {
+    "slug": "roodhouse",
+    "name": "Roodhouse",
+    "zip": "62082",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "roscoe",
+    "name": "Roscoe",
+    "zip": "61073",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "roselle",
+    "name": "Roselle",
+    "zip": "60172",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "rosemont",
+    "name": "Rosemont",
+    "zip": "60018",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "roseville",
+    "name": "Roseville",
+    "zip": "61473",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "rosewood-heights",
+    "name": "Rosewood Heights",
+    "zip": "62024",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "rosiclare",
+    "name": "Rosiclare",
+    "zip": "62982",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "rossville",
+    "name": "Rossville",
+    "zip": "60942",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "round-lake",
+    "name": "Round Lake",
+    "zip": "60073",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "round-lake-beach",
+    "name": "Round Lake Beach",
+    "zip": "60073",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "round-lake-heights",
+    "name": "Round Lake Heights",
+    "zip": "60073",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "round-lake-park",
+    "name": "Round Lake Park",
+    "zip": "60073",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "roxana",
+    "name": "Roxana",
+    "zip": "62084",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "royalton",
+    "name": "Royalton",
+    "zip": "62983",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "rushville",
+    "name": "Rushville",
+    "zip": "62681",
+    "county": "Schuyler Co."
+  },
+  {
+    "slug": "salem",
+    "name": "Salem",
+    "zip": "62881",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "san-jose",
+    "name": "San Jose",
+    "zip": "62682",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "sandoval",
+    "name": "Sandoval",
+    "zip": "62882",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "sandwich",
+    "name": "Sandwich",
+    "zip": "60548",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "sauk-village",
+    "name": "Sauk Village",
+    "zip": "60411",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "savanna",
+    "name": "Savanna",
+    "zip": "61074",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "savoy",
+    "name": "Savoy",
+    "zip": "61874",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "saybrook",
+    "name": "Saybrook",
+    "zip": "61770",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "schaumburg",
+    "name": "Schaumburg",
+    "zip": "60193",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "schiller-park",
+    "name": "Schiller Park",
+    "zip": "60176",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "schram-city",
+    "name": "Schram City",
+    "zip": "62049",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "scott-afb",
+    "name": "Scott AFB",
+    "zip": "62225",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "seneca",
+    "name": "Seneca",
+    "zip": "60450",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "sesser",
+    "name": "Sesser",
+    "zip": "62884",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "shabbona",
+    "name": "Shabbona",
+    "zip": "60550",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "shannon",
+    "name": "Shannon",
+    "zip": "61078",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "shawneetown",
+    "name": "Shawneetown",
+    "zip": "62984",
+    "county": "Gallatin Co."
+  },
+  {
+    "slug": "sheffield",
+    "name": "Sheffield",
+    "zip": "61361",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "shelbyville",
+    "name": "Shelbyville",
+    "zip": "62565",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "sheldon",
+    "name": "Sheldon",
+    "zip": "60966",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "sheridan",
+    "name": "Sheridan",
+    "zip": "60551",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "sherman",
+    "name": "Sherman",
+    "zip": "62684",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "sherrard",
+    "name": "Sherrard",
+    "zip": "61281",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "shiloh",
+    "name": "Shiloh",
+    "zip": "62221",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "shipman",
+    "name": "Shipman",
+    "zip": "62685",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "shorewood",
+    "name": "Shorewood",
+    "zip": "60404",
+    "county": "Will Co."
+  },
+  {
+    "slug": "sidell",
+    "name": "Sidell",
+    "zip": "61876",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "sidney",
+    "name": "Sidney",
+    "zip": "61877",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "silvis",
+    "name": "Silvis",
+    "zip": "61244",
+    "county": "Rock Island Co."
+  },
+  {
+    "slug": "skokie",
+    "name": "Skokie",
+    "zip": "60076",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "sleepy-hollow",
+    "name": "Sleepy Hollow",
+    "zip": "60118",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "smithton",
+    "name": "Smithton",
+    "zip": "62220",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "somonauk",
+    "name": "Somonauk",
+    "zip": "60548",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "sorento",
+    "name": "Sorento",
+    "zip": "62086",
+    "county": "Bond Co."
+  },
+  {
+    "slug": "south-barrington",
+    "name": "South Barrington",
+    "zip": "60010",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "south-beloit",
+    "name": "South Beloit",
+    "zip": "61080",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "south-chicago-heights",
+    "name": "South Chicago Heights",
+    "zip": "60475",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "south-elgin",
+    "name": "South Elgin",
+    "zip": "60177",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "south-holland",
+    "name": "South Holland",
+    "zip": "60473",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "south-jacksonville",
+    "name": "South Jacksonville",
+    "zip": "62650",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "south-pekin",
+    "name": "South Pekin",
+    "zip": "61554",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "south-roxana",
+    "name": "South Roxana",
+    "zip": "62087",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "south-wilmington",
+    "name": "South Wilmington",
+    "zip": "60474",
+    "county": "Grundy Co."
+  },
+  {
+    "slug": "southern-view",
+    "name": "Southern View",
+    "zip": "62703",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "sparta",
+    "name": "Sparta",
+    "zip": "62286",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "spaulding",
+    "name": "Spaulding",
+    "zip": "62561",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "spring-grove",
+    "name": "Spring Grove",
+    "zip": "60081",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "spring-valley",
+    "name": "Spring Valley",
+    "zip": "61362",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "62711",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "st-anne",
+    "name": "St. Anne",
+    "zip": "60964",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "st-charles",
+    "name": "St. Charles",
+    "zip": "60175",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "st-david",
+    "name": "St. David",
+    "zip": "61563",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "st-elmo",
+    "name": "St. Elmo",
+    "zip": "62458",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "st-francisville",
+    "name": "St. Francisville",
+    "zip": "62460",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "st-jacob",
+    "name": "St. Jacob",
+    "zip": "62249",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "st-joseph",
+    "name": "St. Joseph",
+    "zip": "61873",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "st-libory",
+    "name": "St. Libory",
+    "zip": "62282",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "st-rose",
+    "name": "St. Rose",
+    "zip": "62230",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "stanford",
+    "name": "Stanford",
+    "zip": "61774",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "staunton",
+    "name": "Staunton",
+    "zip": "62088",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "steeleville",
+    "name": "Steeleville",
+    "zip": "62288",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "steger",
+    "name": "Steger",
+    "zip": "60475",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "sterling",
+    "name": "Sterling",
+    "zip": "61081",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "stewardson",
+    "name": "Stewardson",
+    "zip": "62463",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "stickney",
+    "name": "Stickney",
+    "zip": "60402",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "stillman-valley",
+    "name": "Stillman Valley",
+    "zip": "61084",
+    "county": "Ogle Co."
+  },
+  {
+    "slug": "stockton",
+    "name": "Stockton",
+    "zip": "61085",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "stone-park",
+    "name": "Stone Park",
+    "zip": "60165",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "stonington",
+    "name": "Stonington",
+    "zip": "62567",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "strasburg",
+    "name": "Strasburg",
+    "zip": "62465",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "streamwood",
+    "name": "Streamwood",
+    "zip": "60107",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "streator",
+    "name": "Streator",
+    "zip": "61364",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "stronghurst",
+    "name": "Stronghurst",
+    "zip": "61480",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "sugar-grove",
+    "name": "Sugar Grove",
+    "zip": "60554",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "sullivan",
+    "name": "Sullivan",
+    "zip": "61951",
+    "county": "Moultrie Co."
+  },
+  {
+    "slug": "summit",
+    "name": "Summit",
+    "zip": "60501",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "sumner",
+    "name": "Sumner",
+    "zip": "62466",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "sun-river-terrace",
+    "name": "Sun River Terrace",
+    "zip": "60964",
+    "county": "Kankakee Co."
+  },
+  {
+    "slug": "swansea",
+    "name": "Swansea",
+    "zip": "62226",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "sycamore",
+    "name": "Sycamore",
+    "zip": "60178",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "tallula",
+    "name": "Tallula",
+    "zip": "62688",
+    "county": "Menard Co."
+  },
+  {
+    "slug": "tamaroa",
+    "name": "Tamaroa",
+    "zip": "62888",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "tamms",
+    "name": "Tamms",
+    "zip": "62988",
+    "county": "Alexander Co."
+  },
+  {
+    "slug": "tampico",
+    "name": "Tampico",
+    "zip": "61283",
+    "county": "Whiteside Co."
+  },
+  {
+    "slug": "taylor-springs",
+    "name": "Taylor Springs",
+    "zip": "62089",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "taylorville",
+    "name": "Taylorville",
+    "zip": "62555",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "teutopolis",
+    "name": "Teutopolis",
+    "zip": "62467",
+    "county": "Effingham Co."
+  },
+  {
+    "slug": "thayer",
+    "name": "Thayer",
+    "zip": "62615",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "the-galena-territory",
+    "name": "The Galena Territory",
+    "zip": "61036",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "third-lake",
+    "name": "Third Lake",
+    "zip": "60030",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "thomasboro",
+    "name": "Thomasboro",
+    "zip": "61878",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "thompsonville",
+    "name": "Thompsonville",
+    "zip": "62890",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "thornton",
+    "name": "Thornton",
+    "zip": "60476",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "tilden",
+    "name": "Tilden",
+    "zip": "62292",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "tilton",
+    "name": "Tilton",
+    "zip": "61834",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "timberlane",
+    "name": "Timberlane",
+    "zip": "61008",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "tinley-park",
+    "name": "Tinley Park",
+    "zip": "60477",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "tiskilwa",
+    "name": "Tiskilwa",
+    "zip": "61368",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "toledo",
+    "name": "Toledo",
+    "zip": "62468",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "tolono",
+    "name": "Tolono",
+    "zip": "61880",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "toluca",
+    "name": "Toluca",
+    "zip": "61369",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "tonica",
+    "name": "Tonica",
+    "zip": "61370",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "toulon",
+    "name": "Toulon",
+    "zip": "61483",
+    "county": "Stark Co."
+  },
+  {
+    "slug": "tovey",
+    "name": "Tovey",
+    "zip": "62570",
+    "county": "Christian Co."
+  },
+  {
+    "slug": "tower-hill",
+    "name": "Tower Hill",
+    "zip": "62571",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "tower-lakes",
+    "name": "Tower Lakes",
+    "zip": "60010",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "tremont",
+    "name": "Tremont",
+    "zip": "61568",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "trenton",
+    "name": "Trenton",
+    "zip": "62293",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "trout-valley",
+    "name": "Trout Valley",
+    "zip": "60013",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "zip": "62294",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "tuscola",
+    "name": "Tuscola",
+    "zip": "61953",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "twin-grove",
+    "name": "Twin Grove",
+    "zip": "61705",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "ullin",
+    "name": "Ullin",
+    "zip": "62992",
+    "county": "Pulaski Co."
+  },
+  {
+    "slug": "union",
+    "name": "Union",
+    "zip": "60180",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "university-park",
+    "name": "University Park",
+    "zip": "60484",
+    "county": "Will Co."
+  },
+  {
+    "slug": "urbana",
+    "name": "Urbana",
+    "zip": "61801",
+    "county": "Champaign Co."
+  },
+  {
+    "slug": "ursa",
+    "name": "Ursa",
+    "zip": "62376",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "valier",
+    "name": "Valier",
+    "zip": "62891",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "valmeyer",
+    "name": "Valmeyer",
+    "zip": "62295",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "vandalia",
+    "name": "Vandalia",
+    "zip": "62471",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "venetian-village",
+    "name": "Venetian Village",
+    "zip": "60046",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "venice",
+    "name": "Venice",
+    "zip": "62090",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "vermont",
+    "name": "Vermont",
+    "zip": "61484",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "vernon-hills",
+    "name": "Vernon Hills",
+    "zip": "60061",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "vienna",
+    "name": "Vienna",
+    "zip": "62995",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "villa-grove",
+    "name": "Villa Grove",
+    "zip": "61956",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "villa-park",
+    "name": "Villa Park",
+    "zip": "60181",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "viola",
+    "name": "Viola",
+    "zip": "61486",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "virden",
+    "name": "Virden",
+    "zip": "62690",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "virginia",
+    "name": "Virginia",
+    "zip": "62691",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "volo",
+    "name": "Volo",
+    "zip": "60020",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "wadsworth",
+    "name": "Wadsworth",
+    "zip": "60099",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "walnut",
+    "name": "Walnut",
+    "zip": "61376",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "wamac",
+    "name": "Wamac",
+    "zip": "62801",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "warren",
+    "name": "Warren",
+    "zip": "61087",
+    "county": "Jo Daviess Co."
+  },
+  {
+    "slug": "warrensburg",
+    "name": "Warrensburg",
+    "zip": "62573",
+    "county": "Macon Co."
+  },
+  {
+    "slug": "warrenville",
+    "name": "Warrenville",
+    "zip": "60555",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "warsaw",
+    "name": "Warsaw",
+    "zip": "62379",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "washburn",
+    "name": "Washburn",
+    "zip": "61570",
+    "county": "Woodford Co."
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "zip": "61571",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "washington-park",
+    "name": "Washington Park",
+    "zip": "62204",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "wataga",
+    "name": "Wataga",
+    "zip": "61488",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "waterloo",
+    "name": "Waterloo",
+    "zip": "62298",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "waterman",
+    "name": "Waterman",
+    "zip": "60556",
+    "county": "DeKalb Co."
+  },
+  {
+    "slug": "watseka",
+    "name": "Watseka",
+    "zip": "60970",
+    "county": "Iroquois Co."
+  },
+  {
+    "slug": "watson",
+    "name": "Watson",
+    "zip": "62473",
+    "county": "Effingham Co."
+  },
+  {
+    "slug": "wauconda",
+    "name": "Wauconda",
+    "zip": "60084",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "waukegan",
+    "name": "Waukegan",
+    "zip": "60048",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "62692",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "wayne",
+    "name": "Wayne",
+    "zip": "60184",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "wayne-city",
+    "name": "Wayne City",
+    "zip": "62895",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "wenona",
+    "name": "Wenona",
+    "zip": "61377",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "west-chicago",
+    "name": "West Chicago",
+    "zip": "60185",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "west-city",
+    "name": "West City",
+    "zip": "62812",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "west-dundee",
+    "name": "West Dundee",
+    "zip": "60118",
+    "county": "Kane Co."
+  },
+  {
+    "slug": "west-frankfort",
+    "name": "West Frankfort",
+    "zip": "62896",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "west-peoria",
+    "name": "West Peoria",
+    "zip": "61604",
+    "county": "Peoria Co."
+  },
+  {
+    "slug": "west-salem",
+    "name": "West Salem",
+    "zip": "62476",
+    "county": "Edwards Co."
+  },
+  {
+    "slug": "westchester",
+    "name": "Westchester",
+    "zip": "60154",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "western-springs",
+    "name": "Western Springs",
+    "zip": "60558",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "westfield",
+    "name": "Westfield",
+    "zip": "62474",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "westlake-village",
+    "name": "Westlake Village",
+    "zip": "61088",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "westmont",
+    "name": "Westmont",
+    "zip": "60559",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "westville",
+    "name": "Westville",
+    "zip": "61883",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "wheaton",
+    "name": "Wheaton",
+    "zip": "60187",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "wheeling",
+    "name": "Wheeling",
+    "zip": "60090",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "white-hall",
+    "name": "White Hall",
+    "zip": "62092",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "williamsville",
+    "name": "Williamsville",
+    "zip": "62693",
+    "county": "Sangamon Co."
+  },
+  {
+    "slug": "willisville",
+    "name": "Willisville",
+    "zip": "62997",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "willow-lake",
+    "name": "Willow Lake",
+    "zip": "61032",
+    "county": "Stephenson Co."
+  },
+  {
+    "slug": "willow-springs",
+    "name": "Willow Springs",
+    "zip": "60480",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "willowbrook",
+    "name": "Willowbrook",
+    "zip": "60527",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "wilmette",
+    "name": "Wilmette",
+    "zip": "60091",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "wilmington",
+    "name": "Wilmington",
+    "zip": "60481",
+    "county": "Will Co."
+  },
+  {
+    "slug": "wilsonville",
+    "name": "Wilsonville",
+    "zip": "62093",
+    "county": "Macoupin Co."
+  },
+  {
+    "slug": "winchester",
+    "name": "Winchester",
+    "zip": "62694",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "windsor",
+    "name": "Windsor",
+    "zip": "61957",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "winfield",
+    "name": "Winfield",
+    "zip": "60190",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "winnebago",
+    "name": "Winnebago",
+    "zip": "61088",
+    "county": "Winnebago Co."
+  },
+  {
+    "slug": "winnetka",
+    "name": "Winnetka",
+    "zip": "60093",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "winthrop-harbor",
+    "name": "Winthrop Harbor",
+    "zip": "60096",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "witt",
+    "name": "Witt",
+    "zip": "62094",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "wonder-lake",
+    "name": "Wonder Lake",
+    "zip": "60097",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "wood-dale",
+    "name": "Wood Dale",
+    "zip": "60191",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "wood-river",
+    "name": "Wood River",
+    "zip": "62084",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "woodhull",
+    "name": "Woodhull",
+    "zip": "61490",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "woodlawn",
+    "name": "Woodlawn",
+    "zip": "62898",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "woodridge",
+    "name": "Woodridge",
+    "zip": "60517",
+    "county": "DuPage Co."
+  },
+  {
+    "slug": "woodson",
+    "name": "Woodson",
+    "zip": "62695",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "woodstock",
+    "name": "Woodstock",
+    "zip": "60098",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "worden",
+    "name": "Worden",
+    "zip": "62097",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "worth",
+    "name": "Worth",
+    "zip": "60482",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "wyanet",
+    "name": "Wyanet",
+    "zip": "61379",
+    "county": "Bureau Co."
+  },
+  {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "zip": "61491",
+    "county": "Stark Co."
+  },
+  {
+    "slug": "yates-city",
+    "name": "Yates City",
+    "zip": "61572",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "yorkville",
+    "name": "Yorkville",
+    "zip": "60560",
+    "county": "Kendall Co."
+  },
+  {
+    "slug": "zeigler",
+    "name": "Zeigler",
+    "zip": "62865",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "zion",
+    "name": "Zion",
+    "zip": "60099",
+    "county": "Lake Co."
+  }
+]

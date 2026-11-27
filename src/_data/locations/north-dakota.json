@@ -1,0 +1,602 @@
+[
+  {
+    "slug": "argusville",
+    "name": "Argusville",
+    "zip": "58005",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "ashley",
+    "name": "Ashley",
+    "zip": "58413",
+    "county": "McIntosh Co."
+  },
+  {
+    "slug": "beach",
+    "name": "Beach",
+    "zip": "58621",
+    "county": "Golden Valley Co."
+  },
+  {
+    "slug": "belcourt",
+    "name": "Belcourt",
+    "zip": "58316",
+    "county": "Rolette Co."
+  },
+  {
+    "slug": "belfield",
+    "name": "Belfield",
+    "zip": "58622",
+    "county": "Stark Co."
+  },
+  {
+    "slug": "berthold",
+    "name": "Berthold",
+    "zip": "58718",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "beulah",
+    "name": "Beulah",
+    "zip": "58523",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "bismarck",
+    "name": "Bismarck",
+    "zip": "58505",
+    "county": "Burleigh Co."
+  },
+  {
+    "slug": "bottineau",
+    "name": "Bottineau",
+    "zip": "58318",
+    "county": "Bottineau Co."
+  },
+  {
+    "slug": "bowman",
+    "name": "Bowman",
+    "zip": "58623",
+    "county": "Bowman Co."
+  },
+  {
+    "slug": "burlington",
+    "name": "Burlington",
+    "zip": "58722",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "cando",
+    "name": "Cando",
+    "zip": "58324",
+    "county": "Towner Co."
+  },
+  {
+    "slug": "cannon-ball",
+    "name": "Cannon Ball",
+    "zip": "58528",
+    "county": "Sioux Co."
+  },
+  {
+    "slug": "carrington",
+    "name": "Carrington",
+    "zip": "58421",
+    "county": "Foster Co."
+  },
+  {
+    "slug": "casselton",
+    "name": "Casselton",
+    "zip": "58012",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "cavalier",
+    "name": "Cavalier",
+    "zip": "58220",
+    "county": "Pembina Co."
+  },
+  {
+    "slug": "center",
+    "name": "Center",
+    "zip": "58530",
+    "county": "Oliver Co."
+  },
+  {
+    "slug": "cooperstown",
+    "name": "Cooperstown",
+    "zip": "58425",
+    "county": "Griggs Co."
+  },
+  {
+    "slug": "crosby",
+    "name": "Crosby",
+    "zip": "58730",
+    "county": "Divide Co."
+  },
+  {
+    "slug": "dickinson",
+    "name": "Dickinson",
+    "zip": "58601",
+    "county": "Stark Co."
+  },
+  {
+    "slug": "drayton",
+    "name": "Drayton",
+    "zip": "58225",
+    "county": "Pembina Co."
+  },
+  {
+    "slug": "dunseith",
+    "name": "Dunseith",
+    "zip": "58329",
+    "county": "Rolette Co."
+  },
+  {
+    "slug": "edgeley",
+    "name": "Edgeley",
+    "zip": "58433",
+    "county": "LaMoure Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "58533",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "ellendale",
+    "name": "Ellendale",
+    "zip": "58436",
+    "county": "Dickey Co."
+  },
+  {
+    "slug": "enderlin",
+    "name": "Enderlin",
+    "zip": "58027",
+    "county": "Ransom Co."
+  },
+  {
+    "slug": "fargo",
+    "name": "Fargo",
+    "zip": "58102",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "fessenden",
+    "name": "Fessenden",
+    "zip": "58438",
+    "county": "Wells Co."
+  },
+  {
+    "slug": "fort-totten",
+    "name": "Fort Totten",
+    "zip": "58335",
+    "county": "Benson Co."
+  },
+  {
+    "slug": "garrison",
+    "name": "Garrison",
+    "zip": "58540",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "glen-ullin",
+    "name": "Glen Ullin",
+    "zip": "58631",
+    "county": "Morton Co."
+  },
+  {
+    "slug": "grafton",
+    "name": "Grafton",
+    "zip": "58237",
+    "county": "Walsh Co."
+  },
+  {
+    "slug": "grand-forks",
+    "name": "Grand Forks",
+    "zip": "58202",
+    "county": "Grand Forks Co."
+  },
+  {
+    "slug": "grand-forks-afb",
+    "name": "Grand Forks AFB",
+    "zip": "58205",
+    "county": "Grand Forks Co."
+  },
+  {
+    "slug": "green-acres",
+    "name": "Green Acres",
+    "zip": "58316",
+    "county": "Rolette Co."
+  },
+  {
+    "slug": "gwinner",
+    "name": "Gwinner",
+    "zip": "58040",
+    "county": "Sargent Co."
+  },
+  {
+    "slug": "hankinson",
+    "name": "Hankinson",
+    "zip": "58041",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "harvey",
+    "name": "Harvey",
+    "zip": "58341",
+    "county": "Wells Co."
+  },
+  {
+    "slug": "harwood",
+    "name": "Harwood",
+    "zip": "58042",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "hatton",
+    "name": "Hatton",
+    "zip": "58240",
+    "county": "Traill Co."
+  },
+  {
+    "slug": "hazen",
+    "name": "Hazen",
+    "zip": "58545",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "hebron",
+    "name": "Hebron",
+    "zip": "58638",
+    "county": "Morton Co."
+  },
+  {
+    "slug": "hettinger",
+    "name": "Hettinger",
+    "zip": "58639",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "hillsboro",
+    "name": "Hillsboro",
+    "zip": "58045",
+    "county": "Traill Co."
+  },
+  {
+    "slug": "horace",
+    "name": "Horace",
+    "zip": "58047",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "jamestown",
+    "name": "Jamestown",
+    "zip": "58401",
+    "county": "Stutsman Co."
+  },
+  {
+    "slug": "kenmare",
+    "name": "Kenmare",
+    "zip": "58746",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "killdeer",
+    "name": "Killdeer",
+    "zip": "58640",
+    "county": "Dunn Co."
+  },
+  {
+    "slug": "kindred",
+    "name": "Kindred",
+    "zip": "58051",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "lakota",
+    "name": "Lakota",
+    "zip": "58344",
+    "county": "Nelson Co."
+  },
+  {
+    "slug": "lamoure",
+    "name": "LaMoure",
+    "zip": "58458",
+    "county": "LaMoure Co."
+  },
+  {
+    "slug": "langdon",
+    "name": "Langdon",
+    "zip": "58249",
+    "county": "Cavalier Co."
+  },
+  {
+    "slug": "larimore",
+    "name": "Larimore",
+    "zip": "58251",
+    "county": "Grand Forks Co."
+  },
+  {
+    "slug": "lidgerwood",
+    "name": "Lidgerwood",
+    "zip": "58053",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "zip": "58504",
+    "county": "Burleigh Co."
+  },
+  {
+    "slug": "linton",
+    "name": "Linton",
+    "zip": "58552",
+    "county": "Emmons Co."
+  },
+  {
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "zip": "58054",
+    "county": "Ransom Co."
+  },
+  {
+    "slug": "mandan",
+    "name": "Mandan",
+    "zip": "58554",
+    "county": "Morton Co."
+  },
+  {
+    "slug": "mandaree",
+    "name": "Mandaree",
+    "zip": "58757",
+    "county": "McKenzie Co."
+  },
+  {
+    "slug": "mapleton",
+    "name": "Mapleton",
+    "zip": "58059",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "mayville",
+    "name": "Mayville",
+    "zip": "58257",
+    "county": "Traill Co."
+  },
+  {
+    "slug": "milnor",
+    "name": "Milnor",
+    "zip": "58060",
+    "county": "Sargent Co."
+  },
+  {
+    "slug": "minot",
+    "name": "Minot",
+    "zip": "58707",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "minot-afb",
+    "name": "Minot AFB",
+    "zip": "58705",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "minto",
+    "name": "Minto",
+    "zip": "58261",
+    "county": "Walsh Co."
+  },
+  {
+    "slug": "mohall",
+    "name": "Mohall",
+    "zip": "58761",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "mott",
+    "name": "Mott",
+    "zip": "58646",
+    "county": "Hettinger Co."
+  },
+  {
+    "slug": "napoleon",
+    "name": "Napoleon",
+    "zip": "58561",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "new-england",
+    "name": "New England",
+    "zip": "58647",
+    "county": "Hettinger Co."
+  },
+  {
+    "slug": "new-rockford",
+    "name": "New Rockford",
+    "zip": "58356",
+    "county": "Eddy Co."
+  },
+  {
+    "slug": "new-salem",
+    "name": "New Salem",
+    "zip": "58563",
+    "county": "Morton Co."
+  },
+  {
+    "slug": "new-town",
+    "name": "New Town",
+    "zip": "58763",
+    "county": "Mountrail Co."
+  },
+  {
+    "slug": "northwood",
+    "name": "Northwood",
+    "zip": "58267",
+    "county": "Grand Forks Co."
+  },
+  {
+    "slug": "oakes",
+    "name": "Oakes",
+    "zip": "58474",
+    "county": "Dickey Co."
+  },
+  {
+    "slug": "park-river",
+    "name": "Park River",
+    "zip": "58270",
+    "county": "Walsh Co."
+  },
+  {
+    "slug": "parshall",
+    "name": "Parshall",
+    "zip": "58770",
+    "county": "Mountrail Co."
+  },
+  {
+    "slug": "pembina",
+    "name": "Pembina",
+    "zip": "58271",
+    "county": "Pembina Co."
+  },
+  {
+    "slug": "portland",
+    "name": "Portland",
+    "zip": "58274",
+    "county": "Traill Co."
+  },
+  {
+    "slug": "ray",
+    "name": "Ray",
+    "zip": "58849",
+    "county": "Williams Co."
+  },
+  {
+    "slug": "richardton",
+    "name": "Richardton",
+    "zip": "58652",
+    "county": "Stark Co."
+  },
+  {
+    "slug": "rolla",
+    "name": "Rolla",
+    "zip": "58367",
+    "county": "Rolette Co."
+  },
+  {
+    "slug": "rugby",
+    "name": "Rugby",
+    "zip": "58368",
+    "county": "Pierce Co."
+  },
+  {
+    "slug": "shell-valley",
+    "name": "Shell Valley",
+    "zip": "58316",
+    "county": "Rolette Co."
+  },
+  {
+    "slug": "stanley",
+    "name": "Stanley",
+    "zip": "58784",
+    "county": "Mountrail Co."
+  },
+  {
+    "slug": "steele",
+    "name": "Steele",
+    "zip": "58482",
+    "county": "Kidder Co."
+  },
+  {
+    "slug": "surrey",
+    "name": "Surrey",
+    "zip": "58785",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "thompson",
+    "name": "Thompson",
+    "zip": "58278",
+    "county": "Grand Forks Co."
+  },
+  {
+    "slug": "tioga",
+    "name": "Tioga",
+    "zip": "58852",
+    "county": "Williams Co."
+  },
+  {
+    "slug": "underwood",
+    "name": "Underwood",
+    "zip": "58576",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "valley-city",
+    "name": "Valley City",
+    "zip": "58072",
+    "county": "Barnes Co."
+  },
+  {
+    "slug": "velva",
+    "name": "Velva",
+    "zip": "58790",
+    "county": "McHenry Co."
+  },
+  {
+    "slug": "wahpeton",
+    "name": "Wahpeton",
+    "zip": "58075",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "walhalla",
+    "name": "Walhalla",
+    "zip": "58282",
+    "county": "Pembina Co."
+  },
+  {
+    "slug": "washburn",
+    "name": "Washburn",
+    "zip": "58577",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "watford-city",
+    "name": "Watford City",
+    "zip": "58854",
+    "county": "McKenzie Co."
+  },
+  {
+    "slug": "west-fargo",
+    "name": "West Fargo",
+    "zip": "58078",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "williston",
+    "name": "Williston",
+    "zip": "58801",
+    "county": "Williams Co."
+  },
+  {
+    "slug": "wilton",
+    "name": "Wilton",
+    "zip": "58579",
+    "county": "McLean Co."
+  },
+  {
+    "slug": "wishek",
+    "name": "Wishek",
+    "zip": "58495",
+    "county": "McIntosh Co."
+  },
+  {
+    "slug": "wyndmere",
+    "name": "Wyndmere",
+    "zip": "58081",
+    "county": "Richland Co."
+  }
+]

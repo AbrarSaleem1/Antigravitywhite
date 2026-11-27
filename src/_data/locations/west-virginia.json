@@ -1,0 +1,1418 @@
+[
+  {
+    "slug": "accoville",
+    "name": "Accoville",
+    "zip": "25606",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "addison",
+    "name": "Addison",
+    "zip": "26288",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "alderson",
+    "name": "Alderson",
+    "zip": "24910",
+    "county": "Greenbrier Co."
+  },
+  {
+    "slug": "alum-creek",
+    "name": "Alum Creek",
+    "zip": "25202",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "anmoore",
+    "name": "Anmoore",
+    "zip": "26323",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "ansted",
+    "name": "Ansted",
+    "zip": "25812",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "arthurdale",
+    "name": "Arthurdale",
+    "zip": "26547",
+    "county": "Preston Co."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "zip": "24712",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "barboursville",
+    "name": "Barboursville",
+    "zip": "25504",
+    "county": "Cabell Co."
+  },
+  {
+    "slug": "barrackville",
+    "name": "Barrackville",
+    "zip": "26559",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "bath",
+    "name": "Bath",
+    "zip": "25411",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "beaver",
+    "name": "Beaver",
+    "zip": "25813",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "beckley",
+    "name": "Beckley",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "beech-bottom",
+    "name": "Beech Bottom",
+    "zip": "26030",
+    "county": "Brooke Co."
+  },
+  {
+    "slug": "belington",
+    "name": "Belington",
+    "zip": "26250",
+    "county": "Barbour Co."
+  },
+  {
+    "slug": "belle",
+    "name": "Belle",
+    "zip": "25015",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "belmont",
+    "name": "Belmont",
+    "zip": "26170",
+    "county": "Pleasants Co."
+  },
+  {
+    "slug": "benwood",
+    "name": "Benwood",
+    "zip": "26031",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "bethany",
+    "name": "Bethany",
+    "zip": "26032",
+    "county": "Brooke Co."
+  },
+  {
+    "slug": "bethlehem",
+    "name": "Bethlehem",
+    "zip": "26003",
+    "county": "Ohio Co."
+  },
+  {
+    "slug": "beverly",
+    "name": "Beverly",
+    "zip": "26253",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "blennerhassett",
+    "name": "Blennerhassett",
+    "zip": "26101",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "bluefield",
+    "name": "Bluefield",
+    "zip": "24701",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "bluewell",
+    "name": "Bluewell",
+    "zip": "24701",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "boaz",
+    "name": "Boaz",
+    "zip": "26187",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "bolivar",
+    "name": "Bolivar",
+    "zip": "25425",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "boomer",
+    "name": "Boomer",
+    "zip": "25031",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "bradley",
+    "name": "Bradley",
+    "zip": "25880",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "26330",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "brookhaven",
+    "name": "Brookhaven",
+    "zip": "26508",
+    "county": "Monongalia Co."
+  },
+  {
+    "slug": "bruno",
+    "name": "Bruno",
+    "zip": "25611",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "brush-fork",
+    "name": "Brush Fork",
+    "zip": "24701",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "buckhannon",
+    "name": "Buckhannon",
+    "zip": "26201",
+    "county": "Upshur Co."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "zip": "25033",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "burnsville",
+    "name": "Burnsville",
+    "zip": "26412",
+    "county": "Braxton Co."
+  },
+  {
+    "slug": "capon-bridge",
+    "name": "Capon Bridge",
+    "zip": "26711",
+    "county": "Hampshire Co."
+  },
+  {
+    "slug": "carpendale",
+    "name": "Carpendale",
+    "zip": "26753",
+    "county": "Mineral Co."
+  },
+  {
+    "slug": "cassville",
+    "name": "Cassville",
+    "zip": "26541",
+    "county": "Monongalia Co."
+  },
+  {
+    "slug": "cedar-grove",
+    "name": "Cedar Grove",
+    "zip": "25039",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "ceredo",
+    "name": "Ceredo",
+    "zip": "25704",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "chapmanville",
+    "name": "Chapmanville",
+    "zip": "25508",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "charles-town",
+    "name": "Charles Town",
+    "zip": "25414",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "charleston",
+    "name": "Charleston",
+    "zip": "25387",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "charlton-heights",
+    "name": "Charlton Heights",
+    "zip": "25040",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "chattaroy",
+    "name": "Chattaroy",
+    "zip": "25667",
+    "county": "Mingo Co."
+  },
+  {
+    "slug": "cheat-lake",
+    "name": "Cheat Lake",
+    "zip": "26508",
+    "county": "Monongalia Co."
+  },
+  {
+    "slug": "chelyan",
+    "name": "Chelyan",
+    "zip": "25035",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "chesapeake",
+    "name": "Chesapeake",
+    "zip": "25214",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "26034",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "clarksburg",
+    "name": "Clarksburg",
+    "zip": "26301",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "clay",
+    "name": "Clay",
+    "zip": "25043",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "clearview",
+    "name": "Clearview",
+    "zip": "26003",
+    "county": "Ohio Co."
+  },
+  {
+    "slug": "clendenin",
+    "name": "Clendenin",
+    "zip": "25045",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "coal-city",
+    "name": "Coal City",
+    "zip": "25921",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "coal-fork",
+    "name": "Coal Fork",
+    "zip": "25306",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "cowen",
+    "name": "Cowen",
+    "zip": "26206",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "crab-orchard",
+    "name": "Crab Orchard",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "craigsville",
+    "name": "Craigsville",
+    "zip": "26205",
+    "county": "Nicholas Co."
+  },
+  {
+    "slug": "cross-lanes",
+    "name": "Cross Lanes",
+    "zip": "25313",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "culloden",
+    "name": "Culloden",
+    "zip": "25510",
+    "county": "Cabell Co."
+  },
+  {
+    "slug": "daniels",
+    "name": "Daniels",
+    "zip": "25832",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "danville",
+    "name": "Danville",
+    "zip": "25053",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "davis",
+    "name": "Davis",
+    "zip": "26260",
+    "county": "Tucker Co."
+  },
+  {
+    "slug": "despard",
+    "name": "Despard",
+    "zip": "26301",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "dunbar",
+    "name": "Dunbar",
+    "zip": "25064",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "east-bank",
+    "name": "East Bank",
+    "zip": "25067",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "east-dailey",
+    "name": "East Dailey",
+    "zip": "26253",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "east-view",
+    "name": "East View",
+    "zip": "26301",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "eleanor",
+    "name": "Eleanor",
+    "zip": "25070",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "elizabeth",
+    "name": "Elizabeth",
+    "zip": "26143",
+    "county": "Wirt Co."
+  },
+  {
+    "slug": "elkins",
+    "name": "Elkins",
+    "zip": "26241",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "elkview",
+    "name": "Elkview",
+    "zip": "25071",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "enterprise",
+    "name": "Enterprise",
+    "zip": "26568",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "fairlea",
+    "name": "Fairlea",
+    "zip": "24901",
+    "county": "Greenbrier Co."
+  },
+  {
+    "slug": "fairmont",
+    "name": "Fairmont",
+    "zip": "26554",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "falling-waters",
+    "name": "Falling Waters",
+    "zip": "25419",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "fayetteville",
+    "name": "Fayetteville",
+    "zip": "25840",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "follansbee",
+    "name": "Follansbee",
+    "zip": "26037",
+    "county": "Brooke Co."
+  },
+  {
+    "slug": "fort-ashby",
+    "name": "Fort Ashby",
+    "zip": "26719",
+    "county": "Mineral Co."
+  },
+  {
+    "slug": "fort-gay",
+    "name": "Fort Gay",
+    "zip": "25514",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "gallipolis-ferry",
+    "name": "Gallipolis Ferry",
+    "zip": "25515",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "gary",
+    "name": "Gary",
+    "zip": "24830",
+    "county": "McDowell Co."
+  },
+  {
+    "slug": "gassaway",
+    "name": "Gassaway",
+    "zip": "26624",
+    "county": "Braxton Co."
+  },
+  {
+    "slug": "gauley-bridge",
+    "name": "Gauley Bridge",
+    "zip": "25090",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "ghent",
+    "name": "Ghent",
+    "zip": "25843",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "gilbert-creek",
+    "name": "Gilbert Creek",
+    "zip": "24846",
+    "county": "Mingo Co."
+  },
+  {
+    "slug": "glasgow",
+    "name": "Glasgow",
+    "zip": "25086",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "glen-dale",
+    "name": "Glen Dale",
+    "zip": "26038",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "glenville",
+    "name": "Glenville",
+    "zip": "26351",
+    "county": "Gilmer Co."
+  },
+  {
+    "slug": "grafton",
+    "name": "Grafton",
+    "zip": "26354",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "granville",
+    "name": "Granville",
+    "zip": "26534",
+    "county": "Monongalia Co."
+  },
+  {
+    "slug": "great-cacapon",
+    "name": "Great Cacapon",
+    "zip": "25422",
+    "county": "Morgan Co."
+  },
+  {
+    "slug": "hamlin",
+    "name": "Hamlin",
+    "zip": "25523",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "harrisville",
+    "name": "Harrisville",
+    "zip": "26362",
+    "county": "Ritchie Co."
+  },
+  {
+    "slug": "hartford-city",
+    "name": "Hartford City",
+    "zip": "25247",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "hilltop",
+    "name": "Hilltop",
+    "zip": "25901",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "hinton",
+    "name": "Hinton",
+    "zip": "25951",
+    "county": "Summers Co."
+  },
+  {
+    "slug": "holden",
+    "name": "Holden",
+    "zip": "25625",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "hometown",
+    "name": "Hometown",
+    "zip": "25168",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "hooverson-heights",
+    "name": "Hooverson Heights",
+    "zip": "26037",
+    "county": "Brooke Co."
+  },
+  {
+    "slug": "huntington",
+    "name": "Huntington",
+    "zip": "25703",
+    "county": "Cabell Co."
+  },
+  {
+    "slug": "hurricane",
+    "name": "Hurricane",
+    "zip": "25526",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "idamay",
+    "name": "Idamay",
+    "zip": "26576",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "institute",
+    "name": "Institute",
+    "zip": "25064",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "inwood",
+    "name": "Inwood",
+    "zip": "25428",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "jane-lew",
+    "name": "Jane Lew",
+    "zip": "26378",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "jefferson",
+    "name": "Jefferson",
+    "zip": "25177",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "kenova",
+    "name": "Kenova",
+    "zip": "25530",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "keyser",
+    "name": "Keyser",
+    "zip": "26726",
+    "county": "Mineral Co."
+  },
+  {
+    "slug": "kingwood",
+    "name": "Kingwood",
+    "zip": "26537",
+    "county": "Preston Co."
+  },
+  {
+    "slug": "kopperston",
+    "name": "Kopperston",
+    "zip": "24854",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "lashmeet",
+    "name": "Lashmeet",
+    "zip": "24747",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "lavalette",
+    "name": "Lavalette",
+    "zip": "25535",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "lesage",
+    "name": "Lesage",
+    "zip": "25702",
+    "county": "Cabell Co."
+  },
+  {
+    "slug": "lester",
+    "name": "Lester",
+    "zip": "25865",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "lewisburg",
+    "name": "Lewisburg",
+    "zip": "24901",
+    "county": "Greenbrier Co."
+  },
+  {
+    "slug": "logan",
+    "name": "Logan",
+    "zip": "25601",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "lubeck",
+    "name": "Lubeck",
+    "zip": "26101",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "lumberport",
+    "name": "Lumberport",
+    "zip": "26386",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "mabscott",
+    "name": "Mabscott",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "macarthur",
+    "name": "MacArthur",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "madison",
+    "name": "Madison",
+    "zip": "25130",
+    "county": "Boone Co."
+  },
+  {
+    "slug": "malden",
+    "name": "Malden",
+    "zip": "25306",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "mallory",
+    "name": "Mallory",
+    "zip": "25634",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "man",
+    "name": "Man",
+    "zip": "25617",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "mannington",
+    "name": "Mannington",
+    "zip": "26582",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "marlinton",
+    "name": "Marlinton",
+    "zip": "24954",
+    "county": "Pocahontas Co."
+  },
+  {
+    "slug": "marmet",
+    "name": "Marmet",
+    "zip": "25315",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "martinsburg",
+    "name": "Martinsburg",
+    "zip": "25401",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "mason",
+    "name": "Mason",
+    "zip": "25260",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "masontown",
+    "name": "Masontown",
+    "zip": "26542",
+    "county": "Preston Co."
+  },
+  {
+    "slug": "matewan",
+    "name": "Matewan",
+    "zip": "25688",
+    "county": "Mingo Co."
+  },
+  {
+    "slug": "mcconnell",
+    "name": "McConnell",
+    "zip": "25646",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "mcmechen",
+    "name": "McMechen",
+    "zip": "26040",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "meadow-bridge",
+    "name": "Meadow Bridge",
+    "zip": "25976",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "middlebourne",
+    "name": "Middlebourne",
+    "zip": "26149",
+    "county": "Tyler Co."
+  },
+  {
+    "slug": "mill-creek",
+    "name": "Mill Creek",
+    "zip": "26280",
+    "county": "Randolph Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "25541",
+    "county": "Cabell Co."
+  },
+  {
+    "slug": "mineralwells",
+    "name": "Mineralwells",
+    "zip": "26150",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "monongah",
+    "name": "Monongah",
+    "zip": "26554",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "montcalm",
+    "name": "Montcalm",
+    "zip": "24737",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "montgomery",
+    "name": "Montgomery",
+    "zip": "25136",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "moorefield",
+    "name": "Moorefield",
+    "zip": "26836",
+    "county": "Hardy Co."
+  },
+  {
+    "slug": "morgantown",
+    "name": "Morgantown",
+    "zip": "26501",
+    "county": "Monongalia Co."
+  },
+  {
+    "slug": "moundsville",
+    "name": "Moundsville",
+    "zip": "26041",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "mount-gay-shamrock",
+    "name": "Mount Gay-Shamrock",
+    "zip": "25637",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "mount-hope",
+    "name": "Mount Hope",
+    "zip": "25880",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "mullens",
+    "name": "Mullens",
+    "zip": "25928",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "new-cumberland",
+    "name": "New Cumberland",
+    "zip": "26047",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "new-haven",
+    "name": "New Haven",
+    "zip": "25265",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "new-martinsville",
+    "name": "New Martinsville",
+    "zip": "26155",
+    "county": "Wetzel Co."
+  },
+  {
+    "slug": "newell",
+    "name": "Newell",
+    "zip": "26050",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "nitro",
+    "name": "Nitro",
+    "zip": "25143",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "north-hills",
+    "name": "North Hills",
+    "zip": "26104",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "nutter-fort",
+    "name": "Nutter Fort",
+    "zip": "26301",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "oak-hill",
+    "name": "Oak Hill",
+    "zip": "25879",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "oceana",
+    "name": "Oceana",
+    "zip": "24870",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "paden-city",
+    "name": "Paden City",
+    "zip": "26159",
+    "county": "Wetzel Co."
+  },
+  {
+    "slug": "parkersburg",
+    "name": "Parkersburg",
+    "zip": "26104",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "parsons",
+    "name": "Parsons",
+    "zip": "26287",
+    "county": "Tucker Co."
+  },
+  {
+    "slug": "pea-ridge",
+    "name": "Pea Ridge",
+    "zip": "25705",
+    "county": "Cabell Co."
+  },
+  {
+    "slug": "pennsboro",
+    "name": "Pennsboro",
+    "zip": "26415",
+    "county": "Ritchie Co."
+  },
+  {
+    "slug": "petersburg",
+    "name": "Petersburg",
+    "zip": "26847",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "peterstown",
+    "name": "Peterstown",
+    "zip": "24963",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "philippi",
+    "name": "Philippi",
+    "zip": "26416",
+    "county": "Barbour Co."
+  },
+  {
+    "slug": "piedmont",
+    "name": "Piedmont",
+    "zip": "26750",
+    "county": "Mineral Co."
+  },
+  {
+    "slug": "pinch",
+    "name": "Pinch",
+    "zip": "25071",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "piney-view",
+    "name": "Piney View",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "pleasant-valley",
+    "name": "Pleasant Valley",
+    "zip": "26554",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "poca",
+    "name": "Poca",
+    "zip": "25159",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "point-pleasant",
+    "name": "Point Pleasant",
+    "zip": "25550",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "powellton",
+    "name": "Powellton",
+    "zip": "25118",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "princeton",
+    "name": "Princeton",
+    "zip": "24740",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "prosperity",
+    "name": "Prosperity",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "rainelle",
+    "name": "Rainelle",
+    "zip": "25962",
+    "county": "Greenbrier Co."
+  },
+  {
+    "slug": "rand",
+    "name": "Rand",
+    "zip": "25306",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "ranson",
+    "name": "Ranson",
+    "zip": "25438",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "ravenswood",
+    "name": "Ravenswood",
+    "zip": "26164",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "raysal",
+    "name": "Raysal",
+    "zip": "24879",
+    "county": "McDowell Co."
+  },
+  {
+    "slug": "reedsville",
+    "name": "Reedsville",
+    "zip": "26547",
+    "county": "Preston Co."
+  },
+  {
+    "slug": "richwood",
+    "name": "Richwood",
+    "zip": "26261",
+    "county": "Nicholas Co."
+  },
+  {
+    "slug": "ripley",
+    "name": "Ripley",
+    "zip": "25271",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "rivesville",
+    "name": "Rivesville",
+    "zip": "26588",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "robinette",
+    "name": "Robinette",
+    "zip": "25607",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "romney",
+    "name": "Romney",
+    "zip": "26757",
+    "county": "Hampshire Co."
+  },
+  {
+    "slug": "ronceverte",
+    "name": "Ronceverte",
+    "zip": "24970",
+    "county": "Greenbrier Co."
+  },
+  {
+    "slug": "rowlesburg",
+    "name": "Rowlesburg",
+    "zip": "26425",
+    "county": "Preston Co."
+  },
+  {
+    "slug": "rupert",
+    "name": "Rupert",
+    "zip": "25984",
+    "county": "Greenbrier Co."
+  },
+  {
+    "slug": "salem",
+    "name": "Salem",
+    "zip": "26426",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "shady-spring",
+    "name": "Shady Spring",
+    "zip": "25832",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "shannondale",
+    "name": "Shannondale",
+    "zip": "25425",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "shenandoah-junction",
+    "name": "Shenandoah Junction",
+    "zip": "25442",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "shepherdstown",
+    "name": "Shepherdstown",
+    "zip": "25443",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "shinnston",
+    "name": "Shinnston",
+    "zip": "26431",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "shrewsbury",
+    "name": "Shrewsbury",
+    "zip": "25015",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "sissonville",
+    "name": "Sissonville",
+    "zip": "25320",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "sistersville",
+    "name": "Sistersville",
+    "zip": "26175",
+    "county": "Tyler Co."
+  },
+  {
+    "slug": "smithers",
+    "name": "Smithers",
+    "zip": "25186",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "sophia",
+    "name": "Sophia",
+    "zip": "25921",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "south-charleston",
+    "name": "South Charleston",
+    "zip": "25309",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "spencer",
+    "name": "Spencer",
+    "zip": "25276",
+    "county": "Roane Co."
+  },
+  {
+    "slug": "sprague",
+    "name": "Sprague",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "st-albans",
+    "name": "St. Albans",
+    "zip": "25177",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "st-marys",
+    "name": "St. Marys",
+    "zip": "26170",
+    "county": "Pleasants Co."
+  },
+  {
+    "slug": "stanaford",
+    "name": "Stanaford",
+    "zip": "25801",
+    "county": "Raleigh Co."
+  },
+  {
+    "slug": "star-city",
+    "name": "Star City",
+    "zip": "26505",
+    "county": "Monongalia Co."
+  },
+  {
+    "slug": "stonewood",
+    "name": "Stonewood",
+    "zip": "26301",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "summersville",
+    "name": "Summersville",
+    "zip": "26651",
+    "county": "Nicholas Co."
+  },
+  {
+    "slug": "sutton",
+    "name": "Sutton",
+    "zip": "26601",
+    "county": "Braxton Co."
+  },
+  {
+    "slug": "teays-valley",
+    "name": "Teays Valley",
+    "zip": "25526",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "terra-alta",
+    "name": "Terra Alta",
+    "zip": "26764",
+    "county": "Preston Co."
+  },
+  {
+    "slug": "thomas",
+    "name": "Thomas",
+    "zip": "26260",
+    "county": "Tucker Co."
+  },
+  {
+    "slug": "tornado",
+    "name": "Tornado",
+    "zip": "25177",
+    "county": "Kanawha Co."
+  },
+  {
+    "slug": "triadelphia",
+    "name": "Triadelphia",
+    "zip": "26059",
+    "county": "Ohio Co."
+  },
+  {
+    "slug": "verdunville",
+    "name": "Verdunville",
+    "zip": "25649",
+    "county": "Logan Co."
+  },
+  {
+    "slug": "vienna",
+    "name": "Vienna",
+    "zip": "26105",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "war",
+    "name": "War",
+    "zip": "24892",
+    "county": "McDowell Co."
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "zip": "26181",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "26184",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "wayne",
+    "name": "Wayne",
+    "zip": "25570",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "weirton",
+    "name": "Weirton",
+    "zip": "26062",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "welch",
+    "name": "Welch",
+    "zip": "24878",
+    "county": "McDowell Co."
+  },
+  {
+    "slug": "wellsburg",
+    "name": "Wellsburg",
+    "zip": "26070",
+    "county": "Brooke Co."
+  },
+  {
+    "slug": "west-hamlin",
+    "name": "West Hamlin",
+    "zip": "25571",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "west-liberty",
+    "name": "West Liberty",
+    "zip": "26003",
+    "county": "Ohio Co."
+  },
+  {
+    "slug": "west-union",
+    "name": "West Union",
+    "zip": "26456",
+    "county": "Doddridge Co."
+  },
+  {
+    "slug": "weston",
+    "name": "Weston",
+    "zip": "26452",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "westover",
+    "name": "Westover",
+    "zip": "26546",
+    "county": "Monongalia Co."
+  },
+  {
+    "slug": "wheeling",
+    "name": "Wheeling",
+    "zip": "26003",
+    "county": "Ohio Co."
+  },
+  {
+    "slug": "white-hall",
+    "name": "White Hall",
+    "zip": "26554",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "white-sulphur-springs",
+    "name": "White Sulphur Springs",
+    "zip": "24986",
+    "county": "Greenbrier Co."
+  },
+  {
+    "slug": "wiley-ford",
+    "name": "Wiley Ford",
+    "zip": "26767",
+    "county": "Mineral Co."
+  },
+  {
+    "slug": "williamson",
+    "name": "Williamson",
+    "zip": "25661",
+    "county": "Mingo Co."
+  },
+  {
+    "slug": "williamstown",
+    "name": "Williamstown",
+    "zip": "26187",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "windsor-heights",
+    "name": "Windsor Heights",
+    "zip": "26075",
+    "county": "Brooke Co."
+  },
+  {
+    "slug": "winfield",
+    "name": "Winfield",
+    "zip": "25213",
+    "county": "Putnam Co."
+  }
+]

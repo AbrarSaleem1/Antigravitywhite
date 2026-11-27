@@ -1,0 +1,5060 @@
+[
+  {
+    "slug": "acacia-villas",
+    "name": "Acacia Villas",
+    "zip": "33415",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "alachua",
+    "name": "Alachua",
+    "zip": "32615",
+    "county": "Alachua Co."
+  },
+  {
+    "slug": "alafaya",
+    "name": "Alafaya",
+    "zip": "32825",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "allentown",
+    "name": "Allentown",
+    "zip": "32570",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "altamonte-springs",
+    "name": "Altamonte Springs",
+    "zip": "32714",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "altha",
+    "name": "Altha",
+    "zip": "32421",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "alturas",
+    "name": "Alturas",
+    "zip": "33830",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "alva",
+    "name": "Alva",
+    "zip": "33920",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "andrews",
+    "name": "Andrews",
+    "zip": "32626",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "anna-maria",
+    "name": "Anna Maria",
+    "zip": "34216",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "apalachicola",
+    "name": "Apalachicola",
+    "zip": "32320",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "apollo-beach",
+    "name": "Apollo Beach",
+    "zip": "33573",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "apopka",
+    "name": "Apopka",
+    "zip": "32712",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "arcadia",
+    "name": "Arcadia",
+    "zip": "34266",
+    "county": "DeSoto Co."
+  },
+  {
+    "slug": "archer",
+    "name": "Archer",
+    "zip": "32618",
+    "county": "Alachua Co."
+  },
+  {
+    "slug": "asbury-lake",
+    "name": "Asbury Lake",
+    "zip": "32043",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "astatula",
+    "name": "Astatula",
+    "zip": "34705",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "astor",
+    "name": "Astor",
+    "zip": "32102",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "atlantic-beach",
+    "name": "Atlantic Beach",
+    "zip": "32233",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "atlantis",
+    "name": "Atlantis",
+    "zip": "33462",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "auburndale",
+    "name": "Auburndale",
+    "zip": "33868",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "avalon",
+    "name": "Avalon",
+    "zip": "32583",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "ave-maria",
+    "name": "Ave Maria",
+    "zip": "34142",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "aventura",
+    "name": "Aventura",
+    "zip": "33160",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "avon-park",
+    "name": "Avon Park",
+    "zip": "33825",
+    "county": "Highlands Co."
+  },
+  {
+    "slug": "azalea-park",
+    "name": "Azalea Park",
+    "zip": "32822",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "babson-park",
+    "name": "Babson Park",
+    "zip": "33827",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "bagdad",
+    "name": "Bagdad",
+    "zip": "32583",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "bal-harbour",
+    "name": "Bal Harbour",
+    "zip": "33154",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "baldwin",
+    "name": "Baldwin",
+    "zip": "32234",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "balm",
+    "name": "Balm",
+    "zip": "33598",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "bardmoor",
+    "name": "Bardmoor",
+    "zip": "33777",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "bartow",
+    "name": "Bartow",
+    "zip": "33830",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "bay-harbor-islands",
+    "name": "Bay Harbor Islands",
+    "zip": "33154",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "bay-hill",
+    "name": "Bay Hill",
+    "zip": "32836",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "bay-pines",
+    "name": "Bay Pines",
+    "zip": "33708",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "bayonet-point",
+    "name": "Bayonet Point",
+    "zip": "34668",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "bayshore-gardens",
+    "name": "Bayshore Gardens",
+    "zip": "34207",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "beacon-square",
+    "name": "Beacon Square",
+    "zip": "34691",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "bear-creek",
+    "name": "Bear Creek",
+    "zip": "33707",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "bee-ridge",
+    "name": "Bee Ridge",
+    "zip": "34233",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "bellair-meadowbrook-terrace",
+    "name": "Bellair-Meadowbrook Terrace",
+    "zip": "32073",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "belle-glade",
+    "name": "Belle Glade",
+    "zip": "33430",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "belle-isle",
+    "name": "Belle Isle",
+    "zip": "32809",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "belleair",
+    "name": "Belleair",
+    "zip": "33756",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "belleair-beach",
+    "name": "Belleair Beach",
+    "zip": "33786",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "belleair-bluffs",
+    "name": "Belleair Bluffs",
+    "zip": "33770",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "belleview",
+    "name": "Belleview",
+    "zip": "34420",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "bellview",
+    "name": "Bellview",
+    "zip": "32526",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "berkshire-lakes",
+    "name": "Berkshire Lakes",
+    "zip": "34104",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "beverly-beach",
+    "name": "Beverly Beach",
+    "zip": "32136",
+    "county": "Flagler Co."
+  },
+  {
+    "slug": "beverly-hills",
+    "name": "Beverly Hills",
+    "zip": "34465",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "big-coppitt-key",
+    "name": "Big Coppitt Key",
+    "zip": "33040",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "big-pine-key",
+    "name": "Big Pine Key",
+    "zip": "33043",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "biscayne-gardens",
+    "name": "Biscayne Gardens",
+    "zip": "33162",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "biscayne-park",
+    "name": "Biscayne Park",
+    "zip": "33161",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "bithlo",
+    "name": "Bithlo",
+    "zip": "32820",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "black-diamond",
+    "name": "Black Diamond",
+    "zip": "34461",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "black-hammock",
+    "name": "Black Hammock",
+    "zip": "32765",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "bloomingdale",
+    "name": "Bloomingdale",
+    "zip": "33596",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "blountstown",
+    "name": "Blountstown",
+    "zip": "32424",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "boca-raton",
+    "name": "Boca Raton",
+    "zip": "33496",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "bokeelia",
+    "name": "Bokeelia",
+    "zip": "33922",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "bonifay",
+    "name": "Bonifay",
+    "zip": "32425",
+    "county": "Holmes Co."
+  },
+  {
+    "slug": "bonita-springs",
+    "name": "Bonita Springs",
+    "zip": "33931",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "boulevard-gardens",
+    "name": "Boulevard Gardens",
+    "zip": "33311",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "bowling-green",
+    "name": "Bowling Green",
+    "zip": "33834",
+    "county": "Hardee Co."
+  },
+  {
+    "slug": "boynton-beach",
+    "name": "Boynton Beach",
+    "zip": "33426",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "bradenton",
+    "name": "Bradenton",
+    "zip": "34208",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "bradenton-beach",
+    "name": "Bradenton Beach",
+    "zip": "34217",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "bradfordville",
+    "name": "Bradfordville",
+    "zip": "32312",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "bradley-junction",
+    "name": "Bradley Junction",
+    "zip": "33860",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "brandon",
+    "name": "Brandon",
+    "zip": "33510",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "branford",
+    "name": "Branford",
+    "zip": "32008",
+    "county": "Suwannee Co."
+  },
+  {
+    "slug": "brent",
+    "name": "Brent",
+    "zip": "32503",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "briny-breezes",
+    "name": "Briny Breezes",
+    "zip": "33435",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "bristol",
+    "name": "Bristol",
+    "zip": "32321",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "broadview-park",
+    "name": "Broadview Park",
+    "zip": "33317",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "bronson",
+    "name": "Bronson",
+    "zip": "32621",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "brookridge",
+    "name": "Brookridge",
+    "zip": "34613",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "brooksville",
+    "name": "Brooksville",
+    "zip": "34601",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "33142",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "buckhead-ridge",
+    "name": "Buckhead Ridge",
+    "zip": "34974",
+    "county": "Glades Co."
+  },
+  {
+    "slug": "buckingham",
+    "name": "Buckingham",
+    "zip": "33905",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "buenaventura-lakes",
+    "name": "Buenaventura Lakes",
+    "zip": "34743",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "bunnell",
+    "name": "Bunnell",
+    "zip": "32110",
+    "county": "Flagler Co."
+  },
+  {
+    "slug": "burnt-store-marina",
+    "name": "Burnt Store Marina",
+    "zip": "33955",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "bushnell",
+    "name": "Bushnell",
+    "zip": "33513",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "butler-beach",
+    "name": "Butler Beach",
+    "zip": "32080",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "cabana-colony",
+    "name": "Cabana Colony",
+    "zip": "33410",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "callahan",
+    "name": "Callahan",
+    "zip": "32011",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "callaway",
+    "name": "Callaway",
+    "zip": "32404",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "campbell",
+    "name": "Campbell",
+    "zip": "34746",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "cape-canaveral",
+    "name": "Cape Canaveral",
+    "zip": "32920",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "cape-coral",
+    "name": "Cape Coral",
+    "zip": "33990",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "carrabelle",
+    "name": "Carrabelle",
+    "zip": "32322",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "carrollwood",
+    "name": "Carrollwood",
+    "zip": "33624",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "casselberry",
+    "name": "Casselberry",
+    "zip": "32707",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "cedar-grove",
+    "name": "Cedar Grove",
+    "zip": "32401",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "cedar-key",
+    "name": "Cedar Key",
+    "zip": "32625",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "celebration",
+    "name": "Celebration",
+    "zip": "34747",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "center-hill",
+    "name": "Center Hill",
+    "zip": "33514",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "century",
+    "name": "Century",
+    "zip": "32535",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "chaires",
+    "name": "Chaires",
+    "zip": "32317",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "charlotte-harbor",
+    "name": "Charlotte Harbor",
+    "zip": "33980",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "charlotte-park",
+    "name": "Charlotte Park",
+    "zip": "33950",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "chattahoochee",
+    "name": "Chattahoochee",
+    "zip": "32324",
+    "county": "Gadsden Co."
+  },
+  {
+    "slug": "cheval",
+    "name": "Cheval",
+    "zip": "33558",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "chiefland",
+    "name": "Chiefland",
+    "zip": "32626",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "chipley",
+    "name": "Chipley",
+    "zip": "32428",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "chokoloskee",
+    "name": "Chokoloskee",
+    "zip": "34138",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "christmas",
+    "name": "Christmas",
+    "zip": "32709",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "chuluota",
+    "name": "Chuluota",
+    "zip": "32766",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "chumuckla",
+    "name": "Chumuckla",
+    "zip": "32571",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "cinco-bayou",
+    "name": "Cinco Bayou",
+    "zip": "32548",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "citrus-hills",
+    "name": "Citrus Hills",
+    "zip": "34461",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "citrus-park",
+    "name": "Citrus Park",
+    "zip": "33625",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "citrus-springs",
+    "name": "Citrus Springs",
+    "zip": "34433",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "clarcona",
+    "name": "Clarcona",
+    "zip": "32703",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "clearwater",
+    "name": "Clearwater",
+    "zip": "33759",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "clermont",
+    "name": "Clermont",
+    "zip": "34711",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "33982",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "clewiston",
+    "name": "Clewiston",
+    "zip": "33440",
+    "county": "Hendry Co."
+  },
+  {
+    "slug": "cocoa",
+    "name": "Cocoa",
+    "zip": "32922",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "cocoa-beach",
+    "name": "Cocoa Beach",
+    "zip": "32931",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "cocoa-west",
+    "name": "Cocoa West",
+    "zip": "32922",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "coconut-creek",
+    "name": "Coconut Creek",
+    "zip": "33073",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "coleman",
+    "name": "Coleman",
+    "zip": "33521",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "combee-settlement",
+    "name": "Combee Settlement",
+    "zip": "33801",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "connerton",
+    "name": "Connerton",
+    "zip": "34637",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "conway",
+    "name": "Conway",
+    "zip": "32806",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "cooper-city",
+    "name": "Cooper City",
+    "zip": "33024",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "coral-gables",
+    "name": "Coral Gables",
+    "zip": "33146",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "coral-springs",
+    "name": "Coral Springs",
+    "zip": "33071",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "coral-terrace",
+    "name": "Coral Terrace",
+    "zip": "33144",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "cortez",
+    "name": "Cortez",
+    "zip": "34215",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "cottondale",
+    "name": "Cottondale",
+    "zip": "32431",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "country-club",
+    "name": "Country Club",
+    "zip": "33015",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "country-walk",
+    "name": "Country Walk",
+    "zip": "33196",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "crawfordville",
+    "name": "Crawfordville",
+    "zip": "32327",
+    "county": "Wakulla Co."
+  },
+  {
+    "slug": "crescent-beach",
+    "name": "Crescent Beach",
+    "zip": "32080",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "crescent-city",
+    "name": "Crescent City",
+    "zip": "32112",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "crestview",
+    "name": "Crestview",
+    "zip": "32536",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "crooked-lake-park",
+    "name": "Crooked Lake Park",
+    "zip": "33859",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "cross-city",
+    "name": "Cross City",
+    "zip": "32628",
+    "county": "Dixie Co."
+  },
+  {
+    "slug": "crystal-lake",
+    "name": "Crystal Lake",
+    "zip": "33801",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "crystal-river",
+    "name": "Crystal River",
+    "zip": "34428",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "crystal-springs",
+    "name": "Crystal Springs",
+    "zip": "33540",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "cudjoe-key",
+    "name": "Cudjoe Key",
+    "zip": "33042",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "cutler-bay",
+    "name": "Cutler Bay",
+    "zip": "33190",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "cypress-gardens",
+    "name": "Cypress Gardens",
+    "zip": "33884",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "cypress-lake",
+    "name": "Cypress Lake",
+    "zip": "33919",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "cypress-quarters",
+    "name": "Cypress Quarters",
+    "zip": "34972",
+    "county": "Okeechobee Co."
+  },
+  {
+    "slug": "dade-city",
+    "name": "Dade City",
+    "zip": "33525",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "dade-city-north",
+    "name": "Dade City North",
+    "zip": "33525",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "dania-beach",
+    "name": "Dania Beach",
+    "zip": "33004",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "davenport",
+    "name": "Davenport",
+    "zip": "33844",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "davie",
+    "name": "Davie",
+    "zip": "33324",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "daytona-beach",
+    "name": "Daytona Beach",
+    "zip": "32124",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "daytona-beach-shores",
+    "name": "Daytona Beach Shores",
+    "zip": "32118",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "de-leon-springs",
+    "name": "De Leon Springs",
+    "zip": "32720",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "debary",
+    "name": "DeBary",
+    "zip": "32713",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "deerfield-beach",
+    "name": "Deerfield Beach",
+    "zip": "33442",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "defuniak-springs",
+    "name": "DeFuniak Springs",
+    "zip": "32433",
+    "county": "Walton Co."
+  },
+  {
+    "slug": "deland",
+    "name": "DeLand",
+    "zip": "32724",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "deland-southwest",
+    "name": "DeLand Southwest",
+    "zip": "32720",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "delray-beach",
+    "name": "Delray Beach",
+    "zip": "33445",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "deltona",
+    "name": "Deltona",
+    "zip": "32725",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "desoto-acres",
+    "name": "Desoto Acres",
+    "zip": "34234",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "desoto-lakes",
+    "name": "Desoto Lakes",
+    "zip": "34235",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "destin",
+    "name": "Destin",
+    "zip": "32541",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "doctor-phillips",
+    "name": "Doctor Phillips",
+    "zip": "32836",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "doral",
+    "name": "Doral",
+    "zip": "33178",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "zip": "33527",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "duck-key",
+    "name": "Duck Key",
+    "zip": "33050",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "dundee",
+    "name": "Dundee",
+    "zip": "33898",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "dunedin",
+    "name": "Dunedin",
+    "zip": "34698",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "dunnellon",
+    "name": "Dunnellon",
+    "zip": "34432",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "eagle-lake",
+    "name": "Eagle Lake",
+    "zip": "33880",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "east-bronson",
+    "name": "East Bronson",
+    "zip": "32621",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "east-lake",
+    "name": "East Lake",
+    "zip": "34677",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "east-lake-orient-park",
+    "name": "East Lake-Orient Park",
+    "zip": "33637",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "east-milton",
+    "name": "East Milton",
+    "zip": "32583",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "east-palatka",
+    "name": "East Palatka",
+    "zip": "32131",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "east-williston",
+    "name": "East Williston",
+    "zip": "32696",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "eastpoint",
+    "name": "Eastpoint",
+    "zip": "32328",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "eatonville",
+    "name": "Eatonville",
+    "zip": "32751",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "edgewater",
+    "name": "Edgewater",
+    "zip": "32141",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "edgewood",
+    "name": "Edgewood",
+    "zip": "32806",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "eglin-afb",
+    "name": "Eglin AFB",
+    "zip": "32542",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "egypt-lake-leto",
+    "name": "Egypt Lake-Leto",
+    "zip": "33614",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "el-portal",
+    "name": "El Portal",
+    "zip": "33138",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "elfers",
+    "name": "Elfers",
+    "zip": "34690",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "ellenton",
+    "name": "Ellenton",
+    "zip": "34222",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "englewood",
+    "name": "Englewood",
+    "zip": "34223",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "ensley",
+    "name": "Ensley",
+    "zip": "32514",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "estero",
+    "name": "Estero",
+    "zip": "33967",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "eustis",
+    "name": "Eustis",
+    "zip": "32726",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "fairview-shores",
+    "name": "Fairview Shores",
+    "zip": "32804",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "fanning-springs",
+    "name": "Fanning Springs",
+    "zip": "32693",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "feather-sound",
+    "name": "Feather Sound",
+    "zip": "33762",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "fellsmere",
+    "name": "Fellsmere",
+    "zip": "32948",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "fern-park",
+    "name": "Fern Park",
+    "zip": "32751",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "fernandina-beach",
+    "name": "Fernandina Beach",
+    "zip": "32034",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "ferry-pass",
+    "name": "Ferry Pass",
+    "zip": "32504",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "fish-hawk",
+    "name": "Fish Hawk",
+    "zip": "33547",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "five-points",
+    "name": "Five Points",
+    "zip": "32055",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "flagler-beach",
+    "name": "Flagler Beach",
+    "zip": "32136",
+    "county": "Flagler Co."
+  },
+  {
+    "slug": "flagler-estates",
+    "name": "Flagler Estates",
+    "zip": "32145",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "fleming-island",
+    "name": "Fleming Island",
+    "zip": "32003",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "floral-city",
+    "name": "Floral City",
+    "zip": "34436",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "florida-city",
+    "name": "Florida City",
+    "zip": "33034",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "florida-gulf-coast-university",
+    "name": "Florida Gulf Coast University",
+    "zip": "33965",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "florida-ridge",
+    "name": "Florida Ridge",
+    "zip": "32962",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "forest-city",
+    "name": "Forest City",
+    "zip": "32714",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "fort-braden",
+    "name": "Fort Braden",
+    "zip": "32310",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "fort-denaud",
+    "name": "Fort Denaud",
+    "zip": "33935",
+    "county": "Hendry Co."
+  },
+  {
+    "slug": "fort-lauderdale",
+    "name": "Fort Lauderdale",
+    "zip": "33301",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "fort-meade",
+    "name": "Fort Meade",
+    "zip": "33841",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "fort-myers",
+    "name": "Fort Myers",
+    "zip": "33913",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "fort-myers-beach",
+    "name": "Fort Myers Beach",
+    "zip": "33931",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "fort-myers-shores",
+    "name": "Fort Myers Shores",
+    "zip": "33905",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "fort-pierce",
+    "name": "Fort Pierce",
+    "zip": "34949",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "fort-pierce-north",
+    "name": "Fort Pierce North",
+    "zip": "34947",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "fort-pierce-south",
+    "name": "Fort Pierce South",
+    "zip": "34982",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "fort-walton-beach",
+    "name": "Fort Walton Beach",
+    "zip": "32548",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "fort-white",
+    "name": "Fort White",
+    "zip": "32038",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "fountainebleau",
+    "name": "Fountainebleau",
+    "zip": "33172",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "franklin-park",
+    "name": "Franklin Park",
+    "zip": "33311",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "freeport",
+    "name": "Freeport",
+    "zip": "32439",
+    "county": "Walton Co."
+  },
+  {
+    "slug": "frostproof",
+    "name": "Frostproof",
+    "zip": "33827",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "fruit-cove",
+    "name": "Fruit Cove",
+    "zip": "32259",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "fruitland-park",
+    "name": "Fruitland Park",
+    "zip": "34731",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "fruitville",
+    "name": "Fruitville",
+    "zip": "34232",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "fuller-heights",
+    "name": "Fuller Heights",
+    "zip": "33860",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "fussels-corner",
+    "name": "Fussels Corner",
+    "zip": "33801",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "gainesville",
+    "name": "Gainesville",
+    "zip": "32608",
+    "county": "Alachua Co."
+  },
+  {
+    "slug": "garden-grove",
+    "name": "Garden Grove",
+    "zip": "34604",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "gateway",
+    "name": "Gateway",
+    "zip": "33913",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "geneva",
+    "name": "Geneva",
+    "zip": "32732",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "gibsonton",
+    "name": "Gibsonton",
+    "zip": "33534",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "gifford",
+    "name": "Gifford",
+    "zip": "32967",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "gladeview",
+    "name": "Gladeview",
+    "zip": "33147",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "glen-st-mary",
+    "name": "Glen St. Mary",
+    "zip": "32040",
+    "county": "Baker Co."
+  },
+  {
+    "slug": "glencoe",
+    "name": "Glencoe",
+    "zip": "32168",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "glenvar-heights",
+    "name": "Glenvar Heights",
+    "zip": "33143",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "golden-beach",
+    "name": "Golden Beach",
+    "zip": "33160",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "golden-gate",
+    "name": "Golden Gate",
+    "zip": "34116",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "goldenrod",
+    "name": "Goldenrod",
+    "zip": "32792",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "gonzalez",
+    "name": "Gonzalez",
+    "zip": "32533",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "gotha",
+    "name": "Gotha",
+    "zip": "34734",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "goulding",
+    "name": "Goulding",
+    "zip": "32503",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "goulds",
+    "name": "Goulds",
+    "zip": "33170",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "graceville",
+    "name": "Graceville",
+    "zip": "32440",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "grand-ridge",
+    "name": "Grand Ridge",
+    "zip": "32442",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "grant-valkaria",
+    "name": "Grant-Valkaria",
+    "zip": "32909",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "green-cove-springs",
+    "name": "Green Cove Springs",
+    "zip": "32043",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "greenacres",
+    "name": "Greenacres",
+    "zip": "33413",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "greenbriar",
+    "name": "Greenbriar",
+    "zip": "33763",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "greensboro",
+    "name": "Greensboro",
+    "zip": "32351",
+    "county": "Gadsden Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "32331",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "32443",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "grenelefe",
+    "name": "Grenelefe",
+    "zip": "33844",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "gretna",
+    "name": "Gretna",
+    "zip": "32351",
+    "county": "Gadsden Co."
+  },
+  {
+    "slug": "grove-city",
+    "name": "Grove City",
+    "zip": "34224",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "groveland",
+    "name": "Groveland",
+    "zip": "34736",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "gulf-breeze",
+    "name": "Gulf Breeze",
+    "zip": "32561",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "gulf-stream",
+    "name": "Gulf Stream",
+    "zip": "33483",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "gulfport",
+    "name": "Gulfport",
+    "zip": "33707",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "gun-club-estates",
+    "name": "Gun Club Estates",
+    "zip": "33406",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "haines-city",
+    "name": "Haines City",
+    "zip": "33844",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "hallandale-beach",
+    "name": "Hallandale Beach",
+    "zip": "33009",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "harbor-bluffs",
+    "name": "Harbor Bluffs",
+    "zip": "33770",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "harbour-heights",
+    "name": "Harbour Heights",
+    "zip": "33983",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "harlem",
+    "name": "Harlem",
+    "zip": "33440",
+    "county": "Hendry Co."
+  },
+  {
+    "slug": "harlem-heights",
+    "name": "Harlem Heights",
+    "zip": "33908",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "harold",
+    "name": "Harold",
+    "zip": "32583",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "hastings",
+    "name": "Hastings",
+    "zip": "32145",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "havana",
+    "name": "Havana",
+    "zip": "32333",
+    "county": "Gadsden Co."
+  },
+  {
+    "slug": "haverhill",
+    "name": "Haverhill",
+    "zip": "33415",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "hawthorne",
+    "name": "Hawthorne",
+    "zip": "32640",
+    "county": "Alachua Co."
+  },
+  {
+    "slug": "heathrow",
+    "name": "Heathrow",
+    "zip": "32746",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "heritage-bay",
+    "name": "Heritage Bay",
+    "zip": "34120",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "heritage-pines",
+    "name": "Heritage Pines",
+    "zip": "34667",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "hernando",
+    "name": "Hernando",
+    "zip": "34434",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "hernando-beach",
+    "name": "Hernando Beach",
+    "zip": "34607",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "hialeah",
+    "name": "Hialeah",
+    "zip": "33014",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "hialeah-gardens",
+    "name": "Hialeah Gardens",
+    "zip": "33016",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "high-point",
+    "name": "High Point",
+    "zip": "34613",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "high-springs",
+    "name": "High Springs",
+    "zip": "32643",
+    "county": "Alachua Co."
+  },
+  {
+    "slug": "highland-beach",
+    "name": "Highland Beach",
+    "zip": "33487",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "highland-city",
+    "name": "Highland City",
+    "zip": "33812",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "hill-n-dale",
+    "name": "Hill 'n Dale",
+    "zip": "34602",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "hilliard",
+    "name": "Hilliard",
+    "zip": "32046",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "hillsboro-beach",
+    "name": "Hillsboro Beach",
+    "zip": "33062",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "hobe-sound",
+    "name": "Hobe Sound",
+    "zip": "33455",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "holden-heights",
+    "name": "Holden Heights",
+    "zip": "32805",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "holden-lakes",
+    "name": "Holden Lakes",
+    "zip": "32805",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "holiday",
+    "name": "Holiday",
+    "zip": "34691",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "holley",
+    "name": "Holley",
+    "zip": "32566",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "holly-hill",
+    "name": "Holly Hill",
+    "zip": "32117",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "hollywood",
+    "name": "Hollywood",
+    "zip": "33024",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "holmes-beach",
+    "name": "Holmes Beach",
+    "zip": "34217",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "homestead",
+    "name": "Homestead",
+    "zip": "33035",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "homestead-base",
+    "name": "Homestead Base",
+    "zip": "33039",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "homosassa",
+    "name": "Homosassa",
+    "zip": "34487",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "homosassa-springs",
+    "name": "Homosassa Springs",
+    "zip": "34446",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "horizon-west",
+    "name": "Horizon West",
+    "zip": "34787",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "hosford",
+    "name": "Hosford",
+    "zip": "32334",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "howey-in-the-hills",
+    "name": "Howey-in-the-Hills",
+    "zip": "34737",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "hudson",
+    "name": "Hudson",
+    "zip": "34667",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "hunters-creek",
+    "name": "Hunters Creek",
+    "zip": "32837",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "hurlburt-field",
+    "name": "Hurlburt Field",
+    "zip": "32544",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "hutchinson-island-south",
+    "name": "Hutchinson Island South",
+    "zip": "34957",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "hypoluxo",
+    "name": "Hypoluxo",
+    "zip": "33462",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "immokalee",
+    "name": "Immokalee",
+    "zip": "34142",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "indialantic",
+    "name": "Indialantic",
+    "zip": "32903",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "indian-harbour-beach",
+    "name": "Indian Harbour Beach",
+    "zip": "32937",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "indian-lake-estates",
+    "name": "Indian Lake Estates",
+    "zip": "33898",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "indian-river-estates",
+    "name": "Indian River Estates",
+    "zip": "34982",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "indian-river-shores",
+    "name": "Indian River Shores",
+    "zip": "32963",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "indian-rocks-beach",
+    "name": "Indian Rocks Beach",
+    "zip": "33785",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "indian-shores",
+    "name": "Indian Shores",
+    "zip": "33785",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "indiantown",
+    "name": "Indiantown",
+    "zip": "34956",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "inglis",
+    "name": "Inglis",
+    "zip": "34449",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "interlachen",
+    "name": "Interlachen",
+    "zip": "32148",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "inverness",
+    "name": "Inverness",
+    "zip": "34450",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "inverness-highlands-north",
+    "name": "Inverness Highlands North",
+    "zip": "34453",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "inverness-highlands-south",
+    "name": "Inverness Highlands South",
+    "zip": "34452",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "inwood",
+    "name": "Inwood",
+    "zip": "33881",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "iona",
+    "name": "Iona",
+    "zip": "33908",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "islamorada-village-of-islands",
+    "name": "Islamorada, Village of Islands",
+    "zip": "33036",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "island-walk",
+    "name": "Island Walk",
+    "zip": "34119",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "ives-estates",
+    "name": "Ives Estates",
+    "zip": "33179",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "jacksonville",
+    "name": "Jacksonville",
+    "zip": "32224",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "jacksonville-beach",
+    "name": "Jacksonville Beach",
+    "zip": "32250",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "jan-phyl-village",
+    "name": "Jan Phyl Village",
+    "zip": "33880",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "jasmine-estates",
+    "name": "Jasmine Estates",
+    "zip": "34668",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "zip": "32052",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "jay",
+    "name": "Jay",
+    "zip": "32565",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "jennings",
+    "name": "Jennings",
+    "zip": "32053",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "jensen-beach",
+    "name": "Jensen Beach",
+    "zip": "34957",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "june-park",
+    "name": "June Park",
+    "zip": "32904",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "juno-beach",
+    "name": "Juno Beach",
+    "zip": "33408",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "juno-ridge",
+    "name": "Juno Ridge",
+    "zip": "33408",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "jupiter",
+    "name": "Jupiter",
+    "zip": "33477",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "jupiter-farms",
+    "name": "Jupiter Farms",
+    "zip": "33478",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "jupiter-island",
+    "name": "Jupiter Island",
+    "zip": "33455",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "kathleen",
+    "name": "Kathleen",
+    "zip": "33810",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "kendale-lakes",
+    "name": "Kendale Lakes",
+    "zip": "33175",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "kendall",
+    "name": "Kendall",
+    "zip": "33173",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "kendall-west",
+    "name": "Kendall West",
+    "zip": "33193",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "kenneth-city",
+    "name": "Kenneth City",
+    "zip": "33709",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "kensington-park",
+    "name": "Kensington Park",
+    "zip": "34235",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "kenwood-estates",
+    "name": "Kenwood Estates",
+    "zip": "33461",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "key-biscayne",
+    "name": "Key Biscayne",
+    "zip": "33149",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "key-colony-beach",
+    "name": "Key Colony Beach",
+    "zip": "33051",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "key-largo",
+    "name": "Key Largo",
+    "zip": "33037",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "key-vista",
+    "name": "Key Vista",
+    "zip": "34691",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "key-west",
+    "name": "Key West",
+    "zip": "33040",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "keystone",
+    "name": "Keystone",
+    "zip": "33626",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "keystone-heights",
+    "name": "Keystone Heights",
+    "zip": "32656",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "kissimmee",
+    "name": "Kissimmee",
+    "zip": "34743",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "labelle",
+    "name": "LaBelle",
+    "zip": "33935",
+    "county": "Hendry Co."
+  },
+  {
+    "slug": "lacoochee",
+    "name": "Lacoochee",
+    "zip": "33523",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "lady-lake",
+    "name": "Lady Lake",
+    "zip": "32159",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "laguna-beach",
+    "name": "Laguna Beach",
+    "zip": "32413",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "lake-alfred",
+    "name": "Lake Alfred",
+    "zip": "33850",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "lake-belvedere-estates",
+    "name": "Lake Belvedere Estates",
+    "zip": "33413",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "lake-butler",
+    "name": "Lake Butler",
+    "zip": "34786",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "lake-city",
+    "name": "Lake City",
+    "zip": "32055",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "lake-clarke-shores",
+    "name": "Lake Clarke Shores",
+    "zip": "33406",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "lake-hamilton",
+    "name": "Lake Hamilton",
+    "zip": "33881",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "lake-helen",
+    "name": "Lake Helen",
+    "zip": "32744",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "lake-kathryn",
+    "name": "Lake Kathryn",
+    "zip": "32767",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lake-kerr",
+    "name": "Lake Kerr",
+    "zip": "32134",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "lake-lorraine",
+    "name": "Lake Lorraine",
+    "zip": "32579",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "lake-mack-forest-hills",
+    "name": "Lake Mack-Forest Hills",
+    "zip": "32720",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lake-magdalene",
+    "name": "Lake Magdalene",
+    "zip": "33618",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "lake-mary",
+    "name": "Lake Mary",
+    "zip": "32746",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "lake-mary-jane",
+    "name": "Lake Mary Jane",
+    "zip": "32832",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "lake-mystic",
+    "name": "Lake Mystic",
+    "zip": "32321",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "lake-panasoffkee",
+    "name": "Lake Panasoffkee",
+    "zip": "33538",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "lake-park",
+    "name": "Lake Park",
+    "zip": "33403",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "lake-placid",
+    "name": "Lake Placid",
+    "zip": "33852",
+    "county": "Highlands Co."
+  },
+  {
+    "slug": "lake-sarasota",
+    "name": "Lake Sarasota",
+    "zip": "34241",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "lake-wales",
+    "name": "Lake Wales",
+    "zip": "33898",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "lakeland",
+    "name": "Lakeland",
+    "zip": "33813",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "lakeland-highlands",
+    "name": "Lakeland Highlands",
+    "zip": "33813",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "lakeside",
+    "name": "Lakeside",
+    "zip": "32068",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "lakewood-park",
+    "name": "Lakewood Park",
+    "zip": "34946",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "lakewood-ranch",
+    "name": "Lakewood Ranch",
+    "zip": "34202",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "land-o-lakes",
+    "name": "Land O' Lakes",
+    "zip": "33549",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "lantana",
+    "name": "Lantana",
+    "zip": "33462",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "largo",
+    "name": "Largo",
+    "zip": "33756",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "lauderdale-lakes",
+    "name": "Lauderdale Lakes",
+    "zip": "33309",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "lauderdale-by-the-sea",
+    "name": "Lauderdale-by-the-Sea",
+    "zip": "33308",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "lauderhill",
+    "name": "Lauderhill",
+    "zip": "33351",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "laurel",
+    "name": "Laurel",
+    "zip": "34275",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "laurel-hill",
+    "name": "Laurel Hill",
+    "zip": "32567",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "lawtey",
+    "name": "Lawtey",
+    "zip": "32058",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "lealman",
+    "name": "Lealman",
+    "zip": "33702",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "lecanto",
+    "name": "Lecanto",
+    "zip": "34461",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "lee",
+    "name": "Lee",
+    "zip": "32059",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "leesburg",
+    "name": "Leesburg",
+    "zip": "34748",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lehigh-acres",
+    "name": "Lehigh Acres",
+    "zip": "33936",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "leisure-city",
+    "name": "Leisure City",
+    "zip": "33033",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "lely",
+    "name": "Lely",
+    "zip": "34113",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "lely-resort",
+    "name": "Lely Resort",
+    "zip": "34113",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "lemon-grove",
+    "name": "Lemon Grove",
+    "zip": "33890",
+    "county": "Hardee Co."
+  },
+  {
+    "slug": "liberty-triangle",
+    "name": "Liberty Triangle",
+    "zip": "34481",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "lighthouse-point",
+    "name": "Lighthouse Point",
+    "zip": "33064",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "limestone-creek",
+    "name": "Limestone Creek",
+    "zip": "33458",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "live-oak",
+    "name": "Live Oak",
+    "zip": "32064",
+    "county": "Suwannee Co."
+  },
+  {
+    "slug": "lochmoor-waterway-estates",
+    "name": "Lochmoor Waterway Estates",
+    "zip": "33903",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "lockhart",
+    "name": "Lockhart",
+    "zip": "32703",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "longboat-key",
+    "name": "Longboat Key",
+    "zip": "34228",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "longwood",
+    "name": "Longwood",
+    "zip": "32750",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "loughman",
+    "name": "Loughman",
+    "zip": "33896",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "lower-grand-lagoon",
+    "name": "Lower Grand Lagoon",
+    "zip": "32408",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "loxahatchee-groves",
+    "name": "Loxahatchee Groves",
+    "zip": "33470",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "lutz",
+    "name": "Lutz",
+    "zip": "33548",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "lynn-haven",
+    "name": "Lynn Haven",
+    "zip": "32404",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "macclenny",
+    "name": "Macclenny",
+    "zip": "32063",
+    "county": "Baker Co."
+  },
+  {
+    "slug": "madeira-beach",
+    "name": "Madeira Beach",
+    "zip": "33708",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "madison",
+    "name": "Madison",
+    "zip": "32340",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "maitland",
+    "name": "Maitland",
+    "zip": "32751",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "malabar",
+    "name": "Malabar",
+    "zip": "32950",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "malone",
+    "name": "Malone",
+    "zip": "32445",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "manasota-key",
+    "name": "Manasota Key",
+    "zip": "34223",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "manatee-road",
+    "name": "Manatee Road",
+    "zip": "32626",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "mango",
+    "name": "Mango",
+    "zip": "33610",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "mangonia-park",
+    "name": "Mangonia Park",
+    "zip": "33407",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "marathon",
+    "name": "Marathon",
+    "zip": "33050",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "marco-island",
+    "name": "Marco Island",
+    "zip": "34145",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "marco-shores-hammock-bay",
+    "name": "Marco Shores-Hammock Bay",
+    "zip": "34114",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "margate",
+    "name": "Margate",
+    "zip": "33068",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "marianna",
+    "name": "Marianna",
+    "zip": "32446",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "marion-oaks",
+    "name": "Marion Oaks",
+    "zip": "34473",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "mary-esther",
+    "name": "Mary Esther",
+    "zip": "32569",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "masaryktown",
+    "name": "Masaryktown",
+    "zip": "34604",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "mascotte",
+    "name": "Mascotte",
+    "zip": "34736",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "matlacha",
+    "name": "Matlacha",
+    "zip": "33993",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "mayo",
+    "name": "Mayo",
+    "zip": "32066",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "mcgregor",
+    "name": "McGregor",
+    "zip": "33919",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "meadow-oaks",
+    "name": "Meadow Oaks",
+    "zip": "34669",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "meadow-woods",
+    "name": "Meadow Woods",
+    "zip": "32824",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "medley",
+    "name": "Medley",
+    "zip": "33178",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "medulla",
+    "name": "Medulla",
+    "zip": "33813",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "melbourne",
+    "name": "Melbourne",
+    "zip": "32934",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "melbourne-beach",
+    "name": "Melbourne Beach",
+    "zip": "32951",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "melbourne-village",
+    "name": "Melbourne Village",
+    "zip": "32904",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "memphis",
+    "name": "Memphis",
+    "zip": "34221",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "merritt-island",
+    "name": "Merritt Island",
+    "zip": "32952",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "mexico-beach",
+    "name": "Mexico Beach",
+    "zip": "32456",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "miami",
+    "name": "Miami",
+    "zip": "33128",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "miami-beach",
+    "name": "Miami Beach",
+    "zip": "33140",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "miami-gardens",
+    "name": "Miami Gardens",
+    "zip": "33014",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "miami-lakes",
+    "name": "Miami Lakes",
+    "zip": "33014",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "miami-shores",
+    "name": "Miami Shores",
+    "zip": "33141",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "miami-springs",
+    "name": "Miami Springs",
+    "zip": "33166",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "micco",
+    "name": "Micco",
+    "zip": "32976",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "middleburg",
+    "name": "Middleburg",
+    "zip": "32068",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "midway",
+    "name": "Midway",
+    "zip": "32563",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "32570",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "mims",
+    "name": "Mims",
+    "zip": "32754",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "minneola",
+    "name": "Minneola",
+    "zip": "34715",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "miramar",
+    "name": "Miramar",
+    "zip": "33029",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "miramar-beach",
+    "name": "Miramar Beach",
+    "zip": "32550",
+    "county": "Walton Co."
+  },
+  {
+    "slug": "molino",
+    "name": "Molino",
+    "zip": "32577",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "monticello",
+    "name": "Monticello",
+    "zip": "32344",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "montura",
+    "name": "Montura",
+    "zip": "33440",
+    "county": "Hendry Co."
+  },
+  {
+    "slug": "montverde",
+    "name": "Montverde",
+    "zip": "34756",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "moon-lake",
+    "name": "Moon Lake",
+    "zip": "34654",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "moore-haven",
+    "name": "Moore Haven",
+    "zip": "33471",
+    "county": "Glades Co."
+  },
+  {
+    "slug": "mount-dora",
+    "name": "Mount Dora",
+    "zip": "32757",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "mount-plymouth",
+    "name": "Mount Plymouth",
+    "zip": "32776",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "mulberry",
+    "name": "Mulberry",
+    "zip": "33860",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "myrtle-grove",
+    "name": "Myrtle Grove",
+    "zip": "32506",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "naples",
+    "name": "Naples",
+    "zip": "34103",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "naples-manor",
+    "name": "Naples Manor",
+    "zip": "34113",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "naples-park",
+    "name": "Naples Park",
+    "zip": "34108",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "naranja",
+    "name": "Naranja",
+    "zip": "33032",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "nassau-village-ratliff",
+    "name": "Nassau Village-Ratliff",
+    "zip": "32011",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "navarre",
+    "name": "Navarre",
+    "zip": "32566",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "navarre-beach",
+    "name": "Navarre Beach",
+    "zip": "32566",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "neptune-beach",
+    "name": "Neptune Beach",
+    "zip": "32266",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "new-port-richey",
+    "name": "New Port Richey",
+    "zip": "34653",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "new-port-richey-east",
+    "name": "New Port Richey East",
+    "zip": "34668",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "new-smyrna-beach",
+    "name": "New Smyrna Beach",
+    "zip": "32169",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "newberry",
+    "name": "Newberry",
+    "zip": "32669",
+    "county": "Alachua Co."
+  },
+  {
+    "slug": "niceville",
+    "name": "Niceville",
+    "zip": "32578",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "nocatee",
+    "name": "Nocatee",
+    "zip": "32095",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "nokomis",
+    "name": "Nokomis",
+    "zip": "34275",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "north-bay-village",
+    "name": "North Bay Village",
+    "zip": "33141",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "north-brooksville",
+    "name": "North Brooksville",
+    "zip": "34601",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "north-deland",
+    "name": "North DeLand",
+    "zip": "32724",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "north-fort-myers",
+    "name": "North Fort Myers",
+    "zip": "33917",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "north-key-largo",
+    "name": "North Key Largo",
+    "zip": "33037",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "north-lauderdale",
+    "name": "North Lauderdale",
+    "zip": "33068",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "north-merritt-island",
+    "name": "North Merritt Island",
+    "zip": "32953",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "north-miami",
+    "name": "North Miami",
+    "zip": "33167",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "north-miami-beach",
+    "name": "North Miami Beach",
+    "zip": "33162",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "north-palm-beach",
+    "name": "North Palm Beach",
+    "zip": "33408",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "north-port",
+    "name": "North Port",
+    "zip": "34286",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "north-redington-beach",
+    "name": "North Redington Beach",
+    "zip": "33708",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "north-river-shores",
+    "name": "North River Shores",
+    "zip": "34994",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "north-sarasota",
+    "name": "North Sarasota",
+    "zip": "34234",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "north-weeki-wachee",
+    "name": "North Weeki Wachee",
+    "zip": "34613",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "northdale",
+    "name": "Northdale",
+    "zip": "33624",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "oak-hill",
+    "name": "Oak Hill",
+    "zip": "32759",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "oak-ridge",
+    "name": "Oak Ridge",
+    "zip": "32809",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "34760",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "oakland-park",
+    "name": "Oakland Park",
+    "zip": "33306",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "oakleaf-plantation",
+    "name": "Oakleaf Plantation",
+    "zip": "32068",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "ocala",
+    "name": "Ocala",
+    "zip": "34475",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "ocala-estates",
+    "name": "Ocala Estates",
+    "zip": "34482",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "ocean-city",
+    "name": "Ocean City",
+    "zip": "32547",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "ocean-ridge",
+    "name": "Ocean Ridge",
+    "zip": "33435",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "ocklawaha",
+    "name": "Ocklawaha",
+    "zip": "32179",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "ocoee",
+    "name": "Ocoee",
+    "zip": "34761",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "odessa",
+    "name": "Odessa",
+    "zip": "33556",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "ojus",
+    "name": "Ojus",
+    "zip": "33179",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "okeechobee",
+    "name": "Okeechobee",
+    "zip": "34972",
+    "county": "Okeechobee Co."
+  },
+  {
+    "slug": "old-miakka",
+    "name": "Old Miakka",
+    "zip": "34240",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "oldsmar",
+    "name": "Oldsmar",
+    "zip": "34677",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "olga",
+    "name": "Olga",
+    "zip": "33920",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "olympia-heights",
+    "name": "Olympia Heights",
+    "zip": "33165",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "on-top-of-the-world-designated-place",
+    "name": "On Top of the World Designated Place",
+    "zip": "34432",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "opa-locka",
+    "name": "Opa-locka",
+    "zip": "33054",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "orange-city",
+    "name": "Orange City",
+    "zip": "32763",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "orange-park",
+    "name": "Orange Park",
+    "zip": "32073",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "orangetree",
+    "name": "Orangetree",
+    "zip": "34120",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "orchid",
+    "name": "Orchid",
+    "zip": "32963",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "oriole-beach",
+    "name": "Oriole Beach",
+    "zip": "32563",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "orlando",
+    "name": "Orlando",
+    "zip": "32829",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "orlovista",
+    "name": "Orlovista",
+    "zip": "32808",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "ormond-beach",
+    "name": "Ormond Beach",
+    "zip": "32174",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "ormond-by-the-sea",
+    "name": "Ormond-by-the-Sea",
+    "zip": "32176",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "osprey",
+    "name": "Osprey",
+    "zip": "34229",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "oviedo",
+    "name": "Oviedo",
+    "zip": "32765",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "pace",
+    "name": "Pace",
+    "zip": "32571",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "page-park",
+    "name": "Page Park",
+    "zip": "33907",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "pahokee",
+    "name": "Pahokee",
+    "zip": "33476",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "paisley",
+    "name": "Paisley",
+    "zip": "32767",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "palatka",
+    "name": "Palatka",
+    "zip": "32177",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "palm-bay",
+    "name": "Palm Bay",
+    "zip": "32909",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "palm-beach",
+    "name": "Palm Beach",
+    "zip": "33480",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "palm-beach-gardens",
+    "name": "Palm Beach Gardens",
+    "zip": "33418",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "palm-beach-shores",
+    "name": "Palm Beach Shores",
+    "zip": "33404",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "palm-city",
+    "name": "Palm City",
+    "zip": "34990",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "palm-coast",
+    "name": "Palm Coast",
+    "zip": "32164",
+    "county": "Flagler Co."
+  },
+  {
+    "slug": "palm-harbor",
+    "name": "Palm Harbor",
+    "zip": "34684",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "palm-river-clair-mel",
+    "name": "Palm River-Clair Mel",
+    "zip": "33619",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "palm-shores",
+    "name": "Palm Shores",
+    "zip": "32935",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "palm-springs",
+    "name": "Palm Springs",
+    "zip": "33406",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "palm-springs-north",
+    "name": "Palm Springs North",
+    "zip": "33015",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "palm-valley",
+    "name": "Palm Valley",
+    "zip": "32082",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "palmer-ranch",
+    "name": "Palmer Ranch",
+    "zip": "34238",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "palmetto",
+    "name": "Palmetto",
+    "zip": "34221",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "palmetto-bay",
+    "name": "Palmetto Bay",
+    "zip": "33158",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "palmetto-estates",
+    "name": "Palmetto Estates",
+    "zip": "33157",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "palmona-park",
+    "name": "Palmona Park",
+    "zip": "33903",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "panacea",
+    "name": "Panacea",
+    "zip": "32346",
+    "county": "Wakulla Co."
+  },
+  {
+    "slug": "panama-city",
+    "name": "Panama City",
+    "zip": "32401",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "panama-city-beach",
+    "name": "Panama City Beach",
+    "zip": "32407",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "paradise-heights",
+    "name": "Paradise Heights",
+    "zip": "32703",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "parker",
+    "name": "Parker",
+    "zip": "32404",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "parkland",
+    "name": "Parkland",
+    "zip": "33076",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "pasadena-hills",
+    "name": "Pasadena Hills",
+    "zip": "33525",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "patrick-afb",
+    "name": "Patrick AFB",
+    "zip": "32925",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "paxton",
+    "name": "Paxton",
+    "zip": "32567",
+    "county": "Walton Co."
+  },
+  {
+    "slug": "pea-ridge",
+    "name": "Pea Ridge",
+    "zip": "32583",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "pebble-creek",
+    "name": "Pebble Creek",
+    "zip": "33647",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "pelican-bay",
+    "name": "Pelican Bay",
+    "zip": "34108",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "pelican-marsh",
+    "name": "Pelican Marsh",
+    "zip": "34109",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "pembroke-park",
+    "name": "Pembroke Park",
+    "zip": "33021",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "pembroke-pines",
+    "name": "Pembroke Pines",
+    "zip": "33029",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "penney-farms",
+    "name": "Penney Farms",
+    "zip": "32079",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "pensacola",
+    "name": "Pensacola",
+    "zip": "32503",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "pensacola-station",
+    "name": "Pensacola Station",
+    "zip": "32508",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "perry",
+    "name": "Perry",
+    "zip": "32347",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "pierson",
+    "name": "Pierson",
+    "zip": "32180",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "pine-air",
+    "name": "Pine Air",
+    "zip": "33406",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "pine-castle",
+    "name": "Pine Castle",
+    "zip": "32809",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "pine-hills",
+    "name": "Pine Hills",
+    "zip": "32808",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "pine-island-center",
+    "name": "Pine Island Center",
+    "zip": "33922",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "pine-lakes",
+    "name": "Pine Lakes",
+    "zip": "32736",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "pine-manor",
+    "name": "Pine Manor",
+    "zip": "33907",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "pine-ridge",
+    "name": "Pine Ridge",
+    "zip": "34465",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "pinecrest",
+    "name": "Pinecrest",
+    "zip": "33156",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "pinellas-park",
+    "name": "Pinellas Park",
+    "zip": "33781",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "pinewood",
+    "name": "Pinewood",
+    "zip": "33147",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "plant-city",
+    "name": "Plant City",
+    "zip": "33563",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "plantation",
+    "name": "Plantation",
+    "zip": "33322",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "poinciana",
+    "name": "Poinciana",
+    "zip": "33896",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "point-baker",
+    "name": "Point Baker",
+    "zip": "32570",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "polk-city",
+    "name": "Polk City",
+    "zip": "33868",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "pomona-park",
+    "name": "Pomona Park",
+    "zip": "32181",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "pompano-beach",
+    "name": "Pompano Beach",
+    "zip": "33060",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "ponce-de-leon",
+    "name": "Ponce de Leon",
+    "zip": "32455",
+    "county": "Holmes Co."
+  },
+  {
+    "slug": "ponce-inlet",
+    "name": "Ponce Inlet",
+    "zip": "32127",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "port-charlotte",
+    "name": "Port Charlotte",
+    "zip": "33954",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "port-labelle",
+    "name": "Port LaBelle",
+    "zip": "33935",
+    "county": "Hendry Co."
+  },
+  {
+    "slug": "port-orange",
+    "name": "Port Orange",
+    "zip": "32127",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "port-richey",
+    "name": "Port Richey",
+    "zip": "34668",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "port-salerno",
+    "name": "Port Salerno",
+    "zip": "34997",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "port-st-joe",
+    "name": "Port St. Joe",
+    "zip": "32456",
+    "county": "Gulf Co."
+  },
+  {
+    "slug": "port-st-john",
+    "name": "Port St. John",
+    "zip": "32927",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "port-st-lucie",
+    "name": "Port St. Lucie",
+    "zip": "34986",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "pretty-bayou",
+    "name": "Pretty Bayou",
+    "zip": "32405",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "princeton",
+    "name": "Princeton",
+    "zip": "33032",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "progress-village",
+    "name": "Progress Village",
+    "zip": "33578",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "punta-gorda",
+    "name": "Punta Gorda",
+    "zip": "33955",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "punta-rassa",
+    "name": "Punta Rassa",
+    "zip": "33908",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "quail-ridge",
+    "name": "Quail Ridge",
+    "zip": "34610",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "quincy",
+    "name": "Quincy",
+    "zip": "32351",
+    "county": "Gadsden Co."
+  },
+  {
+    "slug": "rainbow-lakes-estates",
+    "name": "Rainbow Lakes Estates",
+    "zip": "34431",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "rainbow-park",
+    "name": "Rainbow Park",
+    "zip": "34481",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "rainbow-springs",
+    "name": "Rainbow Springs",
+    "zip": "34432",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "raleigh",
+    "name": "Raleigh",
+    "zip": "32696",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "reddick",
+    "name": "Reddick",
+    "zip": "32686",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "redington-beach",
+    "name": "Redington Beach",
+    "zip": "33708",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "redington-shores",
+    "name": "Redington Shores",
+    "zip": "33708",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "richmond-heights",
+    "name": "Richmond Heights",
+    "zip": "33176",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "richmond-west",
+    "name": "Richmond West",
+    "zip": "33177",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "ridge-manor",
+    "name": "Ridge Manor",
+    "zip": "33523",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "ridge-wood-heights",
+    "name": "Ridge Wood Heights",
+    "zip": "34231",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "ridgecrest",
+    "name": "Ridgecrest",
+    "zip": "33778",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "rio",
+    "name": "Rio",
+    "zip": "34957",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "rio-pinar",
+    "name": "Rio Pinar",
+    "zip": "32825",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "river-park",
+    "name": "River Park",
+    "zip": "34983",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "river-ridge",
+    "name": "River Ridge",
+    "zip": "34655",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "riverview",
+    "name": "Riverview",
+    "zip": "33579",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "riviera-beach",
+    "name": "Riviera Beach",
+    "zip": "33407",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "rockledge",
+    "name": "Rockledge",
+    "zip": "32955",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "roeville",
+    "name": "Roeville",
+    "zip": "32570",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "roosevelt-gardens",
+    "name": "Roosevelt Gardens",
+    "zip": "33311",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "roseland",
+    "name": "Roseland",
+    "zip": "32958",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "rotonda",
+    "name": "Rotonda",
+    "zip": "33947",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "royal-palm-beach",
+    "name": "Royal Palm Beach",
+    "zip": "33411",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "royal-palm-estates",
+    "name": "Royal Palm Estates",
+    "zip": "33413",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "ruskin",
+    "name": "Ruskin",
+    "zip": "33570",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "safety-harbor",
+    "name": "Safety Harbor",
+    "zip": "34695",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "samoset",
+    "name": "Samoset",
+    "zip": "34208",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "samsula-spruce-creek",
+    "name": "Samsula-Spruce Creek",
+    "zip": "32128",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "san-antonio",
+    "name": "San Antonio",
+    "zip": "33525",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "san-carlos-park",
+    "name": "San Carlos Park",
+    "zip": "33967",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "san-castle",
+    "name": "San Castle",
+    "zip": "33462",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "sanford",
+    "name": "Sanford",
+    "zip": "32773",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "sanibel",
+    "name": "Sanibel",
+    "zip": "33957",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "sarasota",
+    "name": "Sarasota",
+    "zip": "34232",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "sarasota-springs",
+    "name": "Sarasota Springs",
+    "zip": "34232",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "satellite-beach",
+    "name": "Satellite Beach",
+    "zip": "32937",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "sawgrass",
+    "name": "Sawgrass",
+    "zip": "32082",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "schall-circle",
+    "name": "Schall Circle",
+    "zip": "33417",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "scottsmoor",
+    "name": "Scottsmoor",
+    "zip": "32775",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "sea-ranch-lakes",
+    "name": "Sea Ranch Lakes",
+    "zip": "33308",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "sebastian",
+    "name": "Sebastian",
+    "zip": "32967",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "sebring",
+    "name": "Sebring",
+    "zip": "33870",
+    "county": "Highlands Co."
+  },
+  {
+    "slug": "seffner",
+    "name": "Seffner",
+    "zip": "33584",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "seminole",
+    "name": "Seminole",
+    "zip": "33777",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "seminole-manor",
+    "name": "Seminole Manor",
+    "zip": "33462",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "seville",
+    "name": "Seville",
+    "zip": "32190",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "sewalls-point",
+    "name": "Sewall's Point",
+    "zip": "34996",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "shady-hills",
+    "name": "Shady Hills",
+    "zip": "34610",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "shalimar",
+    "name": "Shalimar",
+    "zip": "32579",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "sharpes",
+    "name": "Sharpes",
+    "zip": "32959",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "siesta-key",
+    "name": "Siesta Key",
+    "zip": "34242",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "silver-lake",
+    "name": "Silver Lake",
+    "zip": "34788",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "silver-springs",
+    "name": "Silver Springs",
+    "zip": "34488",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "silver-springs-shores",
+    "name": "Silver Springs Shores",
+    "zip": "34472",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "silver-springs-shores-east",
+    "name": "Silver Springs Shores East",
+    "zip": "32179",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "sky-lake",
+    "name": "Sky Lake",
+    "zip": "32809",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "sneads",
+    "name": "Sneads",
+    "zip": "32460",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "solana",
+    "name": "Solana",
+    "zip": "33950",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "south-apopka",
+    "name": "South Apopka",
+    "zip": "32703",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "south-bay",
+    "name": "South Bay",
+    "zip": "33493",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "south-beach",
+    "name": "South Beach",
+    "zip": "32963",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "south-bradenton",
+    "name": "South Bradenton",
+    "zip": "34205",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "south-brooksville",
+    "name": "South Brooksville",
+    "zip": "34604",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "south-daytona",
+    "name": "South Daytona",
+    "zip": "32119",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "south-gate-ridge",
+    "name": "South Gate Ridge",
+    "zip": "34231",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "south-highpoint",
+    "name": "South Highpoint",
+    "zip": "33760",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "south-miami",
+    "name": "South Miami",
+    "zip": "33143",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "south-miami-heights",
+    "name": "South Miami Heights",
+    "zip": "33177",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "south-palm-beach",
+    "name": "South Palm Beach",
+    "zip": "33480",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "south-pasadena",
+    "name": "South Pasadena",
+    "zip": "33707",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "south-patrick-shores",
+    "name": "South Patrick Shores",
+    "zip": "32937",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "south-sarasota",
+    "name": "South Sarasota",
+    "zip": "34231",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "south-venice",
+    "name": "South Venice",
+    "zip": "34293",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "southchase",
+    "name": "Southchase",
+    "zip": "32824",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "southeast-arcadia",
+    "name": "Southeast Arcadia",
+    "zip": "34266",
+    "county": "DeSoto Co."
+  },
+  {
+    "slug": "southgate",
+    "name": "Southgate",
+    "zip": "34239",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "southwest-ranches",
+    "name": "Southwest Ranches",
+    "zip": "33331",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "spring-hill",
+    "name": "Spring Hill",
+    "zip": "34608",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "32401",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "st-augustine",
+    "name": "St. Augustine",
+    "zip": "32080",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "st-augustine-beach",
+    "name": "St. Augustine Beach",
+    "zip": "32080",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "st-augustine-shores",
+    "name": "St. Augustine Shores",
+    "zip": "32086",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "st-augustine-south",
+    "name": "St. Augustine South",
+    "zip": "32086",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "st-cloud",
+    "name": "St. Cloud",
+    "zip": "34769",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "st-george-island",
+    "name": "St. George Island",
+    "zip": "32328",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "st-james-city",
+    "name": "St. James City",
+    "zip": "33956",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "st-leo",
+    "name": "St. Leo",
+    "zip": "33576",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "st-lucie-village",
+    "name": "St. Lucie Village",
+    "zip": "34946",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "st-pete-beach",
+    "name": "St. Pete Beach",
+    "zip": "33706",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "st-petersburg",
+    "name": "St. Petersburg",
+    "zip": "33707",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "stacey-street",
+    "name": "Stacey Street",
+    "zip": "33417",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "starke",
+    "name": "Starke",
+    "zip": "32091",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "steinhatchee",
+    "name": "Steinhatchee",
+    "zip": "32359",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "stock-island",
+    "name": "Stock Island",
+    "zip": "33040",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "stuart",
+    "name": "Stuart",
+    "zip": "34994",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "sugarmill-woods",
+    "name": "Sugarmill Woods",
+    "zip": "34461",
+    "county": "Citrus Co."
+  },
+  {
+    "slug": "sun-city-center",
+    "name": "Sun City Center",
+    "zip": "33598",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "suncoast-estates",
+    "name": "Suncoast Estates",
+    "zip": "33917",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "sunny-isles-beach",
+    "name": "Sunny Isles Beach",
+    "zip": "33160",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "sunrise",
+    "name": "Sunrise",
+    "zip": "33322",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "sunset",
+    "name": "Sunset",
+    "zip": "33173",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "surfside",
+    "name": "Surfside",
+    "zip": "33154",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "sweetwater",
+    "name": "Sweetwater",
+    "zip": "33172",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "taft",
+    "name": "Taft",
+    "zip": "32824",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "tallahassee",
+    "name": "Tallahassee",
+    "zip": "32310",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "tamarac",
+    "name": "Tamarac",
+    "zip": "33321",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "tamiami",
+    "name": "Tamiami",
+    "zip": "33175",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "tampa",
+    "name": "Tampa",
+    "zip": "33637",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "tangelo-park",
+    "name": "Tangelo Park",
+    "zip": "32819",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "tangerine",
+    "name": "Tangerine",
+    "zip": "32757",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "tarpon-springs",
+    "name": "Tarpon Springs",
+    "zip": "34689",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "tavares",
+    "name": "Tavares",
+    "zip": "32778",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "tavernier",
+    "name": "Tavernier",
+    "zip": "33070",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "taylor-creek",
+    "name": "Taylor Creek",
+    "zip": "34974",
+    "county": "Okeechobee Co."
+  },
+  {
+    "slug": "temple-terrace",
+    "name": "Temple Terrace",
+    "zip": "33637",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "tequesta",
+    "name": "Tequesta",
+    "zip": "33469",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "the-acreage",
+    "name": "The Acreage",
+    "zip": "33411",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "the-crossings",
+    "name": "The Crossings",
+    "zip": "33186",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "the-hammocks",
+    "name": "The Hammocks",
+    "zip": "33196",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "the-meadows",
+    "name": "The Meadows",
+    "zip": "34235",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "the-villages",
+    "name": "The Villages",
+    "zip": "32163",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "thonotosassa",
+    "name": "Thonotosassa",
+    "zip": "33592",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "three-lakes",
+    "name": "Three Lakes",
+    "zip": "33186",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "three-oaks",
+    "name": "Three Oaks",
+    "zip": "33967",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "tice",
+    "name": "Tice",
+    "zip": "33905",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "tierra-verde",
+    "name": "Tierra Verde",
+    "zip": "33715",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "tiger-point",
+    "name": "Tiger Point",
+    "zip": "32563",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "timber-pines",
+    "name": "Timber Pines",
+    "zip": "34606",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "titusville",
+    "name": "Titusville",
+    "zip": "32796",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "town-n-country",
+    "name": "Town 'n' Country",
+    "zip": "33635",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "treasure-island",
+    "name": "Treasure Island",
+    "zip": "33706",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "trenton",
+    "name": "Trenton",
+    "zip": "32693",
+    "county": "Gilchrist Co."
+  },
+  {
+    "slug": "trinity",
+    "name": "Trinity",
+    "zip": "34655",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "tropical-park",
+    "name": "Tropical Park",
+    "zip": "32953",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "tyndall-afb",
+    "name": "Tyndall AFB",
+    "zip": "32403",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "umatilla",
+    "name": "Umatilla",
+    "zip": "32784",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "union-park",
+    "name": "Union Park",
+    "zip": "32825",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "university",
+    "name": "University",
+    "zip": "33549",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "upper-grand-lagoon",
+    "name": "Upper Grand Lagoon",
+    "zip": "32401",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "valparaiso",
+    "name": "Valparaiso",
+    "zip": "32580",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "valrico",
+    "name": "Valrico",
+    "zip": "33594",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "vamo",
+    "name": "Vamo",
+    "zip": "34231",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "venice",
+    "name": "Venice",
+    "zip": "34285",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "venice-gardens",
+    "name": "Venice Gardens",
+    "zip": "34293",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "verandah",
+    "name": "Verandah",
+    "zip": "33905",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "vernon",
+    "name": "Vernon",
+    "zip": "32462",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "vero-beach",
+    "name": "Vero Beach",
+    "zip": "32963",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "vero-beach-south",
+    "name": "Vero Beach South",
+    "zip": "32968",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "vero-lake-estates",
+    "name": "Vero Lake Estates",
+    "zip": "32967",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "verona-walk",
+    "name": "Verona Walk",
+    "zip": "34114",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "viera-east",
+    "name": "Viera East",
+    "zip": "32955",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "viera-west",
+    "name": "Viera West",
+    "zip": "32955",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "villas",
+    "name": "Villas",
+    "zip": "33912",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "vineyards",
+    "name": "Vineyards",
+    "zip": "34119",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "virginia-gardens",
+    "name": "Virginia Gardens",
+    "zip": "33166",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "wabasso",
+    "name": "Wabasso",
+    "zip": "32970",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "wabasso-beach",
+    "name": "Wabasso Beach",
+    "zip": "32963",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "wahneta",
+    "name": "Wahneta",
+    "zip": "33880",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "waldo",
+    "name": "Waldo",
+    "zip": "32694",
+    "county": "Alachua Co."
+  },
+  {
+    "slug": "wallace",
+    "name": "Wallace",
+    "zip": "32571",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "warm-mineral-springs",
+    "name": "Warm Mineral Springs",
+    "zip": "34287",
+    "county": "Sarasota Co."
+  },
+  {
+    "slug": "warrington",
+    "name": "Warrington",
+    "zip": "32507",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "washington-park",
+    "name": "Washington Park",
+    "zip": "33311",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "watergate",
+    "name": "Watergate",
+    "zip": "33428",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "watertown",
+    "name": "Watertown",
+    "zip": "32055",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "wauchula",
+    "name": "Wauchula",
+    "zip": "33873",
+    "county": "Hardee Co."
+  },
+  {
+    "slug": "webster",
+    "name": "Webster",
+    "zip": "33514",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "wedgefield",
+    "name": "Wedgefield",
+    "zip": "32833",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "weeki-wachee-gardens",
+    "name": "Weeki Wachee Gardens",
+    "zip": "34607",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "wekiwa-springs",
+    "name": "Wekiwa Springs",
+    "zip": "32779",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "welaka",
+    "name": "Welaka",
+    "zip": "32193",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "wellington",
+    "name": "Wellington",
+    "zip": "33449",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "wesley-chapel",
+    "name": "Wesley Chapel",
+    "zip": "33543",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "west-bradenton",
+    "name": "West Bradenton",
+    "zip": "34209",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "west-deland",
+    "name": "West DeLand",
+    "zip": "32720",
+    "county": "Volusia Co."
+  },
+  {
+    "slug": "west-lealman",
+    "name": "West Lealman",
+    "zip": "33709",
+    "county": "Pinellas Co."
+  },
+  {
+    "slug": "west-little-river",
+    "name": "West Little River",
+    "zip": "33147",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "west-melbourne",
+    "name": "West Melbourne",
+    "zip": "32904",
+    "county": "Brevard Co."
+  },
+  {
+    "slug": "west-miami",
+    "name": "West Miami",
+    "zip": "33144",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "west-palm-beach",
+    "name": "West Palm Beach",
+    "zip": "33411",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "west-park",
+    "name": "West Park",
+    "zip": "33023",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "west-pensacola",
+    "name": "West Pensacola",
+    "zip": "32505",
+    "county": "Escambia Co."
+  },
+  {
+    "slug": "west-perrine",
+    "name": "West Perrine",
+    "zip": "33157",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "west-samoset",
+    "name": "West Samoset",
+    "zip": "34208",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "west-vero-corridor",
+    "name": "West Vero Corridor",
+    "zip": "32966",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "westchase",
+    "name": "Westchase",
+    "zip": "33626",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "westchester",
+    "name": "Westchester",
+    "zip": "33174",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "westgate",
+    "name": "Westgate",
+    "zip": "33409",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "westlake",
+    "name": "Westlake",
+    "zip": "33470",
+    "county": "Palm Beach Co."
+  },
+  {
+    "slug": "weston",
+    "name": "Weston",
+    "zip": "33326",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "westview",
+    "name": "Westview",
+    "zip": "33167",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "westwood-lakes",
+    "name": "Westwood Lakes",
+    "zip": "33165",
+    "county": "Miami-Dade Co."
+  },
+  {
+    "slug": "wewahitchka",
+    "name": "Wewahitchka",
+    "zip": "32465",
+    "county": "Gulf Co."
+  },
+  {
+    "slug": "whiskey-creek",
+    "name": "Whiskey Creek",
+    "zip": "33919",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "white-city",
+    "name": "White City",
+    "zip": "34982",
+    "county": "St. Lucie Co."
+  },
+  {
+    "slug": "white-springs",
+    "name": "White Springs",
+    "zip": "32096",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "whitfield",
+    "name": "Whitfield",
+    "zip": "34243",
+    "county": "Manatee Co."
+  },
+  {
+    "slug": "wildwood",
+    "name": "Wildwood",
+    "zip": "33514",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "williamsburg",
+    "name": "Williamsburg",
+    "zip": "32821",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "williston",
+    "name": "Williston",
+    "zip": "32696",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "williston-highlands",
+    "name": "Williston Highlands",
+    "zip": "32696",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "willow-oak",
+    "name": "Willow Oak",
+    "zip": "33860",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "wilton-manors",
+    "name": "Wilton Manors",
+    "zip": "33305",
+    "county": "Broward Co."
+  },
+  {
+    "slug": "wimauma",
+    "name": "Wimauma",
+    "zip": "33598",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "windermere",
+    "name": "Windermere",
+    "zip": "34786",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "winding-cypress",
+    "name": "Winding Cypress",
+    "zip": "34114",
+    "county": "Collier Co."
+  },
+  {
+    "slug": "winter-beach",
+    "name": "Winter Beach",
+    "zip": "32967",
+    "county": "Indian River Co."
+  },
+  {
+    "slug": "winter-garden",
+    "name": "Winter Garden",
+    "zip": "34787",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "winter-haven",
+    "name": "Winter Haven",
+    "zip": "33881",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "winter-park",
+    "name": "Winter Park",
+    "zip": "32792",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "winter-springs",
+    "name": "Winter Springs",
+    "zip": "32708",
+    "county": "Seminole Co."
+  },
+  {
+    "slug": "wiscon",
+    "name": "Wiscon",
+    "zip": "34613",
+    "county": "Hernando Co."
+  },
+  {
+    "slug": "woodlawn-beach",
+    "name": "Woodlawn Beach",
+    "zip": "32563",
+    "county": "Santa Rosa Co."
+  },
+  {
+    "slug": "woodville",
+    "name": "Woodville",
+    "zip": "32305",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "world-golf-village",
+    "name": "World Golf Village",
+    "zip": "32092",
+    "county": "St. Johns Co."
+  },
+  {
+    "slug": "wright",
+    "name": "Wright",
+    "zip": "32548",
+    "county": "Okaloosa Co."
+  },
+  {
+    "slug": "yalaha",
+    "name": "Yalaha",
+    "zip": "34797",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "yankeetown",
+    "name": "Yankeetown",
+    "zip": "34498",
+    "county": "Levy Co."
+  },
+  {
+    "slug": "yulee",
+    "name": "Yulee",
+    "zip": "32097",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "zellwood",
+    "name": "Zellwood",
+    "zip": "32798",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "zephyrhills",
+    "name": "Zephyrhills",
+    "zip": "33542",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "zephyrhills-north",
+    "name": "Zephyrhills North",
+    "zip": "33542",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "zephyrhills-south",
+    "name": "Zephyrhills South",
+    "zip": "33542",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "zephyrhills-west",
+    "name": "Zephyrhills West",
+    "zip": "33542",
+    "county": "Pasco Co."
+  },
+  {
+    "slug": "zolfo-springs",
+    "name": "Zolfo Springs",
+    "zip": "33890",
+    "county": "Hardee Co."
+  }
+]

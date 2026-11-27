@@ -1,0 +1,119 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">
+          <i class="ph ph-lightning" style="font-size:22px;color:var(--primary)"></i> {{ site.name }}
+        </div>
+        <p>Your friendly, licensed local electricians. We provide honest pricing, dependable home electrical repairs, panel upgrades, and safe wiring services you can always count on.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="/services/electrical-panel-upgrade/"><i class="ph ph-lightning"></i>Panel Upgrades</a></li>
+          <li><a href="/services/lighting-installation/"><i class="ph ph-lightbulb"></i>Lighting Installation</a></li>
+          <li><a href="/services/wiring-rewiring/"><i class="ph ph-plug"></i>Home Rewiring</a></li>
+          <li><a href="/services/outlet-switch-repair/"><i class="ph ph-power"></i>Outlets & Switches</a></li>
+          <li><a href="/services/emergency-electrical/"><i class="ph ph-warning"></i>Emergency Repairs</a></li>
+          <li><a href="/services/"><i class="ph ph-arrow-right"></i>View All Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="/"><i class="ph ph-house"></i>Home</a></li>
+          <li><a href="/about/"><i class="ph ph-info"></i>About Us</a></li>
+          <li><a href="/contact/"><i class="ph ph-chat-circle"></i>Contact</a></li>
+          <li><a href="/services/"><i class="ph ph-lightning"></i>Services</a></li>
+          <li><a href="tel:{{ site.phoneTel }}"><i class="ph ph-phone"></i>Call {{ site.phoneFormatted }}</a></li>
+          <li><a href="/privacy-policy/"><i class="ph ph-file-text"></i>Privacy Policy</a></li>
+          <li><a href="/terms/"><i class="ph ph-file-text"></i>Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Top Service Areas</h4>
+        <ul>
+          <li><a href="/texas/"><i class="ph ph-map-pin"></i>Texas</a></li>
+          <li><a href="/california/"><i class="ph ph-map-pin"></i>California</a></li>
+          <li><a href="/florida/"><i class="ph ph-map-pin"></i>Florida</a></li>
+          <li><a href="/new-york/"><i class="ph ph-map-pin"></i>New York</a></li>
+          <li><a href="/illinois/"><i class="ph ph-map-pin"></i>Illinois</a></li>
+          <li><a href="/pennsylvania/"><i class="ph ph-map-pin"></i>Pennsylvania</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <div class="footer-contact-item">
+          <span class="ci-icon"><i class="ph ph-phone-call"></i></span>
+          <p>
+            <a href="tel:{{ site.phoneTel }}">{{ site.phoneFormatted }}</a><br>
+            <small style="color:rgba(255,255,255,0.45);font-size:11.5px">Fast Local Electrician Help</small>
+          </p>
+        </div>
+        <div class="footer-contact-item">
+          <span class="ci-icon"><i class="ph ph-envelope"></i></span>
+          <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        </div>
+        <div class="footer-contact-item">
+          <span class="ci-icon"><i class="ph ph-clock"></i></span>
+          <p>Mon–Sun: 7am – 9pm<br>Emergency: 24/7 Service</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 {{ site.name }}. All rights reserved.</p>
+      <p><a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a></p>
+    </div>
+  </div>
+</footer>
+<a href="tel:{{ site.phoneTel }}" class="float-phone" aria-label="Call us now">
+  <i class="ph ph-phone-call"></i>
+</a>
+<script src="https://unpkg.com/@phosphor-icons/web" defer="defer"></script>
+<script>
+(function () {
+  var btn = document.getElementById('mobileMenuBtn');
+  var menu = document.getElementById('mobileMenu');
+  if (!btn || !menu) return;
+  
+  btn.addEventListener('click', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    menu.classList.toggle('open');
+  });
+
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      menu.classList.remove('open');
+    });
+  });
+
+  document.addEventListener('click', function(e) {
+    if (!menu.contains(e.target) && !btn.contains(e.target)) {
+      menu.classList.remove('open');
+    }
+  });
+})();
+</script>
+<script>
+(function () {
+  var items = document.querySelectorAll('.acc-item');
+  if (!items.length) return;
+  items[0].classList.add('open');
+  items.forEach(function (item) {
+    var btn = item.querySelector('.acc-question');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var wasOpen = item.classList.contains('open');
+      items.forEach(function (i) { i.classList.remove('open'); });
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+})();
+</script>

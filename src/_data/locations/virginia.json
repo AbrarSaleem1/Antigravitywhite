@@ -1,0 +1,2900 @@
+[
+  {
+    "slug": "abingdon",
+    "name": "Abingdon",
+    "zip": "24210",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "accomac",
+    "name": "Accomac",
+    "zip": "23301",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "adwolf",
+    "name": "Adwolf",
+    "zip": "24354",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "alexandria",
+    "name": "Alexandria",
+    "zip": "22302",
+    "county": "Alexandria Co."
+  },
+  {
+    "slug": "allison-gap",
+    "name": "Allison Gap",
+    "zip": "24370",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "alonzaville",
+    "name": "Alonzaville",
+    "zip": "22664",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "altavista",
+    "name": "Altavista",
+    "zip": "24517",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "amelia-court-house",
+    "name": "Amelia Court House",
+    "zip": "23002",
+    "county": "Amelia Co."
+  },
+  {
+    "slug": "amherst",
+    "name": "Amherst",
+    "zip": "24521",
+    "county": "Amherst Co."
+  },
+  {
+    "slug": "annandale",
+    "name": "Annandale",
+    "zip": "22003",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "appalachia",
+    "name": "Appalachia",
+    "zip": "24216",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "apple-mountain-lake",
+    "name": "Apple Mountain Lake",
+    "zip": "22642",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "appomattox",
+    "name": "Appomattox",
+    "zip": "24522",
+    "county": "Appomattox Co."
+  },
+  {
+    "slug": "aquia-harbour",
+    "name": "Aquia Harbour",
+    "zip": "22554",
+    "county": "Stafford Co."
+  },
+  {
+    "slug": "arcola",
+    "name": "Arcola",
+    "zip": "20166",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "22209",
+    "county": "Arlington Co."
+  },
+  {
+    "slug": "arrington",
+    "name": "Arrington",
+    "zip": "22922",
+    "county": "Nelson Co."
+  },
+  {
+    "slug": "ashburn",
+    "name": "Ashburn",
+    "zip": "20166",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "ashland",
+    "name": "Ashland",
+    "zip": "23005",
+    "county": "Hanover Co."
+  },
+  {
+    "slug": "atkins",
+    "name": "Atkins",
+    "zip": "24311",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "atlantic",
+    "name": "Atlantic",
+    "zip": "23303",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "baileys-crossroads",
+    "name": "Bailey's Crossroads",
+    "zip": "22041",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "barboursville",
+    "name": "Barboursville",
+    "zip": "22942",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "bassett",
+    "name": "Bassett",
+    "zip": "24055",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "basye",
+    "name": "Basye",
+    "zip": "22810",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "baywood",
+    "name": "Baywood",
+    "zip": "24333",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "bealeton",
+    "name": "Bealeton",
+    "zip": "22712",
+    "county": "Fauquier Co."
+  },
+  {
+    "slug": "bedford",
+    "name": "Bedford",
+    "zip": "24523",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "belle-haven",
+    "name": "Belle Haven",
+    "zip": "22307",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "bellwood",
+    "name": "Bellwood",
+    "zip": "23237",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "belmont",
+    "name": "Belmont",
+    "zip": "20147",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "belmont-estates",
+    "name": "Belmont Estates",
+    "zip": "22801",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "belview",
+    "name": "Belview",
+    "zip": "24141",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "benns-church",
+    "name": "Benns Church",
+    "zip": "23314",
+    "county": "Isle of Wight Co."
+  },
+  {
+    "slug": "bensley",
+    "name": "Bensley",
+    "zip": "23234",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "berryville",
+    "name": "Berryville",
+    "zip": "22611",
+    "county": "Clarke Co."
+  },
+  {
+    "slug": "bethel-manor",
+    "name": "Bethel Manor",
+    "zip": "23665",
+    "county": "York Co."
+  },
+  {
+    "slug": "big-stone-gap",
+    "name": "Big Stone Gap",
+    "zip": "24219",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "big-stone-gap-east",
+    "name": "Big Stone Gap East",
+    "zip": "24219",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "blacksburg",
+    "name": "Blacksburg",
+    "zip": "24061",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "blackstone",
+    "name": "Blackstone",
+    "zip": "23824",
+    "county": "Nottoway Co."
+  },
+  {
+    "slug": "blairs",
+    "name": "Blairs",
+    "zip": "24527",
+    "county": "Pittsylvania Co."
+  },
+  {
+    "slug": "blue-ridge",
+    "name": "Blue Ridge",
+    "zip": "24064",
+    "county": "Botetourt Co."
+  },
+  {
+    "slug": "blue-ridge-shores",
+    "name": "Blue Ridge Shores",
+    "zip": "23093",
+    "county": "Louisa Co."
+  },
+  {
+    "slug": "bluefield",
+    "name": "Bluefield",
+    "zip": "24605",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "boissevain",
+    "name": "Boissevain",
+    "zip": "24605",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "bon-air",
+    "name": "Bon Air",
+    "zip": "23235",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "boston",
+    "name": "Boston",
+    "zip": "23420",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "bowling-green",
+    "name": "Bowling Green",
+    "zip": "22427",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "bowmans-crossing",
+    "name": "Bowmans Crossing",
+    "zip": "22824",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "boyce",
+    "name": "Boyce",
+    "zip": "22620",
+    "county": "Clarke Co."
+  },
+  {
+    "slug": "boykins",
+    "name": "Boykins",
+    "zip": "23827",
+    "county": "Southampton Co."
+  },
+  {
+    "slug": "bracey",
+    "name": "Bracey",
+    "zip": "23919",
+    "county": "Mecklenburg Co."
+  },
+  {
+    "slug": "braddock",
+    "name": "Braddock",
+    "zip": "22030",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "brambleton",
+    "name": "Brambleton",
+    "zip": "20148",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "brandermill",
+    "name": "Brandermill",
+    "zip": "23112",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "bridgewater",
+    "name": "Bridgewater",
+    "zip": "22812",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "brightwood",
+    "name": "Brightwood",
+    "zip": "22715",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "bristol",
+    "name": "Bristol",
+    "zip": "24201",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "broadlands",
+    "name": "Broadlands",
+    "zip": "20148",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "broadway",
+    "name": "Broadway",
+    "zip": "22815",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "brookneal",
+    "name": "Brookneal",
+    "zip": "24528",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "buchanan",
+    "name": "Buchanan",
+    "zip": "24066",
+    "county": "Botetourt Co."
+  },
+  {
+    "slug": "buckhall",
+    "name": "Buckhall",
+    "zip": "20111",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "buena-vista",
+    "name": "Buena Vista",
+    "zip": "24416",
+    "county": "Buena Vista Co."
+  },
+  {
+    "slug": "bull-run",
+    "name": "Bull Run",
+    "zip": "20109",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "bull-run-mountain-estates",
+    "name": "Bull Run Mountain Estates",
+    "zip": "20169",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "burke",
+    "name": "Burke",
+    "zip": "22015",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "burke-centre",
+    "name": "Burke Centre",
+    "zip": "22015",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "camp-barrett",
+    "name": "Camp Barrett",
+    "zip": "22134",
+    "county": "Stafford Co."
+  },
+  {
+    "slug": "camptown",
+    "name": "Camptown",
+    "zip": "23851",
+    "county": "Isle of Wight Co."
+  },
+  {
+    "slug": "cana",
+    "name": "Cana",
+    "zip": "24317",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "cape-charles",
+    "name": "Cape Charles",
+    "zip": "23310",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "captains-cove",
+    "name": "Captains Cove",
+    "zip": "23356",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "carrollton",
+    "name": "Carrollton",
+    "zip": "23314",
+    "county": "Isle of Wight Co."
+  },
+  {
+    "slug": "cascades",
+    "name": "Cascades",
+    "zip": "20165",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "castlewood",
+    "name": "Castlewood",
+    "zip": "24224",
+    "county": "Russell Co."
+  },
+  {
+    "slug": "cave-spring",
+    "name": "Cave Spring",
+    "zip": "24018",
+    "county": "Roanoke Co."
+  },
+  {
+    "slug": "cedar-bluff",
+    "name": "Cedar Bluff",
+    "zip": "24609",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "central-garage",
+    "name": "Central Garage",
+    "zip": "23086",
+    "county": "King William Co."
+  },
+  {
+    "slug": "centreville",
+    "name": "Centreville",
+    "zip": "20120",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "chamberlayne",
+    "name": "Chamberlayne",
+    "zip": "23227",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "chantilly",
+    "name": "Chantilly",
+    "zip": "20151",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "charlotte-court-house",
+    "name": "Charlotte Court House",
+    "zip": "23923",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "charlottesville",
+    "name": "Charlottesville",
+    "zip": "22908",
+    "county": "Charlottesville Co."
+  },
+  {
+    "slug": "chase-city",
+    "name": "Chase City",
+    "zip": "23924",
+    "county": "Mecklenburg Co."
+  },
+  {
+    "slug": "chatham",
+    "name": "Chatham",
+    "zip": "24531",
+    "county": "Pittsylvania Co."
+  },
+  {
+    "slug": "chatmoss",
+    "name": "Chatmoss",
+    "zip": "24054",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "cheriton",
+    "name": "Cheriton",
+    "zip": "23310",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "cherry-hill",
+    "name": "Cherry Hill",
+    "zip": "22191",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "chesapeake",
+    "name": "Chesapeake",
+    "zip": "23325",
+    "county": "Chesapeake Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "23831",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "chester-gap",
+    "name": "Chester Gap",
+    "zip": "22640",
+    "county": "Rappahannock Co."
+  },
+  {
+    "slug": "chilhowie",
+    "name": "Chilhowie",
+    "zip": "24319",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "chincoteague",
+    "name": "Chincoteague",
+    "zip": "23336",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "christiansburg",
+    "name": "Christiansburg",
+    "zip": "24073",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "clarksville",
+    "name": "Clarksville",
+    "zip": "23927",
+    "county": "Mecklenburg Co."
+  },
+  {
+    "slug": "clary",
+    "name": "Clary",
+    "zip": "22657",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "claypool-hill",
+    "name": "Claypool Hill",
+    "zip": "24637",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "clifton-forge",
+    "name": "Clifton Forge",
+    "zip": "24422",
+    "county": "Alleghany Co."
+  },
+  {
+    "slug": "clintwood",
+    "name": "Clintwood",
+    "zip": "24228",
+    "county": "Dickenson Co."
+  },
+  {
+    "slug": "clover",
+    "name": "Clover",
+    "zip": "24534",
+    "county": "Halifax Co."
+  },
+  {
+    "slug": "cloverdale",
+    "name": "Cloverdale",
+    "zip": "24077",
+    "county": "Botetourt Co."
+  },
+  {
+    "slug": "cluster-springs",
+    "name": "Cluster Springs",
+    "zip": "24520",
+    "county": "Halifax Co."
+  },
+  {
+    "slug": "coeburn",
+    "name": "Coeburn",
+    "zip": "24230",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "collinsville",
+    "name": "Collinsville",
+    "zip": "24078",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "colonial-beach",
+    "name": "Colonial Beach",
+    "zip": "22443",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "colonial-heights",
+    "name": "Colonial Heights",
+    "zip": "23834",
+    "county": "Colonial Heights Co."
+  },
+  {
+    "slug": "columbia-furnace",
+    "name": "Columbia Furnace",
+    "zip": "22824",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "concord",
+    "name": "Concord",
+    "zip": "24538",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "conicville",
+    "name": "Conicville",
+    "zip": "22842",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "countryside",
+    "name": "Countryside",
+    "zip": "20165",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "county-center",
+    "name": "County Center",
+    "zip": "22192",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "courtland",
+    "name": "Courtland",
+    "zip": "23837",
+    "county": "Southampton Co."
+  },
+  {
+    "slug": "covington",
+    "name": "Covington",
+    "zip": "24426",
+    "county": "Covington Co."
+  },
+  {
+    "slug": "craigsville",
+    "name": "Craigsville",
+    "zip": "24430",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "crewe",
+    "name": "Crewe",
+    "zip": "23930",
+    "county": "Nottoway Co."
+  },
+  {
+    "slug": "crimora",
+    "name": "Crimora",
+    "zip": "22980",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "crosspointe",
+    "name": "Crosspointe",
+    "zip": "22039",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "crozet",
+    "name": "Crozet",
+    "zip": "22932",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "culpeper",
+    "name": "Culpeper",
+    "zip": "22701",
+    "county": "Culpeper Co."
+  },
+  {
+    "slug": "dahlgren",
+    "name": "Dahlgren",
+    "zip": "22485",
+    "county": "King George Co."
+  },
+  {
+    "slug": "dahlgren-center",
+    "name": "Dahlgren Center",
+    "zip": "22448",
+    "county": "King George Co."
+  },
+  {
+    "slug": "dale-city",
+    "name": "Dale City",
+    "zip": "22193",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "daleville",
+    "name": "Daleville",
+    "zip": "24083",
+    "county": "Botetourt Co."
+  },
+  {
+    "slug": "damascus",
+    "name": "Damascus",
+    "zip": "24236",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "danville",
+    "name": "Danville",
+    "zip": "24540",
+    "county": "Danville Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "22821",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "deltaville",
+    "name": "Deltaville",
+    "zip": "23043",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "difficult-run",
+    "name": "Difficult Run",
+    "zip": "20171",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "dillwyn",
+    "name": "Dillwyn",
+    "zip": "23936",
+    "county": "Buckingham Co."
+  },
+  {
+    "slug": "dinwiddie",
+    "name": "Dinwiddie",
+    "zip": "23841",
+    "county": "Dinwiddie Co."
+  },
+  {
+    "slug": "disputanta",
+    "name": "Disputanta",
+    "zip": "23842",
+    "county": "Prince George Co."
+  },
+  {
+    "slug": "dooms",
+    "name": "Dooms",
+    "zip": "22980",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "drakes-branch",
+    "name": "Drakes Branch",
+    "zip": "23937",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "dranesville",
+    "name": "Dranesville",
+    "zip": "20170",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "draper",
+    "name": "Draper",
+    "zip": "24324",
+    "county": "Pulaski Co."
+  },
+  {
+    "slug": "dryden",
+    "name": "Dryden",
+    "zip": "24277",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "dublin",
+    "name": "Dublin",
+    "zip": "24084",
+    "county": "Pulaski Co."
+  },
+  {
+    "slug": "dulles-town-center",
+    "name": "Dulles Town Center",
+    "zip": "20166",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "dumbarton",
+    "name": "Dumbarton",
+    "zip": "23228",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "dumfries",
+    "name": "Dumfries",
+    "zip": "22026",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "dunn-loring",
+    "name": "Dunn Loring",
+    "zip": "22027",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "earlysville",
+    "name": "Earlysville",
+    "zip": "22936",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "east-highland-park",
+    "name": "East Highland Park",
+    "zip": "23222",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "east-lexington",
+    "name": "East Lexington",
+    "zip": "24450",
+    "county": "Rockbridge Co."
+  },
+  {
+    "slug": "east-stone-gap",
+    "name": "East Stone Gap",
+    "zip": "24246",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "edinburg",
+    "name": "Edinburg",
+    "zip": "22824",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "elkton",
+    "name": "Elkton",
+    "zip": "22827",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "elliston",
+    "name": "Elliston",
+    "zip": "24087",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "emory",
+    "name": "Emory",
+    "zip": "24327",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "emporia",
+    "name": "Emporia",
+    "zip": "23847",
+    "county": "Emporia Co."
+  },
+  {
+    "slug": "enon",
+    "name": "Enon",
+    "zip": "23836",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "esmont",
+    "name": "Esmont",
+    "zip": "22937",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "ettrick",
+    "name": "Ettrick",
+    "zip": "23803",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "exmore",
+    "name": "Exmore",
+    "zip": "23350",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "fair-lakes",
+    "name": "Fair Lakes",
+    "zip": "22030",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "fair-oaks",
+    "name": "Fair Oaks",
+    "zip": "22030",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "fairfax",
+    "name": "Fairfax",
+    "zip": "22031",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "fairfax-station",
+    "name": "Fairfax Station",
+    "zip": "22039",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "fairlawn",
+    "name": "Fairlawn",
+    "zip": "24141",
+    "county": "Pulaski Co."
+  },
+  {
+    "slug": "falls-church",
+    "name": "Falls Church",
+    "zip": "22046",
+    "county": "Falls Church Co."
+  },
+  {
+    "slug": "falmouth",
+    "name": "Falmouth",
+    "zip": "22405",
+    "county": "Stafford Co."
+  },
+  {
+    "slug": "farmville",
+    "name": "Farmville",
+    "zip": "23901",
+    "county": "Prince Edward Co."
+  },
+  {
+    "slug": "ferrum",
+    "name": "Ferrum",
+    "zip": "24088",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "fieldale",
+    "name": "Fieldale",
+    "zip": "24089",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "fincastle",
+    "name": "Fincastle",
+    "zip": "24090",
+    "county": "Botetourt Co."
+  },
+  {
+    "slug": "fishers-hill",
+    "name": "Fishers Hill",
+    "zip": "22657",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "fishersville",
+    "name": "Fishersville",
+    "zip": "22980",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "floris",
+    "name": "Floris",
+    "zip": "20171",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "floyd",
+    "name": "Floyd",
+    "zip": "24091",
+    "county": "Floyd Co."
+  },
+  {
+    "slug": "forest",
+    "name": "Forest",
+    "zip": "24551",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "forestville",
+    "name": "Forestville",
+    "zip": "22847",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "fort-belvoir",
+    "name": "Fort Belvoir",
+    "zip": "22060",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "fort-chiswell",
+    "name": "Fort Chiswell",
+    "zip": "24382",
+    "county": "Wythe Co."
+  },
+  {
+    "slug": "fort-hunt",
+    "name": "Fort Hunt",
+    "zip": "22308",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "fort-lee",
+    "name": "Fort Lee",
+    "zip": "23801",
+    "county": "Prince George Co."
+  },
+  {
+    "slug": "franconia",
+    "name": "Franconia",
+    "zip": "22310",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "23851",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "franklin-farm",
+    "name": "Franklin Farm",
+    "zip": "22033",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "fredericksburg",
+    "name": "Fredericksburg",
+    "zip": "22401",
+    "county": "Fredericksburg Co."
+  },
+  {
+    "slug": "fries",
+    "name": "Fries",
+    "zip": "24330",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "front-royal",
+    "name": "Front Royal",
+    "zip": "22630",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "gainesville",
+    "name": "Gainesville",
+    "zip": "20169",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "galax",
+    "name": "Galax",
+    "zip": "24333",
+    "county": "Galax Co."
+  },
+  {
+    "slug": "gate-city",
+    "name": "Gate City",
+    "zip": "24251",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "george-mason",
+    "name": "George Mason",
+    "zip": "22030",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "glade-spring",
+    "name": "Glade Spring",
+    "zip": "24340",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "glasgow",
+    "name": "Glasgow",
+    "zip": "24555",
+    "county": "Rockbridge Co."
+  },
+  {
+    "slug": "glen-allen",
+    "name": "Glen Allen",
+    "zip": "23060",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "glenvar",
+    "name": "Glenvar",
+    "zip": "24153",
+    "county": "Roanoke Co."
+  },
+  {
+    "slug": "gloucester-courthouse",
+    "name": "Gloucester Courthouse",
+    "zip": "23061",
+    "county": "Gloucester Co."
+  },
+  {
+    "slug": "gloucester-point",
+    "name": "Gloucester Point",
+    "zip": "23062",
+    "county": "Gloucester Co."
+  },
+  {
+    "slug": "goochland",
+    "name": "Goochland",
+    "zip": "23063",
+    "county": "Goochland Co."
+  },
+  {
+    "slug": "goose-creek-village",
+    "name": "Goose Creek Village",
+    "zip": "20147",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "gordonsville",
+    "name": "Gordonsville",
+    "zip": "22942",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "gratton",
+    "name": "Gratton",
+    "zip": "24651",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "great-falls",
+    "name": "Great Falls",
+    "zip": "22066",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "great-falls-crossing",
+    "name": "Great Falls Crossing",
+    "zip": "20194",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "greenbriar",
+    "name": "Greenbriar",
+    "zip": "22033",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "24440",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "gretna",
+    "name": "Gretna",
+    "zip": "24557",
+    "county": "Pittsylvania Co."
+  },
+  {
+    "slug": "grottoes",
+    "name": "Grottoes",
+    "zip": "24441",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "groveton",
+    "name": "Groveton",
+    "zip": "22306",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "grundy",
+    "name": "Grundy",
+    "zip": "24614",
+    "county": "Buchanan Co."
+  },
+  {
+    "slug": "gwynn",
+    "name": "Gwynn",
+    "zip": "23066",
+    "county": "Mathews Co."
+  },
+  {
+    "slug": "halifax",
+    "name": "Halifax",
+    "zip": "24558",
+    "county": "Halifax Co."
+  },
+  {
+    "slug": "hamilton",
+    "name": "Hamilton",
+    "zip": "20158",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "hampden-sydney",
+    "name": "Hampden-Sydney",
+    "zip": "23943",
+    "county": "Prince Edward Co."
+  },
+  {
+    "slug": "hampton",
+    "name": "Hampton",
+    "zip": "23665",
+    "county": "Hampton Co."
+  },
+  {
+    "slug": "harrisonburg",
+    "name": "Harrisonburg",
+    "zip": "22801",
+    "county": "Harrisonburg Co."
+  },
+  {
+    "slug": "harriston",
+    "name": "Harriston",
+    "zip": "24441",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "hayfield",
+    "name": "Hayfield",
+    "zip": "22315",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "haymarket",
+    "name": "Haymarket",
+    "zip": "20169",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "haysi",
+    "name": "Haysi",
+    "zip": "24256",
+    "county": "Dickenson Co."
+  },
+  {
+    "slug": "henry-fork",
+    "name": "Henry Fork",
+    "zip": "24151",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "herndon",
+    "name": "Herndon",
+    "zip": "20170",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "highland-springs",
+    "name": "Highland Springs",
+    "zip": "23075",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "hillsville",
+    "name": "Hillsville",
+    "zip": "24343",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "hollins",
+    "name": "Hollins",
+    "zip": "24019",
+    "county": "Roanoke Co."
+  },
+  {
+    "slug": "hollymead",
+    "name": "Hollymead",
+    "zip": "22936",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "honaker",
+    "name": "Honaker",
+    "zip": "24260",
+    "county": "Russell Co."
+  },
+  {
+    "slug": "hopewell",
+    "name": "Hopewell",
+    "zip": "23860",
+    "county": "Hopewell Co."
+  },
+  {
+    "slug": "horse-pasture",
+    "name": "Horse Pasture",
+    "zip": "24148",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "hot-springs",
+    "name": "Hot Springs",
+    "zip": "24445",
+    "county": "Bath Co."
+  },
+  {
+    "slug": "hudson-crossroads",
+    "name": "Hudson Crossroads",
+    "zip": "22842",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "huntington",
+    "name": "Huntington",
+    "zip": "22303",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "hurt",
+    "name": "Hurt",
+    "zip": "24563",
+    "county": "Pittsylvania Co."
+  },
+  {
+    "slug": "hutchison",
+    "name": "Hutchison",
+    "zip": "20170",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "hybla-valley",
+    "name": "Hybla Valley",
+    "zip": "22306",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "idylwood",
+    "name": "Idylwood",
+    "zip": "22046",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "independence",
+    "name": "Independence",
+    "zip": "24348",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "independent-hill",
+    "name": "Independent Hill",
+    "zip": "22193",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "innovation",
+    "name": "Innovation",
+    "zip": "20110",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "innsbrook",
+    "name": "Innsbrook",
+    "zip": "23060",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "ivanhoe",
+    "name": "Ivanhoe",
+    "zip": "24350",
+    "county": "Wythe Co."
+  },
+  {
+    "slug": "ivy",
+    "name": "Ivy",
+    "zip": "22901",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "jarratt",
+    "name": "Jarratt",
+    "zip": "23867",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "jolivue",
+    "name": "Jolivue",
+    "zip": "24401",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "jonesville",
+    "name": "Jonesville",
+    "zip": "24263",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "keezletown",
+    "name": "Keezletown",
+    "zip": "22832",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "kenbridge",
+    "name": "Kenbridge",
+    "zip": "23944",
+    "county": "Lunenburg Co."
+  },
+  {
+    "slug": "keysville",
+    "name": "Keysville",
+    "zip": "23947",
+    "county": "Charlotte Co."
+  },
+  {
+    "slug": "kilmarnock",
+    "name": "Kilmarnock",
+    "zip": "22482",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "king-george",
+    "name": "King George",
+    "zip": "22485",
+    "county": "King George Co."
+  },
+  {
+    "slug": "kings-park",
+    "name": "Kings Park",
+    "zip": "22151",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "kings-park-west",
+    "name": "Kings Park West",
+    "zip": "22032",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "kingstowne",
+    "name": "Kingstowne",
+    "zip": "22315",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "la-crosse",
+    "name": "La Crosse",
+    "zip": "23950",
+    "county": "Mecklenburg Co."
+  },
+  {
+    "slug": "lake-barcroft",
+    "name": "Lake Barcroft",
+    "zip": "22044",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "lake-caroline",
+    "name": "Lake Caroline",
+    "zip": "22546",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "lake-holiday",
+    "name": "Lake Holiday",
+    "zip": "22625",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "lake-landor",
+    "name": "Lake Land'Or",
+    "zip": "22546",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "lake-monticello",
+    "name": "Lake Monticello",
+    "zip": "22963",
+    "county": "Fluvanna Co."
+  },
+  {
+    "slug": "lake-of-the-woods",
+    "name": "Lake of the Woods",
+    "zip": "22508",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "lake-ridge",
+    "name": "Lake Ridge",
+    "zip": "22192",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "lake-wilderness",
+    "name": "Lake Wilderness",
+    "zip": "22551",
+    "county": "Spotsylvania Co."
+  },
+  {
+    "slug": "lakeside",
+    "name": "Lakeside",
+    "zip": "23228",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "lansdowne",
+    "name": "Lansdowne",
+    "zip": "20147",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "laurel",
+    "name": "Laurel",
+    "zip": "23294",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "laurel-hill",
+    "name": "Laurel Hill",
+    "zip": "22079",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "laurel-park",
+    "name": "Laurel Park",
+    "zip": "24112",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "lawrenceville",
+    "name": "Lawrenceville",
+    "zip": "23868",
+    "county": "Brunswick Co."
+  },
+  {
+    "slug": "laymantown",
+    "name": "Laymantown",
+    "zip": "24175",
+    "county": "Botetourt Co."
+  },
+  {
+    "slug": "lebanon",
+    "name": "Lebanon",
+    "zip": "24266",
+    "county": "Russell Co."
+  },
+  {
+    "slug": "lebanon-church",
+    "name": "Lebanon Church",
+    "zip": "22657",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "leesburg",
+    "name": "Leesburg",
+    "zip": "20175",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "24450",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "lincolnia",
+    "name": "Lincolnia",
+    "zip": "22312",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "linton-hall",
+    "name": "Linton Hall",
+    "zip": "20136",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "linville",
+    "name": "Linville",
+    "zip": "22834",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "loch-lomond",
+    "name": "Loch Lomond",
+    "zip": "20111",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "locust-grove",
+    "name": "Locust Grove",
+    "zip": "22657",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "long-branch",
+    "name": "Long Branch",
+    "zip": "22032",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "lorton",
+    "name": "Lorton",
+    "zip": "22079",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "loudoun-valley-estates",
+    "name": "Loudoun Valley Estates",
+    "zip": "20166",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "louisa",
+    "name": "Louisa",
+    "zip": "23093",
+    "county": "Louisa Co."
+  },
+  {
+    "slug": "lovettsville",
+    "name": "Lovettsville",
+    "zip": "20180",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "lovingston",
+    "name": "Lovingston",
+    "zip": "22949",
+    "county": "Nelson Co."
+  },
+  {
+    "slug": "lowes-island",
+    "name": "Lowes Island",
+    "zip": "20165",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "luray",
+    "name": "Luray",
+    "zip": "22835",
+    "county": "Page Co."
+  },
+  {
+    "slug": "lynchburg",
+    "name": "Lynchburg",
+    "zip": "24515",
+    "county": "Lynchburg Co."
+  },
+  {
+    "slug": "lyndhurst",
+    "name": "Lyndhurst",
+    "zip": "22952",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "madison-heights",
+    "name": "Madison Heights",
+    "zip": "24572",
+    "county": "Amherst Co."
+  },
+  {
+    "slug": "mallow",
+    "name": "Mallow",
+    "zip": "24426",
+    "county": "Alleghany Co."
+  },
+  {
+    "slug": "manassas",
+    "name": "Manassas",
+    "zip": "20110",
+    "county": "Manassas Co."
+  },
+  {
+    "slug": "manassas-park",
+    "name": "Manassas Park",
+    "zip": "20111",
+    "county": "Manassas Park Co."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "zip": "23225",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "mantua",
+    "name": "Mantua",
+    "zip": "22031",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "mappsville",
+    "name": "Mappsville",
+    "zip": "23407",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "24354",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "marshall",
+    "name": "Marshall",
+    "zip": "20198",
+    "county": "Fauquier Co."
+  },
+  {
+    "slug": "martinsville",
+    "name": "Martinsville",
+    "zip": "24112",
+    "county": "Martinsville Co."
+  },
+  {
+    "slug": "mason-neck",
+    "name": "Mason Neck",
+    "zip": "22079",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "massanetta-springs",
+    "name": "Massanetta Springs",
+    "zip": "22801",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "massanutten",
+    "name": "Massanutten",
+    "zip": "22840",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "mathews",
+    "name": "Mathews",
+    "zip": "23109",
+    "county": "Mathews Co."
+  },
+  {
+    "slug": "matoaca",
+    "name": "Matoaca",
+    "zip": "23803",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "maurertown",
+    "name": "Maurertown",
+    "zip": "22644",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "max-meadows",
+    "name": "Max Meadows",
+    "zip": "24382",
+    "county": "Wythe Co."
+  },
+  {
+    "slug": "mcgaheysville",
+    "name": "McGaheysville",
+    "zip": "22840",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "mckenney",
+    "name": "McKenney",
+    "zip": "23872",
+    "county": "Dinwiddie Co."
+  },
+  {
+    "slug": "mclean",
+    "name": "McLean",
+    "zip": "22046",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "mcnair",
+    "name": "McNair",
+    "zip": "20171",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "meadowbrook",
+    "name": "Meadowbrook",
+    "zip": "23234",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "mechanicsville",
+    "name": "Mechanicsville",
+    "zip": "23116",
+    "county": "Hanover Co."
+  },
+  {
+    "slug": "merrifield",
+    "name": "Merrifield",
+    "zip": "22031",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "merrimac",
+    "name": "Merrimac",
+    "zip": "24060",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "metompkin",
+    "name": "Metompkin",
+    "zip": "23421",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "middleburg",
+    "name": "Middleburg",
+    "zip": "20117",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "middletown",
+    "name": "Middletown",
+    "zip": "22645",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "midlothian",
+    "name": "Midlothian",
+    "zip": "23114",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "mineral",
+    "name": "Mineral",
+    "zip": "23117",
+    "county": "Louisa Co."
+  },
+  {
+    "slug": "montclair",
+    "name": "Montclair",
+    "zip": "22193",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "montrose",
+    "name": "Montrose",
+    "zip": "23223",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "motley",
+    "name": "Motley",
+    "zip": "24563",
+    "county": "Pittsylvania Co."
+  },
+  {
+    "slug": "mount-crawford",
+    "name": "Mount Crawford",
+    "zip": "22841",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "mount-hermon",
+    "name": "Mount Hermon",
+    "zip": "24540",
+    "county": "Pittsylvania Co."
+  },
+  {
+    "slug": "mount-jackson",
+    "name": "Mount Jackson",
+    "zip": "22847",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "mount-olive",
+    "name": "Mount Olive",
+    "zip": "22657",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "mount-sidney",
+    "name": "Mount Sidney",
+    "zip": "24467",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "mount-vernon",
+    "name": "Mount Vernon",
+    "zip": "22309",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "mountain-road",
+    "name": "Mountain Road",
+    "zip": "24558",
+    "county": "Halifax Co."
+  },
+  {
+    "slug": "narrows",
+    "name": "Narrows",
+    "zip": "24124",
+    "county": "Giles Co."
+  },
+  {
+    "slug": "nassawadox",
+    "name": "Nassawadox",
+    "zip": "23413",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "navy",
+    "name": "Navy",
+    "zip": "22033",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "nellysford",
+    "name": "Nellysford",
+    "zip": "22958",
+    "county": "Nelson Co."
+  },
+  {
+    "slug": "nelsonia",
+    "name": "Nelsonia",
+    "zip": "23414",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "new-baltimore",
+    "name": "New Baltimore",
+    "zip": "20187",
+    "county": "Fauquier Co."
+  },
+  {
+    "slug": "new-hope",
+    "name": "New Hope",
+    "zip": "22980",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "new-kent",
+    "name": "New Kent",
+    "zip": "23124",
+    "county": "New Kent Co."
+  },
+  {
+    "slug": "new-market",
+    "name": "New Market",
+    "zip": "22844",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "newington",
+    "name": "Newington",
+    "zip": "22153",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "newington-forest",
+    "name": "Newington Forest",
+    "zip": "22153",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "newport-news",
+    "name": "Newport News",
+    "zip": "23601",
+    "county": "Newport News Co."
+  },
+  {
+    "slug": "nokesville",
+    "name": "Nokesville",
+    "zip": "20181",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "norfolk",
+    "name": "Norfolk",
+    "zip": "23509",
+    "county": "Norfolk Co."
+  },
+  {
+    "slug": "north-shore",
+    "name": "North Shore",
+    "zip": "24121",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "north-springfield",
+    "name": "North Springfield",
+    "zip": "22151",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "norton",
+    "name": "Norton",
+    "zip": "24273",
+    "county": "Norton Co."
+  },
+  {
+    "slug": "oak-grove",
+    "name": "Oak Grove",
+    "zip": "20164",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "oakton",
+    "name": "Oakton",
+    "zip": "22031",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "occoquan",
+    "name": "Occoquan",
+    "zip": "22192",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "onancock",
+    "name": "Onancock",
+    "zip": "23417",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "one-loudoun",
+    "name": "One Loudoun",
+    "zip": "20147",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "onley",
+    "name": "Onley",
+    "zip": "23418",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "opal",
+    "name": "Opal",
+    "zip": "22712",
+    "county": "Fauquier Co."
+  },
+  {
+    "slug": "orange",
+    "name": "Orange",
+    "zip": "22960",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "orkney-springs",
+    "name": "Orkney Springs",
+    "zip": "22810",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "pantops",
+    "name": "Pantops",
+    "zip": "22911",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "parksley",
+    "name": "Parksley",
+    "zip": "23421",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "passapatanzy",
+    "name": "Passapatanzy",
+    "zip": "22485",
+    "county": "King George Co."
+  },
+  {
+    "slug": "patrick-springs",
+    "name": "Patrick Springs",
+    "zip": "24133",
+    "county": "Patrick Co."
+  },
+  {
+    "slug": "pearisburg",
+    "name": "Pearisburg",
+    "zip": "24134",
+    "county": "Giles Co."
+  },
+  {
+    "slug": "pembroke",
+    "name": "Pembroke",
+    "zip": "24136",
+    "county": "Giles Co."
+  },
+  {
+    "slug": "penhook",
+    "name": "Penhook",
+    "zip": "24137",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "pennington-gap",
+    "name": "Pennington Gap",
+    "zip": "24277",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "petersburg",
+    "name": "Petersburg",
+    "zip": "23803",
+    "county": "Petersburg Co."
+  },
+  {
+    "slug": "pimmit-hills",
+    "name": "Pimmit Hills",
+    "zip": "22043",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "piney-mountain",
+    "name": "Piney Mountain",
+    "zip": "22911",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "plum-creek",
+    "name": "Plum Creek",
+    "zip": "24073",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "poquoson",
+    "name": "Poquoson",
+    "zip": "23662",
+    "county": "Poquoson Co."
+  },
+  {
+    "slug": "portsmouth",
+    "name": "Portsmouth",
+    "zip": "23709",
+    "county": "Portsmouth Co."
+  },
+  {
+    "slug": "potomac-mills",
+    "name": "Potomac Mills",
+    "zip": "22192",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "pound",
+    "name": "Pound",
+    "zip": "24279",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "prices-fork",
+    "name": "Prices Fork",
+    "zip": "24060",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "prince-george",
+    "name": "Prince George",
+    "zip": "23875",
+    "county": "Prince George Co."
+  },
+  {
+    "slug": "pulaski",
+    "name": "Pulaski",
+    "zip": "24301",
+    "county": "Pulaski Co."
+  },
+  {
+    "slug": "purcellville",
+    "name": "Purcellville",
+    "zip": "20132",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "quantico",
+    "name": "Quantico",
+    "zip": "22134",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "quantico-base",
+    "name": "Quantico Base",
+    "zip": "22134",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "quicksburg",
+    "name": "Quicksburg",
+    "zip": "22844",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "radford",
+    "name": "Radford",
+    "zip": "24142",
+    "county": "Radford Co."
+  },
+  {
+    "slug": "raven",
+    "name": "Raven",
+    "zip": "24612",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "ravensworth",
+    "name": "Ravensworth",
+    "zip": "22151",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "remington",
+    "name": "Remington",
+    "zip": "22734",
+    "county": "Fauquier Co."
+  },
+  {
+    "slug": "reston",
+    "name": "Reston",
+    "zip": "20194",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "rich-creek",
+    "name": "Rich Creek",
+    "zip": "24147",
+    "county": "Giles Co."
+  },
+  {
+    "slug": "richlands",
+    "name": "Richlands",
+    "zip": "24641",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "zip": "23222",
+    "county": "Richmond Co."
+  },
+  {
+    "slug": "ridgeway",
+    "name": "Ridgeway",
+    "zip": "24148",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "riner",
+    "name": "Riner",
+    "zip": "24149",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "rio",
+    "name": "Rio",
+    "zip": "22901",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "rivanna",
+    "name": "Rivanna",
+    "zip": "22947",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "riverdale",
+    "name": "Riverdale",
+    "zip": "24592",
+    "county": "Halifax Co."
+  },
+  {
+    "slug": "riverview",
+    "name": "Riverview",
+    "zip": "24230",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "roanoke",
+    "name": "Roanoke",
+    "zip": "24019",
+    "county": "Roanoke Co."
+  },
+  {
+    "slug": "rockwood",
+    "name": "Rockwood",
+    "zip": "23235",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "rocky-mount",
+    "name": "Rocky Mount",
+    "zip": "24151",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "rose-hill",
+    "name": "Rose Hill",
+    "zip": "22303",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "round-hill",
+    "name": "Round Hill",
+    "zip": "20141",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "ruckersville",
+    "name": "Ruckersville",
+    "zip": "22968",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "rural-retreat",
+    "name": "Rural Retreat",
+    "zip": "24368",
+    "county": "Wythe Co."
+  },
+  {
+    "slug": "rushmere",
+    "name": "Rushmere",
+    "zip": "23430",
+    "county": "Isle of Wight Co."
+  },
+  {
+    "slug": "rustburg",
+    "name": "Rustburg",
+    "zip": "24588",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "salem",
+    "name": "Salem",
+    "zip": "24153",
+    "county": "Salem Co."
+  },
+  {
+    "slug": "saltville",
+    "name": "Saltville",
+    "zip": "24370",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "saluda",
+    "name": "Saluda",
+    "zip": "23149",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "sandston",
+    "name": "Sandston",
+    "zip": "23150",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "sandy-level",
+    "name": "Sandy Level",
+    "zip": "24148",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "saumsville",
+    "name": "Saumsville",
+    "zip": "22644",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "scottsville",
+    "name": "Scottsville",
+    "zip": "24590",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "sedley",
+    "name": "Sedley",
+    "zip": "23878",
+    "county": "Southampton Co."
+  },
+  {
+    "slug": "seven-corners",
+    "name": "Seven Corners",
+    "zip": "22044",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "seven-mile-ford",
+    "name": "Seven Mile Ford",
+    "zip": "24354",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "shawneeland",
+    "name": "Shawneeland",
+    "zip": "22602",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "shawsville",
+    "name": "Shawsville",
+    "zip": "24162",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "shenandoah",
+    "name": "Shenandoah",
+    "zip": "22849",
+    "county": "Page Co."
+  },
+  {
+    "slug": "shenandoah-farms",
+    "name": "Shenandoah Farms",
+    "zip": "22630",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "shenandoah-retreat",
+    "name": "Shenandoah Retreat",
+    "zip": "20135",
+    "county": "Clarke Co."
+  },
+  {
+    "slug": "shenandoah-shores",
+    "name": "Shenandoah Shores",
+    "zip": "22630",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "short-pump",
+    "name": "Short Pump",
+    "zip": "23059",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "skyland-estates",
+    "name": "Skyland Estates",
+    "zip": "22642",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "smithfield",
+    "name": "Smithfield",
+    "zip": "23430",
+    "county": "Isle of Wight Co."
+  },
+  {
+    "slug": "south-boston",
+    "name": "South Boston",
+    "zip": "24592",
+    "county": "Halifax Co."
+  },
+  {
+    "slug": "south-hill",
+    "name": "South Hill",
+    "zip": "23970",
+    "county": "Mecklenburg Co."
+  },
+  {
+    "slug": "south-riding",
+    "name": "South Riding",
+    "zip": "20152",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "south-run",
+    "name": "South Run",
+    "zip": "22039",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "southampton-meadows",
+    "name": "Southampton Meadows",
+    "zip": "23851",
+    "county": "Southampton Co."
+  },
+  {
+    "slug": "southern-gateway",
+    "name": "Southern Gateway",
+    "zip": "22406",
+    "county": "Stafford Co."
+  },
+  {
+    "slug": "spotsylvania-courthouse",
+    "name": "Spotsylvania Courthouse",
+    "zip": "22551",
+    "county": "Spotsylvania Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "22151",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "springville",
+    "name": "Springville",
+    "zip": "24630",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "st-paul",
+    "name": "St. Paul",
+    "zip": "24283",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "stafford-courthouse",
+    "name": "Stafford Courthouse",
+    "zip": "22554",
+    "county": "Stafford Co."
+  },
+  {
+    "slug": "stanley",
+    "name": "Stanley",
+    "zip": "22851",
+    "county": "Page Co."
+  },
+  {
+    "slug": "stanleytown",
+    "name": "Stanleytown",
+    "zip": "24168",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "staunton",
+    "name": "Staunton",
+    "zip": "24401",
+    "county": "Staunton Co."
+  },
+  {
+    "slug": "stephens-city",
+    "name": "Stephens City",
+    "zip": "22655",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "sterling",
+    "name": "Sterling",
+    "zip": "20164",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "stone-ridge",
+    "name": "Stone Ridge",
+    "zip": "20105",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "strasburg",
+    "name": "Strasburg",
+    "zip": "22657",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "stuart",
+    "name": "Stuart",
+    "zip": "24171",
+    "county": "Patrick Co."
+  },
+  {
+    "slug": "stuarts-draft",
+    "name": "Stuarts Draft",
+    "zip": "24477",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "sudley",
+    "name": "Sudley",
+    "zip": "20109",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "suffolk",
+    "name": "Suffolk",
+    "zip": "23433",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "sugar-grove",
+    "name": "Sugar Grove",
+    "zip": "24375",
+    "county": "Smyth Co."
+  },
+  {
+    "slug": "sugarland-run",
+    "name": "Sugarland Run",
+    "zip": "20164",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "sully-square",
+    "name": "Sully Square",
+    "zip": "20151",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "tappahannock",
+    "name": "Tappahannock",
+    "zip": "22560",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "tazewell",
+    "name": "Tazewell",
+    "zip": "24651",
+    "county": "Tazewell Co."
+  },
+  {
+    "slug": "the-university-of-virginias-college-at-wise",
+    "name": "The University of Virginia's College at Wise",
+    "zip": "24293",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "timberlake",
+    "name": "Timberlake",
+    "zip": "24551",
+    "county": "Campbell Co."
+  },
+  {
+    "slug": "timberville",
+    "name": "Timberville",
+    "zip": "22815",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "triangle",
+    "name": "Triangle",
+    "zip": "22172",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "tuckahoe",
+    "name": "Tuckahoe",
+    "zip": "23229",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "twin-lakes",
+    "name": "Twin Lakes",
+    "zip": "22968",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "tysons",
+    "name": "Tysons",
+    "zip": "22102",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "union-hall",
+    "name": "Union Hall",
+    "zip": "24176",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "union-mill",
+    "name": "Union Mill",
+    "zip": "22039",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "university-center",
+    "name": "University Center",
+    "zip": "20147",
+    "county": "Loudoun Co."
+  },
+  {
+    "slug": "university-of-virginia",
+    "name": "University of Virginia",
+    "zip": "22903",
+    "county": "Albemarle Co."
+  },
+  {
+    "slug": "verona",
+    "name": "Verona",
+    "zip": "24482",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "victoria",
+    "name": "Victoria",
+    "zip": "23974",
+    "county": "Lunenburg Co."
+  },
+  {
+    "slug": "vienna",
+    "name": "Vienna",
+    "zip": "22180",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "villa-heights",
+    "name": "Villa Heights",
+    "zip": "24112",
+    "county": "Henry Co."
+  },
+  {
+    "slug": "vinton",
+    "name": "Vinton",
+    "zip": "24179",
+    "county": "Roanoke Co."
+  },
+  {
+    "slug": "virginia-beach",
+    "name": "Virginia Beach",
+    "zip": "23459",
+    "county": "Virginia Beach Co."
+  },
+  {
+    "slug": "wakefield",
+    "name": "Wakefield",
+    "zip": "22003",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "warrenton",
+    "name": "Warrenton",
+    "zip": "20186",
+    "county": "Fauquier Co."
+  },
+  {
+    "slug": "warsaw",
+    "name": "Warsaw",
+    "zip": "22572",
+    "county": "Richmond Co."
+  },
+  {
+    "slug": "wattsville",
+    "name": "Wattsville",
+    "zip": "23337",
+    "county": "Accomack Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "23890",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "waynesboro",
+    "name": "Waynesboro",
+    "zip": "22980",
+    "county": "Waynesboro Co."
+  },
+  {
+    "slug": "weber-city",
+    "name": "Weber City",
+    "zip": "24290",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "west-falls-church",
+    "name": "West Falls Church",
+    "zip": "22042",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "west-point",
+    "name": "West Point",
+    "zip": "23181",
+    "county": "King William Co."
+  },
+  {
+    "slug": "west-springfield",
+    "name": "West Springfield",
+    "zip": "22152",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "westlake-corner",
+    "name": "Westlake Corner",
+    "zip": "24184",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "weyers-cave",
+    "name": "Weyers Cave",
+    "zip": "24486",
+    "county": "Augusta Co."
+  },
+  {
+    "slug": "williamsburg",
+    "name": "Williamsburg",
+    "zip": "23185",
+    "county": "Williamsburg Co."
+  },
+  {
+    "slug": "winchester",
+    "name": "Winchester",
+    "zip": "22601",
+    "county": "Winchester Co."
+  },
+  {
+    "slug": "windsor",
+    "name": "Windsor",
+    "zip": "23487",
+    "county": "Isle of Wight Co."
+  },
+  {
+    "slug": "wise",
+    "name": "Wise",
+    "zip": "24293",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "wolf-trap",
+    "name": "Wolf Trap",
+    "zip": "22181",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "woodbridge",
+    "name": "Woodbridge",
+    "zip": "22191",
+    "county": "Prince William Co."
+  },
+  {
+    "slug": "woodburn",
+    "name": "Woodburn",
+    "zip": "22031",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "woodlake",
+    "name": "Woodlake",
+    "zip": "23112",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "woodlawn",
+    "name": "Woodlawn",
+    "zip": "22309",
+    "county": "Fairfax Co."
+  },
+  {
+    "slug": "woodstock",
+    "name": "Woodstock",
+    "zip": "22664",
+    "county": "Shenandoah Co."
+  },
+  {
+    "slug": "wyndham",
+    "name": "Wyndham",
+    "zip": "23059",
+    "county": "Henrico Co."
+  },
+  {
+    "slug": "wytheville",
+    "name": "Wytheville",
+    "zip": "24382",
+    "county": "Wythe Co."
+  },
+  {
+    "slug": "yorkshire",
+    "name": "Yorkshire",
+    "zip": "20111",
+    "county": "Prince William Co."
+  }
+]

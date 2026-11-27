@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "ashaway",
+    "name": "Ashaway",
+    "zip": "02804",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bradford",
+    "name": "Bradford",
+    "zip": "02891",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "carolina",
+    "name": "Carolina",
+    "zip": "02812",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "central-falls",
+    "name": "Central Falls",
+    "zip": "02863",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "chepachet",
+    "name": "Chepachet",
+    "zip": "02814",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "cranston",
+    "name": "Cranston",
+    "zip": "02831",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "cumberland-hill",
+    "name": "Cumberland Hill",
+    "zip": "02864",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "east-providence",
+    "name": "East Providence",
+    "zip": "02915",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "greene",
+    "name": "Greene",
+    "zip": "02827",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "02917",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "harmony",
+    "name": "Harmony",
+    "zip": "02814",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "harrisville",
+    "name": "Harrisville",
+    "zip": "02830",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "hope-valley",
+    "name": "Hope Valley",
+    "zip": "02832",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "kingston",
+    "name": "Kingston",
+    "zip": "02879",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "melville",
+    "name": "Melville",
+    "zip": "02842",
+    "county": "Newport Co."
+  },
+  {
+    "slug": "narragansett-pier",
+    "name": "Narragansett Pier",
+    "zip": "02882",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "02841",
+    "county": "Newport Co."
+  },
+  {
+    "slug": "newport-east",
+    "name": "Newport East",
+    "zip": "02842",
+    "county": "Newport Co."
+  },
+  {
+    "slug": "pascoag",
+    "name": "Pascoag",
+    "zip": "02859",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "pawtucket",
+    "name": "Pawtucket",
+    "zip": "02861",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "providence",
+    "name": "Providence",
+    "zip": "02903",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "valley-falls",
+    "name": "Valley Falls",
+    "zip": "02864",
+    "county": "Providence Co."
+  },
+  {
+    "slug": "warwick",
+    "name": "Warwick",
+    "zip": "02818",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "woonsocket",
+    "name": "Woonsocket",
+    "zip": "02895",
+    "county": "Providence Co."
+  }
+]

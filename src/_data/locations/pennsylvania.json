@@ -1,0 +1,7592 @@
+[
+  {
+    "slug": "abbottstown",
+    "name": "Abbottstown",
+    "zip": "17301",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "adamstown",
+    "name": "Adamstown",
+    "zip": "17569",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "akron",
+    "name": "Akron",
+    "zip": "17501",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "albion",
+    "name": "Albion",
+    "zip": "16401",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "alburtis",
+    "name": "Alburtis",
+    "zip": "18011",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "aldan",
+    "name": "Aldan",
+    "zip": "19018",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "aliquippa",
+    "name": "Aliquippa",
+    "zip": "15001",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "alleghenyville",
+    "name": "Alleghenyville",
+    "zip": "19540",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "allenport",
+    "name": "Allenport",
+    "zip": "17066",
+    "county": "Huntingdon Co."
+  },
+  {
+    "slug": "allentown",
+    "name": "Allentown",
+    "zip": "18104",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "allison-park",
+    "name": "Allison Park",
+    "zip": "15101",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "almedia",
+    "name": "Almedia",
+    "zip": "17815",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "altoona",
+    "name": "Altoona",
+    "zip": "16601",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "ambler",
+    "name": "Ambler",
+    "zip": "19002",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "ambridge",
+    "name": "Ambridge",
+    "zip": "15003",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "ambridge-heights",
+    "name": "Ambridge Heights",
+    "zip": "15003",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "amity-gardens",
+    "name": "Amity Gardens",
+    "zip": "19518",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "ancient-oaks",
+    "name": "Ancient Oaks",
+    "zip": "18062",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "andalusia",
+    "name": "Andalusia",
+    "zip": "19020",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "apollo",
+    "name": "Apollo",
+    "zip": "15613",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "arcadia-university",
+    "name": "Arcadia University",
+    "zip": "19038",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "archbald",
+    "name": "Archbald",
+    "zip": "18403",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "ardmore",
+    "name": "Ardmore",
+    "zip": "19096",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "arendtsville",
+    "name": "Arendtsville",
+    "zip": "17303",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "arlington-heights",
+    "name": "Arlington Heights",
+    "zip": "18360",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "arnold",
+    "name": "Arnold",
+    "zip": "15068",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "arnot",
+    "name": "Arnot",
+    "zip": "16911",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "ashland",
+    "name": "Ashland",
+    "zip": "17921",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "ashley",
+    "name": "Ashley",
+    "zip": "18706",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "aspinwall",
+    "name": "Aspinwall",
+    "zip": "15215",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "atglen",
+    "name": "Atglen",
+    "zip": "19310",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "zip": "18810",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "atlas",
+    "name": "Atlas",
+    "zip": "17851",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "atlasburg",
+    "name": "Atlasburg",
+    "zip": "15004",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "audubon",
+    "name": "Audubon",
+    "zip": "19460",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "austin",
+    "name": "Austin",
+    "zip": "16720",
+    "county": "Potter Co."
+  },
+  {
+    "slug": "avalon",
+    "name": "Avalon",
+    "zip": "15202",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "avella",
+    "name": "Avella",
+    "zip": "15312",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "avis",
+    "name": "Avis",
+    "zip": "17721",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "avoca",
+    "name": "Avoca",
+    "zip": "18641",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "avon",
+    "name": "Avon",
+    "zip": "17042",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "avondale",
+    "name": "Avondale",
+    "zip": "19311",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "avonia",
+    "name": "Avonia",
+    "zip": "16415",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "avonmore",
+    "name": "Avonmore",
+    "zip": "15618",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "baden",
+    "name": "Baden",
+    "zip": "15005",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "baidland",
+    "name": "Baidland",
+    "zip": "15063",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bainbridge",
+    "name": "Bainbridge",
+    "zip": "17502",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "bairdford",
+    "name": "Bairdford",
+    "zip": "15006",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bakerstown",
+    "name": "Bakerstown",
+    "zip": "15007",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bala-cynwyd",
+    "name": "Bala Cynwyd",
+    "zip": "19004",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "baldwin",
+    "name": "Baldwin",
+    "zip": "15236",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bally",
+    "name": "Bally",
+    "zip": "19503",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "bangor",
+    "name": "Bangor",
+    "zip": "18013",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "bath",
+    "name": "Bath",
+    "zip": "18014",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "bear-rocks",
+    "name": "Bear Rocks",
+    "zip": "15610",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "beaver",
+    "name": "Beaver",
+    "zip": "15009",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "beaver-falls",
+    "name": "Beaver Falls",
+    "zip": "15010",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "beaver-meadows",
+    "name": "Beaver Meadows",
+    "zip": "18216",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "beaver-springs",
+    "name": "Beaver Springs",
+    "zip": "17812",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "beaverdale",
+    "name": "Beaverdale",
+    "zip": "15955",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "bechtelsville",
+    "name": "Bechtelsville",
+    "zip": "19505",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "beech-mountain-lakes",
+    "name": "Beech Mountain Lakes",
+    "zip": "18222",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "bell-acres",
+    "name": "Bell Acres",
+    "zip": "15143",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "belle-vernon",
+    "name": "Belle Vernon",
+    "zip": "15012",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "bellefonte",
+    "name": "Bellefonte",
+    "zip": "16823",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "belleville",
+    "name": "Belleville",
+    "zip": "17004",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "bellevue",
+    "name": "Bellevue",
+    "zip": "15202",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bellwood",
+    "name": "Bellwood",
+    "zip": "16617",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "belmont",
+    "name": "Belmont",
+    "zip": "15904",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "belsano",
+    "name": "Belsano",
+    "zip": "15931",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "ben-avon",
+    "name": "Ben Avon",
+    "zip": "15202",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bendersville",
+    "name": "Bendersville",
+    "zip": "17304",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "bentleyville",
+    "name": "Bentleyville",
+    "zip": "15314",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "benton",
+    "name": "Benton",
+    "zip": "17814",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "bernville",
+    "name": "Bernville",
+    "zip": "19506",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "berwick",
+    "name": "Berwick",
+    "zip": "18603",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "berwyn",
+    "name": "Berwyn",
+    "zip": "19333",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "bessemer",
+    "name": "Bessemer",
+    "zip": "16112",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "bethel-park",
+    "name": "Bethel Park",
+    "zip": "15102",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bethlehem",
+    "name": "Bethlehem",
+    "zip": "18017",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "big-bass-lake",
+    "name": "Big Bass Lake",
+    "zip": "18424",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "big-beaver",
+    "name": "Big Beaver",
+    "zip": "16141",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "big-run",
+    "name": "Big Run",
+    "zip": "15715",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "biglerville",
+    "name": "Biglerville",
+    "zip": "17307",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "birchwood-lakes",
+    "name": "Birchwood Lakes",
+    "zip": "18328",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "bird-in-hand",
+    "name": "Bird-in-Hand",
+    "zip": "17505",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "birdsboro",
+    "name": "Birdsboro",
+    "zip": "19508",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "blaine-hill",
+    "name": "Blaine Hill",
+    "zip": "15037",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "blairsville",
+    "name": "Blairsville",
+    "zip": "15717",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "blakely",
+    "name": "Blakely",
+    "zip": "18447",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "blandon",
+    "name": "Blandon",
+    "zip": "19510",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "blawnox",
+    "name": "Blawnox",
+    "zip": "15238",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "blooming-glen",
+    "name": "Blooming Glen",
+    "zip": "18944",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "bloomsburg",
+    "name": "Bloomsburg",
+    "zip": "17815",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "blossburg",
+    "name": "Blossburg",
+    "zip": "16912",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "blue-ball",
+    "name": "Blue Ball",
+    "zip": "17557",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "blue-bell",
+    "name": "Blue Bell",
+    "zip": "19422",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "blue-ridge-summit",
+    "name": "Blue Ridge Summit",
+    "zip": "17214",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "boalsburg",
+    "name": "Boalsburg",
+    "zip": "16827",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "bobtown",
+    "name": "Bobtown",
+    "zip": "15315",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "boiling-springs",
+    "name": "Boiling Springs",
+    "zip": "17007",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "bonneauville",
+    "name": "Bonneauville",
+    "zip": "17325",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "boothwyn",
+    "name": "Boothwyn",
+    "zip": "19061",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "boswell",
+    "name": "Boswell",
+    "zip": "15531",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "bowmanstown",
+    "name": "Bowmanstown",
+    "zip": "18030",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "bowmansville",
+    "name": "Bowmansville",
+    "zip": "17555",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "boyertown",
+    "name": "Boyertown",
+    "zip": "19512",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "brackenridge",
+    "name": "Brackenridge",
+    "zip": "15065",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "braddock",
+    "name": "Braddock",
+    "zip": "15104",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "braddock-hills",
+    "name": "Braddock Hills",
+    "zip": "15221",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bradford",
+    "name": "Bradford",
+    "zip": "16701",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "bradford-woods",
+    "name": "Bradford Woods",
+    "zip": "15015",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "breinigsville",
+    "name": "Breinigsville",
+    "zip": "18031",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "brentwood",
+    "name": "Brentwood",
+    "zip": "15227",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "bressler",
+    "name": "Bressler",
+    "zip": "17113",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "brickerville",
+    "name": "Brickerville",
+    "zip": "17543",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "19406",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "bridgeville",
+    "name": "Bridgeville",
+    "zip": "15017",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "brittany-farms-the-highlands",
+    "name": "Brittany Farms-The Highlands",
+    "zip": "18914",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "brockway",
+    "name": "Brockway",
+    "zip": "15824",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "brodheadsville",
+    "name": "Brodheadsville",
+    "zip": "18322",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "brookhaven",
+    "name": "Brookhaven",
+    "zip": "19015",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "brookville",
+    "name": "Brookville",
+    "zip": "15825",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "broomall",
+    "name": "Broomall",
+    "zip": "19008",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "browndale",
+    "name": "Browndale",
+    "zip": "18421",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "brownstown",
+    "name": "Brownstown",
+    "zip": "17522",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "15417",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "browntown",
+    "name": "Browntown",
+    "zip": "18640",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "bryn-athyn",
+    "name": "Bryn Athyn",
+    "zip": "19009",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "bryn-mawr",
+    "name": "Bryn Mawr",
+    "zip": "19041",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "buckhorn",
+    "name": "Buckhorn",
+    "zip": "17815",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "buena-vista",
+    "name": "Buena Vista",
+    "zip": "15037",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "burgettstown",
+    "name": "Burgettstown",
+    "zip": "15021",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "burnham",
+    "name": "Burnham",
+    "zip": "17009",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "butler",
+    "name": "Butler",
+    "zip": "16001",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "cairnbrook",
+    "name": "Cairnbrook",
+    "zip": "15924",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "california",
+    "name": "California",
+    "zip": "15423",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "callery",
+    "name": "Callery",
+    "zip": "16024",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "calumet",
+    "name": "Calumet",
+    "zip": "15666",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "cambridge-springs",
+    "name": "Cambridge Springs",
+    "zip": "16403",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "camp-hill",
+    "name": "Camp Hill",
+    "zip": "17011",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "campbelltown",
+    "name": "Campbelltown",
+    "zip": "17010",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "canonsburg",
+    "name": "Canonsburg",
+    "zip": "15317",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "canton",
+    "name": "Canton",
+    "zip": "17724",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "carbondale",
+    "name": "Carbondale",
+    "zip": "18407",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "carlisle",
+    "name": "Carlisle",
+    "zip": "17013",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "carlisle-barracks",
+    "name": "Carlisle Barracks",
+    "zip": "17013",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "carnegie",
+    "name": "Carnegie",
+    "zip": "15106",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "carnot-moon",
+    "name": "Carnot-Moon",
+    "zip": "15108",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "carroll-valley",
+    "name": "Carroll Valley",
+    "zip": "17320",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "carrolltown",
+    "name": "Carrolltown",
+    "zip": "15722",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "castle-shannon",
+    "name": "Castle Shannon",
+    "zip": "15234",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "catasauqua",
+    "name": "Catasauqua",
+    "zip": "18032",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "catawissa",
+    "name": "Catawissa",
+    "zip": "17820",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "cecil-bishop",
+    "name": "Cecil-Bishop",
+    "zip": "15317",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "cementon",
+    "name": "Cementon",
+    "zip": "18052",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "centerville",
+    "name": "Centerville",
+    "zip": "15358",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "central-city",
+    "name": "Central City",
+    "zip": "15926",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "centre-hall",
+    "name": "Centre Hall",
+    "zip": "16828",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "cetronia",
+    "name": "Cetronia",
+    "zip": "18104",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "chadds-ford",
+    "name": "Chadds Ford",
+    "zip": "19317",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "chalfant",
+    "name": "Chalfant",
+    "zip": "15112",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "chalfont",
+    "name": "Chalfont",
+    "zip": "18914",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "chambersburg",
+    "name": "Chambersburg",
+    "zip": "17201",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "charleroi",
+    "name": "Charleroi",
+    "zip": "15022",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "chase",
+    "name": "Chase",
+    "zip": "18708",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "cheltenham-village",
+    "name": "Cheltenham Village",
+    "zip": "19012",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "cherryville",
+    "name": "Cherryville",
+    "zip": "18088",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "chesnut-hill",
+    "name": "Chesnut Hill",
+    "zip": "18040",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "19013",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "chester-heights",
+    "name": "Chester Heights",
+    "zip": "19063",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "chester-hill",
+    "name": "Chester Hill",
+    "zip": "16866",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "chesterbrook",
+    "name": "Chesterbrook",
+    "zip": "19087",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "cheswick",
+    "name": "Cheswick",
+    "zip": "15024",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "chevy-chase-heights",
+    "name": "Chevy Chase Heights",
+    "zip": "15701",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "chicora",
+    "name": "Chicora",
+    "zip": "16025",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "chinchilla",
+    "name": "Chinchilla",
+    "zip": "18411",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "christiana",
+    "name": "Christiana",
+    "zip": "17509",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "church-hill",
+    "name": "Church Hill",
+    "zip": "17084",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "churchill",
+    "name": "Churchill",
+    "zip": "15235",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "churchville",
+    "name": "Churchville",
+    "zip": "18966",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "clairton",
+    "name": "Clairton",
+    "zip": "15025",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "clarence",
+    "name": "Clarence",
+    "zip": "16874",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "clarion",
+    "name": "Clarion",
+    "zip": "16214",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "clark",
+    "name": "Clark",
+    "zip": "16113",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "clarks-green",
+    "name": "Clarks Green",
+    "zip": "18411",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "clarks-summit",
+    "name": "Clarks Summit",
+    "zip": "18411",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "claysburg",
+    "name": "Claysburg",
+    "zip": "16625",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "claysville",
+    "name": "Claysville",
+    "zip": "15323",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "clearfield",
+    "name": "Clearfield",
+    "zip": "16830",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "cleona",
+    "name": "Cleona",
+    "zip": "17046",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "clifton-heights",
+    "name": "Clifton Heights",
+    "zip": "19018",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "15126",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "clintonville",
+    "name": "Clintonville",
+    "zip": "16372",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "clymer",
+    "name": "Clymer",
+    "zip": "15728",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "coaldale",
+    "name": "Coaldale",
+    "zip": "18218",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "coatesville",
+    "name": "Coatesville",
+    "zip": "19320",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "cochranton",
+    "name": "Cochranton",
+    "zip": "16314",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "cochranville",
+    "name": "Cochranville",
+    "zip": "19330",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "cokeburg",
+    "name": "Cokeburg",
+    "zip": "15360",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "collegeville",
+    "name": "Collegeville",
+    "zip": "19426",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "collingdale",
+    "name": "Collingdale",
+    "zip": "19023",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "collinsburg",
+    "name": "Collinsburg",
+    "zip": "15089",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "colonial-park",
+    "name": "Colonial Park",
+    "zip": "17109",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "colony-park",
+    "name": "Colony Park",
+    "zip": "19610",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "columbia",
+    "name": "Columbia",
+    "zip": "17512",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "colver",
+    "name": "Colver",
+    "zip": "15927",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "colwyn",
+    "name": "Colwyn",
+    "zip": "19023",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "conashaugh-lakes",
+    "name": "Conashaugh Lakes",
+    "zip": "18337",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "confluence",
+    "name": "Confluence",
+    "zip": "15424",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "conneaut-lake",
+    "name": "Conneaut Lake",
+    "zip": "16316",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "conneaut-lakeshore",
+    "name": "Conneaut Lakeshore",
+    "zip": "16316",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "conneautville",
+    "name": "Conneautville",
+    "zip": "16406",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "connellsville",
+    "name": "Connellsville",
+    "zip": "15425",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "conshohocken",
+    "name": "Conshohocken",
+    "zip": "19428",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "continental-courts",
+    "name": "Continental Courts",
+    "zip": "16823",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "conway",
+    "name": "Conway",
+    "zip": "15027",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "conyngham",
+    "name": "Conyngham",
+    "zip": "18219",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "coopersburg",
+    "name": "Coopersburg",
+    "zip": "18036",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "coplay",
+    "name": "Coplay",
+    "zip": "18037",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "coraopolis",
+    "name": "Coraopolis",
+    "zip": "15108",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "cornwall",
+    "name": "Cornwall",
+    "zip": "17042",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "cornwells-heights",
+    "name": "Cornwells Heights",
+    "zip": "19020",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "corry",
+    "name": "Corry",
+    "zip": "16407",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "coudersport",
+    "name": "Coudersport",
+    "zip": "16915",
+    "county": "Potter Co."
+  },
+  {
+    "slug": "coulter",
+    "name": "Coulter",
+    "zip": "15131",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "courtdale",
+    "name": "Courtdale",
+    "zip": "18704",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "crafton",
+    "name": "Crafton",
+    "zip": "15205",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "cranesville",
+    "name": "Cranesville",
+    "zip": "16410",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "cresson",
+    "name": "Cresson",
+    "zip": "16630",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "cressona",
+    "name": "Cressona",
+    "zip": "17929",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "cross-keys",
+    "name": "Cross Keys",
+    "zip": "16635",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "cross-roads",
+    "name": "Cross Roads",
+    "zip": "17322",
+    "county": "York Co."
+  },
+  {
+    "slug": "croydon",
+    "name": "Croydon",
+    "zip": "19021",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "curtisville",
+    "name": "Curtisville",
+    "zip": "15084",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "curwensville",
+    "name": "Curwensville",
+    "zip": "16833",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "dale",
+    "name": "Dale",
+    "zip": "15902",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "dallastown",
+    "name": "Dallastown",
+    "zip": "17313",
+    "county": "York Co."
+  },
+  {
+    "slug": "dalton",
+    "name": "Dalton",
+    "zip": "18414",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "danville",
+    "name": "Danville",
+    "zip": "17821",
+    "county": "Montour Co."
+  },
+  {
+    "slug": "darby",
+    "name": "Darby",
+    "zip": "19023",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "dauberville",
+    "name": "Dauberville",
+    "zip": "19541",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "dauphin",
+    "name": "Dauphin",
+    "zip": "17018",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "davidsville",
+    "name": "Davidsville",
+    "zip": "15935",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "16222",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "deemston",
+    "name": "Deemston",
+    "zip": "15333",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "deer-lake",
+    "name": "Deer Lake",
+    "zip": "17961",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "delaware-water-gap",
+    "name": "Delaware Water Gap",
+    "zip": "18327",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "delmont",
+    "name": "Delmont",
+    "zip": "15626",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "delta",
+    "name": "Delta",
+    "zip": "17314",
+    "county": "York Co."
+  },
+  {
+    "slug": "denver",
+    "name": "Denver",
+    "zip": "17517",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "derry",
+    "name": "Derry",
+    "zip": "15627",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "desales-university",
+    "name": "DeSales University",
+    "zip": "18034",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "devon",
+    "name": "Devon",
+    "zip": "19333",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "dewart",
+    "name": "Dewart",
+    "zip": "17777",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "dickson-city",
+    "name": "Dickson City",
+    "zip": "18508",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "dillsburg",
+    "name": "Dillsburg",
+    "zip": "17019",
+    "county": "York Co."
+  },
+  {
+    "slug": "dilworthtown",
+    "name": "Dilworthtown",
+    "zip": "19382",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "dixonville",
+    "name": "Dixonville",
+    "zip": "15734",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "donora",
+    "name": "Donora",
+    "zip": "15033",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "dormont",
+    "name": "Dormont",
+    "zip": "15216",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "dorneyville",
+    "name": "Dorneyville",
+    "zip": "18104",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "dorseyville",
+    "name": "Dorseyville",
+    "zip": "15238",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "downingtown",
+    "name": "Downingtown",
+    "zip": "19335",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "dravosburg",
+    "name": "Dravosburg",
+    "zip": "15034",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "drexel-hill",
+    "name": "Drexel Hill",
+    "zip": "19026",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "dry-tavern",
+    "name": "Dry Tavern",
+    "zip": "15357",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "dublin",
+    "name": "Dublin",
+    "zip": "18917",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "dubois",
+    "name": "DuBois",
+    "zip": "15801",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "duboistown",
+    "name": "Duboistown",
+    "zip": "17702",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "duncannon",
+    "name": "Duncannon",
+    "zip": "17020",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "duncansville",
+    "name": "Duncansville",
+    "zip": "16635",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "dunmore",
+    "name": "Dunmore",
+    "zip": "18509",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "dunnstown",
+    "name": "Dunnstown",
+    "zip": "17745",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "dupont",
+    "name": "Dupont",
+    "zip": "18640",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "duquesne",
+    "name": "Duquesne",
+    "zip": "15110",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "duryea",
+    "name": "Duryea",
+    "zip": "18642",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "eagleview",
+    "name": "Eagleview",
+    "zip": "19341",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "eagleville",
+    "name": "Eagleville",
+    "zip": "19426",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "earlston",
+    "name": "Earlston",
+    "zip": "15537",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "east-bangor",
+    "name": "East Bangor",
+    "zip": "18013",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "east-berlin",
+    "name": "East Berlin",
+    "zip": "17316",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "east-berwick",
+    "name": "East Berwick",
+    "zip": "18603",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "east-brady",
+    "name": "East Brady",
+    "zip": "16028",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "east-butler",
+    "name": "East Butler",
+    "zip": "16002",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "east-conemaugh",
+    "name": "East Conemaugh",
+    "zip": "15909",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "east-freedom",
+    "name": "East Freedom",
+    "zip": "16637",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "east-greenville",
+    "name": "East Greenville",
+    "zip": "18041",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "east-lansdowne",
+    "name": "East Lansdowne",
+    "zip": "19050",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "east-mckeesport",
+    "name": "East McKeesport",
+    "zip": "15035",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "east-petersburg",
+    "name": "East Petersburg",
+    "zip": "17520",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "east-pittsburgh",
+    "name": "East Pittsburgh",
+    "zip": "15112",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "east-prospect",
+    "name": "East Prospect",
+    "zip": "17368",
+    "county": "York Co."
+  },
+  {
+    "slug": "east-rochester",
+    "name": "East Rochester",
+    "zip": "15074",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "east-stroudsburg",
+    "name": "East Stroudsburg",
+    "zip": "18301",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "east-uniontown",
+    "name": "East Uniontown",
+    "zip": "15401",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "east-vandergrift",
+    "name": "East Vandergrift",
+    "zip": "15629",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "east-washington",
+    "name": "East Washington",
+    "zip": "15301",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "east-york",
+    "name": "East York",
+    "zip": "17402",
+    "county": "York Co."
+  },
+  {
+    "slug": "eastlawn-gardens",
+    "name": "Eastlawn Gardens",
+    "zip": "18064",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "easton",
+    "name": "Easton",
+    "zip": "18042",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "ebensburg",
+    "name": "Ebensburg",
+    "zip": "15931",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "eddington",
+    "name": "Eddington",
+    "zip": "19020",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "eddystone",
+    "name": "Eddystone",
+    "zip": "19022",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "edenburg",
+    "name": "Edenburg",
+    "zip": "19526",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "edgewood",
+    "name": "Edgewood",
+    "zip": "15218",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "edgeworth",
+    "name": "Edgeworth",
+    "zip": "15143",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "edinboro",
+    "name": "Edinboro",
+    "zip": "16412",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "edwardsville",
+    "name": "Edwardsville",
+    "zip": "18704",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "effort",
+    "name": "Effort",
+    "zip": "18330",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "egypt",
+    "name": "Egypt",
+    "zip": "18052",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "eighty-four",
+    "name": "Eighty Four",
+    "zip": "15301",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "eldred",
+    "name": "Eldred",
+    "zip": "16731",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "elim",
+    "name": "Elim",
+    "zip": "15905",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "elizabeth",
+    "name": "Elizabeth",
+    "zip": "15037",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "elizabethtown",
+    "name": "Elizabethtown",
+    "zip": "17022",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "elizabethville",
+    "name": "Elizabethville",
+    "zip": "17023",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "elk-grove",
+    "name": "Elk Grove",
+    "zip": "17814",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "elkins-park",
+    "name": "Elkins Park",
+    "zip": "19027",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "elkland",
+    "name": "Elkland",
+    "zip": "16920",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "ellport",
+    "name": "Ellport",
+    "zip": "16117",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "ellsworth",
+    "name": "Ellsworth",
+    "zip": "15331",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "ellwood-city",
+    "name": "Ellwood City",
+    "zip": "16117",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "elverson",
+    "name": "Elverson",
+    "zip": "19520",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "elysburg",
+    "name": "Elysburg",
+    "zip": "17824",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "emerald-lakes",
+    "name": "Emerald Lakes",
+    "zip": "18334",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "emigsville",
+    "name": "Emigsville",
+    "zip": "17406",
+    "county": "York Co."
+  },
+  {
+    "slug": "emlenton",
+    "name": "Emlenton",
+    "zip": "16373",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "emmaus",
+    "name": "Emmaus",
+    "zip": "18049",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "emporium",
+    "name": "Emporium",
+    "zip": "15834",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "emsworth",
+    "name": "Emsworth",
+    "zip": "15202",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "englewood",
+    "name": "Englewood",
+    "zip": "17931",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "enhaut",
+    "name": "Enhaut",
+    "zip": "17113",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "enlow",
+    "name": "Enlow",
+    "zip": "15108",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "enola",
+    "name": "Enola",
+    "zip": "17025",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "ephrata",
+    "name": "Ephrata",
+    "zip": "17522",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "erie",
+    "name": "Erie",
+    "zip": "16546",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "espy",
+    "name": "Espy",
+    "zip": "17815",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "etna",
+    "name": "Etna",
+    "zip": "15223",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "evans-city",
+    "name": "Evans City",
+    "zip": "16033",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "evansburg",
+    "name": "Evansburg",
+    "zip": "19426",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "everett",
+    "name": "Everett",
+    "zip": "15537",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "everson",
+    "name": "Everson",
+    "zip": "15631",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "exeter",
+    "name": "Exeter",
+    "zip": "18643",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "export",
+    "name": "Export",
+    "zip": "15632",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "exton",
+    "name": "Exton",
+    "zip": "19341",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "factoryville",
+    "name": "Factoryville",
+    "zip": "18419",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "fairchance",
+    "name": "Fairchance",
+    "zip": "15436",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "fairdale",
+    "name": "Fairdale",
+    "zip": "15320",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "zip": "17320",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "fairhope",
+    "name": "Fairhope",
+    "zip": "15012",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "fairless-hills",
+    "name": "Fairless Hills",
+    "zip": "19030",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "fairview-ferndale",
+    "name": "Fairview-Ferndale",
+    "zip": "17866",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "falls-creek",
+    "name": "Falls Creek",
+    "zip": "15840",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "falmouth",
+    "name": "Falmouth",
+    "zip": "17502",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "farmersville",
+    "name": "Farmersville",
+    "zip": "17522",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "farmington",
+    "name": "Farmington",
+    "zip": "15437",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "farrell",
+    "name": "Farrell",
+    "zip": "16121",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "fawn-lake-forest",
+    "name": "Fawn Lake Forest",
+    "zip": "18428",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "faxon",
+    "name": "Faxon",
+    "zip": "17701",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "fayetteville",
+    "name": "Fayetteville",
+    "zip": "17222",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "feasterville",
+    "name": "Feasterville",
+    "zip": "19053",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "fellsburg",
+    "name": "Fellsburg",
+    "zip": "15012",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "felton",
+    "name": "Felton",
+    "zip": "17322",
+    "county": "York Co."
+  },
+  {
+    "slug": "ferndale",
+    "name": "Ferndale",
+    "zip": "15905",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "fivepointville",
+    "name": "Fivepointville",
+    "zip": "17517",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "fleetwood",
+    "name": "Fleetwood",
+    "zip": "19522",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "flemington",
+    "name": "Flemington",
+    "zip": "17745",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "flourtown",
+    "name": "Flourtown",
+    "zip": "19038",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "flying-hills",
+    "name": "Flying Hills",
+    "zip": "19607",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "folcroft",
+    "name": "Folcroft",
+    "zip": "19032",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "folsom",
+    "name": "Folsom",
+    "zip": "19033",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "ford-city",
+    "name": "Ford City",
+    "zip": "16226",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "forest-city",
+    "name": "Forest City",
+    "zip": "18421",
+    "county": "Susquehanna Co."
+  },
+  {
+    "slug": "forest-hills",
+    "name": "Forest Hills",
+    "zip": "15221",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "forest-lake",
+    "name": "Forest Lake",
+    "zip": "18801",
+    "county": "Susquehanna Co."
+  },
+  {
+    "slug": "fort-loudon",
+    "name": "Fort Loudon",
+    "zip": "17224",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "fort-washington",
+    "name": "Fort Washington",
+    "zip": "19034",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "forty-fort",
+    "name": "Forty Fort",
+    "zip": "18704",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "foster-brook",
+    "name": "Foster Brook",
+    "zip": "16701",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "fountain-hill",
+    "name": "Fountain Hill",
+    "zip": "18015",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "fox-chapel",
+    "name": "Fox Chapel",
+    "zip": "15215",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "fox-chase",
+    "name": "Fox Chase",
+    "zip": "19605",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "frackville",
+    "name": "Frackville",
+    "zip": "17931",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "franklin-park",
+    "name": "Franklin Park",
+    "zip": "15237",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "frazer",
+    "name": "Frazer",
+    "zip": "19355",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "freeburg",
+    "name": "Freeburg",
+    "zip": "17827",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "freedom",
+    "name": "Freedom",
+    "zip": "15042",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "freeland",
+    "name": "Freeland",
+    "zip": "18224",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "freemansburg",
+    "name": "Freemansburg",
+    "zip": "18017",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "freeport",
+    "name": "Freeport",
+    "zip": "16229",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "friedens",
+    "name": "Friedens",
+    "zip": "15541",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "friedensburg",
+    "name": "Friedensburg",
+    "zip": "17972",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "frisco",
+    "name": "Frisco",
+    "zip": "16117",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "fullerton",
+    "name": "Fullerton",
+    "zip": "18052",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "galeton",
+    "name": "Galeton",
+    "zip": "16922",
+    "county": "Potter Co."
+  },
+  {
+    "slug": "gallitzin",
+    "name": "Gallitzin",
+    "zip": "16641",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "gap",
+    "name": "Gap",
+    "zip": "17527",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "garden-view",
+    "name": "Garden View",
+    "zip": "17701",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "gastonville",
+    "name": "Gastonville",
+    "zip": "15332",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "geistown",
+    "name": "Geistown",
+    "zip": "15904",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "gettysburg",
+    "name": "Gettysburg",
+    "zip": "17325",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "gibraltar",
+    "name": "Gibraltar",
+    "zip": "19508",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "gibsonia",
+    "name": "Gibsonia",
+    "zip": "15044",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "gilbertsville",
+    "name": "Gilbertsville",
+    "zip": "19525",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "girard",
+    "name": "Girard",
+    "zip": "16417",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "girardville",
+    "name": "Girardville",
+    "zip": "17935",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "glassport",
+    "name": "Glassport",
+    "zip": "15045",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "glen-lyon",
+    "name": "Glen Lyon",
+    "zip": "18617",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "glen-rock",
+    "name": "Glen Rock",
+    "zip": "17327",
+    "county": "York Co."
+  },
+  {
+    "slug": "glendale",
+    "name": "Glendale",
+    "zip": "15106",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "glenmoore",
+    "name": "Glenmoore",
+    "zip": "19343",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "glenolden",
+    "name": "Glenolden",
+    "zip": "19036",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "glenshaw",
+    "name": "Glenshaw",
+    "zip": "15116",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "glenside",
+    "name": "Glenside",
+    "zip": "19038",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "gold-key-lake",
+    "name": "Gold Key Lake",
+    "zip": "18337",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "goldsboro",
+    "name": "Goldsboro",
+    "zip": "17319",
+    "county": "York Co."
+  },
+  {
+    "slug": "gordon",
+    "name": "Gordon",
+    "zip": "17936",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "gordonville",
+    "name": "Gordonville",
+    "zip": "17572",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "gouglersville",
+    "name": "Gouglersville",
+    "zip": "19608",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "gouldsboro",
+    "name": "Gouldsboro",
+    "zip": "18424",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "grantley",
+    "name": "Grantley",
+    "zip": "17403",
+    "county": "York Co."
+  },
+  {
+    "slug": "grassflat",
+    "name": "Grassflat",
+    "zip": "16839",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "gratz",
+    "name": "Gratz",
+    "zip": "17048",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "grazierville",
+    "name": "Grazierville",
+    "zip": "16686",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "green-tree",
+    "name": "Green Tree",
+    "zip": "15205",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "greencastle",
+    "name": "Greencastle",
+    "zip": "17225",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "greenfields",
+    "name": "Greenfields",
+    "zip": "19601",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "greenock",
+    "name": "Greenock",
+    "zip": "15135",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "greens-landing",
+    "name": "Greens Landing",
+    "zip": "18810",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "greensburg",
+    "name": "Greensburg",
+    "zip": "15601",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "16125",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "16602",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "grill",
+    "name": "Grill",
+    "zip": "19607",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "grindstone",
+    "name": "Grindstone",
+    "zip": "15442",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "grove-city",
+    "name": "Grove City",
+    "zip": "16127",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "halfway-house",
+    "name": "Halfway House",
+    "zip": "19464",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "hallam",
+    "name": "Hallam",
+    "zip": "17406",
+    "county": "York Co."
+  },
+  {
+    "slug": "hallstead",
+    "name": "Hallstead",
+    "zip": "18822",
+    "county": "Susquehanna Co."
+  },
+  {
+    "slug": "hamburg",
+    "name": "Hamburg",
+    "zip": "19526",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "hanover",
+    "name": "Hanover",
+    "zip": "17331",
+    "county": "York Co."
+  },
+  {
+    "slug": "harlansburg",
+    "name": "Harlansburg",
+    "zip": "16101",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "harleigh",
+    "name": "Harleigh",
+    "zip": "18225",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "harleysville",
+    "name": "Harleysville",
+    "zip": "19438",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "harmony",
+    "name": "Harmony",
+    "zip": "16063",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "harrisburg",
+    "name": "Harrisburg",
+    "zip": "17101",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "harrisville",
+    "name": "Harrisville",
+    "zip": "16038",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "harveys-lake",
+    "name": "Harveys Lake",
+    "zip": "18618",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "harwick",
+    "name": "Harwick",
+    "zip": "15084",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "hasson-heights",
+    "name": "Hasson Heights",
+    "zip": "16301",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "hastings",
+    "name": "Hastings",
+    "zip": "16646",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "hatboro",
+    "name": "Hatboro",
+    "zip": "19040",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "haverford-college",
+    "name": "Haverford College",
+    "zip": "19041",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "hawk-run",
+    "name": "Hawk Run",
+    "zip": "16840",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "hawley",
+    "name": "Hawley",
+    "zip": "18428",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "hawthorn",
+    "name": "Hawthorn",
+    "zip": "16230",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "hayti",
+    "name": "Hayti",
+    "zip": "19320",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "hazleton",
+    "name": "Hazleton",
+    "zip": "18201",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "hebron",
+    "name": "Hebron",
+    "zip": "17042",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "heidelberg",
+    "name": "Heidelberg",
+    "zip": "15106",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "heidlersburg",
+    "name": "Heidlersburg",
+    "zip": "17372",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "hellertown",
+    "name": "Hellertown",
+    "zip": "18055",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "hemlock-farms",
+    "name": "Hemlock Farms",
+    "zip": "18428",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "hermitage",
+    "name": "Hermitage",
+    "zip": "16148",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "hershey",
+    "name": "Hershey",
+    "zip": "17033",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "hickory",
+    "name": "Hickory",
+    "zip": "15057",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "highland-park",
+    "name": "Highland Park",
+    "zip": "17009",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "highspire",
+    "name": "Highspire",
+    "zip": "17034",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "hilldale",
+    "name": "Hilldale",
+    "zip": "18702",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "hiller",
+    "name": "Hiller",
+    "zip": "15444",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "hinkletown",
+    "name": "Hinkletown",
+    "zip": "17522",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "hokendauqua",
+    "name": "Hokendauqua",
+    "zip": "18052",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "holiday-pocono",
+    "name": "Holiday Pocono",
+    "zip": "18210",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "hollidaysburg",
+    "name": "Hollidaysburg",
+    "zip": "16648",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "homeacre-lyndora",
+    "name": "Homeacre-Lyndora",
+    "zip": "16001",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "homer-city",
+    "name": "Homer City",
+    "zip": "15748",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "homestead",
+    "name": "Homestead",
+    "zip": "15120",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "hometown",
+    "name": "Hometown",
+    "zip": "18252",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "honesdale",
+    "name": "Honesdale",
+    "zip": "18431",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "hooversville",
+    "name": "Hooversville",
+    "zip": "15936",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "hopeland",
+    "name": "Hopeland",
+    "zip": "17578",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "hopwood",
+    "name": "Hopwood",
+    "zip": "15401",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "houserville",
+    "name": "Houserville",
+    "zip": "16801",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "houston",
+    "name": "Houston",
+    "zip": "15317",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "houtzdale",
+    "name": "Houtzdale",
+    "zip": "16651",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "hudson",
+    "name": "Hudson",
+    "zip": "18705",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "hughestown",
+    "name": "Hughestown",
+    "zip": "18640",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "hughesville",
+    "name": "Hughesville",
+    "zip": "17737",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "hulmeville",
+    "name": "Hulmeville",
+    "zip": "19047",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "hummels-wharf",
+    "name": "Hummels Wharf",
+    "zip": "17870",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "hummelstown",
+    "name": "Hummelstown",
+    "zip": "17036",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "huntingdon",
+    "name": "Huntingdon",
+    "zip": "16652",
+    "county": "Huntingdon Co."
+  },
+  {
+    "slug": "hyde",
+    "name": "Hyde",
+    "zip": "16843",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "hyde-park",
+    "name": "Hyde Park",
+    "zip": "19605",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "hydetown",
+    "name": "Hydetown",
+    "zip": "16354",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "hyndman",
+    "name": "Hyndman",
+    "zip": "15545",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "imperial",
+    "name": "Imperial",
+    "zip": "15126",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "indian-mountain-lake",
+    "name": "Indian Mountain Lake",
+    "zip": "18210",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "indian-point",
+    "name": "Indian Point",
+    "zip": "18436",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "indiana",
+    "name": "Indiana",
+    "zip": "15701",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "industry",
+    "name": "Industry",
+    "zip": "15009",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "ingram",
+    "name": "Ingram",
+    "zip": "15205",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "inkerman",
+    "name": "Inkerman",
+    "zip": "18640",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "intercourse",
+    "name": "Intercourse",
+    "zip": "17572",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "irvona",
+    "name": "Irvona",
+    "zip": "16656",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "irwin",
+    "name": "Irwin",
+    "zip": "15642",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "ivyland",
+    "name": "Ivyland",
+    "zip": "18974",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "jacksonville",
+    "name": "Jacksonville",
+    "zip": "15748",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "jacksonwald",
+    "name": "Jacksonwald",
+    "zip": "19606",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "jacobus",
+    "name": "Jacobus",
+    "zip": "17407",
+    "county": "York Co."
+  },
+  {
+    "slug": "jamestown",
+    "name": "Jamestown",
+    "zip": "16134",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "jeannette",
+    "name": "Jeannette",
+    "zip": "15644",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "jefferson-hills",
+    "name": "Jefferson Hills",
+    "zip": "15332",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "jenkintown",
+    "name": "Jenkintown",
+    "zip": "19046",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "jennerstown",
+    "name": "Jennerstown",
+    "zip": "15531",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "jermyn",
+    "name": "Jermyn",
+    "zip": "18433",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "jerome",
+    "name": "Jerome",
+    "zip": "15937",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "jersey-shore",
+    "name": "Jersey Shore",
+    "zip": "17740",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "jessup",
+    "name": "Jessup",
+    "zip": "18403",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "jim-thorpe",
+    "name": "Jim Thorpe",
+    "zip": "18229",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "johnsonburg",
+    "name": "Johnsonburg",
+    "zip": "15845",
+    "county": "Elk Co."
+  },
+  {
+    "slug": "johnstown",
+    "name": "Johnstown",
+    "zip": "15906",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "jonestown",
+    "name": "Jonestown",
+    "zip": "17038",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "juniata-gap",
+    "name": "Juniata Gap",
+    "zip": "16601",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "juniata-terrace",
+    "name": "Juniata Terrace",
+    "zip": "17044",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "kane",
+    "name": "Kane",
+    "zip": "16735",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "kapp-heights",
+    "name": "Kapp Heights",
+    "zip": "17857",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "kenhorst",
+    "name": "Kenhorst",
+    "zip": "19607",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "kenilworth",
+    "name": "Kenilworth",
+    "zip": "19465",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "kenmar",
+    "name": "Kenmar",
+    "zip": "17701",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "kennett-square",
+    "name": "Kennett Square",
+    "zip": "19348",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "kersey",
+    "name": "Kersey",
+    "zip": "15846",
+    "county": "Elk Co."
+  },
+  {
+    "slug": "king-of-prussia",
+    "name": "King of Prussia",
+    "zip": "19406",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "kingston",
+    "name": "Kingston",
+    "zip": "18704",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "kittanning",
+    "name": "Kittanning",
+    "zip": "16201",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "knox",
+    "name": "Knox",
+    "zip": "16232",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "knoxville",
+    "name": "Knoxville",
+    "zip": "16928",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "koppel",
+    "name": "Koppel",
+    "zip": "16136",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "kreamer",
+    "name": "Kreamer",
+    "zip": "17870",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "kulpmont",
+    "name": "Kulpmont",
+    "zip": "17834",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "kulpsville",
+    "name": "Kulpsville",
+    "zip": "19438",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "kutztown",
+    "name": "Kutztown",
+    "zip": "19530",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "kutztown-university",
+    "name": "Kutztown University",
+    "zip": "19530",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "laboratory",
+    "name": "Laboratory",
+    "zip": "15301",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "laflin",
+    "name": "Laflin",
+    "zip": "18702",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "lake-city",
+    "name": "Lake City",
+    "zip": "16423",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "lake-heritage",
+    "name": "Lake Heritage",
+    "zip": "17325",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "lake-latonka",
+    "name": "Lake Latonka",
+    "zip": "16137",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "lake-meade",
+    "name": "Lake Meade",
+    "zip": "17316",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "lake-winola",
+    "name": "Lake Winola",
+    "zip": "18625",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "lake-wynonah",
+    "name": "Lake Wynonah",
+    "zip": "17972",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "lakemont",
+    "name": "Lakemont",
+    "zip": "16602",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "lakeside",
+    "name": "Lakeside",
+    "zip": "18847",
+    "county": "Susquehanna Co."
+  },
+  {
+    "slug": "lampeter",
+    "name": "Lampeter",
+    "zip": "17602",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "lancaster",
+    "name": "Lancaster",
+    "zip": "17603",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "landisville",
+    "name": "Landisville",
+    "zip": "17538",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "lanesboro",
+    "name": "Lanesboro",
+    "zip": "18847",
+    "county": "Susquehanna Co."
+  },
+  {
+    "slug": "langeloth",
+    "name": "Langeloth",
+    "zip": "15054",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "langhorne",
+    "name": "Langhorne",
+    "zip": "19047",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "langhorne-manor",
+    "name": "Langhorne Manor",
+    "zip": "19047",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "lansdale",
+    "name": "Lansdale",
+    "zip": "19446",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "lansdowne",
+    "name": "Lansdowne",
+    "zip": "19050",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "lansford",
+    "name": "Lansford",
+    "zip": "18232",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "larksville",
+    "name": "Larksville",
+    "zip": "18704",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "latrobe",
+    "name": "Latrobe",
+    "zip": "15650",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "lattimer",
+    "name": "Lattimer",
+    "zip": "18234",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "laureldale",
+    "name": "Laureldale",
+    "zip": "19605",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "laurys-station",
+    "name": "Laurys Station",
+    "zip": "18059",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "lawnton",
+    "name": "Lawnton",
+    "zip": "17111",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "lawrence",
+    "name": "Lawrence",
+    "zip": "15055",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "lawrenceville",
+    "name": "Lawrenceville",
+    "zip": "16929",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "lawson-heights",
+    "name": "Lawson Heights",
+    "zip": "15650",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "lebanon",
+    "name": "Lebanon",
+    "zip": "17046",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "lebanon-south",
+    "name": "Lebanon South",
+    "zip": "17042",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "leechburg",
+    "name": "Leechburg",
+    "zip": "15656",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "leesport",
+    "name": "Leesport",
+    "zip": "19533",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "leetsdale",
+    "name": "Leetsdale",
+    "zip": "15056",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "lehighton",
+    "name": "Lehighton",
+    "zip": "18235",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "leith-hatfield",
+    "name": "Leith-Hatfield",
+    "zip": "15401",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "lemont",
+    "name": "Lemont",
+    "zip": "16851",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "lemont-furnace",
+    "name": "Lemont Furnace",
+    "zip": "15456",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "lemoyne",
+    "name": "Lemoyne",
+    "zip": "17043",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "lenape-heights",
+    "name": "Lenape Heights",
+    "zip": "16226",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "lenkerville",
+    "name": "Lenkerville",
+    "zip": "17061",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "leola",
+    "name": "Leola",
+    "zip": "17540",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "level-green",
+    "name": "Level Green",
+    "zip": "15085",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "levittown",
+    "name": "Levittown",
+    "zip": "19054",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "lewis-run",
+    "name": "Lewis Run",
+    "zip": "16701",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "lewisburg",
+    "name": "Lewisburg",
+    "zip": "17837",
+    "county": "Union Co."
+  },
+  {
+    "slug": "lewistown",
+    "name": "Lewistown",
+    "zip": "17044",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "lightstreet",
+    "name": "Lightstreet",
+    "zip": "17815",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "lilly",
+    "name": "Lilly",
+    "zip": "15938",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "lima",
+    "name": "Lima",
+    "zip": "19063",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "lime-ridge",
+    "name": "Lime Ridge",
+    "zip": "17815",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "zip": "15133",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "lincoln-park",
+    "name": "Lincoln Park",
+    "zip": "19609",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "lincoln-university",
+    "name": "Lincoln University",
+    "zip": "19352",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "linesville",
+    "name": "Linesville",
+    "zip": "16424",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "linglestown",
+    "name": "Linglestown",
+    "zip": "17112",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "linntown",
+    "name": "Linntown",
+    "zip": "17837",
+    "county": "Union Co."
+  },
+  {
+    "slug": "linwood",
+    "name": "Linwood",
+    "zip": "19061",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "lionville",
+    "name": "Lionville",
+    "zip": "19341",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "lititz",
+    "name": "Lititz",
+    "zip": "17543",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "littlestown",
+    "name": "Littlestown",
+    "zip": "17340",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "lock-haven",
+    "name": "Lock Haven",
+    "zip": "17745",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "loganville",
+    "name": "Loganville",
+    "zip": "17403",
+    "county": "York Co."
+  },
+  {
+    "slug": "loop",
+    "name": "Loop",
+    "zip": "16648",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "lorain",
+    "name": "Lorain",
+    "zip": "15902",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "lorane",
+    "name": "Lorane",
+    "zip": "19606",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "loretto",
+    "name": "Loretto",
+    "zip": "15940",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "lower-burrell",
+    "name": "Lower Burrell",
+    "zip": "15068",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "loyalhanna",
+    "name": "Loyalhanna",
+    "zip": "15661",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "lucerne-mines",
+    "name": "Lucerne Mines",
+    "zip": "15748",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "lykens",
+    "name": "Lykens",
+    "zip": "17048",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "lynnwood-pricedale",
+    "name": "Lynnwood-Pricedale",
+    "zip": "15012",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "lyons",
+    "name": "Lyons",
+    "zip": "19536",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "macungie",
+    "name": "Macungie",
+    "zip": "18062",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "mahanoy-city",
+    "name": "Mahanoy City",
+    "zip": "17948",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "malvern",
+    "name": "Malvern",
+    "zip": "19355",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "zip": "17345",
+    "county": "York Co."
+  },
+  {
+    "slug": "manheim",
+    "name": "Manheim",
+    "zip": "17545",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "manor",
+    "name": "Manor",
+    "zip": "15642",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "mansfield",
+    "name": "Mansfield",
+    "zip": "16933",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "maple-glen",
+    "name": "Maple Glen",
+    "zip": "19044",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "marcus-hook",
+    "name": "Marcus Hook",
+    "zip": "19061",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "marianne",
+    "name": "Marianne",
+    "zip": "16254",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "marienville",
+    "name": "Marienville",
+    "zip": "16239",
+    "county": "Forest Co."
+  },
+  {
+    "slug": "marietta",
+    "name": "Marietta",
+    "zip": "17547",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "17235",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "marion-heights",
+    "name": "Marion Heights",
+    "zip": "17832",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "mars",
+    "name": "Mars",
+    "zip": "16046",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "martinsburg",
+    "name": "Martinsburg",
+    "zip": "16662",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "marysville",
+    "name": "Marysville",
+    "zip": "17053",
+    "county": "Perry Co."
+  },
+  {
+    "slug": "masontown",
+    "name": "Masontown",
+    "zip": "15461",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "masthope",
+    "name": "Masthope",
+    "zip": "18435",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "matamoras",
+    "name": "Matamoras",
+    "zip": "18336",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "mather",
+    "name": "Mather",
+    "zip": "15346",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "mayfield",
+    "name": "Mayfield",
+    "zip": "18433",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "maytown",
+    "name": "Maytown",
+    "zip": "17550",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "mcadoo",
+    "name": "McAdoo",
+    "zip": "18237",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "mcalisterville",
+    "name": "McAlisterville",
+    "zip": "17049",
+    "county": "Juniata Co."
+  },
+  {
+    "slug": "mcclure",
+    "name": "McClure",
+    "zip": "17841",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "mcconnellsburg",
+    "name": "McConnellsburg",
+    "zip": "17233",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "mcconnellstown",
+    "name": "McConnellstown",
+    "zip": "16652",
+    "county": "Huntingdon Co."
+  },
+  {
+    "slug": "mcdonald",
+    "name": "McDonald",
+    "zip": "15057",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "mcelhattan",
+    "name": "McElhattan",
+    "zip": "17748",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "mcgovern",
+    "name": "McGovern",
+    "zip": "15342",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "mckees-rocks",
+    "name": "McKees Rocks",
+    "zip": "15136",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "mckeesport",
+    "name": "McKeesport",
+    "zip": "15132",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "mckinley",
+    "name": "McKinley",
+    "zip": "19046",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "mcmurray",
+    "name": "McMurray",
+    "zip": "15367",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "mcsherrystown",
+    "name": "McSherrystown",
+    "zip": "17344",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "meadowood",
+    "name": "Meadowood",
+    "zip": "16001",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "meadville",
+    "name": "Meadville",
+    "zip": "16335",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "mechanicsburg",
+    "name": "Mechanicsburg",
+    "zip": "17055",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "media",
+    "name": "Media",
+    "zip": "19063",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "melrose-park",
+    "name": "Melrose Park",
+    "zip": "19027",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "mercer",
+    "name": "Mercer",
+    "zip": "16137",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "mercersburg",
+    "name": "Mercersburg",
+    "zip": "17236",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "meridian",
+    "name": "Meridian",
+    "zip": "16001",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "merion-station",
+    "name": "Merion Station",
+    "zip": "19066",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "mertztown",
+    "name": "Mertztown",
+    "zip": "19539",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "messiah-college",
+    "name": "Messiah College",
+    "zip": "17055",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "meyersdale",
+    "name": "Meyersdale",
+    "zip": "15552",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "middleburg",
+    "name": "Middleburg",
+    "zip": "17842",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "middletown",
+    "name": "Middletown",
+    "zip": "17057",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "midland",
+    "name": "Midland",
+    "zip": "15059",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "midway",
+    "name": "Midway",
+    "zip": "17344",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "mifflinburg",
+    "name": "Mifflinburg",
+    "zip": "17844",
+    "county": "Union Co."
+  },
+  {
+    "slug": "mifflintown",
+    "name": "Mifflintown",
+    "zip": "17059",
+    "county": "Juniata Co."
+  },
+  {
+    "slug": "mifflinville",
+    "name": "Mifflinville",
+    "zip": "18635",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "milesburg",
+    "name": "Milesburg",
+    "zip": "16853",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "milford",
+    "name": "Milford",
+    "zip": "18337",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "milford-square",
+    "name": "Milford Square",
+    "zip": "18935",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "mill-hall",
+    "name": "Mill Hall",
+    "zip": "17751",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "millbourne",
+    "name": "Millbourne",
+    "zip": "19082",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "millersburg",
+    "name": "Millersburg",
+    "zip": "17061",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "millersville",
+    "name": "Millersville",
+    "zip": "17551",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "millheim",
+    "name": "Millheim",
+    "zip": "16854",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "millvale",
+    "name": "Millvale",
+    "zip": "15209",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "millville",
+    "name": "Millville",
+    "zip": "17846",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "milroy",
+    "name": "Milroy",
+    "zip": "17063",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "17847",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "minersville",
+    "name": "Minersville",
+    "zip": "17954",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "misericordia-university",
+    "name": "Misericordia University",
+    "zip": "18612",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "mocanaqua",
+    "name": "Mocanaqua",
+    "zip": "18655",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "modena",
+    "name": "Modena",
+    "zip": "19320",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "mohnton",
+    "name": "Mohnton",
+    "zip": "19540",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "mohrsville",
+    "name": "Mohrsville",
+    "zip": "19541",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "monaca",
+    "name": "Monaca",
+    "zip": "15061",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "monessen",
+    "name": "Monessen",
+    "zip": "15062",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "monongahela",
+    "name": "Monongahela",
+    "zip": "15063",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "monroeville",
+    "name": "Monroeville",
+    "zip": "15140",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "mont-alto",
+    "name": "Mont Alto",
+    "zip": "17237",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "mont-clare",
+    "name": "Mont Clare",
+    "zip": "19460",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "montandon",
+    "name": "Montandon",
+    "zip": "17850",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "montgomery",
+    "name": "Montgomery",
+    "zip": "17752",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "montgomeryville",
+    "name": "Montgomeryville",
+    "zip": "18936",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "montoursville",
+    "name": "Montoursville",
+    "zip": "17754",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "montrose",
+    "name": "Montrose",
+    "zip": "18801",
+    "county": "Susquehanna Co."
+  },
+  {
+    "slug": "moosic",
+    "name": "Moosic",
+    "zip": "18641",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "morgan-hill",
+    "name": "Morgan Hill",
+    "zip": "18042",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "morgantown",
+    "name": "Morgantown",
+    "zip": "19543",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "morris-run",
+    "name": "Morris Run",
+    "zip": "16912",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "morrisdale",
+    "name": "Morrisdale",
+    "zip": "16858",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "morrisville",
+    "name": "Morrisville",
+    "zip": "19067",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "morton",
+    "name": "Morton",
+    "zip": "19070",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "moscow",
+    "name": "Moscow",
+    "zip": "18444",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "mount-bethel",
+    "name": "Mount Bethel",
+    "zip": "18343",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "mount-carmel",
+    "name": "Mount Carmel",
+    "zip": "17851",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "mount-cobb",
+    "name": "Mount Cobb",
+    "zip": "18436",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "mount-holly-springs",
+    "name": "Mount Holly Springs",
+    "zip": "17065",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "mount-jackson",
+    "name": "Mount Jackson",
+    "zip": "16102",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "mount-jewett",
+    "name": "Mount Jewett",
+    "zip": "16740",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "mount-joy",
+    "name": "Mount Joy",
+    "zip": "17552",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "mount-morris",
+    "name": "Mount Morris",
+    "zip": "15349",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "mount-oliver",
+    "name": "Mount Oliver",
+    "zip": "15210",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "mount-penn",
+    "name": "Mount Penn",
+    "zip": "19606",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "mount-pleasant",
+    "name": "Mount Pleasant",
+    "zip": "15666",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "mount-pocono",
+    "name": "Mount Pocono",
+    "zip": "18344",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "mount-royal",
+    "name": "Mount Royal",
+    "zip": "17315",
+    "county": "York Co."
+  },
+  {
+    "slug": "mount-union",
+    "name": "Mount Union",
+    "zip": "17066",
+    "county": "Huntingdon Co."
+  },
+  {
+    "slug": "mount-wolf",
+    "name": "Mount Wolf",
+    "zip": "17347",
+    "county": "York Co."
+  },
+  {
+    "slug": "mountain-top",
+    "name": "Mountain Top",
+    "zip": "18707",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "mountainhome",
+    "name": "Mountainhome",
+    "zip": "18326",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "mountville",
+    "name": "Mountville",
+    "zip": "17554",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "muhlenberg-park",
+    "name": "Muhlenberg Park",
+    "zip": "19605",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "muncy",
+    "name": "Muncy",
+    "zip": "17756",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "mundys-corner",
+    "name": "Mundys Corner",
+    "zip": "15942",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "munhall",
+    "name": "Munhall",
+    "zip": "15120",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "murrysville",
+    "name": "Murrysville",
+    "zip": "15668",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "muse",
+    "name": "Muse",
+    "zip": "15317",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "myerstown",
+    "name": "Myerstown",
+    "zip": "17067",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "nanticoke",
+    "name": "Nanticoke",
+    "zip": "18634",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "narberth",
+    "name": "Narberth",
+    "zip": "19072",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "natrona",
+    "name": "Natrona",
+    "zip": "15065",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "natrona-heights",
+    "name": "Natrona Heights",
+    "zip": "15065",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "nazareth",
+    "name": "Nazareth",
+    "zip": "18064",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "nemacolin",
+    "name": "Nemacolin",
+    "zip": "15351",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "nescopeck",
+    "name": "Nescopeck",
+    "zip": "18635",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "nesquehoning",
+    "name": "Nesquehoning",
+    "zip": "18240",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "new-beaver",
+    "name": "New Beaver",
+    "zip": "16141",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "new-bedford",
+    "name": "New Bedford",
+    "zip": "16143",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "new-berlin",
+    "name": "New Berlin",
+    "zip": "17855",
+    "county": "Union Co."
+  },
+  {
+    "slug": "new-berlinville",
+    "name": "New Berlinville",
+    "zip": "19512",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "new-bethlehem",
+    "name": "New Bethlehem",
+    "zip": "16242",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "new-brighton",
+    "name": "New Brighton",
+    "zip": "15066",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "new-castle",
+    "name": "New Castle",
+    "zip": "16102",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "new-castle-northwest",
+    "name": "New Castle Northwest",
+    "zip": "16105",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "new-columbia",
+    "name": "New Columbia",
+    "zip": "17856",
+    "county": "Union Co."
+  },
+  {
+    "slug": "new-cumberland",
+    "name": "New Cumberland",
+    "zip": "17070",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "new-eagle",
+    "name": "New Eagle",
+    "zip": "15067",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "new-florence",
+    "name": "New Florence",
+    "zip": "15944",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "new-freedom",
+    "name": "New Freedom",
+    "zip": "17349",
+    "county": "York Co."
+  },
+  {
+    "slug": "new-holland",
+    "name": "New Holland",
+    "zip": "17557",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "new-hope",
+    "name": "New Hope",
+    "zip": "18938",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "new-jerusalem",
+    "name": "New Jerusalem",
+    "zip": "19522",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "new-kensington",
+    "name": "New Kensington",
+    "zip": "15068",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "new-kingstown",
+    "name": "New Kingstown",
+    "zip": "17050",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "new-market",
+    "name": "New Market",
+    "zip": "17070",
+    "county": "York Co."
+  },
+  {
+    "slug": "new-oxford",
+    "name": "New Oxford",
+    "zip": "17350",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "new-philadelphia",
+    "name": "New Philadelphia",
+    "zip": "17959",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "new-salem",
+    "name": "New Salem",
+    "zip": "17408",
+    "county": "York Co."
+  },
+  {
+    "slug": "new-stanton",
+    "name": "New Stanton",
+    "zip": "15672",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "new-tripoli",
+    "name": "New Tripoli",
+    "zip": "18066",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "new-wilmington",
+    "name": "New Wilmington",
+    "zip": "16142",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "newell",
+    "name": "Newell",
+    "zip": "15466",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "newmanstown",
+    "name": "Newmanstown",
+    "zip": "17073",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "newtown-grant",
+    "name": "Newtown Grant",
+    "zip": "18940",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "newville",
+    "name": "Newville",
+    "zip": "17241",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "nicholson",
+    "name": "Nicholson",
+    "zip": "18446",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "nittany",
+    "name": "Nittany",
+    "zip": "16841",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "nixon",
+    "name": "Nixon",
+    "zip": "16002",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "norristown",
+    "name": "Norristown",
+    "zip": "19401",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "north-apollo",
+    "name": "North Apollo",
+    "zip": "15673",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "north-belle-vernon",
+    "name": "North Belle Vernon",
+    "zip": "15012",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "north-braddock",
+    "name": "North Braddock",
+    "zip": "15104",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "north-catasauqua",
+    "name": "North Catasauqua",
+    "zip": "18032",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "north-charleroi",
+    "name": "North Charleroi",
+    "zip": "15022",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "north-irwin",
+    "name": "North Irwin",
+    "zip": "15642",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "north-philipsburg",
+    "name": "North Philipsburg",
+    "zip": "16866",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "north-towanda",
+    "name": "North Towanda",
+    "zip": "18848",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "north-wales",
+    "name": "North Wales",
+    "zip": "19454",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "north-warren",
+    "name": "North Warren",
+    "zip": "16365",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "north-york",
+    "name": "North York",
+    "zip": "17404",
+    "county": "York Co."
+  },
+  {
+    "slug": "northampton",
+    "name": "Northampton",
+    "zip": "18067",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "northern-cambria",
+    "name": "Northern Cambria",
+    "zip": "15714",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "northumberland",
+    "name": "Northumberland",
+    "zip": "17857",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "northwest-harborcreek",
+    "name": "Northwest Harborcreek",
+    "zip": "16510",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "norvelt",
+    "name": "Norvelt",
+    "zip": "15674",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "norwood",
+    "name": "Norwood",
+    "zip": "19074",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "nottingham",
+    "name": "Nottingham",
+    "zip": "19362",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "nuangola",
+    "name": "Nuangola",
+    "zip": "18707",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "oak-hills",
+    "name": "Oak Hills",
+    "zip": "16002",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "oak-lane",
+    "name": "Oak Lane",
+    "zip": "19012",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "oakdale",
+    "name": "Oakdale",
+    "zip": "15071",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "15904",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "oakmont",
+    "name": "Oakmont",
+    "zip": "15139",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "oaks",
+    "name": "Oaks",
+    "zip": "19460",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "oakwood",
+    "name": "Oakwood",
+    "zip": "16101",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "ohioville",
+    "name": "Ohioville",
+    "zip": "15052",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "oil-city",
+    "name": "Oil City",
+    "zip": "16301",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "oklahoma",
+    "name": "Oklahoma",
+    "zip": "15801",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "old-forge",
+    "name": "Old Forge",
+    "zip": "18518",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "old-orchard",
+    "name": "Old Orchard",
+    "zip": "18045",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "oliver",
+    "name": "Oliver",
+    "zip": "15472",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "olyphant",
+    "name": "Olyphant",
+    "zip": "18447",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "orchard-hills",
+    "name": "Orchard Hills",
+    "zip": "15613",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "oreland",
+    "name": "Oreland",
+    "zip": "19038",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "orwigsburg",
+    "name": "Orwigsburg",
+    "zip": "17961",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "osceola-mills",
+    "name": "Osceola Mills",
+    "zip": "16666",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "oxford",
+    "name": "Oxford",
+    "zip": "19363",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "paint",
+    "name": "Paint",
+    "zip": "15963",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "palmdale",
+    "name": "Palmdale",
+    "zip": "17033",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "palmer-heights",
+    "name": "Palmer Heights",
+    "zip": "18045",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "palmerton",
+    "name": "Palmerton",
+    "zip": "18071",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "palmyra",
+    "name": "Palmyra",
+    "zip": "17078",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "palo-alto",
+    "name": "Palo Alto",
+    "zip": "17901",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "paoli",
+    "name": "Paoli",
+    "zip": "19355",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "pardeesville",
+    "name": "Pardeesville",
+    "zip": "18202",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "zip": "15021",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "park-forest-village",
+    "name": "Park Forest Village",
+    "zip": "16803",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "parker",
+    "name": "Parker",
+    "zip": "16049",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "parkesburg",
+    "name": "Parkesburg",
+    "zip": "19365",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "parkland",
+    "name": "Parkland",
+    "zip": "19047",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "parkside",
+    "name": "Parkside",
+    "zip": "19015",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "parkville",
+    "name": "Parkville",
+    "zip": "17331",
+    "county": "York Co."
+  },
+  {
+    "slug": "patterson-heights",
+    "name": "Patterson Heights",
+    "zip": "15010",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "paxtang",
+    "name": "Paxtang",
+    "zip": "17111",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "paxtonia",
+    "name": "Paxtonia",
+    "zip": "17112",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "pen-argyl",
+    "name": "Pen Argyl",
+    "zip": "18072",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "pen-mar",
+    "name": "Pen Mar",
+    "zip": "17268",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "penbrook",
+    "name": "Penbrook",
+    "zip": "17103",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "penn",
+    "name": "Penn",
+    "zip": "15675",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "penn-estates",
+    "name": "Penn Estates",
+    "zip": "18301",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "penn-farms",
+    "name": "Penn Farms",
+    "zip": "16635",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "penn-state-berks",
+    "name": "Penn State Berks",
+    "zip": "19610",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "penn-state-erie",
+    "name": "Penn State Erie",
+    "zip": "16510",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "penn-wynne",
+    "name": "Penn Wynne",
+    "zip": "19096",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "penndel",
+    "name": "Penndel",
+    "zip": "19047",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "penns-creek",
+    "name": "Penns Creek",
+    "zip": "17862",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "pennsburg",
+    "name": "Pennsburg",
+    "zip": "18073",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "pennsbury-village",
+    "name": "Pennsbury Village",
+    "zip": "15205",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "pennside",
+    "name": "Pennside",
+    "zip": "19606",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "pennville",
+    "name": "Pennville",
+    "zip": "17331",
+    "county": "York Co."
+  },
+  {
+    "slug": "pennwyn",
+    "name": "Pennwyn",
+    "zip": "19607",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "penryn",
+    "name": "Penryn",
+    "zip": "17543",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "perkasie",
+    "name": "Perkasie",
+    "zip": "18944",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "perryopolis",
+    "name": "Perryopolis",
+    "zip": "15473",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "philadelphia",
+    "name": "Philadelphia",
+    "zip": "19154",
+    "county": "Philadelphia Co."
+  },
+  {
+    "slug": "philipsburg",
+    "name": "Philipsburg",
+    "zip": "16866",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "phoenixville",
+    "name": "Phoenixville",
+    "zip": "19460",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "picture-rocks",
+    "name": "Picture Rocks",
+    "zip": "17762",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "pine-grove",
+    "name": "Pine Grove",
+    "zip": "17963",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "pine-grove-mills",
+    "name": "Pine Grove Mills",
+    "zip": "16868",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "pine-ridge",
+    "name": "Pine Ridge",
+    "zip": "18324",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "pine-run",
+    "name": "Pine Run",
+    "zip": "15042",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "pinecroft",
+    "name": "Pinecroft",
+    "zip": "16601",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "pitcairn",
+    "name": "Pitcairn",
+    "zip": "15140",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "pittsburgh",
+    "name": "Pittsburgh",
+    "zip": "15282",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "pittston",
+    "name": "Pittston",
+    "zip": "18640",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "pleasant-gap",
+    "name": "Pleasant Gap",
+    "zip": "16823",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "pleasant-hill",
+    "name": "Pleasant Hill",
+    "zip": "17042",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "pleasant-hills",
+    "name": "Pleasant Hills",
+    "zip": "15236",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "pleasant-view",
+    "name": "Pleasant View",
+    "zip": "15690",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "pleasantville",
+    "name": "Pleasantville",
+    "zip": "16341",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "pleasureville",
+    "name": "Pleasureville",
+    "zip": "17406",
+    "county": "York Co."
+  },
+  {
+    "slug": "plum",
+    "name": "Plum",
+    "zip": "15139",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "plumsteadville",
+    "name": "Plumsteadville",
+    "zip": "18902",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "plymouth",
+    "name": "Plymouth",
+    "zip": "18651",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "plymouth-meeting",
+    "name": "Plymouth Meeting",
+    "zip": "19462",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "plymptonville",
+    "name": "Plymptonville",
+    "zip": "16830",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "pocono-mountain-lake-estates",
+    "name": "Pocono Mountain Lake Estates",
+    "zip": "18324",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "pocono-pines",
+    "name": "Pocono Pines",
+    "zip": "18350",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "pocono-ranch-lands",
+    "name": "Pocono Ranch Lands",
+    "zip": "18328",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "pocono-springs",
+    "name": "Pocono Springs",
+    "zip": "18445",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "pocono-woodland-lakes",
+    "name": "Pocono Woodland Lakes",
+    "zip": "18337",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "point-marion",
+    "name": "Point Marion",
+    "zip": "15474",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "polk",
+    "name": "Polk",
+    "zip": "16342",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "pomeroy",
+    "name": "Pomeroy",
+    "zip": "19320",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "port-allegany",
+    "name": "Port Allegany",
+    "zip": "16743",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "port-carbon",
+    "name": "Port Carbon",
+    "zip": "17965",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "port-matilda",
+    "name": "Port Matilda",
+    "zip": "16870",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "port-royal",
+    "name": "Port Royal",
+    "zip": "17082",
+    "county": "Juniata Co."
+  },
+  {
+    "slug": "port-trevorton",
+    "name": "Port Trevorton",
+    "zip": "17864",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "port-vue",
+    "name": "Port Vue",
+    "zip": "15133",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "portage",
+    "name": "Portage",
+    "zip": "15946",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "portland",
+    "name": "Portland",
+    "zip": "18343",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "pottsgrove",
+    "name": "Pottsgrove",
+    "zip": "19464",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "pottstown",
+    "name": "Pottstown",
+    "zip": "19464",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "pottsville",
+    "name": "Pottsville",
+    "zip": "17901",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "pringle",
+    "name": "Pringle",
+    "zip": "18704",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "progress",
+    "name": "Progress",
+    "zip": "17109",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "prospect",
+    "name": "Prospect",
+    "zip": "16052",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "prospect-park",
+    "name": "Prospect Park",
+    "zip": "19076",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "pughtown",
+    "name": "Pughtown",
+    "zip": "19465",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "pulaski",
+    "name": "Pulaski",
+    "zip": "16143",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "punxsutawney",
+    "name": "Punxsutawney",
+    "zip": "15767",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "pymatuning-central",
+    "name": "Pymatuning Central",
+    "zip": "16424",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "quakertown",
+    "name": "Quakertown",
+    "zip": "18951",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "quarryville",
+    "name": "Quarryville",
+    "zip": "17566",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "queens-gate",
+    "name": "Queens Gate",
+    "zip": "17403",
+    "county": "York Co."
+  },
+  {
+    "slug": "quentin",
+    "name": "Quentin",
+    "zip": "17042",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "ramblewood",
+    "name": "Ramblewood",
+    "zip": "16865",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "rankin",
+    "name": "Rankin",
+    "zip": "15104",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "raubsville",
+    "name": "Raubsville",
+    "zip": "18042",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "rauchtown",
+    "name": "Rauchtown",
+    "zip": "17740",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "ravine",
+    "name": "Ravine",
+    "zip": "17963",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "reading",
+    "name": "Reading",
+    "zip": "19601",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "reamstown",
+    "name": "Reamstown",
+    "zip": "17578",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "rebersburg",
+    "name": "Rebersburg",
+    "zip": "16872",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "red-lion",
+    "name": "Red Lion",
+    "zip": "17356",
+    "county": "York Co."
+  },
+  {
+    "slug": "reedsville",
+    "name": "Reedsville",
+    "zip": "17084",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "refton",
+    "name": "Refton",
+    "zip": "17584",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "reiffton",
+    "name": "Reiffton",
+    "zip": "19606",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "reinholds",
+    "name": "Reinholds",
+    "zip": "17569",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "renfrew",
+    "name": "Renfrew",
+    "zip": "16053",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "rennerdale",
+    "name": "Rennerdale",
+    "zip": "15071",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "renovo",
+    "name": "Renovo",
+    "zip": "17764",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "republic",
+    "name": "Republic",
+    "zip": "15475",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "revloc",
+    "name": "Revloc",
+    "zip": "15948",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "reynolds-heights",
+    "name": "Reynolds Heights",
+    "zip": "16125",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "reynoldsville",
+    "name": "Reynoldsville",
+    "zip": "15851",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "rheems",
+    "name": "Rheems",
+    "zip": "17570",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "rices-landing",
+    "name": "Rices Landing",
+    "zip": "15357",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "richboro",
+    "name": "Richboro",
+    "zip": "18954",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "richland",
+    "name": "Richland",
+    "zip": "17087",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "richlandtown",
+    "name": "Richlandtown",
+    "zip": "18955",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "ridgway",
+    "name": "Ridgway",
+    "zip": "15853",
+    "county": "Elk Co."
+  },
+  {
+    "slug": "ridley-park",
+    "name": "Ridley Park",
+    "zip": "19078",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "riegelsville",
+    "name": "Riegelsville",
+    "zip": "18077",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "rimersburg",
+    "name": "Rimersburg",
+    "zip": "16248",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "ringtown",
+    "name": "Ringtown",
+    "zip": "17967",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "17868",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "riverview-park",
+    "name": "Riverview Park",
+    "zip": "19605",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "roaring-spring",
+    "name": "Roaring Spring",
+    "zip": "16673",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "robesonia",
+    "name": "Robesonia",
+    "zip": "19551",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "15074",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "rockdale-acres",
+    "name": "Rockdale Acres",
+    "zip": "16403",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "rockledge",
+    "name": "Rockledge",
+    "zip": "19046",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "rockwood",
+    "name": "Rockwood",
+    "zip": "15557",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "rohrerstown",
+    "name": "Rohrerstown",
+    "zip": "17603",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "roscoe",
+    "name": "Roscoe",
+    "zip": "15477",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "rose-valley",
+    "name": "Rose Valley",
+    "zip": "19063",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "rosemont",
+    "name": "Rosemont",
+    "zip": "19010",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "roseto",
+    "name": "Roseto",
+    "zip": "18013",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "roslyn",
+    "name": "Roslyn",
+    "zip": "19001",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "rossiter",
+    "name": "Rossiter",
+    "zip": "15767",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "rote",
+    "name": "Rote",
+    "zip": "17751",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "rothsville",
+    "name": "Rothsville",
+    "zip": "17543",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "rouzerville",
+    "name": "Rouzerville",
+    "zip": "17250",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "royalton",
+    "name": "Royalton",
+    "zip": "17057",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "royersford",
+    "name": "Royersford",
+    "zip": "19468",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "rural-valley",
+    "name": "Rural Valley",
+    "zip": "16222",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "russell",
+    "name": "Russell",
+    "zip": "16345",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "russellton",
+    "name": "Russellton",
+    "zip": "15024",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "rutherford",
+    "name": "Rutherford",
+    "zip": "17111",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "rutledge",
+    "name": "Rutledge",
+    "zip": "19070",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "sabinsville",
+    "name": "Sabinsville",
+    "zip": "16950",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "sadsburyville",
+    "name": "Sadsburyville",
+    "zip": "19320",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "saegertown",
+    "name": "Saegertown",
+    "zip": "16433",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "saginaw",
+    "name": "Saginaw",
+    "zip": "17347",
+    "county": "York Co."
+  },
+  {
+    "slug": "saint-davids",
+    "name": "Saint Davids",
+    "zip": "19087",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "salisbury",
+    "name": "Salisbury",
+    "zip": "15558",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "salix",
+    "name": "Salix",
+    "zip": "15963",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "saltsburg",
+    "name": "Saltsburg",
+    "zip": "15681",
+    "county": "Indiana Co."
+  },
+  {
+    "slug": "salunga",
+    "name": "Salunga",
+    "zip": "17538",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "sanatoga",
+    "name": "Sanatoga",
+    "zip": "19464",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "sand-hill",
+    "name": "Sand Hill",
+    "zip": "17046",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "sankertown",
+    "name": "Sankertown",
+    "zip": "16630",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "saw-creek",
+    "name": "Saw Creek",
+    "zip": "18324",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "saxonburg",
+    "name": "Saxonburg",
+    "zip": "16056",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "saxton",
+    "name": "Saxton",
+    "zip": "16678",
+    "county": "Bedford Co."
+  },
+  {
+    "slug": "saylorsburg",
+    "name": "Saylorsburg",
+    "zip": "18353",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "sayre",
+    "name": "Sayre",
+    "zip": "18840",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "scalp-level",
+    "name": "Scalp Level",
+    "zip": "15963",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "schaefferstown",
+    "name": "Schaefferstown",
+    "zip": "17073",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "schlusser",
+    "name": "Schlusser",
+    "zip": "17013",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "schnecksville",
+    "name": "Schnecksville",
+    "zip": "18078",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "schoeneck",
+    "name": "Schoeneck",
+    "zip": "17578",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "schuylkill-haven",
+    "name": "Schuylkill Haven",
+    "zip": "17972",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "schwenksville",
+    "name": "Schwenksville",
+    "zip": "19473",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "scotland",
+    "name": "Scotland",
+    "zip": "17254",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "scottdale",
+    "name": "Scottdale",
+    "zip": "15683",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "scranton",
+    "name": "Scranton",
+    "zip": "18504",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "selinsgrove",
+    "name": "Selinsgrove",
+    "zip": "17870",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "sellersville",
+    "name": "Sellersville",
+    "zip": "18960",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "seneca",
+    "name": "Seneca",
+    "zip": "16346",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "seven-fields",
+    "name": "Seven Fields",
+    "zip": "16046",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "seven-valleys",
+    "name": "Seven Valleys",
+    "zip": "17360",
+    "county": "York Co."
+  },
+  {
+    "slug": "sewickley-heights",
+    "name": "Sewickley Heights",
+    "zip": "15143",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "sewickley-hills",
+    "name": "Sewickley Hills",
+    "zip": "15143",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "shamokin",
+    "name": "Shamokin",
+    "zip": "17872",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "shamokin-dam",
+    "name": "Shamokin Dam",
+    "zip": "17876",
+    "county": "Snyder Co."
+  },
+  {
+    "slug": "shanor-northvue",
+    "name": "Shanor-Northvue",
+    "zip": "16001",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "sharon",
+    "name": "Sharon",
+    "zip": "16146",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "sharon-hill",
+    "name": "Sharon Hill",
+    "zip": "19079",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "sharpsburg",
+    "name": "Sharpsburg",
+    "zip": "15215",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "sharpsville",
+    "name": "Sharpsville",
+    "zip": "16150",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "shavertown",
+    "name": "Shavertown",
+    "zip": "18708",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "sheatown",
+    "name": "Sheatown",
+    "zip": "18634",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "shenandoah",
+    "name": "Shenandoah",
+    "zip": "17976",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "shenandoah-heights",
+    "name": "Shenandoah Heights",
+    "zip": "17976",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "sheppton",
+    "name": "Sheppton",
+    "zip": "18248",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "shickshinny",
+    "name": "Shickshinny",
+    "zip": "18655",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "shillington",
+    "name": "Shillington",
+    "zip": "19607",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "shiloh",
+    "name": "Shiloh",
+    "zip": "17408",
+    "county": "York Co."
+  },
+  {
+    "slug": "shinglehouse",
+    "name": "Shinglehouse",
+    "zip": "16748",
+    "county": "Potter Co."
+  },
+  {
+    "slug": "shippensburg",
+    "name": "Shippensburg",
+    "zip": "17257",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "shippensburg-university",
+    "name": "Shippensburg University",
+    "zip": "17257",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "shippenville",
+    "name": "Shippenville",
+    "zip": "16254",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "shiremanstown",
+    "name": "Shiremanstown",
+    "zip": "17011",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "shoemakersville",
+    "name": "Shoemakersville",
+    "zip": "19555",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "shrewsbury",
+    "name": "Shrewsbury",
+    "zip": "17361",
+    "county": "York Co."
+  },
+  {
+    "slug": "sierra-view",
+    "name": "Sierra View",
+    "zip": "18330",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "silkworth",
+    "name": "Silkworth",
+    "zip": "18621",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "silverdale",
+    "name": "Silverdale",
+    "zip": "18962",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "simpson",
+    "name": "Simpson",
+    "zip": "18407",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "sinking-spring",
+    "name": "Sinking Spring",
+    "zip": "19608",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "skyline-view",
+    "name": "Skyline View",
+    "zip": "17112",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "slatedale",
+    "name": "Slatedale",
+    "zip": "18080",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "slatington",
+    "name": "Slatington",
+    "zip": "18080",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "sligo",
+    "name": "Sligo",
+    "zip": "16255",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "slippery-rock",
+    "name": "Slippery Rock",
+    "zip": "16057",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "slippery-rock-university",
+    "name": "Slippery Rock University",
+    "zip": "16057",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "slovan",
+    "name": "Slovan",
+    "zip": "15078",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "smethport",
+    "name": "Smethport",
+    "zip": "16749",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "smithfield",
+    "name": "Smithfield",
+    "zip": "15478",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "smock",
+    "name": "Smock",
+    "zip": "15480",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "snydertown",
+    "name": "Snydertown",
+    "zip": "16841",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "somerset",
+    "name": "Somerset",
+    "zip": "15501",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "soudersburg",
+    "name": "Soudersburg",
+    "zip": "17572",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "souderton",
+    "name": "Souderton",
+    "zip": "18964",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "south-coatesville",
+    "name": "South Coatesville",
+    "zip": "19320",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "south-connellsville",
+    "name": "South Connellsville",
+    "zip": "15425",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "south-fork",
+    "name": "South Fork",
+    "zip": "15956",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "south-greensburg",
+    "name": "South Greensburg",
+    "zip": "15601",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "south-montrose",
+    "name": "South Montrose",
+    "zip": "18801",
+    "county": "Susquehanna Co."
+  },
+  {
+    "slug": "south-new-castle",
+    "name": "South New Castle",
+    "zip": "16102",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "south-pottstown",
+    "name": "South Pottstown",
+    "zip": "19465",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "south-renovo",
+    "name": "South Renovo",
+    "zip": "17764",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "south-temple",
+    "name": "South Temple",
+    "zip": "19560",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "south-uniontown",
+    "name": "South Uniontown",
+    "zip": "15401",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "south-waverly",
+    "name": "South Waverly",
+    "zip": "18840",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "south-williamsport",
+    "name": "South Williamsport",
+    "zip": "17702",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "southmont",
+    "name": "Southmont",
+    "zip": "15905",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "southpointe",
+    "name": "Southpointe",
+    "zip": "15317",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "southwest-greensburg",
+    "name": "Southwest Greensburg",
+    "zip": "15601",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "speers",
+    "name": "Speers",
+    "zip": "15012",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "spinnerstown",
+    "name": "Spinnerstown",
+    "zip": "18951",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "spring-church",
+    "name": "Spring Church",
+    "zip": "15613",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "spring-city",
+    "name": "Spring City",
+    "zip": "19475",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "spring-grove",
+    "name": "Spring Grove",
+    "zip": "17362",
+    "county": "York Co."
+  },
+  {
+    "slug": "spring-hill",
+    "name": "Spring Hill",
+    "zip": "15946",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "spring-house",
+    "name": "Spring House",
+    "zip": "19477",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "spring-mount",
+    "name": "Spring Mount",
+    "zip": "19473",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "spring-ridge",
+    "name": "Spring Ridge",
+    "zip": "19610",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "springdale",
+    "name": "Springdale",
+    "zip": "15144",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "springmont",
+    "name": "Springmont",
+    "zip": "19609",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "spry",
+    "name": "Spry",
+    "zip": "17403",
+    "county": "York Co."
+  },
+  {
+    "slug": "st-clair",
+    "name": "St. Clair",
+    "zip": "17970",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "st-lawrence",
+    "name": "St. Lawrence",
+    "zip": "19606",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "st-marys",
+    "name": "St. Marys",
+    "zip": "15857",
+    "county": "Elk Co."
+  },
+  {
+    "slug": "st-vincent-college",
+    "name": "St. Vincent College",
+    "zip": "15650",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "state-college",
+    "name": "State College",
+    "zip": "16802",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "state-line",
+    "name": "State Line",
+    "zip": "17263",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "steelton",
+    "name": "Steelton",
+    "zip": "17113",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "stevens",
+    "name": "Stevens",
+    "zip": "17578",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "stewartstown",
+    "name": "Stewartstown",
+    "zip": "17363",
+    "county": "York Co."
+  },
+  {
+    "slug": "stiles",
+    "name": "Stiles",
+    "zip": "18052",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "stockertown",
+    "name": "Stockertown",
+    "zip": "18083",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "stoneboro",
+    "name": "Stoneboro",
+    "zip": "16153",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "stony-creek-mills",
+    "name": "Stony Creek Mills",
+    "zip": "19606",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "stonybrook",
+    "name": "Stonybrook",
+    "zip": "17402",
+    "county": "York Co."
+  },
+  {
+    "slug": "stormstown",
+    "name": "Stormstown",
+    "zip": "16870",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "strattanville",
+    "name": "Strattanville",
+    "zip": "16258",
+    "county": "Clarion Co."
+  },
+  {
+    "slug": "strodes-mills",
+    "name": "Strodes Mills",
+    "zip": "17051",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "stroudsburg",
+    "name": "Stroudsburg",
+    "zip": "18360",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "sturgeon",
+    "name": "Sturgeon",
+    "zip": "15082",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "sugar-grove",
+    "name": "Sugar Grove",
+    "zip": "16350",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "sugar-notch",
+    "name": "Sugar Notch",
+    "zip": "18706",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "sugarcreek",
+    "name": "Sugarcreek",
+    "zip": "16301",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "summit-hill",
+    "name": "Summit Hill",
+    "zip": "18232",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "sun-valley",
+    "name": "Sun Valley",
+    "zip": "18330",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "sunbury",
+    "name": "Sunbury",
+    "zip": "17801",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "sunrise-lake",
+    "name": "Sunrise Lake",
+    "zip": "18337",
+    "county": "Pike Co."
+  },
+  {
+    "slug": "susquehanna-trails",
+    "name": "Susquehanna Trails",
+    "zip": "17302",
+    "county": "York Co."
+  },
+  {
+    "slug": "swarthmore",
+    "name": "Swarthmore",
+    "zip": "19081",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "swartzville",
+    "name": "Swartzville",
+    "zip": "17517",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "swedeland",
+    "name": "Swedeland",
+    "zip": "19428",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "swedesburg",
+    "name": "Swedesburg",
+    "zip": "19405",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "swissvale",
+    "name": "Swissvale",
+    "zip": "15218",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "swoyersville",
+    "name": "Swoyersville",
+    "zip": "18704",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "sykesville",
+    "name": "Sykesville",
+    "zip": "15865",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "tamaqua",
+    "name": "Tamaqua",
+    "zip": "18250",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "tarentum",
+    "name": "Tarentum",
+    "zip": "15084",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "tatamy",
+    "name": "Tatamy",
+    "zip": "18085",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "taylor",
+    "name": "Taylor",
+    "zip": "18517",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "telford",
+    "name": "Telford",
+    "zip": "18969",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "temple",
+    "name": "Temple",
+    "zip": "19560",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "terre-hill",
+    "name": "Terre Hill",
+    "zip": "17557",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "the-hideout",
+    "name": "The Hideout",
+    "zip": "18436",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "thompsontown",
+    "name": "Thompsontown",
+    "zip": "17094",
+    "county": "Juniata Co."
+  },
+  {
+    "slug": "thompsonville",
+    "name": "Thompsonville",
+    "zip": "15317",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "thorndale",
+    "name": "Thorndale",
+    "zip": "19372",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "three-springs",
+    "name": "Three Springs",
+    "zip": "17264",
+    "county": "Huntingdon Co."
+  },
+  {
+    "slug": "throop",
+    "name": "Throop",
+    "zip": "18447",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "tidioute",
+    "name": "Tidioute",
+    "zip": "16351",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "timber-hills",
+    "name": "Timber Hills",
+    "zip": "17064",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "tipton",
+    "name": "Tipton",
+    "zip": "16684",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "titusville",
+    "name": "Titusville",
+    "zip": "16354",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "toftrees",
+    "name": "Toftrees",
+    "zip": "16803",
+    "county": "Centre Co."
+  },
+  {
+    "slug": "topton",
+    "name": "Topton",
+    "zip": "19562",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "toughkenamon",
+    "name": "Toughkenamon",
+    "zip": "19374",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "towamensing-trails",
+    "name": "Towamensing Trails",
+    "zip": "18210",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "towanda",
+    "name": "Towanda",
+    "zip": "18848",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "tower-city",
+    "name": "Tower City",
+    "zip": "17980",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "trafford",
+    "name": "Trafford",
+    "zip": "15085",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "trainer",
+    "name": "Trainer",
+    "zip": "19061",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "trappe",
+    "name": "Trappe",
+    "zip": "19426",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "treasure-lake",
+    "name": "Treasure Lake",
+    "zip": "15801",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "tremont",
+    "name": "Tremont",
+    "zip": "17981",
+    "county": "Schuylkill Co."
+  },
+  {
+    "slug": "tresckow",
+    "name": "Tresckow",
+    "zip": "18254",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "trevorton",
+    "name": "Trevorton",
+    "zip": "17881",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "trevose",
+    "name": "Trevose",
+    "zip": "19053",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "trexlertown",
+    "name": "Trexlertown",
+    "zip": "18106",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "trooper",
+    "name": "Trooper",
+    "zip": "19403",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "zip": "16947",
+    "county": "Bradford Co."
+  },
+  {
+    "slug": "trucksville",
+    "name": "Trucksville",
+    "zip": "18708",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "trumbauersville",
+    "name": "Trumbauersville",
+    "zip": "18951",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "tullytown",
+    "name": "Tullytown",
+    "zip": "19054",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "tunkhannock",
+    "name": "Tunkhannock",
+    "zip": "18657",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "turbotville",
+    "name": "Turbotville",
+    "zip": "17772",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "turtle-creek",
+    "name": "Turtle Creek",
+    "zip": "15145",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "twin-rocks",
+    "name": "Twin Rocks",
+    "zip": "15943",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "tyler-run",
+    "name": "Tyler Run",
+    "zip": "17403",
+    "county": "York Co."
+  },
+  {
+    "slug": "tyrone",
+    "name": "Tyrone",
+    "zip": "16686",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "union-city",
+    "name": "Union City",
+    "zip": "16438",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "uniontown",
+    "name": "Uniontown",
+    "zip": "15401",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "unionville",
+    "name": "Unionville",
+    "zip": "19348",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "university-of-pittsburgh-bradford",
+    "name": "University of Pittsburgh Bradford",
+    "zip": "16701",
+    "county": "McKean Co."
+  },
+  {
+    "slug": "university-of-pittsburgh-johnstown",
+    "name": "University of Pittsburgh Johnstown",
+    "zip": "15963",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "upland",
+    "name": "Upland",
+    "zip": "19015",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "upper-exeter",
+    "name": "Upper Exeter",
+    "zip": "18643",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "valencia",
+    "name": "Valencia",
+    "zip": "16059",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "valley-green",
+    "name": "Valley Green",
+    "zip": "17319",
+    "county": "York Co."
+  },
+  {
+    "slug": "valley-view",
+    "name": "Valley View",
+    "zip": "17403",
+    "county": "York Co."
+  },
+  {
+    "slug": "vandergrift",
+    "name": "Vandergrift",
+    "zip": "15690",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "vandling",
+    "name": "Vandling",
+    "zip": "18421",
+    "county": "Lackawanna Co."
+  },
+  {
+    "slug": "verona",
+    "name": "Verona",
+    "zip": "15147",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "versailles",
+    "name": "Versailles",
+    "zip": "15132",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "village-green-green-ridge",
+    "name": "Village Green-Green Ridge",
+    "zip": "19014",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "village-shires",
+    "name": "Village Shires",
+    "zip": "18966",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "villanova",
+    "name": "Villanova",
+    "zip": "19085",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "vinco",
+    "name": "Vinco",
+    "zip": "15942",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "wall",
+    "name": "Wall",
+    "zip": "15148",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "wallenpaupack-lake-estates",
+    "name": "Wallenpaupack Lake Estates",
+    "zip": "18436",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "walnutport",
+    "name": "Walnutport",
+    "zip": "18088",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "walnuttown",
+    "name": "Walnuttown",
+    "zip": "19522",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "wampum",
+    "name": "Wampum",
+    "zip": "16157",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "wanamie",
+    "name": "Wanamie",
+    "zip": "18634",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "warminster-heights",
+    "name": "Warminster Heights",
+    "zip": "18974",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "warren",
+    "name": "Warren",
+    "zip": "16365",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "warrior-run",
+    "name": "Warrior Run",
+    "zip": "18706",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "warriors-mark",
+    "name": "Warriors Mark",
+    "zip": "16686",
+    "county": "Huntingdon Co."
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "zip": "15301",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "washington-boro",
+    "name": "Washington Boro",
+    "zip": "17582",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "watsontown",
+    "name": "Watsontown",
+    "zip": "17777",
+    "county": "Northumberland Co."
+  },
+  {
+    "slug": "waymart",
+    "name": "Waymart",
+    "zip": "18472",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "wayne",
+    "name": "Wayne",
+    "zip": "19087",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "wayne-heights",
+    "name": "Wayne Heights",
+    "zip": "17268",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "waynesboro",
+    "name": "Waynesboro",
+    "zip": "17268",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "waynesburg",
+    "name": "Waynesburg",
+    "zip": "15370",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "weatherly",
+    "name": "Weatherly",
+    "zip": "18255",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "weedville",
+    "name": "Weedville",
+    "zip": "15868",
+    "county": "Elk Co."
+  },
+  {
+    "slug": "weigelstown",
+    "name": "Weigelstown",
+    "zip": "17315",
+    "county": "York Co."
+  },
+  {
+    "slug": "weissport-east",
+    "name": "Weissport East",
+    "zip": "18235",
+    "county": "Carbon Co."
+  },
+  {
+    "slug": "wellsboro",
+    "name": "Wellsboro",
+    "zip": "16901",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "wernersville",
+    "name": "Wernersville",
+    "zip": "19565",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "wescosville",
+    "name": "Wescosville",
+    "zip": "18106",
+    "county": "Lehigh Co."
+  },
+  {
+    "slug": "wesleyville",
+    "name": "Wesleyville",
+    "zip": "16510",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "west-brownsville",
+    "name": "West Brownsville",
+    "zip": "15417",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "west-chester",
+    "name": "West Chester",
+    "zip": "19380",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "west-conshohocken",
+    "name": "West Conshohocken",
+    "zip": "19428",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "west-decatur",
+    "name": "West Decatur",
+    "zip": "16878",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "west-easton",
+    "name": "West Easton",
+    "zip": "18042",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "west-fairview",
+    "name": "West Fairview",
+    "zip": "17025",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "west-grove",
+    "name": "West Grove",
+    "zip": "19390",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "west-hamburg",
+    "name": "West Hamburg",
+    "zip": "19526",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "west-hazleton",
+    "name": "West Hazleton",
+    "zip": "18202",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "west-hills",
+    "name": "West Hills",
+    "zip": "16201",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "west-homestead",
+    "name": "West Homestead",
+    "zip": "15120",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "west-kittanning",
+    "name": "West Kittanning",
+    "zip": "16201",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "west-lawn",
+    "name": "West Lawn",
+    "zip": "19609",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "west-leechburg",
+    "name": "West Leechburg",
+    "zip": "15656",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "west-mayfield",
+    "name": "West Mayfield",
+    "zip": "15010",
+    "county": "Beaver Co."
+  },
+  {
+    "slug": "west-middlesex",
+    "name": "West Middlesex",
+    "zip": "16159",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "west-mifflin",
+    "name": "West Mifflin",
+    "zip": "15122",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "west-milton",
+    "name": "West Milton",
+    "zip": "17886",
+    "county": "Union Co."
+  },
+  {
+    "slug": "west-myerstown",
+    "name": "West Myerstown",
+    "zip": "17067",
+    "county": "Lebanon Co."
+  },
+  {
+    "slug": "west-nanticoke",
+    "name": "West Nanticoke",
+    "zip": "18634",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "west-newton",
+    "name": "West Newton",
+    "zip": "15089",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "west-pittsburg",
+    "name": "West Pittsburg",
+    "zip": "16160",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "west-pittston",
+    "name": "West Pittston",
+    "zip": "18643",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "west-reading",
+    "name": "West Reading",
+    "zip": "19611",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "west-view",
+    "name": "West View",
+    "zip": "15229",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "west-wyoming",
+    "name": "West Wyoming",
+    "zip": "18644",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "west-wyomissing",
+    "name": "West Wyomissing",
+    "zip": "19609",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "west-york",
+    "name": "West York",
+    "zip": "17404",
+    "county": "York Co."
+  },
+  {
+    "slug": "westfield",
+    "name": "Westfield",
+    "zip": "16950",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "westmont",
+    "name": "Westmont",
+    "zip": "15905",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "westwood",
+    "name": "Westwood",
+    "zip": "15906",
+    "county": "Cambria Co."
+  },
+  {
+    "slug": "wheatland",
+    "name": "Wheatland",
+    "zip": "16161",
+    "county": "Mercer Co."
+  },
+  {
+    "slug": "whitaker",
+    "name": "Whitaker",
+    "zip": "15120",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "white-haven",
+    "name": "White Haven",
+    "zip": "18661",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "white-mills",
+    "name": "White Mills",
+    "zip": "18473",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "white-oak",
+    "name": "White Oak",
+    "zip": "15131",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "whitfield",
+    "name": "Whitfield",
+    "zip": "19609",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "wickerham-manor-fisher",
+    "name": "Wickerham Manor-Fisher",
+    "zip": "15063",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "wiconsico",
+    "name": "Wiconsico",
+    "zip": "17097",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "wilkes-barre",
+    "name": "Wilkes-Barre",
+    "zip": "18702",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "wilkinsburg",
+    "name": "Wilkinsburg",
+    "zip": "15221",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "williamsburg",
+    "name": "Williamsburg",
+    "zip": "16693",
+    "county": "Blair Co."
+  },
+  {
+    "slug": "williamsport",
+    "name": "Williamsport",
+    "zip": "17701",
+    "county": "Lycoming Co."
+  },
+  {
+    "slug": "williamstown",
+    "name": "Williamstown",
+    "zip": "17098",
+    "county": "Dauphin Co."
+  },
+  {
+    "slug": "willow-grove",
+    "name": "Willow Grove",
+    "zip": "19090",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "willow-street",
+    "name": "Willow Street",
+    "zip": "17584",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "wilmerding",
+    "name": "Wilmerding",
+    "zip": "15148",
+    "county": "Allegheny Co."
+  },
+  {
+    "slug": "wilson",
+    "name": "Wilson",
+    "zip": "18042",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "winburne",
+    "name": "Winburne",
+    "zip": "16858",
+    "county": "Clearfield Co."
+  },
+  {
+    "slug": "wind-gap",
+    "name": "Wind Gap",
+    "zip": "18091",
+    "county": "Northampton Co."
+  },
+  {
+    "slug": "windber",
+    "name": "Windber",
+    "zip": "15963",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "windsor",
+    "name": "Windsor",
+    "zip": "17366",
+    "county": "York Co."
+  },
+  {
+    "slug": "winterstown",
+    "name": "Winterstown",
+    "zip": "17356",
+    "county": "York Co."
+  },
+  {
+    "slug": "wolfdale",
+    "name": "Wolfdale",
+    "zip": "15301",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "womelsdorf",
+    "name": "Womelsdorf",
+    "zip": "19567",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "woodbourne",
+    "name": "Woodbourne",
+    "zip": "19047",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "woodland-heights",
+    "name": "Woodland Heights",
+    "zip": "16301",
+    "county": "Venango Co."
+  },
+  {
+    "slug": "woodlyn",
+    "name": "Woodlyn",
+    "zip": "19094",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "woodside",
+    "name": "Woodside",
+    "zip": "19067",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "woolrich",
+    "name": "Woolrich",
+    "zip": "17779",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "wormleysburg",
+    "name": "Wormleysburg",
+    "zip": "17043",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "worthington",
+    "name": "Worthington",
+    "zip": "16262",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "woxall",
+    "name": "Woxall",
+    "zip": "19438",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "wrightsville",
+    "name": "Wrightsville",
+    "zip": "17368",
+    "county": "York Co."
+  },
+  {
+    "slug": "wurtemburg",
+    "name": "Wurtemburg",
+    "zip": "16117",
+    "county": "Lawrence Co."
+  },
+  {
+    "slug": "wylandville",
+    "name": "Wylandville",
+    "zip": "15330",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "wyncote",
+    "name": "Wyncote",
+    "zip": "19095",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "wyndmoor",
+    "name": "Wyndmoor",
+    "zip": "19038",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "wynnewood",
+    "name": "Wynnewood",
+    "zip": "19096",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "zip": "18644",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "wyomissing",
+    "name": "Wyomissing",
+    "zip": "19609",
+    "county": "Berks Co."
+  },
+  {
+    "slug": "yardley",
+    "name": "Yardley",
+    "zip": "19067",
+    "county": "Bucks Co."
+  },
+  {
+    "slug": "yatesville",
+    "name": "Yatesville",
+    "zip": "18640",
+    "county": "Luzerne Co."
+  },
+  {
+    "slug": "yeadon",
+    "name": "Yeadon",
+    "zip": "19050",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "yeagertown",
+    "name": "Yeagertown",
+    "zip": "17099",
+    "county": "Mifflin Co."
+  },
+  {
+    "slug": "yoe",
+    "name": "Yoe",
+    "zip": "17313",
+    "county": "York Co."
+  },
+  {
+    "slug": "york",
+    "name": "York",
+    "zip": "17404",
+    "county": "York Co."
+  },
+  {
+    "slug": "york-haven",
+    "name": "York Haven",
+    "zip": "17370",
+    "county": "York Co."
+  },
+  {
+    "slug": "york-springs",
+    "name": "York Springs",
+    "zip": "17372",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "yorklyn",
+    "name": "Yorklyn",
+    "zip": "17402",
+    "county": "York Co."
+  },
+  {
+    "slug": "youngsville",
+    "name": "Youngsville",
+    "zip": "16371",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "youngwood",
+    "name": "Youngwood",
+    "zip": "15697",
+    "county": "Westmoreland Co."
+  },
+  {
+    "slug": "zelienople",
+    "name": "Zelienople",
+    "zip": "16063",
+    "county": "Butler Co."
+  },
+  {
+    "slug": "zion",
+    "name": "Zion",
+    "zip": "16823",
+    "county": "Centre Co."
+  }
+]

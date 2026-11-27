@@ -1,0 +1,7160 @@
+[
+  {
+    "slug": "acalanes-ridge",
+    "name": "Acalanes Ridge",
+    "zip": "94597",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "acton",
+    "name": "Acton",
+    "zip": "93510",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "adelanto",
+    "name": "Adelanto",
+    "zip": "92301",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "agoura-hills",
+    "name": "Agoura Hills",
+    "zip": "91301",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "agua-dulce",
+    "name": "Agua Dulce",
+    "zip": "91390",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "aguanga",
+    "name": "Aguanga",
+    "zip": "92536",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "ahwahnee",
+    "name": "Ahwahnee",
+    "zip": "93601",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "airport",
+    "name": "Airport",
+    "zip": "95354",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "alameda",
+    "name": "Alameda",
+    "zip": "94501",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "alamo",
+    "name": "Alamo",
+    "zip": "94507",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "94706",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "alhambra",
+    "name": "Alhambra",
+    "zip": "91803",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "alhambra-valley",
+    "name": "Alhambra Valley",
+    "zip": "94553",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "aliso-viejo",
+    "name": "Aliso Viejo",
+    "zip": "92656",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "allendale",
+    "name": "Allendale",
+    "zip": "95688",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "allensworth",
+    "name": "Allensworth",
+    "zip": "93219",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "alondra-park",
+    "name": "Alondra Park",
+    "zip": "90249",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "alpaugh",
+    "name": "Alpaugh",
+    "zip": "93201",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "alpine",
+    "name": "Alpine",
+    "zip": "91901",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "alta",
+    "name": "Alta",
+    "zip": "95701",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "altadena",
+    "name": "Altadena",
+    "zip": "91104",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "alto",
+    "name": "Alto",
+    "zip": "94941",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "alturas",
+    "name": "Alturas",
+    "zip": "96101",
+    "county": "Modoc Co."
+  },
+  {
+    "slug": "alum-rock",
+    "name": "Alum Rock",
+    "zip": "95127",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "amador-pines",
+    "name": "Amador Pines",
+    "zip": "95666",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "american-canyon",
+    "name": "American Canyon",
+    "zip": "94503",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "amesti",
+    "name": "Amesti",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "anaheim",
+    "name": "Anaheim",
+    "zip": "92808",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "anderson",
+    "name": "Anderson",
+    "zip": "96007",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "angels",
+    "name": "Angels",
+    "zip": "95222",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "angwin",
+    "name": "Angwin",
+    "zip": "94508",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "antelope",
+    "name": "Antelope",
+    "zip": "95843",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "antioch",
+    "name": "Antioch",
+    "zip": "94531",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "anza",
+    "name": "Anza",
+    "zip": "92539",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "apple-valley",
+    "name": "Apple Valley",
+    "zip": "92308",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "aptos",
+    "name": "Aptos",
+    "zip": "95003",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "aptos-hills-larkin-valley",
+    "name": "Aptos Hills-Larkin Valley",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "arbuckle",
+    "name": "Arbuckle",
+    "zip": "95912",
+    "county": "Colusa Co."
+  },
+  {
+    "slug": "arcadia",
+    "name": "Arcadia",
+    "zip": "91006",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "arcata",
+    "name": "Arcata",
+    "zip": "95521",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "arden-arcade",
+    "name": "Arden-Arcade",
+    "zip": "95821",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "armona",
+    "name": "Armona",
+    "zip": "93202",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "arnold",
+    "name": "Arnold",
+    "zip": "95223",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "aromas",
+    "name": "Aromas",
+    "zip": "95004",
+    "county": "San Benito Co."
+  },
+  {
+    "slug": "arroyo-grande",
+    "name": "Arroyo Grande",
+    "zip": "93420",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "artesia",
+    "name": "Artesia",
+    "zip": "90701",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "arvin",
+    "name": "Arvin",
+    "zip": "93203",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "ashland",
+    "name": "Ashland",
+    "zip": "94541",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "atascadero",
+    "name": "Atascadero",
+    "zip": "93422",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "atherton",
+    "name": "Atherton",
+    "zip": "94027",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "atwater",
+    "name": "Atwater",
+    "zip": "95301",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "auberry",
+    "name": "Auberry",
+    "zip": "93602",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "95603",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "auburn-lake-trails",
+    "name": "Auburn Lake Trails",
+    "zip": "95614",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "august",
+    "name": "August",
+    "zip": "95205",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "avalon",
+    "name": "Avalon",
+    "zip": "90704",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "avenal",
+    "name": "Avenal",
+    "zip": "93204",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "avila-beach",
+    "name": "Avila Beach",
+    "zip": "93405",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "avocado-heights",
+    "name": "Avocado Heights",
+    "zip": "91746",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "azusa",
+    "name": "Azusa",
+    "zip": "91702",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "baker",
+    "name": "Baker",
+    "zip": "92309",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "bakersfield",
+    "name": "Bakersfield",
+    "zip": "93306",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "bakersfield-country-club",
+    "name": "Bakersfield Country Club",
+    "zip": "93306",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "baldwin-park",
+    "name": "Baldwin Park",
+    "zip": "91706",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "ballard",
+    "name": "Ballard",
+    "zip": "93463",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "banning",
+    "name": "Banning",
+    "zip": "92220",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "barstow",
+    "name": "Barstow",
+    "zip": "92311",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "bay-point",
+    "name": "Bay Point",
+    "zip": "94565",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "bayview",
+    "name": "Bayview",
+    "zip": "95503",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "baywood-park",
+    "name": "Baywood Park",
+    "zip": "94402",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "beale-afb",
+    "name": "Beale AFB",
+    "zip": "95903",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "bear-valley-springs",
+    "name": "Bear Valley Springs",
+    "zip": "93561",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "beaumont",
+    "name": "Beaumont",
+    "zip": "92223",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "bell",
+    "name": "Bell",
+    "zip": "90201",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "bell-canyon",
+    "name": "Bell Canyon",
+    "zip": "91307",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "bell-gardens",
+    "name": "Bell Gardens",
+    "zip": "90201",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "bella-vista",
+    "name": "Bella Vista",
+    "zip": "96008",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "bellflower",
+    "name": "Bellflower",
+    "zip": "90706",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "belmont",
+    "name": "Belmont",
+    "zip": "94002",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "belvedere",
+    "name": "Belvedere",
+    "zip": "94920",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "ben-lomond",
+    "name": "Ben Lomond",
+    "zip": "95005",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "benicia",
+    "name": "Benicia",
+    "zip": "94510",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "benton-park",
+    "name": "Benton Park",
+    "zip": "93304",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "berkeley",
+    "name": "Berkeley",
+    "zip": "94708",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "bermuda-dunes",
+    "name": "Bermuda Dunes",
+    "zip": "92203",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "berry-creek",
+    "name": "Berry Creek",
+    "zip": "95916",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "bertsch-oceanview",
+    "name": "Bertsch-Oceanview",
+    "zip": "95531",
+    "county": "Del Norte Co."
+  },
+  {
+    "slug": "bethel-island",
+    "name": "Bethel Island",
+    "zip": "94511",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "beverly-hills",
+    "name": "Beverly Hills",
+    "zip": "90211",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "big-bear-city",
+    "name": "Big Bear City",
+    "zip": "92314",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "big-bear-lake",
+    "name": "Big Bear Lake",
+    "zip": "92315",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "big-pine",
+    "name": "Big Pine",
+    "zip": "93513",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "big-river",
+    "name": "Big River",
+    "zip": "92242",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "biggs",
+    "name": "Biggs",
+    "zip": "95917",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "biola",
+    "name": "Biola",
+    "zip": "93606",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "bishop",
+    "name": "Bishop",
+    "zip": "93514",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "black-point-green-point",
+    "name": "Black Point-Green Point",
+    "zip": "94945",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "blackhawk",
+    "name": "Blackhawk",
+    "zip": "94506",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "blacklake",
+    "name": "Blacklake",
+    "zip": "93444",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "bloomington",
+    "name": "Bloomington",
+    "zip": "92316",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "blue-lake",
+    "name": "Blue Lake",
+    "zip": "95525",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "blythe",
+    "name": "Blythe",
+    "zip": "92225",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "bodega",
+    "name": "Bodega",
+    "zip": "95465",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "bodega-bay",
+    "name": "Bodega Bay",
+    "zip": "94923",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "bodfish",
+    "name": "Bodfish",
+    "zip": "93205",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "bolinas",
+    "name": "Bolinas",
+    "zip": "94924",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "bonadelle-ranchos",
+    "name": "Bonadelle Ranchos",
+    "zip": "93636",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "bonita",
+    "name": "Bonita",
+    "zip": "91910",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "bonny-doon",
+    "name": "Bonny Doon",
+    "zip": "95060",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "bonsall",
+    "name": "Bonsall",
+    "zip": "92003",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "boonville",
+    "name": "Boonville",
+    "zip": "95415",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "bootjack",
+    "name": "Bootjack",
+    "zip": "95338",
+    "county": "Mariposa Co."
+  },
+  {
+    "slug": "boron",
+    "name": "Boron",
+    "zip": "93516",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "boronda",
+    "name": "Boronda",
+    "zip": "93907",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "borrego-springs",
+    "name": "Borrego Springs",
+    "zip": "92004",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "bostonia",
+    "name": "Bostonia",
+    "zip": "92021",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "boulder-creek",
+    "name": "Boulder Creek",
+    "zip": "95006",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "boyes-hot-springs",
+    "name": "Boyes Hot Springs",
+    "zip": "95476",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "bradbury",
+    "name": "Bradbury",
+    "zip": "91008",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "brawley",
+    "name": "Brawley",
+    "zip": "92227",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "brea",
+    "name": "Brea",
+    "zip": "92821",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "brentwood",
+    "name": "Brentwood",
+    "zip": "94513",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "bret-harte",
+    "name": "Bret Harte",
+    "zip": "95358",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "brisbane",
+    "name": "Brisbane",
+    "zip": "94005",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "broadmoor",
+    "name": "Broadmoor",
+    "zip": "94015",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "brookdale",
+    "name": "Brookdale",
+    "zip": "95007",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "brooktrails",
+    "name": "Brooktrails",
+    "zip": "95490",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "buckhorn",
+    "name": "Buckhorn",
+    "zip": "95666",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "buellton",
+    "name": "Buellton",
+    "zip": "93427",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "buena-park",
+    "name": "Buena Park",
+    "zip": "90621",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "buena-vista",
+    "name": "Buena Vista",
+    "zip": "95640",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "burbank",
+    "name": "Burbank",
+    "zip": "91506",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "burlingame",
+    "name": "Burlingame",
+    "zip": "94010",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "burney",
+    "name": "Burney",
+    "zip": "96013",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "butte-creek-canyon",
+    "name": "Butte Creek Canyon",
+    "zip": "95928",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "butte-valley",
+    "name": "Butte Valley",
+    "zip": "95965",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "buttonwillow",
+    "name": "Buttonwillow",
+    "zip": "93206",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "byron",
+    "name": "Byron",
+    "zip": "94514",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "bystrom",
+    "name": "Bystrom",
+    "zip": "95351",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "cabazon",
+    "name": "Cabazon",
+    "zip": "92230",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "calabasas",
+    "name": "Calabasas",
+    "zip": "91302",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "calexico",
+    "name": "Calexico",
+    "zip": "92231",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "california-city",
+    "name": "California City",
+    "zip": "93505",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "california-polytechnic-state-university",
+    "name": "California Polytechnic State University",
+    "zip": "93410",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "calimesa",
+    "name": "Calimesa",
+    "zip": "92320",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "calipatria",
+    "name": "Calipatria",
+    "zip": "92233",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "calistoga",
+    "name": "Calistoga",
+    "zip": "94515",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "callender",
+    "name": "Callender",
+    "zip": "93420",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "calpella",
+    "name": "Calpella",
+    "zip": "95482",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "calwa",
+    "name": "Calwa",
+    "zip": "93725",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "camanche-north-shore",
+    "name": "Camanche North Shore",
+    "zip": "95640",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "camanche-village",
+    "name": "Camanche Village",
+    "zip": "95640",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "camarillo",
+    "name": "Camarillo",
+    "zip": "93012",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "cambria",
+    "name": "Cambria",
+    "zip": "93428",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "cambrian-park",
+    "name": "Cambrian Park",
+    "zip": "95124",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "cameron-park",
+    "name": "Cameron Park",
+    "zip": "95672",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "camino",
+    "name": "Camino",
+    "zip": "95709",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "camino-tassajara",
+    "name": "Camino Tassajara",
+    "zip": "94506",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "camp-pendleton-south",
+    "name": "Camp Pendleton South",
+    "zip": "92058",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "campbell",
+    "name": "Campbell",
+    "zip": "95008",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "campo",
+    "name": "Campo",
+    "zip": "91906",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "canyon-lake",
+    "name": "Canyon Lake",
+    "zip": "92570",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "capitola",
+    "name": "Capitola",
+    "zip": "95010",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "carlsbad",
+    "name": "Carlsbad",
+    "zip": "92008",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "carmel-valley-village",
+    "name": "Carmel Valley Village",
+    "zip": "93924",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "carmel-by-the-sea",
+    "name": "Carmel-by-the-Sea",
+    "zip": "93923",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "carmichael",
+    "name": "Carmichael",
+    "zip": "95841",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "carnelian-bay",
+    "name": "Carnelian Bay",
+    "zip": "95604",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "carpinteria",
+    "name": "Carpinteria",
+    "zip": "93013",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "carson",
+    "name": "Carson",
+    "zip": "90248",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "caruthers",
+    "name": "Caruthers",
+    "zip": "93609",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "casa-conejo",
+    "name": "Casa Conejo",
+    "zip": "91320",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "casa-de-oro-mount-helix",
+    "name": "Casa de Oro-Mount Helix",
+    "zip": "91977",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "casa-loma",
+    "name": "Casa Loma",
+    "zip": "93307",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "castaic",
+    "name": "Castaic",
+    "zip": "91384",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "castle-hill",
+    "name": "Castle Hill",
+    "zip": "94595",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "castro-valley",
+    "name": "Castro Valley",
+    "zip": "94546",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "castroville",
+    "name": "Castroville",
+    "zip": "95012",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "cathedral-city",
+    "name": "Cathedral City",
+    "zip": "92276",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "catheys-valley",
+    "name": "Catheys Valley",
+    "zip": "95306",
+    "county": "Mariposa Co."
+  },
+  {
+    "slug": "cayucos",
+    "name": "Cayucos",
+    "zip": "93442",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "cedar-flat",
+    "name": "Cedar Flat",
+    "zip": "96145",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "cedar-ridge",
+    "name": "Cedar Ridge",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "cedarville",
+    "name": "Cedarville",
+    "zip": "96104",
+    "county": "Modoc Co."
+  },
+  {
+    "slug": "ceres",
+    "name": "Ceres",
+    "zip": "95358",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "cerritos",
+    "name": "Cerritos",
+    "zip": "90703",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "chalfant",
+    "name": "Chalfant",
+    "zip": "93514",
+    "county": "Mono Co."
+  },
+  {
+    "slug": "challenge-brownsville",
+    "name": "Challenge-Brownsville",
+    "zip": "95925",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "channel-islands-beach",
+    "name": "Channel Islands Beach",
+    "zip": "93035",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "charter-oak",
+    "name": "Charter Oak",
+    "zip": "91724",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "cherry-valley",
+    "name": "Cherry Valley",
+    "zip": "92223",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "cherryland",
+    "name": "Cherryland",
+    "zip": "94541",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "96020",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "chico",
+    "name": "Chico",
+    "zip": "95973",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "china-lake-acres",
+    "name": "China Lake Acres",
+    "zip": "93555",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "chino",
+    "name": "Chino",
+    "zip": "91708",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "chino-hills",
+    "name": "Chino Hills",
+    "zip": "91709",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "chowchilla",
+    "name": "Chowchilla",
+    "zip": "93610",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "chualar",
+    "name": "Chualar",
+    "zip": "93925",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "chula-vista",
+    "name": "Chula Vista",
+    "zip": "91911",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "citrus",
+    "name": "Citrus",
+    "zip": "91722",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "citrus-heights",
+    "name": "Citrus Heights",
+    "zip": "95621",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "claremont",
+    "name": "Claremont",
+    "zip": "91711",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "clay",
+    "name": "Clay",
+    "zip": "95638",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "clayton",
+    "name": "Clayton",
+    "zip": "94517",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "clearlake",
+    "name": "Clearlake",
+    "zip": "95422",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "clearlake-oaks",
+    "name": "Clearlake Oaks",
+    "zip": "95423",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "clearlake-riviera",
+    "name": "Clearlake Riviera",
+    "zip": "95451",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "cleone",
+    "name": "Cleone",
+    "zip": "95437",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "cloverdale",
+    "name": "Cloverdale",
+    "zip": "95425",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "clovis",
+    "name": "Clovis",
+    "zip": "93611",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "clyde",
+    "name": "Clyde",
+    "zip": "94520",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "coachella",
+    "name": "Coachella",
+    "zip": "92236",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "coalinga",
+    "name": "Coalinga",
+    "zip": "93210",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "coarsegold",
+    "name": "Coarsegold",
+    "zip": "93614",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "cobb",
+    "name": "Cobb",
+    "zip": "95426",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "cold-springs",
+    "name": "Cold Springs",
+    "zip": "95667",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "colfax",
+    "name": "Colfax",
+    "zip": "95713",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "collierville",
+    "name": "Collierville",
+    "zip": "95632",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "colma",
+    "name": "Colma",
+    "zip": "94014",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "colton",
+    "name": "Colton",
+    "zip": "92324",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "columbia",
+    "name": "Columbia",
+    "zip": "95310",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "colusa",
+    "name": "Colusa",
+    "zip": "95932",
+    "county": "Colusa Co."
+  },
+  {
+    "slug": "commerce",
+    "name": "Commerce",
+    "zip": "90040",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "compton",
+    "name": "Compton",
+    "zip": "90220",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "concord",
+    "name": "Concord",
+    "zip": "94518",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "contra-costa-centre",
+    "name": "Contra Costa Centre",
+    "zip": "94597",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "copperopolis",
+    "name": "Copperopolis",
+    "zip": "95228",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "corcoran",
+    "name": "Corcoran",
+    "zip": "93212",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "corning",
+    "name": "Corning",
+    "zip": "96021",
+    "county": "Tehama Co."
+  },
+  {
+    "slug": "corona",
+    "name": "Corona",
+    "zip": "92882",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "coronado",
+    "name": "Coronado",
+    "zip": "92155",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "coronita",
+    "name": "Coronita",
+    "zip": "92882",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "corralitos",
+    "name": "Corralitos",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "corte-madera",
+    "name": "Corte Madera",
+    "zip": "94925",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "costa-mesa",
+    "name": "Costa Mesa",
+    "zip": "92626",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "cotati",
+    "name": "Cotati",
+    "zip": "94931",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "coto-de-caza",
+    "name": "Coto de Caza",
+    "zip": "92679",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "cottonwood",
+    "name": "Cottonwood",
+    "zip": "96022",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "country-club",
+    "name": "Country Club",
+    "zip": "95204",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "courtland",
+    "name": "Courtland",
+    "zip": "95615",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "covelo",
+    "name": "Covelo",
+    "zip": "95428",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "covina",
+    "name": "Covina",
+    "zip": "91724",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "cowan",
+    "name": "Cowan",
+    "zip": "95358",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "crescent-city",
+    "name": "Crescent City",
+    "zip": "95531",
+    "county": "Del Norte Co."
+  },
+  {
+    "slug": "crest",
+    "name": "Crest",
+    "zip": "92021",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "crestline",
+    "name": "Crestline",
+    "zip": "92391",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "crockett",
+    "name": "Crockett",
+    "zip": "94525",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "crowley-lake",
+    "name": "Crowley Lake",
+    "zip": "93546",
+    "county": "Mono Co."
+  },
+  {
+    "slug": "cudahy",
+    "name": "Cudahy",
+    "zip": "90201",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "culver-city",
+    "name": "Culver City",
+    "zip": "90232",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "cupertino",
+    "name": "Cupertino",
+    "zip": "95014",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "cutler",
+    "name": "Cutler",
+    "zip": "93615",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "cutten",
+    "name": "Cutten",
+    "zip": "95503",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "cypress",
+    "name": "Cypress",
+    "zip": "90630",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "daly-city",
+    "name": "Daly City",
+    "zip": "94015",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "dana-point",
+    "name": "Dana Point",
+    "zip": "92629",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "danville",
+    "name": "Danville",
+    "zip": "94506",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "davenport",
+    "name": "Davenport",
+    "zip": "95017",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "davis",
+    "name": "Davis",
+    "zip": "95618",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "day-valley",
+    "name": "Day Valley",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "deer-park",
+    "name": "Deer Park",
+    "zip": "94574",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "del-aire",
+    "name": "Del Aire",
+    "zip": "90304",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "del-mar",
+    "name": "Del Mar",
+    "zip": "92014",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "del-monte-forest",
+    "name": "Del Monte Forest",
+    "zip": "93953",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "del-rey",
+    "name": "Del Rey",
+    "zip": "93616",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "del-rey-oaks",
+    "name": "Del Rey Oaks",
+    "zip": "93940",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "del-rio",
+    "name": "Del Rio",
+    "zip": "95356",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "delano",
+    "name": "Delano",
+    "zip": "93215",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "delft-colony",
+    "name": "Delft Colony",
+    "zip": "93618",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "delhi",
+    "name": "Delhi",
+    "zip": "95315",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "delleker",
+    "name": "Delleker",
+    "zip": "96122",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "denair",
+    "name": "Denair",
+    "zip": "95316",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "descanso",
+    "name": "Descanso",
+    "zip": "91916",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "desert-edge",
+    "name": "Desert Edge",
+    "zip": "92241",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "desert-hot-springs",
+    "name": "Desert Hot Springs",
+    "zip": "92240",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "desert-palms",
+    "name": "Desert Palms",
+    "zip": "92211",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "desert-view-highlands",
+    "name": "Desert View Highlands",
+    "zip": "93551",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "diablo",
+    "name": "Diablo",
+    "zip": "94506",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "diablo-grande",
+    "name": "Diablo Grande",
+    "zip": "95363",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "diamond-bar",
+    "name": "Diamond Bar",
+    "zip": "91789",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "diamond-springs",
+    "name": "Diamond Springs",
+    "zip": "95667",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "dinuba",
+    "name": "Dinuba",
+    "zip": "93618",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "discovery-bay",
+    "name": "Discovery Bay",
+    "zip": "94505",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "dixon",
+    "name": "Dixon",
+    "zip": "95620",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "dixon-lane-meadow-creek",
+    "name": "Dixon Lane-Meadow Creek",
+    "zip": "93514",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "dogtown",
+    "name": "Dogtown",
+    "zip": "95220",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "dollar-point",
+    "name": "Dollar Point",
+    "zip": "96145",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "dorris",
+    "name": "Dorris",
+    "zip": "96023",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "dos-palos",
+    "name": "Dos Palos",
+    "zip": "93620",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "douglas-city",
+    "name": "Douglas City",
+    "zip": "96024",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "douglas-flat",
+    "name": "Douglas Flat",
+    "zip": "95247",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "downey",
+    "name": "Downey",
+    "zip": "90242",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "doyle",
+    "name": "Doyle",
+    "zip": "96109",
+    "county": "Lassen Co."
+  },
+  {
+    "slug": "duarte",
+    "name": "Duarte",
+    "zip": "91010",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "dublin",
+    "name": "Dublin",
+    "zip": "94568",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "ducor",
+    "name": "Ducor",
+    "zip": "93218",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "dunnigan",
+    "name": "Dunnigan",
+    "zip": "95937",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "dunsmuir",
+    "name": "Dunsmuir",
+    "zip": "96025",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "durham",
+    "name": "Durham",
+    "zip": "95965",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "earlimart",
+    "name": "Earlimart",
+    "zip": "93219",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "east-bakersfield",
+    "name": "East Bakersfield",
+    "zip": "93305",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "east-foothills",
+    "name": "East Foothills",
+    "zip": "95127",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "east-hemet",
+    "name": "East Hemet",
+    "zip": "92544",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "east-los-angeles",
+    "name": "East Los Angeles",
+    "zip": "90063",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "east-niles",
+    "name": "East Niles",
+    "zip": "93306",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "east-oakdale",
+    "name": "East Oakdale",
+    "zip": "95361",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "east-orosi",
+    "name": "East Orosi",
+    "zip": "93647",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "east-palo-alto",
+    "name": "East Palo Alto",
+    "zip": "94303",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "east-pasadena",
+    "name": "East Pasadena",
+    "zip": "91107",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "east-porterville",
+    "name": "East Porterville",
+    "zip": "93257",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "east-quincy",
+    "name": "East Quincy",
+    "zip": "95971",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "east-rancho-dominguez",
+    "name": "East Rancho Dominguez",
+    "zip": "90221",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "east-richmond-heights",
+    "name": "East Richmond Heights",
+    "zip": "94805",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "east-san-gabriel",
+    "name": "East San Gabriel",
+    "zip": "91775",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "east-sonora",
+    "name": "East Sonora",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "east-tulare-villa",
+    "name": "East Tulare Villa",
+    "zip": "93274",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "east-whittier",
+    "name": "East Whittier",
+    "zip": "90604",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "eastern-goleta-valley",
+    "name": "Eastern Goleta Valley",
+    "zip": "93111",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "easton",
+    "name": "Easton",
+    "zip": "93725",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "eastvale",
+    "name": "Eastvale",
+    "zip": "92880",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "edwards-afb",
+    "name": "Edwards AFB",
+    "zip": "93523",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "el-cajon",
+    "name": "El Cajon",
+    "zip": "92020",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "el-centro",
+    "name": "El Centro",
+    "zip": "92243",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "el-centro-naval-air-facility",
+    "name": "El Centro Naval Air Facility",
+    "zip": "92243",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "el-cerrito",
+    "name": "El Cerrito",
+    "zip": "94530",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "el-dorado-hills",
+    "name": "El Dorado Hills",
+    "zip": "95762",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "el-granada",
+    "name": "El Granada",
+    "zip": "94019",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "el-macero",
+    "name": "El Macero",
+    "zip": "95618",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "el-monte",
+    "name": "El Monte",
+    "zip": "91731",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "el-paso-de-robles",
+    "name": "El Paso de Robles",
+    "zip": "93446",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "el-rio",
+    "name": "El Rio",
+    "zip": "93036",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "el-segundo",
+    "name": "El Segundo",
+    "zip": "90245",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "el-sobrante",
+    "name": "El Sobrante",
+    "zip": "92503",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "el-verano",
+    "name": "El Verano",
+    "zip": "95476",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "eldridge",
+    "name": "Eldridge",
+    "zip": "95442",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "elfin-forest",
+    "name": "Elfin Forest",
+    "zip": "92029",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "elizabeth-lake",
+    "name": "Elizabeth Lake",
+    "zip": "93532",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "elk-grove",
+    "name": "Elk Grove",
+    "zip": "95624",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "elkhorn",
+    "name": "Elkhorn",
+    "zip": "93907",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "elverta",
+    "name": "Elverta",
+    "zip": "95626",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "emerald-lake-hills",
+    "name": "Emerald Lake Hills",
+    "zip": "94062",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "emeryville",
+    "name": "Emeryville",
+    "zip": "94608",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "empire",
+    "name": "Empire",
+    "zip": "95319",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "encinitas",
+    "name": "Encinitas",
+    "zip": "92007",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "escalon",
+    "name": "Escalon",
+    "zip": "95320",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "escondido",
+    "name": "Escondido",
+    "zip": "92029",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "esparto",
+    "name": "Esparto",
+    "zip": "95627",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "etna",
+    "name": "Etna",
+    "zip": "96027",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "eucalyptus-hills",
+    "name": "Eucalyptus Hills",
+    "zip": "92040",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "eureka",
+    "name": "Eureka",
+    "zip": "95503",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "exeter",
+    "name": "Exeter",
+    "zip": "93221",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "fair-oaks",
+    "name": "Fair Oaks",
+    "zip": "95628",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "fairbanks-ranch",
+    "name": "Fairbanks Ranch",
+    "zip": "92067",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "fairfax",
+    "name": "Fairfax",
+    "zip": "94930",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "zip": "94533",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "fairmead",
+    "name": "Fairmead",
+    "zip": "93610",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "fairview",
+    "name": "Fairview",
+    "zip": "94541",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "fall-river-mills",
+    "name": "Fall River Mills",
+    "zip": "96028",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "fallbrook",
+    "name": "Fallbrook",
+    "zip": "92028",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "farmersville",
+    "name": "Farmersville",
+    "zip": "93223",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "felton",
+    "name": "Felton",
+    "zip": "95018",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "ferndale",
+    "name": "Ferndale",
+    "zip": "95536",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "fetters-hot-springs-agua-caliente",
+    "name": "Fetters Hot Springs-Agua Caliente",
+    "zip": "95476",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "fieldbrook",
+    "name": "Fieldbrook",
+    "zip": "95519",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "fields-landing",
+    "name": "Fields Landing",
+    "zip": "95537",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "fillmore",
+    "name": "Fillmore",
+    "zip": "93015",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "firebaugh",
+    "name": "Firebaugh",
+    "zip": "93622",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "florence-graham",
+    "name": "Florence-Graham",
+    "zip": "90001",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "florin",
+    "name": "Florin",
+    "zip": "95823",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "folsom",
+    "name": "Folsom",
+    "zip": "95630",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "fontana",
+    "name": "Fontana",
+    "zip": "92335",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "foothill-farms",
+    "name": "Foothill Farms",
+    "zip": "95842",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "ford-city",
+    "name": "Ford City",
+    "zip": "93268",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "forest-meadows",
+    "name": "Forest Meadows",
+    "zip": "95247",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "forest-ranch",
+    "name": "Forest Ranch",
+    "zip": "95942",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "foresta",
+    "name": "Foresta",
+    "zip": "95389",
+    "county": "Mariposa Co."
+  },
+  {
+    "slug": "foresthill",
+    "name": "Foresthill",
+    "zip": "95631",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "forestville",
+    "name": "Forestville",
+    "zip": "95436",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "fort-bragg",
+    "name": "Fort Bragg",
+    "zip": "95437",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "fort-dick",
+    "name": "Fort Dick",
+    "zip": "95538",
+    "county": "Del Norte Co."
+  },
+  {
+    "slug": "fort-irwin",
+    "name": "Fort Irwin",
+    "zip": "92310",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "fort-jones",
+    "name": "Fort Jones",
+    "zip": "96032",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "fortuna",
+    "name": "Fortuna",
+    "zip": "95540",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "foster-city",
+    "name": "Foster City",
+    "zip": "94404",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "fountain-valley",
+    "name": "Fountain Valley",
+    "zip": "92708",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "fowler",
+    "name": "Fowler",
+    "zip": "93625",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "95348",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "frazier-park",
+    "name": "Frazier Park",
+    "zip": "93225",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "freedom",
+    "name": "Freedom",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "fremont",
+    "name": "Fremont",
+    "zip": "94560",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "french-camp",
+    "name": "French Camp",
+    "zip": "95231",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "french-valley",
+    "name": "French Valley",
+    "zip": "92563",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "fresno",
+    "name": "Fresno",
+    "zip": "93740",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "fruitdale",
+    "name": "Fruitdale",
+    "zip": "95128",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "fruitridge-pocket",
+    "name": "Fruitridge Pocket",
+    "zip": "95820",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "fuller-acres",
+    "name": "Fuller Acres",
+    "zip": "93307",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "fullerton",
+    "name": "Fullerton",
+    "zip": "92835",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "galt",
+    "name": "Galt",
+    "zip": "95632",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "garberville",
+    "name": "Garberville",
+    "zip": "95542",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "garden-acres",
+    "name": "Garden Acres",
+    "zip": "95215",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "garden-grove",
+    "name": "Garden Grove",
+    "zip": "92843",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "gardena",
+    "name": "Gardena",
+    "zip": "90249",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "garnet",
+    "name": "Garnet",
+    "zip": "92240",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "gasquet",
+    "name": "Gasquet",
+    "zip": "95543",
+    "county": "Del Norte Co."
+  },
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "zip": "95634",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "gerber",
+    "name": "Gerber",
+    "zip": "96035",
+    "county": "Tehama Co."
+  },
+  {
+    "slug": "geyserville",
+    "name": "Geyserville",
+    "zip": "95441",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "gilroy",
+    "name": "Gilroy",
+    "zip": "95020",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "glen-ellen",
+    "name": "Glen Ellen",
+    "zip": "95442",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "glencoe",
+    "name": "Glencoe",
+    "zip": "95245",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "glendale",
+    "name": "Glendale",
+    "zip": "91210",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "glendora",
+    "name": "Glendora",
+    "zip": "91740",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "gold-river",
+    "name": "Gold River",
+    "zip": "95670",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "golden-hills",
+    "name": "Golden Hills",
+    "zip": "93561",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "goleta",
+    "name": "Goleta",
+    "zip": "93117",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "gonzales",
+    "name": "Gonzales",
+    "zip": "93926",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "good-hope",
+    "name": "Good Hope",
+    "zip": "92570",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "goshen",
+    "name": "Goshen",
+    "zip": "93291",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "graeagle",
+    "name": "Graeagle",
+    "zip": "96103",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "grand-terrace",
+    "name": "Grand Terrace",
+    "zip": "92313",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "granite-bay",
+    "name": "Granite Bay",
+    "zip": "95746",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "granite-hills",
+    "name": "Granite Hills",
+    "zip": "92021",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "grass-valley",
+    "name": "Grass Valley",
+    "zip": "95945",
+    "county": "Nevada Co."
+  },
+  {
+    "slug": "graton",
+    "name": "Graton",
+    "zip": "95444",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "grayson",
+    "name": "Grayson",
+    "zip": "95363",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "greeley-hill",
+    "name": "Greeley Hill",
+    "zip": "95311",
+    "county": "Mariposa Co."
+  },
+  {
+    "slug": "green-valley",
+    "name": "Green Valley",
+    "zip": "94534",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "greenacres",
+    "name": "Greenacres",
+    "zip": "93312",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "greenfield",
+    "name": "Greenfield",
+    "zip": "93927",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "95947",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "gridley",
+    "name": "Gridley",
+    "zip": "95948",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "grizzly-flats",
+    "name": "Grizzly Flats",
+    "zip": "95636",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "grover-beach",
+    "name": "Grover Beach",
+    "zip": "93433",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "guadalupe",
+    "name": "Guadalupe",
+    "zip": "93434",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "guerneville",
+    "name": "Guerneville",
+    "zip": "95446",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "gustine",
+    "name": "Gustine",
+    "zip": "95322",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "hacienda-heights",
+    "name": "Hacienda Heights",
+    "zip": "91745",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "half-moon-bay",
+    "name": "Half Moon Bay",
+    "zip": "94019",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "hamilton-city",
+    "name": "Hamilton City",
+    "zip": "95951",
+    "county": "Glenn Co."
+  },
+  {
+    "slug": "hanford",
+    "name": "Hanford",
+    "zip": "93230",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "happy-camp",
+    "name": "Happy Camp",
+    "zip": "96039",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "happy-valley",
+    "name": "Happy Valley",
+    "zip": "96007",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "harbison-canyon",
+    "name": "Harbison Canyon",
+    "zip": "92021",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "harmony-grove",
+    "name": "Harmony Grove",
+    "zip": "92078",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "hartley",
+    "name": "Hartley",
+    "zip": "95688",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "hasley-canyon",
+    "name": "Hasley Canyon",
+    "zip": "91384",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "hawaiian-gardens",
+    "name": "Hawaiian Gardens",
+    "zip": "90716",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "hawthorne",
+    "name": "Hawthorne",
+    "zip": "90304",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "hayfork",
+    "name": "Hayfork",
+    "zip": "96041",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "hayward",
+    "name": "Hayward",
+    "zip": "94541",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "healdsburg",
+    "name": "Healdsburg",
+    "zip": "95448",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "heber",
+    "name": "Heber",
+    "zip": "92249",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "hemet",
+    "name": "Hemet",
+    "zip": "92545",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "herald",
+    "name": "Herald",
+    "zip": "95632",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "hercules",
+    "name": "Hercules",
+    "zip": "94547",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "herlong",
+    "name": "Herlong",
+    "zip": "96113",
+    "county": "Lassen Co."
+  },
+  {
+    "slug": "hermosa-beach",
+    "name": "Hermosa Beach",
+    "zip": "90254",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "hesperia",
+    "name": "Hesperia",
+    "zip": "92345",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "hickman",
+    "name": "Hickman",
+    "zip": "95323",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "hidden-hills",
+    "name": "Hidden Hills",
+    "zip": "91302",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "hidden-meadows",
+    "name": "Hidden Meadows",
+    "zip": "92026",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "hidden-valley-lake",
+    "name": "Hidden Valley Lake",
+    "zip": "95457",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "highgrove",
+    "name": "Highgrove",
+    "zip": "92507",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "highland",
+    "name": "Highland",
+    "zip": "92359",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "highlands",
+    "name": "Highlands",
+    "zip": "94402",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "hillcrest",
+    "name": "Hillcrest",
+    "zip": "93306",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "hillsborough",
+    "name": "Hillsborough",
+    "zip": "94010",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "hilmar-irwin",
+    "name": "Hilmar-Irwin",
+    "zip": "95324",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "hollister",
+    "name": "Hollister",
+    "zip": "95023",
+    "county": "San Benito Co."
+  },
+  {
+    "slug": "holtville",
+    "name": "Holtville",
+    "zip": "92250",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "home-garden",
+    "name": "Home Garden",
+    "zip": "93230",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "home-gardens",
+    "name": "Home Gardens",
+    "zip": "92503",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "homeland",
+    "name": "Homeland",
+    "zip": "92548",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "homestead-valley",
+    "name": "Homestead Valley",
+    "zip": "92284",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "hoopa",
+    "name": "Hoopa",
+    "zip": "95546",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "hopland",
+    "name": "Hopland",
+    "zip": "95449",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "hughson",
+    "name": "Hughson",
+    "zip": "95326",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "humboldt-hill",
+    "name": "Humboldt Hill",
+    "zip": "95503",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "huntington-beach",
+    "name": "Huntington Beach",
+    "zip": "92648",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "huntington-park",
+    "name": "Huntington Park",
+    "zip": "90255",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "huron",
+    "name": "Huron",
+    "zip": "93234",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "hydesville",
+    "name": "Hydesville",
+    "zip": "95547",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "idyllwild-pine-cove",
+    "name": "Idyllwild-Pine Cove",
+    "zip": "92549",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "imperial",
+    "name": "Imperial",
+    "zip": "92251",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "imperial-beach",
+    "name": "Imperial Beach",
+    "zip": "91932",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "independence",
+    "name": "Independence",
+    "zip": "93526",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "indian-wells",
+    "name": "Indian Wells",
+    "zip": "92210",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "indianola",
+    "name": "Indianola",
+    "zip": "95503",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "indio",
+    "name": "Indio",
+    "zip": "92241",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "indio-hills",
+    "name": "Indio Hills",
+    "zip": "92241",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "inglewood",
+    "name": "Inglewood",
+    "zip": "90305",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "interlaken",
+    "name": "Interlaken",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "inverness",
+    "name": "Inverness",
+    "zip": "94937",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "inyokern",
+    "name": "Inyokern",
+    "zip": "93527",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "ione",
+    "name": "Ione",
+    "zip": "95640",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "irvine",
+    "name": "Irvine",
+    "zip": "92617",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "irwindale",
+    "name": "Irwindale",
+    "zip": "91706",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "isla-vista",
+    "name": "Isla Vista",
+    "zip": "93117",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "isleton",
+    "name": "Isleton",
+    "zip": "95641",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "ivanhoe",
+    "name": "Ivanhoe",
+    "zip": "93235",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "95642",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "jacumba",
+    "name": "Jacumba",
+    "zip": "91934",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "jamestown",
+    "name": "Jamestown",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "jamul",
+    "name": "Jamul",
+    "zip": "91978",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "janesville",
+    "name": "Janesville",
+    "zip": "96114",
+    "county": "Lassen Co."
+  },
+  {
+    "slug": "johnson-park",
+    "name": "Johnson Park",
+    "zip": "96013",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "johnstonville",
+    "name": "Johnstonville",
+    "zip": "96130",
+    "county": "Lassen Co."
+  },
+  {
+    "slug": "jones-valley",
+    "name": "Jones Valley",
+    "zip": "96003",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "joshua-tree",
+    "name": "Joshua Tree",
+    "zip": "92252",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "julian",
+    "name": "Julian",
+    "zip": "92036",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "junction-city",
+    "name": "Junction City",
+    "zip": "96048",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "jurupa-valley",
+    "name": "Jurupa Valley",
+    "zip": "92509",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "kelly-ridge",
+    "name": "Kelly Ridge",
+    "zip": "95966",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "kelseyville",
+    "name": "Kelseyville",
+    "zip": "95451",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "kennedy",
+    "name": "Kennedy",
+    "zip": "95205",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "kensington",
+    "name": "Kensington",
+    "zip": "94708",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "kentfield",
+    "name": "Kentfield",
+    "zip": "94939",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "kenwood",
+    "name": "Kenwood",
+    "zip": "95452",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "kerman",
+    "name": "Kerman",
+    "zip": "93630",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "kernville",
+    "name": "Kernville",
+    "zip": "93238",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "kettleman-city",
+    "name": "Kettleman City",
+    "zip": "93239",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "keyes",
+    "name": "Keyes",
+    "zip": "95328",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "king-city",
+    "name": "King City",
+    "zip": "93930",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "kings-beach",
+    "name": "Kings Beach",
+    "zip": "96143",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "kingsburg",
+    "name": "Kingsburg",
+    "zip": "93631",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "klamath",
+    "name": "Klamath",
+    "zip": "95548",
+    "county": "Del Norte Co."
+  },
+  {
+    "slug": "knights-landing",
+    "name": "Knights Landing",
+    "zip": "95645",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "knightsen",
+    "name": "Knightsen",
+    "zip": "94548",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "la-caada-flintridge",
+    "name": "La Cañada Flintridge",
+    "zip": "91011",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "la-crescenta-montrose",
+    "name": "La Crescenta-Montrose",
+    "zip": "91214",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "la-cresta",
+    "name": "La Cresta",
+    "zip": "93305",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "la-habra",
+    "name": "La Habra",
+    "zip": "90631",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "la-habra-heights",
+    "name": "La Habra Heights",
+    "zip": "90631",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "la-honda",
+    "name": "La Honda",
+    "zip": "94020",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "la-mesa",
+    "name": "La Mesa",
+    "zip": "91941",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "la-mirada",
+    "name": "La Mirada",
+    "zip": "90638",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "la-palma",
+    "name": "La Palma",
+    "zip": "90623",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "la-presa",
+    "name": "La Presa",
+    "zip": "91977",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "la-puente",
+    "name": "La Puente",
+    "zip": "91746",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "la-quinta",
+    "name": "La Quinta",
+    "zip": "92253",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "la-riviera",
+    "name": "La Riviera",
+    "zip": "95827",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "la-selva-beach",
+    "name": "La Selva Beach",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "la-verne",
+    "name": "La Verne",
+    "zip": "91750",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "ladera",
+    "name": "Ladera",
+    "zip": "94028",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "ladera-heights",
+    "name": "Ladera Heights",
+    "zip": "90230",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "ladera-ranch",
+    "name": "Ladera Ranch",
+    "zip": "92694",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "lafayette",
+    "name": "Lafayette",
+    "zip": "94549",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "laguna-beach",
+    "name": "Laguna Beach",
+    "zip": "92651",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "laguna-hills",
+    "name": "Laguna Hills",
+    "zip": "92653",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "laguna-niguel",
+    "name": "Laguna Niguel",
+    "zip": "92677",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "laguna-woods",
+    "name": "Laguna Woods",
+    "zip": "92637",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "lagunitas-forest-knolls",
+    "name": "Lagunitas-Forest Knolls",
+    "zip": "94963",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "lake-almanor-country-club",
+    "name": "Lake Almanor Country Club",
+    "zip": "96137",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "lake-arrowhead",
+    "name": "Lake Arrowhead",
+    "zip": "92391",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "lake-california",
+    "name": "Lake California",
+    "zip": "96022",
+    "county": "Tehama Co."
+  },
+  {
+    "slug": "lake-don-pedro",
+    "name": "Lake Don Pedro",
+    "zip": "95311",
+    "county": "Mariposa Co."
+  },
+  {
+    "slug": "lake-elsinore",
+    "name": "Lake Elsinore",
+    "zip": "92570",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "lake-forest",
+    "name": "Lake Forest",
+    "zip": "92610",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "lake-hughes",
+    "name": "Lake Hughes",
+    "zip": "93532",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "lake-isabella",
+    "name": "Lake Isabella",
+    "zip": "93285",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "lake-los-angeles",
+    "name": "Lake Los Angeles",
+    "zip": "93535",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "lake-mathews",
+    "name": "Lake Mathews",
+    "zip": "92570",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "lake-nacimiento",
+    "name": "Lake Nacimiento",
+    "zip": "93446",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "lake-of-the-pines",
+    "name": "Lake of the Pines",
+    "zip": "95602",
+    "county": "Nevada Co."
+  },
+  {
+    "slug": "lake-of-the-woods",
+    "name": "Lake of the Woods",
+    "zip": "93225",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "lake-riverside",
+    "name": "Lake Riverside",
+    "zip": "92536",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "lake-san-marcos",
+    "name": "Lake San Marcos",
+    "zip": "92078",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "lake-shastina",
+    "name": "Lake Shastina",
+    "zip": "96094",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "lake-sherwood",
+    "name": "Lake Sherwood",
+    "zip": "91361",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "lake-wildwood",
+    "name": "Lake Wildwood",
+    "zip": "95946",
+    "county": "Nevada Co."
+  },
+  {
+    "slug": "lakehead",
+    "name": "Lakehead",
+    "zip": "96051",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "lakeland-village",
+    "name": "Lakeland Village",
+    "zip": "92530",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "lakeport",
+    "name": "Lakeport",
+    "zip": "95453",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lakeside",
+    "name": "Lakeside",
+    "zip": "92021",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "lakeview",
+    "name": "Lakeview",
+    "zip": "92567",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "lakewood",
+    "name": "Lakewood",
+    "zip": "90715",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "lamont",
+    "name": "Lamont",
+    "zip": "93307",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "lanare",
+    "name": "Lanare",
+    "zip": "93656",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "lancaster",
+    "name": "Lancaster",
+    "zip": "93535",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "larkfield-wikiup",
+    "name": "Larkfield-Wikiup",
+    "zip": "95403",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "larkspur",
+    "name": "Larkspur",
+    "zip": "94939",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "las-flores",
+    "name": "Las Flores",
+    "zip": "92688",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "las-lomas",
+    "name": "Las Lomas",
+    "zip": "95076",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "lathrop",
+    "name": "Lathrop",
+    "zip": "95330",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "laton",
+    "name": "Laton",
+    "zip": "93242",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "lawndale",
+    "name": "Lawndale",
+    "zip": "90260",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "laytonville",
+    "name": "Laytonville",
+    "zip": "95454",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "le-grand",
+    "name": "Le Grand",
+    "zip": "95333",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "lebec",
+    "name": "Lebec",
+    "zip": "93243",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "lemon-cove",
+    "name": "Lemon Cove",
+    "zip": "93286",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "lemon-grove",
+    "name": "Lemon Grove",
+    "zip": "91945",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "lemon-hill",
+    "name": "Lemon Hill",
+    "zip": "95824",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "lemoore",
+    "name": "Lemoore",
+    "zip": "93245",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "lemoore-station",
+    "name": "Lemoore Station",
+    "zip": "93246",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "lennox",
+    "name": "Lennox",
+    "zip": "90304",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "lenwood",
+    "name": "Lenwood",
+    "zip": "92311",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "leona-valley",
+    "name": "Leona Valley",
+    "zip": "93551",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "lewiston",
+    "name": "Lewiston",
+    "zip": "96052",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "lexington-hills",
+    "name": "Lexington Hills",
+    "zip": "95033",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "zip": "95648",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "lincoln-village",
+    "name": "Lincoln Village",
+    "zip": "95207",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "linda",
+    "name": "Linda",
+    "zip": "95961",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "linden",
+    "name": "Linden",
+    "zip": "95236",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "lindsay",
+    "name": "Lindsay",
+    "zip": "93247",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "linnell-camp",
+    "name": "Linnell Camp",
+    "zip": "93292",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "littlerock",
+    "name": "Littlerock",
+    "zip": "93543",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "live-oak",
+    "name": "Live Oak",
+    "zip": "95065",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "livermore",
+    "name": "Livermore",
+    "zip": "94550",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "livingston",
+    "name": "Livingston",
+    "zip": "95334",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "lockeford",
+    "name": "Lockeford",
+    "zip": "95240",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "lodi",
+    "name": "Lodi",
+    "zip": "95240",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "loleta",
+    "name": "Loleta",
+    "zip": "95551",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "loma-linda",
+    "name": "Loma Linda",
+    "zip": "92350",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "loma-rica",
+    "name": "Loma Rica",
+    "zip": "95901",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "lomita",
+    "name": "Lomita",
+    "zip": "90717",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "lompico",
+    "name": "Lompico",
+    "zip": "95018",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "lompoc",
+    "name": "Lompoc",
+    "zip": "93436",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "london",
+    "name": "London",
+    "zip": "93618",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "lone-pine",
+    "name": "Lone Pine",
+    "zip": "93545",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "long-beach",
+    "name": "Long Beach",
+    "zip": "90822",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "loomis",
+    "name": "Loomis",
+    "zip": "95650",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "los-alamitos",
+    "name": "Los Alamitos",
+    "zip": "90720",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "los-alamos",
+    "name": "Los Alamos",
+    "zip": "93440",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "los-altos",
+    "name": "Los Altos",
+    "zip": "94022",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "los-altos-hills",
+    "name": "Los Altos Hills",
+    "zip": "94022",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "los-angeles",
+    "name": "Los Angeles",
+    "zip": "91367",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "los-banos",
+    "name": "Los Banos",
+    "zip": "93635",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "los-gatos",
+    "name": "Los Gatos",
+    "zip": "95032",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "los-molinos",
+    "name": "Los Molinos",
+    "zip": "96055",
+    "county": "Tehama Co."
+  },
+  {
+    "slug": "los-olivos",
+    "name": "Los Olivos",
+    "zip": "93441",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "los-osos",
+    "name": "Los Osos",
+    "zip": "93402",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "los-ranchos",
+    "name": "Los Ranchos",
+    "zip": "93401",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "lost-hills",
+    "name": "Lost Hills",
+    "zip": "93249",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "lower-lake",
+    "name": "Lower Lake",
+    "zip": "95457",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "loyalton",
+    "name": "Loyalton",
+    "zip": "96118",
+    "county": "Sierra Co."
+  },
+  {
+    "slug": "loyola",
+    "name": "Loyola",
+    "zip": "94024",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "lucas-valley-marinwood",
+    "name": "Lucas Valley-Marinwood",
+    "zip": "94903",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "lucerne",
+    "name": "Lucerne",
+    "zip": "95458",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lucerne-valley",
+    "name": "Lucerne Valley",
+    "zip": "92356",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "lynwood",
+    "name": "Lynwood",
+    "zip": "90262",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "lytle-creek",
+    "name": "Lytle Creek",
+    "zip": "92358",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "madera",
+    "name": "Madera",
+    "zip": "93638",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "madera-acres",
+    "name": "Madera Acres",
+    "zip": "93638",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "madera-ranchos",
+    "name": "Madera Ranchos",
+    "zip": "93636",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "magalia",
+    "name": "Magalia",
+    "zip": "95954",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "malaga",
+    "name": "Malaga",
+    "zip": "93725",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "malibu",
+    "name": "Malibu",
+    "zip": "90265",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "mammoth-lakes",
+    "name": "Mammoth Lakes",
+    "zip": "93546",
+    "county": "Mono Co."
+  },
+  {
+    "slug": "manhattan-beach",
+    "name": "Manhattan Beach",
+    "zip": "90266",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "manila",
+    "name": "Manila",
+    "zip": "95521",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "manteca",
+    "name": "Manteca",
+    "zip": "95337",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "march-arb",
+    "name": "March ARB",
+    "zip": "92571",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "maricopa",
+    "name": "Maricopa",
+    "zip": "93252",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "marin-city",
+    "name": "Marin City",
+    "zip": "94965",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "marina",
+    "name": "Marina",
+    "zip": "93933",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "marina-del-rey",
+    "name": "Marina del Rey",
+    "zip": "90292",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "mariposa",
+    "name": "Mariposa",
+    "zip": "95338",
+    "county": "Mariposa Co."
+  },
+  {
+    "slug": "martinez",
+    "name": "Martinez",
+    "zip": "94553",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "marysville",
+    "name": "Marysville",
+    "zip": "95901",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "matheny",
+    "name": "Matheny",
+    "zip": "93274",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "mather",
+    "name": "Mather",
+    "zip": "95655",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "maxwell",
+    "name": "Maxwell",
+    "zip": "95955",
+    "county": "Colusa Co."
+  },
+  {
+    "slug": "mayfair",
+    "name": "Mayfair",
+    "zip": "93703",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "mayflower-village",
+    "name": "Mayflower Village",
+    "zip": "91016",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "maywood",
+    "name": "Maywood",
+    "zip": "90270",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "mcclellan-park",
+    "name": "McClellan Park",
+    "zip": "95652",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "mccloud",
+    "name": "McCloud",
+    "zip": "96057",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "mcfarland",
+    "name": "McFarland",
+    "zip": "93250",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "mckinleyville",
+    "name": "McKinleyville",
+    "zip": "95519",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "mcswain",
+    "name": "McSwain",
+    "zip": "95341",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "mead-valley",
+    "name": "Mead Valley",
+    "zip": "92570",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "meadow-vista",
+    "name": "Meadow Vista",
+    "zip": "95722",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "meadowbrook",
+    "name": "Meadowbrook",
+    "zip": "92570",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "mecca",
+    "name": "Mecca",
+    "zip": "92254",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "meiners-oaks",
+    "name": "Meiners Oaks",
+    "zip": "93023",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "mendocino",
+    "name": "Mendocino",
+    "zip": "95460",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "mendota",
+    "name": "Mendota",
+    "zip": "93640",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "menifee",
+    "name": "Menifee",
+    "zip": "92587",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "menlo-park",
+    "name": "Menlo Park",
+    "zip": "94025",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "mentone",
+    "name": "Mentone",
+    "zip": "92359",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "merced",
+    "name": "Merced",
+    "zip": "95348",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "mesa-verde",
+    "name": "Mesa Verde",
+    "zip": "92225",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "meyers",
+    "name": "Meyers",
+    "zip": "96150",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "mi-wuk-village",
+    "name": "Mi-Wuk Village",
+    "zip": "95346",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "middletown",
+    "name": "Middletown",
+    "zip": "95461",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "midway-city",
+    "name": "Midway City",
+    "zip": "92655",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "mill-valley",
+    "name": "Mill Valley",
+    "zip": "94941",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "millbrae",
+    "name": "Millbrae",
+    "zip": "94030",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "millerton",
+    "name": "Millerton",
+    "zip": "93626",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "millville",
+    "name": "Millville",
+    "zip": "96062",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "milpitas",
+    "name": "Milpitas",
+    "zip": "95035",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "minkler",
+    "name": "Minkler",
+    "zip": "93657",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "mira-monte",
+    "name": "Mira Monte",
+    "zip": "93023",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "mission-canyon",
+    "name": "Mission Canyon",
+    "zip": "93105",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "mission-hills",
+    "name": "Mission Hills",
+    "zip": "93436",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "mission-viejo",
+    "name": "Mission Viejo",
+    "zip": "92692",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "modesto",
+    "name": "Modesto",
+    "zip": "95358",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "modjeska",
+    "name": "Modjeska",
+    "zip": "92676",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "mojave",
+    "name": "Mojave",
+    "zip": "93501",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "mokelumne-hill",
+    "name": "Mokelumne Hill",
+    "zip": "95245",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "mono-vista",
+    "name": "Mono Vista",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "monrovia",
+    "name": "Monrovia",
+    "zip": "91016",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "montague",
+    "name": "Montague",
+    "zip": "96064",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "montalvin-manor",
+    "name": "Montalvin Manor",
+    "zip": "94806",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "montara",
+    "name": "Montara",
+    "zip": "94037",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "montclair",
+    "name": "Montclair",
+    "zip": "91763",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "monte-rio",
+    "name": "Monte Rio",
+    "zip": "95462",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "monte-sereno",
+    "name": "Monte Sereno",
+    "zip": "95030",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "montebello",
+    "name": "Montebello",
+    "zip": "90640",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "montecito",
+    "name": "Montecito",
+    "zip": "93108",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "monterey",
+    "name": "Monterey",
+    "zip": "93943",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "monterey-park",
+    "name": "Monterey Park",
+    "zip": "91755",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "monument-hills",
+    "name": "Monument Hills",
+    "zip": "95695",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "moorpark",
+    "name": "Moorpark",
+    "zip": "93021",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "morada",
+    "name": "Morada",
+    "zip": "95212",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "moraga",
+    "name": "Moraga",
+    "zip": "94556",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "moreno-valley",
+    "name": "Moreno Valley",
+    "zip": "92551",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "morgan-hill",
+    "name": "Morgan Hill",
+    "zip": "95037",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "morongo-valley",
+    "name": "Morongo Valley",
+    "zip": "92256",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "morro-bay",
+    "name": "Morro Bay",
+    "zip": "93442",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "moss-beach",
+    "name": "Moss Beach",
+    "zip": "94038",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "mount-hermon",
+    "name": "Mount Hermon",
+    "zip": "95018",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "mount-shasta",
+    "name": "Mount Shasta",
+    "zip": "96067",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "mountain-gate",
+    "name": "Mountain Gate",
+    "zip": "96003",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "mountain-house",
+    "name": "Mountain House",
+    "zip": "95391",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "mountain-mesa",
+    "name": "Mountain Mesa",
+    "zip": "93240",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "mountain-view",
+    "name": "Mountain View",
+    "zip": "94043",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "mountain-view-acres",
+    "name": "Mountain View Acres",
+    "zip": "92392",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "murphys",
+    "name": "Murphys",
+    "zip": "95247",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "murrieta",
+    "name": "Murrieta",
+    "zip": "92563",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "muscoy",
+    "name": "Muscoy",
+    "zip": "92407",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "myrtletown",
+    "name": "Myrtletown",
+    "zip": "95503",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "napa",
+    "name": "Napa",
+    "zip": "94559",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "national-city",
+    "name": "National City",
+    "zip": "92136",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "needles",
+    "name": "Needles",
+    "zip": "92363",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "nevada-city",
+    "name": "Nevada City",
+    "zip": "95959",
+    "county": "Nevada Co."
+  },
+  {
+    "slug": "new-cuyama",
+    "name": "New Cuyama",
+    "zip": "93254",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "newark",
+    "name": "Newark",
+    "zip": "94560",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "newcastle",
+    "name": "Newcastle",
+    "zip": "95658",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "newman",
+    "name": "Newman",
+    "zip": "95360",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "newport-beach",
+    "name": "Newport Beach",
+    "zip": "92662",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "nice",
+    "name": "Nice",
+    "zip": "95485",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "nipomo",
+    "name": "Nipomo",
+    "zip": "93444",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "norco",
+    "name": "Norco",
+    "zip": "92860",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "norris-canyon",
+    "name": "Norris Canyon",
+    "zip": "94583",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "north-auburn",
+    "name": "North Auburn",
+    "zip": "95603",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "north-edwards",
+    "name": "North Edwards",
+    "zip": "93523",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "north-el-monte",
+    "name": "North El Monte",
+    "zip": "91780",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "north-fair-oaks",
+    "name": "North Fair Oaks",
+    "zip": "94025",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "north-fork",
+    "name": "North Fork",
+    "zip": "93669",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "north-gate",
+    "name": "North Gate",
+    "zip": "94598",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "north-highlands",
+    "name": "North Highlands",
+    "zip": "95660",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "north-lakeport",
+    "name": "North Lakeport",
+    "zip": "95453",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "north-richmond",
+    "name": "North Richmond",
+    "zip": "94801",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "north-shore",
+    "name": "North Shore",
+    "zip": "92254",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "north-tustin",
+    "name": "North Tustin",
+    "zip": "92705",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "norwalk",
+    "name": "Norwalk",
+    "zip": "90650",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "novato",
+    "name": "Novato",
+    "zip": "94949",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "nuevo",
+    "name": "Nuevo",
+    "zip": "92567",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "oak-hills",
+    "name": "Oak Hills",
+    "zip": "92344",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "oak-park",
+    "name": "Oak Park",
+    "zip": "91377",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "oak-view",
+    "name": "Oak View",
+    "zip": "93022",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "oakdale",
+    "name": "Oakdale",
+    "zip": "95361",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "oakhurst",
+    "name": "Oakhurst",
+    "zip": "93644",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "94621",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "oakley",
+    "name": "Oakley",
+    "zip": "94561",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "oasis",
+    "name": "Oasis",
+    "zip": "92274",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "occidental",
+    "name": "Occidental",
+    "zip": "95465",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "oceano",
+    "name": "Oceano",
+    "zip": "93445",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "oceanside",
+    "name": "Oceanside",
+    "zip": "92058",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "oildale",
+    "name": "Oildale",
+    "zip": "93308",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "ojai",
+    "name": "Ojai",
+    "zip": "93023",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "old-fig-garden",
+    "name": "Old Fig Garden",
+    "zip": "93704",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "old-stine",
+    "name": "Old Stine",
+    "zip": "93309",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "olde-stockdale",
+    "name": "Olde Stockdale",
+    "zip": "93309",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "olivehurst",
+    "name": "Olivehurst",
+    "zip": "95961",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "ontario",
+    "name": "Ontario",
+    "zip": "91762",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "onyx",
+    "name": "Onyx",
+    "zip": "93255",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "orange",
+    "name": "Orange",
+    "zip": "92868",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "orange-blossom",
+    "name": "Orange Blossom",
+    "zip": "95361",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "orange-cove",
+    "name": "Orange Cove",
+    "zip": "93646",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "orangevale",
+    "name": "Orangevale",
+    "zip": "95662",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "orcutt",
+    "name": "Orcutt",
+    "zip": "93455",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "orinda",
+    "name": "Orinda",
+    "zip": "94563",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "orland",
+    "name": "Orland",
+    "zip": "95963",
+    "county": "Glenn Co."
+  },
+  {
+    "slug": "orosi",
+    "name": "Orosi",
+    "zip": "93647",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "oroville",
+    "name": "Oroville",
+    "zip": "95965",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "oroville-east",
+    "name": "Oroville East",
+    "zip": "95966",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "oxnard",
+    "name": "Oxnard",
+    "zip": "93035",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "pacheco",
+    "name": "Pacheco",
+    "zip": "94553",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "pacific-grove",
+    "name": "Pacific Grove",
+    "zip": "93950",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "pacifica",
+    "name": "Pacifica",
+    "zip": "94044",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "pajaro",
+    "name": "Pajaro",
+    "zip": "95076",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "pala",
+    "name": "Pala",
+    "zip": "92059",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "palermo",
+    "name": "Palermo",
+    "zip": "95968",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "palm-desert",
+    "name": "Palm Desert",
+    "zip": "92260",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "palm-springs",
+    "name": "Palm Springs",
+    "zip": "92262",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "palmdale",
+    "name": "Palmdale",
+    "zip": "93591",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "palo-alto",
+    "name": "Palo Alto",
+    "zip": "94028",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "palo-cedro",
+    "name": "Palo Cedro",
+    "zip": "96073",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "paloma",
+    "name": "Paloma",
+    "zip": "95252",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "palos-verdes-estates",
+    "name": "Palos Verdes Estates",
+    "zip": "90274",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "paradise",
+    "name": "Paradise",
+    "zip": "95969",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "paradise-park",
+    "name": "Paradise Park",
+    "zip": "95060",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "paramount",
+    "name": "Paramount",
+    "zip": "90723",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "parklawn",
+    "name": "Parklawn",
+    "zip": "95358",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "parksdale",
+    "name": "Parksdale",
+    "zip": "93638",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "parkway",
+    "name": "Parkway",
+    "zip": "95823",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "parkwood",
+    "name": "Parkwood",
+    "zip": "93637",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "parlier",
+    "name": "Parlier",
+    "zip": "93662",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "pasadena",
+    "name": "Pasadena",
+    "zip": "91103",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "pasatiempo",
+    "name": "Pasatiempo",
+    "zip": "95060",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "patterson",
+    "name": "Patterson",
+    "zip": "95363",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "patterson-tract",
+    "name": "Patterson Tract",
+    "zip": "93291",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "patton-village",
+    "name": "Patton Village",
+    "zip": "96113",
+    "county": "Lassen Co."
+  },
+  {
+    "slug": "penn-valley",
+    "name": "Penn Valley",
+    "zip": "95946",
+    "county": "Nevada Co."
+  },
+  {
+    "slug": "penngrove",
+    "name": "Penngrove",
+    "zip": "94951",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "penryn",
+    "name": "Penryn",
+    "zip": "95663",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "pepperdine-university",
+    "name": "Pepperdine University",
+    "zip": "90263",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "perris",
+    "name": "Perris",
+    "zip": "92570",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "petaluma",
+    "name": "Petaluma",
+    "zip": "94954",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "petaluma-center",
+    "name": "Petaluma Center",
+    "zip": "94952",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "phelan",
+    "name": "Phelan",
+    "zip": "92371",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "phoenix-lake",
+    "name": "Phoenix Lake",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "pico-rivera",
+    "name": "Pico Rivera",
+    "zip": "90660",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "piedmont",
+    "name": "Piedmont",
+    "zip": "94611",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "pine-canyon",
+    "name": "Pine Canyon",
+    "zip": "93930",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "pine-grove",
+    "name": "Pine Grove",
+    "zip": "95665",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "pine-hills",
+    "name": "Pine Hills",
+    "zip": "95503",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "pine-mountain-club",
+    "name": "Pine Mountain Club",
+    "zip": "93222",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "pine-mountain-lake",
+    "name": "Pine Mountain Lake",
+    "zip": "95321",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "pine-valley",
+    "name": "Pine Valley",
+    "zip": "91962",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "pinole",
+    "name": "Pinole",
+    "zip": "94564",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "pion-hills",
+    "name": "Piñon Hills",
+    "zip": "92371",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "pioneer",
+    "name": "Pioneer",
+    "zip": "95666",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "piru",
+    "name": "Piru",
+    "zip": "93040",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "pismo-beach",
+    "name": "Pismo Beach",
+    "zip": "93449",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "pittsburg",
+    "name": "Pittsburg",
+    "zip": "94565",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "pixley",
+    "name": "Pixley",
+    "zip": "93256",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "placentia",
+    "name": "Placentia",
+    "zip": "92870",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "placerville",
+    "name": "Placerville",
+    "zip": "95667",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "planada",
+    "name": "Planada",
+    "zip": "95365",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "pleasant-hill",
+    "name": "Pleasant Hill",
+    "zip": "94523",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "pleasanton",
+    "name": "Pleasanton",
+    "zip": "94566",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "pleasure-point",
+    "name": "Pleasure Point",
+    "zip": "95062",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "plumas-lake",
+    "name": "Plumas Lake",
+    "zip": "95961",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "plymouth",
+    "name": "Plymouth",
+    "zip": "95669",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "pollock-pines",
+    "name": "Pollock Pines",
+    "zip": "95726",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "pomona",
+    "name": "Pomona",
+    "zip": "91768",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "poplar-cotton-center",
+    "name": "Poplar-Cotton Center",
+    "zip": "93257",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "port-hueneme",
+    "name": "Port Hueneme",
+    "zip": "93043",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "porterville",
+    "name": "Porterville",
+    "zip": "93257",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "portola",
+    "name": "Portola",
+    "zip": "96122",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "portola-valley",
+    "name": "Portola Valley",
+    "zip": "94028",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "potomac-park",
+    "name": "Potomac Park",
+    "zip": "93307",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "poway",
+    "name": "Poway",
+    "zip": "92064",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "prunedale",
+    "name": "Prunedale",
+    "zip": "95076",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "quartz-hill",
+    "name": "Quartz Hill",
+    "zip": "93536",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "quincy",
+    "name": "Quincy",
+    "zip": "95971",
+    "county": "Plumas Co."
+  },
+  {
+    "slug": "rainbow",
+    "name": "Rainbow",
+    "zip": "92028",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "ramona",
+    "name": "Ramona",
+    "zip": "92065",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "rancho-calaveras",
+    "name": "Rancho Calaveras",
+    "zip": "95252",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "rancho-cordova",
+    "name": "Rancho Cordova",
+    "zip": "95742",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "rancho-cucamonga",
+    "name": "Rancho Cucamonga",
+    "zip": "91730",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "rancho-mirage",
+    "name": "Rancho Mirage",
+    "zip": "92270",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "rancho-mission-viejo",
+    "name": "Rancho Mission Viejo",
+    "zip": "92694",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "rancho-murieta",
+    "name": "Rancho Murieta",
+    "zip": "95683",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "rancho-palos-verdes",
+    "name": "Rancho Palos Verdes",
+    "zip": "90275",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "rancho-san-diego",
+    "name": "Rancho San Diego",
+    "zip": "91941",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "rancho-santa-fe",
+    "name": "Rancho Santa Fe",
+    "zip": "92067",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "rancho-santa-margarita",
+    "name": "Rancho Santa Margarita",
+    "zip": "92679",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "rancho-tehama-reserve",
+    "name": "Rancho Tehama Reserve",
+    "zip": "96021",
+    "county": "Tehama Co."
+  },
+  {
+    "slug": "red-bluff",
+    "name": "Red Bluff",
+    "zip": "96080",
+    "county": "Tehama Co."
+  },
+  {
+    "slug": "red-corral",
+    "name": "Red Corral",
+    "zip": "95666",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "redding",
+    "name": "Redding",
+    "zip": "96002",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "redlands",
+    "name": "Redlands",
+    "zip": "92359",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "redondo-beach",
+    "name": "Redondo Beach",
+    "zip": "90278",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "redway",
+    "name": "Redway",
+    "zip": "95560",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "redwood-city",
+    "name": "Redwood City",
+    "zip": "94065",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "redwood-valley",
+    "name": "Redwood Valley",
+    "zip": "95470",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "reedley",
+    "name": "Reedley",
+    "zip": "93654",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "reliez-valley",
+    "name": "Reliez Valley",
+    "zip": "94549",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "rexland-acres",
+    "name": "Rexland Acres",
+    "zip": "93307",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "rialto",
+    "name": "Rialto",
+    "zip": "92316",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "richfield",
+    "name": "Richfield",
+    "zip": "96021",
+    "county": "Tehama Co."
+  },
+  {
+    "slug": "richgrove",
+    "name": "Richgrove",
+    "zip": "93261",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "zip": "94530",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "ridgecrest",
+    "name": "Ridgecrest",
+    "zip": "93555",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "ridgemark",
+    "name": "Ridgemark",
+    "zip": "95023",
+    "county": "San Benito Co."
+  },
+  {
+    "slug": "rio-del-mar",
+    "name": "Rio del Mar",
+    "zip": "95003",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "rio-dell",
+    "name": "Rio Dell",
+    "zip": "95540",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "rio-linda",
+    "name": "Rio Linda",
+    "zip": "95673",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "rio-vista",
+    "name": "Rio Vista",
+    "zip": "94571",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "ripley",
+    "name": "Ripley",
+    "zip": "92225",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "ripon",
+    "name": "Ripon",
+    "zip": "95366",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "riverbank",
+    "name": "Riverbank",
+    "zip": "95367",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "riverdale",
+    "name": "Riverdale",
+    "zip": "93656",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "riverdale-park",
+    "name": "Riverdale Park",
+    "zip": "95358",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "92508",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "rocklin",
+    "name": "Rocklin",
+    "zip": "95677",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "rodeo",
+    "name": "Rodeo",
+    "zip": "94525",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "rohnert-park",
+    "name": "Rohnert Park",
+    "zip": "94928",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "rolling-hills",
+    "name": "Rolling Hills",
+    "zip": "90274",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "rolling-hills-estates",
+    "name": "Rolling Hills Estates",
+    "zip": "90274",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "rollingwood",
+    "name": "Rollingwood",
+    "zip": "94806",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "romoland",
+    "name": "Romoland",
+    "zip": "92585",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "rosamond",
+    "name": "Rosamond",
+    "zip": "93560",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "rose-hills",
+    "name": "Rose Hills",
+    "zip": "90601",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "rosedale",
+    "name": "Rosedale",
+    "zip": "93314",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "rosemead",
+    "name": "Rosemead",
+    "zip": "91770",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "rosemont",
+    "name": "Rosemont",
+    "zip": "95827",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "roseville",
+    "name": "Roseville",
+    "zip": "95661",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "ross",
+    "name": "Ross",
+    "zip": "94957",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "rossmoor",
+    "name": "Rossmoor",
+    "zip": "90720",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "round-valley",
+    "name": "Round Valley",
+    "zip": "93514",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "rouse",
+    "name": "Rouse",
+    "zip": "95351",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "rowland-heights",
+    "name": "Rowland Heights",
+    "zip": "91748",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "running-springs",
+    "name": "Running Springs",
+    "zip": "92382",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "sacramento",
+    "name": "Sacramento",
+    "zip": "95821",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "sage",
+    "name": "Sage",
+    "zip": "92544",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "salida",
+    "name": "Salida",
+    "zip": "95368",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "salinas",
+    "name": "Salinas",
+    "zip": "93901",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "salton-city",
+    "name": "Salton City",
+    "zip": "92275",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "san-andreas",
+    "name": "San Andreas",
+    "zip": "95249",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "san-anselmo",
+    "name": "San Anselmo",
+    "zip": "94960",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "san-antonio-heights",
+    "name": "San Antonio Heights",
+    "zip": "91784",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "san-ardo",
+    "name": "San Ardo",
+    "zip": "93450",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "san-bernardino",
+    "name": "San Bernardino",
+    "zip": "92404",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "san-bruno",
+    "name": "San Bruno",
+    "zip": "94066",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "san-buenaventura",
+    "name": "San Buenaventura",
+    "zip": "93004",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "san-carlos",
+    "name": "San Carlos",
+    "zip": "94070",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "san-clemente",
+    "name": "San Clemente",
+    "zip": "92673",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "san-diego",
+    "name": "San Diego",
+    "zip": "92182",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "san-diego-country-estates",
+    "name": "San Diego Country Estates",
+    "zip": "92065",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "san-dimas",
+    "name": "San Dimas",
+    "zip": "91773",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "san-fernando",
+    "name": "San Fernando",
+    "zip": "91340",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "san-francisco",
+    "name": "San Francisco",
+    "zip": "94130",
+    "county": "San Francisco Co."
+  },
+  {
+    "slug": "san-gabriel",
+    "name": "San Gabriel",
+    "zip": "91775",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "san-jacinto",
+    "name": "San Jacinto",
+    "zip": "92583",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "san-joaquin",
+    "name": "San Joaquin",
+    "zip": "93660",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "san-jose",
+    "name": "San Jose",
+    "zip": "95119",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "san-juan-bautista",
+    "name": "San Juan Bautista",
+    "zip": "95045",
+    "county": "San Benito Co."
+  },
+  {
+    "slug": "san-juan-capistrano",
+    "name": "San Juan Capistrano",
+    "zip": "92675",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "san-leandro",
+    "name": "San Leandro",
+    "zip": "94578",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "san-lorenzo",
+    "name": "San Lorenzo",
+    "zip": "94541",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "san-luis-obispo",
+    "name": "San Luis Obispo",
+    "zip": "93401",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "san-marcos",
+    "name": "San Marcos",
+    "zip": "92078",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "san-marino",
+    "name": "San Marino",
+    "zip": "91108",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "san-martin",
+    "name": "San Martin",
+    "zip": "95046",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "san-mateo",
+    "name": "San Mateo",
+    "zip": "94404",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "san-miguel",
+    "name": "San Miguel",
+    "zip": "94596",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "san-pablo",
+    "name": "San Pablo",
+    "zip": "94806",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "san-pasqual",
+    "name": "San Pasqual",
+    "zip": "91107",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "san-rafael",
+    "name": "San Rafael",
+    "zip": "94901",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "san-ramon",
+    "name": "San Ramon",
+    "zip": "94582",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "san-simeon",
+    "name": "San Simeon",
+    "zip": "93452",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "sanger",
+    "name": "Sanger",
+    "zip": "93657",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "santa-ana",
+    "name": "Santa Ana",
+    "zip": "92707",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "santa-barbara",
+    "name": "Santa Barbara",
+    "zip": "93105",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "santa-clara",
+    "name": "Santa Clara",
+    "zip": "95054",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "santa-clarita",
+    "name": "Santa Clarita",
+    "zip": "91351",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "santa-cruz",
+    "name": "Santa Cruz",
+    "zip": "95065",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "santa-fe-springs",
+    "name": "Santa Fe Springs",
+    "zip": "90670",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "santa-margarita",
+    "name": "Santa Margarita",
+    "zip": "93453",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "santa-maria",
+    "name": "Santa Maria",
+    "zip": "93454",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "santa-monica",
+    "name": "Santa Monica",
+    "zip": "90401",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "santa-nella",
+    "name": "Santa Nella",
+    "zip": "95322",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "santa-paula",
+    "name": "Santa Paula",
+    "zip": "93060",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "santa-rosa",
+    "name": "Santa Rosa",
+    "zip": "95409",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "santa-rosa-valley",
+    "name": "Santa Rosa Valley",
+    "zip": "93012",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "santa-susana",
+    "name": "Santa Susana",
+    "zip": "93063",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "santa-venetia",
+    "name": "Santa Venetia",
+    "zip": "94901",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "santa-ynez",
+    "name": "Santa Ynez",
+    "zip": "93463",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "santee",
+    "name": "Santee",
+    "zip": "92071",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "saranap",
+    "name": "Saranap",
+    "zip": "94595",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "saratoga",
+    "name": "Saratoga",
+    "zip": "95070",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "saticoy",
+    "name": "Saticoy",
+    "zip": "93004",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "sausalito",
+    "name": "Sausalito",
+    "zip": "94965",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "scotts-valley",
+    "name": "Scotts Valley",
+    "zip": "95066",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "sea-ranch",
+    "name": "Sea Ranch",
+    "zip": "95497",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "seacliff",
+    "name": "Seacliff",
+    "zip": "95003",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "seal-beach",
+    "name": "Seal Beach",
+    "zip": "90743",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "searles-valley",
+    "name": "Searles Valley",
+    "zip": "93562",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "seaside",
+    "name": "Seaside",
+    "zip": "93955",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "sebastopol",
+    "name": "Sebastopol",
+    "zip": "95472",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "seeley",
+    "name": "Seeley",
+    "zip": "92243",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "selma",
+    "name": "Selma",
+    "zip": "93662",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "shafter",
+    "name": "Shafter",
+    "zip": "93263",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "shandon",
+    "name": "Shandon",
+    "zip": "93461",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "shasta",
+    "name": "Shasta",
+    "zip": "96001",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "shasta-lake",
+    "name": "Shasta Lake",
+    "zip": "96019",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "shell-ridge",
+    "name": "Shell Ridge",
+    "zip": "94598",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "shelter-cove",
+    "name": "Shelter Cove",
+    "zip": "95589",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "sheridan",
+    "name": "Sheridan",
+    "zip": "95681",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "shingle-springs",
+    "name": "Shingle Springs",
+    "zip": "95682",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "shingletown",
+    "name": "Shingletown",
+    "zip": "96088",
+    "county": "Shasta Co."
+  },
+  {
+    "slug": "sierra-madre",
+    "name": "Sierra Madre",
+    "zip": "91024",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "signal-hill",
+    "name": "Signal Hill",
+    "zip": "90755",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "silver-lakes",
+    "name": "Silver Lakes",
+    "zip": "92342",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "silverado",
+    "name": "Silverado",
+    "zip": "92676",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "silverado-resort",
+    "name": "Silverado Resort",
+    "zip": "94558",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "simi-valley",
+    "name": "Simi Valley",
+    "zip": "93063",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "sky-valley",
+    "name": "Sky Valley",
+    "zip": "92241",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "sleepy-hollow",
+    "name": "Sleepy Hollow",
+    "zip": "94960",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "smith-river",
+    "name": "Smith River",
+    "zip": "95567",
+    "county": "Del Norte Co."
+  },
+  {
+    "slug": "soda-bay",
+    "name": "Soda Bay",
+    "zip": "95451",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "solana-beach",
+    "name": "Solana Beach",
+    "zip": "92075",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "soledad",
+    "name": "Soledad",
+    "zip": "93960",
+    "county": "Monterey Co."
+  },
+  {
+    "slug": "solvang",
+    "name": "Solvang",
+    "zip": "93463",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "somis",
+    "name": "Somis",
+    "zip": "93066",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "sonoma",
+    "name": "Sonoma",
+    "zip": "95476",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "sonoma-state-university",
+    "name": "Sonoma State University",
+    "zip": "94928",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "sonora",
+    "name": "Sonora",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "soquel",
+    "name": "Soquel",
+    "zip": "95073",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "soulsbyville",
+    "name": "Soulsbyville",
+    "zip": "95372",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "south-dos-palos",
+    "name": "South Dos Palos",
+    "zip": "93620",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "south-el-monte",
+    "name": "South El Monte",
+    "zip": "91733",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "south-gate",
+    "name": "South Gate",
+    "zip": "90280",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "south-lake-tahoe",
+    "name": "South Lake Tahoe",
+    "zip": "96150",
+    "county": "El Dorado Co."
+  },
+  {
+    "slug": "south-monrovia-island",
+    "name": "South Monrovia Island",
+    "zip": "91016",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "south-oroville",
+    "name": "South Oroville",
+    "zip": "95966",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "south-pasadena",
+    "name": "South Pasadena",
+    "zip": "91030",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "south-san-francisco",
+    "name": "South San Francisco",
+    "zip": "94080",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "south-san-gabriel",
+    "name": "South San Gabriel",
+    "zip": "91770",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "south-san-jose-hills",
+    "name": "South San Jose Hills",
+    "zip": "91744",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "south-taft",
+    "name": "South Taft",
+    "zip": "93268",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "south-whittier",
+    "name": "South Whittier",
+    "zip": "90604",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "spring-valley",
+    "name": "Spring Valley",
+    "zip": "91977",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "spring-valley-lake",
+    "name": "Spring Valley Lake",
+    "zip": "92395",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "squaw-valley",
+    "name": "Squaw Valley",
+    "zip": "93675",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "squirrel-mountain-valley",
+    "name": "Squirrel Mountain Valley",
+    "zip": "93240",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "st-helena",
+    "name": "St. Helena",
+    "zip": "94574",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "stallion-springs",
+    "name": "Stallion Springs",
+    "zip": "93561",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "stanford",
+    "name": "Stanford",
+    "zip": "94305",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "stanton",
+    "name": "Stanton",
+    "zip": "92804",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "stebbins",
+    "name": "Stebbins",
+    "zip": "93314",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "stevenson-ranch",
+    "name": "Stevenson Ranch",
+    "zip": "91381",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "stinson-beach",
+    "name": "Stinson Beach",
+    "zip": "94970",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "stockton",
+    "name": "Stockton",
+    "zip": "95219",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "stratford",
+    "name": "Stratford",
+    "zip": "93266",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "strathmore",
+    "name": "Strathmore",
+    "zip": "93267",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "strawberry",
+    "name": "Strawberry",
+    "zip": "94941",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "suisun-city",
+    "name": "Suisun City",
+    "zip": "94585",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "sultana",
+    "name": "Sultana",
+    "zip": "93666",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "summerland",
+    "name": "Summerland",
+    "zip": "93067",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "sun-village",
+    "name": "Sun Village",
+    "zip": "93543",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "sunnyside",
+    "name": "Sunnyside",
+    "zip": "93727",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "sunnyside-tahoe-city",
+    "name": "Sunnyside-Tahoe City",
+    "zip": "96145",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "sunnyvale",
+    "name": "Sunnyvale",
+    "zip": "94085",
+    "county": "Santa Clara Co."
+  },
+  {
+    "slug": "sunol",
+    "name": "Sunol",
+    "zip": "94586",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "susanville",
+    "name": "Susanville",
+    "zip": "96130",
+    "county": "Lassen Co."
+  },
+  {
+    "slug": "sutter",
+    "name": "Sutter",
+    "zip": "95982",
+    "county": "Sutter Co."
+  },
+  {
+    "slug": "sutter-creek",
+    "name": "Sutter Creek",
+    "zip": "95685",
+    "county": "Amador Co."
+  },
+  {
+    "slug": "taft",
+    "name": "Taft",
+    "zip": "93268",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "taft-heights",
+    "name": "Taft Heights",
+    "zip": "93268",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "taft-mosswood",
+    "name": "Taft Mosswood",
+    "zip": "95206",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "tahoe-vista",
+    "name": "Tahoe Vista",
+    "zip": "96143",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "tahoma",
+    "name": "Tahoma",
+    "zip": "96142",
+    "county": "Placer Co."
+  },
+  {
+    "slug": "talmage",
+    "name": "Talmage",
+    "zip": "95482",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "tamalpais-homestead-valley",
+    "name": "Tamalpais-Homestead Valley",
+    "zip": "94941",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "tara-hills",
+    "name": "Tara Hills",
+    "zip": "94806",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "tarpey-village",
+    "name": "Tarpey Village",
+    "zip": "93727",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "tehachapi",
+    "name": "Tehachapi",
+    "zip": "93581",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "temecula",
+    "name": "Temecula",
+    "zip": "92590",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "temelec",
+    "name": "Temelec",
+    "zip": "95476",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "temescal-valley",
+    "name": "Temescal Valley",
+    "zip": "92883",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "temple-city",
+    "name": "Temple City",
+    "zip": "91780",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "templeton",
+    "name": "Templeton",
+    "zip": "93446",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "terra-bella",
+    "name": "Terra Bella",
+    "zip": "93270",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "teviston",
+    "name": "Teviston",
+    "zip": "93256",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "thermal",
+    "name": "Thermal",
+    "zip": "92274",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "thermalito",
+    "name": "Thermalito",
+    "zip": "95965",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "thornton",
+    "name": "Thornton",
+    "zip": "95632",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "thousand-oaks",
+    "name": "Thousand Oaks",
+    "zip": "91320",
+    "county": "Ventura Co."
+  },
+  {
+    "slug": "thousand-palms",
+    "name": "Thousand Palms",
+    "zip": "92276",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "three-rivers",
+    "name": "Three Rivers",
+    "zip": "93271",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "tiburon",
+    "name": "Tiburon",
+    "zip": "94920",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "tipton",
+    "name": "Tipton",
+    "zip": "93272",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "topanga",
+    "name": "Topanga",
+    "zip": "90290",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "toro-canyon",
+    "name": "Toro Canyon",
+    "zip": "93013",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "torrance",
+    "name": "Torrance",
+    "zip": "90277",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "trabuco-canyon",
+    "name": "Trabuco Canyon",
+    "zip": "92676",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "tracy",
+    "name": "Tracy",
+    "zip": "95377",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "tranquillity",
+    "name": "Tranquillity",
+    "zip": "93668",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "traver",
+    "name": "Traver",
+    "zip": "93673",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "tres-pinos",
+    "name": "Tres Pinos",
+    "zip": "95075",
+    "county": "San Benito Co."
+  },
+  {
+    "slug": "truckee",
+    "name": "Truckee",
+    "zip": "96161",
+    "county": "Nevada Co."
+  },
+  {
+    "slug": "tulare",
+    "name": "Tulare",
+    "zip": "93274",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "tulelake",
+    "name": "Tulelake",
+    "zip": "96134",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "tuolumne-city",
+    "name": "Tuolumne City",
+    "zip": "95379",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "turlock",
+    "name": "Turlock",
+    "zip": "95380",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "tustin",
+    "name": "Tustin",
+    "zip": "92780",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "tuttletown",
+    "name": "Tuttletown",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "twain-harte",
+    "name": "Twain Harte",
+    "zip": "95370",
+    "county": "Tuolumne Co."
+  },
+  {
+    "slug": "twentynine-palms",
+    "name": "Twentynine Palms",
+    "zip": "92277",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "ukiah",
+    "name": "Ukiah",
+    "zip": "95482",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "union-city",
+    "name": "Union City",
+    "zip": "94552",
+    "county": "Alameda Co."
+  },
+  {
+    "slug": "university-of-california-davis",
+    "name": "University of California-Davis",
+    "zip": "95616",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "university-of-california-santa-barbara",
+    "name": "University of California-Santa Barbara",
+    "zip": "93117",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "upland",
+    "name": "Upland",
+    "zip": "91784",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "upper-lake",
+    "name": "Upper Lake",
+    "zip": "95485",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "vacaville",
+    "name": "Vacaville",
+    "zip": "95687",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "val-verde",
+    "name": "Val Verde",
+    "zip": "91384",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "valinda",
+    "name": "Valinda",
+    "zip": "91744",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "valle-vista",
+    "name": "Valle Vista",
+    "zip": "92544",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "vallejo",
+    "name": "Vallejo",
+    "zip": "94592",
+    "county": "Solano Co."
+  },
+  {
+    "slug": "valley-acres",
+    "name": "Valley Acres",
+    "zip": "93268",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "valley-center",
+    "name": "Valley Center",
+    "zip": "92082",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "valley-springs",
+    "name": "Valley Springs",
+    "zip": "95252",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "vandenberg-afb",
+    "name": "Vandenberg AFB",
+    "zip": "93437",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "vandenberg-village",
+    "name": "Vandenberg Village",
+    "zip": "93436",
+    "county": "Santa Barbara Co."
+  },
+  {
+    "slug": "victor",
+    "name": "Victor",
+    "zip": "95240",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "victorville",
+    "name": "Victorville",
+    "zip": "92394",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "view-park-windsor-hills",
+    "name": "View Park-Windsor Hills",
+    "zip": "90008",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "villa-park",
+    "name": "Villa Park",
+    "zip": "92861",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "vincent",
+    "name": "Vincent",
+    "zip": "91722",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "vine-hill",
+    "name": "Vine Hill",
+    "zip": "94553",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "vineyard",
+    "name": "Vineyard",
+    "zip": "95830",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "visalia",
+    "name": "Visalia",
+    "zip": "93277",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "vista",
+    "name": "Vista",
+    "zip": "92084",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "vista-santa-rosa",
+    "name": "Vista Santa Rosa",
+    "zip": "92274",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "wallace",
+    "name": "Wallace",
+    "zip": "95254",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "walnut",
+    "name": "Walnut",
+    "zip": "91789",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "walnut-creek",
+    "name": "Walnut Creek",
+    "zip": "94597",
+    "county": "Contra Costa Co."
+  },
+  {
+    "slug": "walnut-grove",
+    "name": "Walnut Grove",
+    "zip": "95680",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "walnut-park",
+    "name": "Walnut Park",
+    "zip": "90255",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "warm-springs",
+    "name": "Warm Springs",
+    "zip": "92532",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "wasco",
+    "name": "Wasco",
+    "zip": "93280",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "waterford",
+    "name": "Waterford",
+    "zip": "95386",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "waterloo",
+    "name": "Waterloo",
+    "zip": "95215",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "watsonville",
+    "name": "Watsonville",
+    "zip": "95076",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "weaverville",
+    "name": "Weaverville",
+    "zip": "96093",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "weed",
+    "name": "Weed",
+    "zip": "96094",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "weedpatch",
+    "name": "Weedpatch",
+    "zip": "93307",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "weldon",
+    "name": "Weldon",
+    "zip": "93283",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "west-athens",
+    "name": "West Athens",
+    "zip": "90044",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "west-bishop",
+    "name": "West Bishop",
+    "zip": "93514",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "west-carson",
+    "name": "West Carson",
+    "zip": "90710",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "west-covina",
+    "name": "West Covina",
+    "zip": "91792",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "west-goshen",
+    "name": "West Goshen",
+    "zip": "93291",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "west-hollywood",
+    "name": "West Hollywood",
+    "zip": "90069",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "west-menlo-park",
+    "name": "West Menlo Park",
+    "zip": "94025",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "west-modesto",
+    "name": "West Modesto",
+    "zip": "95358",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "west-park",
+    "name": "West Park",
+    "zip": "93706",
+    "county": "Fresno Co."
+  },
+  {
+    "slug": "west-point",
+    "name": "West Point",
+    "zip": "95255",
+    "county": "Calaveras Co."
+  },
+  {
+    "slug": "west-puente-valley",
+    "name": "West Puente Valley",
+    "zip": "91746",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "west-rancho-dominguez",
+    "name": "West Rancho Dominguez",
+    "zip": "90061",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "west-sacramento",
+    "name": "West Sacramento",
+    "zip": "95605",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "west-whittier-los-nietos",
+    "name": "West Whittier-Los Nietos",
+    "zip": "90606",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "westhaven-moonstone",
+    "name": "Westhaven-Moonstone",
+    "zip": "95570",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "westlake-village",
+    "name": "Westlake Village",
+    "zip": "91361",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "westley",
+    "name": "Westley",
+    "zip": "95363",
+    "county": "Stanislaus Co."
+  },
+  {
+    "slug": "westminster",
+    "name": "Westminster",
+    "zip": "92655",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "westmont",
+    "name": "Westmont",
+    "zip": "90044",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "westmorland",
+    "name": "Westmorland",
+    "zip": "92281",
+    "county": "Imperial Co."
+  },
+  {
+    "slug": "westwood",
+    "name": "Westwood",
+    "zip": "96137",
+    "county": "Lassen Co."
+  },
+  {
+    "slug": "wheatland",
+    "name": "Wheatland",
+    "zip": "95692",
+    "county": "Yuba Co."
+  },
+  {
+    "slug": "whitewater",
+    "name": "Whitewater",
+    "zip": "92282",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "whittier",
+    "name": "Whittier",
+    "zip": "90603",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "wildomar",
+    "name": "Wildomar",
+    "zip": "92595",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "wilkerson",
+    "name": "Wilkerson",
+    "zip": "93514",
+    "county": "Inyo Co."
+  },
+  {
+    "slug": "williams",
+    "name": "Williams",
+    "zip": "95987",
+    "county": "Colusa Co."
+  },
+  {
+    "slug": "willits",
+    "name": "Willits",
+    "zip": "95490",
+    "county": "Mendocino Co."
+  },
+  {
+    "slug": "willow-creek",
+    "name": "Willow Creek",
+    "zip": "95573",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "willowbrook",
+    "name": "Willowbrook",
+    "zip": "90059",
+    "county": "Los Angeles Co."
+  },
+  {
+    "slug": "willows",
+    "name": "Willows",
+    "zip": "95988",
+    "county": "Glenn Co."
+  },
+  {
+    "slug": "wilton",
+    "name": "Wilton",
+    "zip": "95693",
+    "county": "Sacramento Co."
+  },
+  {
+    "slug": "winchester",
+    "name": "Winchester",
+    "zip": "92545",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "windsor",
+    "name": "Windsor",
+    "zip": "95492",
+    "county": "Sonoma Co."
+  },
+  {
+    "slug": "winter-gardens",
+    "name": "Winter Gardens",
+    "zip": "92021",
+    "county": "San Diego Co."
+  },
+  {
+    "slug": "winters",
+    "name": "Winters",
+    "zip": "95694",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "winton",
+    "name": "Winton",
+    "zip": "95388",
+    "county": "Merced Co."
+  },
+  {
+    "slug": "wofford-heights",
+    "name": "Wofford Heights",
+    "zip": "93285",
+    "county": "Kern Co."
+  },
+  {
+    "slug": "woodacre",
+    "name": "Woodacre",
+    "zip": "94973",
+    "county": "Marin Co."
+  },
+  {
+    "slug": "woodbridge",
+    "name": "Woodbridge",
+    "zip": "95258",
+    "county": "San Joaquin Co."
+  },
+  {
+    "slug": "woodcrest",
+    "name": "Woodcrest",
+    "zip": "92508",
+    "county": "Riverside Co."
+  },
+  {
+    "slug": "woodlake",
+    "name": "Woodlake",
+    "zip": "93286",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "woodland",
+    "name": "Woodland",
+    "zip": "95776",
+    "county": "Yolo Co."
+  },
+  {
+    "slug": "woodlands",
+    "name": "Woodlands",
+    "zip": "93444",
+    "county": "San Luis Obispo Co."
+  },
+  {
+    "slug": "woodside",
+    "name": "Woodside",
+    "zip": "94062",
+    "county": "San Mateo Co."
+  },
+  {
+    "slug": "woodville",
+    "name": "Woodville",
+    "zip": "93274",
+    "county": "Tulare Co."
+  },
+  {
+    "slug": "wrightwood",
+    "name": "Wrightwood",
+    "zip": "92397",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "yermo",
+    "name": "Yermo",
+    "zip": "92398",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "yorba-linda",
+    "name": "Yorba Linda",
+    "zip": "92886",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "yosemite-lakes",
+    "name": "Yosemite Lakes",
+    "zip": "93614",
+    "county": "Madera Co."
+  },
+  {
+    "slug": "yosemite-valley",
+    "name": "Yosemite Valley",
+    "zip": "95389",
+    "county": "Mariposa Co."
+  },
+  {
+    "slug": "yountville",
+    "name": "Yountville",
+    "zip": "94599",
+    "county": "Napa Co."
+  },
+  {
+    "slug": "yreka",
+    "name": "Yreka",
+    "zip": "96097",
+    "county": "Siskiyou Co."
+  },
+  {
+    "slug": "yuba-city",
+    "name": "Yuba City",
+    "zip": "95991",
+    "county": "Sutter Co."
+  },
+  {
+    "slug": "yucaipa",
+    "name": "Yucaipa",
+    "zip": "92399",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "yucca-valley",
+    "name": "Yucca Valley",
+    "zip": "92284",
+    "county": "San Bernardino Co."
+  },
+  {
+    "slug": "zayante",
+    "name": "Zayante",
+    "zip": "95018",
+    "county": "Santa Cruz Co."
+  }
+]

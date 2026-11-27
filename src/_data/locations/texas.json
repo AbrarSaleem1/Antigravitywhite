@@ -1,0 +1,7610 @@
+[
+  {
+    "slug": "abernathy",
+    "name": "Abernathy",
+    "zip": "79311",
+    "county": "Hale Co."
+  },
+  {
+    "slug": "abilene",
+    "name": "Abilene",
+    "zip": "79607",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "abram",
+    "name": "Abram",
+    "zip": "78572",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "addison",
+    "name": "Addison",
+    "zip": "75254",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "agua-dulce",
+    "name": "Agua Dulce",
+    "zip": "79928",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "alamo",
+    "name": "Alamo",
+    "zip": "78516",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "alamo-heights",
+    "name": "Alamo Heights",
+    "zip": "78209",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "alba",
+    "name": "Alba",
+    "zip": "75410",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "76430",
+    "county": "Shackelford Co."
+  },
+  {
+    "slug": "aldine",
+    "name": "Aldine",
+    "zip": "77060",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "aledo",
+    "name": "Aledo",
+    "zip": "76008",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "alice",
+    "name": "Alice",
+    "zip": "78332",
+    "county": "Jim Wells Co."
+  },
+  {
+    "slug": "allen",
+    "name": "Allen",
+    "zip": "75002",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "alpine",
+    "name": "Alpine",
+    "zip": "79830",
+    "county": "Brewster Co."
+  },
+  {
+    "slug": "alto",
+    "name": "Alto",
+    "zip": "75925",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "alton",
+    "name": "Alton",
+    "zip": "78573",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "alvarado",
+    "name": "Alvarado",
+    "zip": "76009",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "alvin",
+    "name": "Alvin",
+    "zip": "77511",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "alvord",
+    "name": "Alvord",
+    "zip": "76225",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "amarillo",
+    "name": "Amarillo",
+    "zip": "79121",
+    "county": "Potter Co."
+  },
+  {
+    "slug": "ames",
+    "name": "Ames",
+    "zip": "77575",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "amherst",
+    "name": "Amherst",
+    "zip": "79312",
+    "county": "Lamb Co."
+  },
+  {
+    "slug": "anahuac",
+    "name": "Anahuac",
+    "zip": "77514",
+    "county": "Chambers Co."
+  },
+  {
+    "slug": "andrews",
+    "name": "Andrews",
+    "zip": "79714",
+    "county": "Andrews Co."
+  },
+  {
+    "slug": "angleton",
+    "name": "Angleton",
+    "zip": "77515",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "anna",
+    "name": "Anna",
+    "zip": "75409",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "annetta",
+    "name": "Annetta",
+    "zip": "76008",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "annetta-north",
+    "name": "Annetta North",
+    "zip": "76008",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "annetta-south",
+    "name": "Annetta South",
+    "zip": "76008",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "anson",
+    "name": "Anson",
+    "zip": "79501",
+    "county": "Jones Co."
+  },
+  {
+    "slug": "anthony",
+    "name": "Anthony",
+    "zip": "79821",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "anton",
+    "name": "Anton",
+    "zip": "79313",
+    "county": "Hockley Co."
+  },
+  {
+    "slug": "aransas-pass",
+    "name": "Aransas Pass",
+    "zip": "78373",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "archer-city",
+    "name": "Archer City",
+    "zip": "76351",
+    "county": "Archer Co."
+  },
+  {
+    "slug": "arcola",
+    "name": "Arcola",
+    "zip": "77545",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "argyle",
+    "name": "Argyle",
+    "zip": "76226",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "76011",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "arp",
+    "name": "Arp",
+    "zip": "75750",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "arroyo-colorado-estates",
+    "name": "Arroyo Colorado Estates",
+    "zip": "78586",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "asherton",
+    "name": "Asherton",
+    "zip": "78827",
+    "county": "Dimmit Co."
+  },
+  {
+    "slug": "aspermont",
+    "name": "Aspermont",
+    "zip": "79502",
+    "county": "Stonewall Co."
+  },
+  {
+    "slug": "atascocita",
+    "name": "Atascocita",
+    "zip": "77346",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "zip": "75751",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "atlanta",
+    "name": "Atlanta",
+    "zip": "75551",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "aubrey",
+    "name": "Aubrey",
+    "zip": "76227",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "zip": "76078",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "austin",
+    "name": "Austin",
+    "zip": "78749",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "avery",
+    "name": "Avery",
+    "zip": "75554",
+    "county": "Red River Co."
+  },
+  {
+    "slug": "azle",
+    "name": "Azle",
+    "zip": "76020",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "bacliff",
+    "name": "Bacliff",
+    "zip": "77518",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "baileys-prairie",
+    "name": "Bailey's Prairie",
+    "zip": "77515",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "baird",
+    "name": "Baird",
+    "zip": "79504",
+    "county": "Callahan Co."
+  },
+  {
+    "slug": "balch-springs",
+    "name": "Balch Springs",
+    "zip": "75180",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "balcones-heights",
+    "name": "Balcones Heights",
+    "zip": "78201",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "ballinger",
+    "name": "Ballinger",
+    "zip": "76821",
+    "county": "Runnels Co."
+  },
+  {
+    "slug": "bangs",
+    "name": "Bangs",
+    "zip": "76823",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "bardwell",
+    "name": "Bardwell",
+    "zip": "75101",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "barrett",
+    "name": "Barrett",
+    "zip": "77532",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "bartlett",
+    "name": "Bartlett",
+    "zip": "76511",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "barton-creek",
+    "name": "Barton Creek",
+    "zip": "78735",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "bartonville",
+    "name": "Bartonville",
+    "zip": "76226",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "bastrop",
+    "name": "Bastrop",
+    "zip": "78602",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "batesville",
+    "name": "Batesville",
+    "zip": "78829",
+    "county": "Zavala Co."
+  },
+  {
+    "slug": "bay-city",
+    "name": "Bay City",
+    "zip": "77414",
+    "county": "Matagorda Co."
+  },
+  {
+    "slug": "bayou-vista",
+    "name": "Bayou Vista",
+    "zip": "77563",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "baytown",
+    "name": "Baytown",
+    "zip": "77520",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "bayview",
+    "name": "Bayview",
+    "zip": "78566",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "beach-city",
+    "name": "Beach City",
+    "zip": "77523",
+    "county": "Chambers Co."
+  },
+  {
+    "slug": "bear-creek-ranch",
+    "name": "Bear Creek Ranch",
+    "zip": "75146",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "beasley",
+    "name": "Beasley",
+    "zip": "77417",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "beaumont",
+    "name": "Beaumont",
+    "zip": "77708",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "beauxart-gardens",
+    "name": "Beauxart Gardens",
+    "zip": "77705",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "beaver-creek",
+    "name": "Beaver Creek",
+    "zip": "77836",
+    "county": "Burleson Co."
+  },
+  {
+    "slug": "beckville",
+    "name": "Beckville",
+    "zip": "75631",
+    "county": "Panola Co."
+  },
+  {
+    "slug": "bedford",
+    "name": "Bedford",
+    "zip": "76022",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "bee-cave",
+    "name": "Bee Cave",
+    "zip": "78738",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "beeville",
+    "name": "Beeville",
+    "zip": "78102",
+    "county": "Bee Co."
+  },
+  {
+    "slug": "bellaire",
+    "name": "Bellaire",
+    "zip": "77401",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "bellmead",
+    "name": "Bellmead",
+    "zip": "76705",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "bells",
+    "name": "Bells",
+    "zip": "75414",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "bellville",
+    "name": "Bellville",
+    "zip": "77418",
+    "county": "Austin Co."
+  },
+  {
+    "slug": "belterra",
+    "name": "Belterra",
+    "zip": "78737",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "belton",
+    "name": "Belton",
+    "zip": "76513",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "ben-bolt",
+    "name": "Ben Bolt",
+    "zip": "78342",
+    "county": "Jim Wells Co."
+  },
+  {
+    "slug": "ben-wheeler",
+    "name": "Ben Wheeler",
+    "zip": "75754",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "benavides",
+    "name": "Benavides",
+    "zip": "78341",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "benbrook",
+    "name": "Benbrook",
+    "zip": "76116",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "berryville",
+    "name": "Berryville",
+    "zip": "75763",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "bertram",
+    "name": "Bertram",
+    "zip": "78605",
+    "county": "Burnet Co."
+  },
+  {
+    "slug": "beverly-hills",
+    "name": "Beverly Hills",
+    "zip": "76711",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "bevil-oaks",
+    "name": "Bevil Oaks",
+    "zip": "77713",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "big-lake",
+    "name": "Big Lake",
+    "zip": "76932",
+    "county": "Reagan Co."
+  },
+  {
+    "slug": "big-sandy",
+    "name": "Big Sandy",
+    "zip": "75755",
+    "county": "Upshur Co."
+  },
+  {
+    "slug": "big-spring",
+    "name": "Big Spring",
+    "zip": "79720",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "big-thicket-lake-estates",
+    "name": "Big Thicket Lake Estates",
+    "zip": "77351",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "big-wells",
+    "name": "Big Wells",
+    "zip": "78830",
+    "county": "Dimmit Co."
+  },
+  {
+    "slug": "bigfoot",
+    "name": "Bigfoot",
+    "zip": "78016",
+    "county": "Frio Co."
+  },
+  {
+    "slug": "bishop",
+    "name": "Bishop",
+    "zip": "78343",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "blanco",
+    "name": "Blanco",
+    "zip": "78606",
+    "county": "Blanco Co."
+  },
+  {
+    "slug": "blooming-grove",
+    "name": "Blooming Grove",
+    "zip": "76626",
+    "county": "Navarro Co."
+  },
+  {
+    "slug": "bloomington",
+    "name": "Bloomington",
+    "zip": "77951",
+    "county": "Victoria Co."
+  },
+  {
+    "slug": "blossom",
+    "name": "Blossom",
+    "zip": "75416",
+    "county": "Lamar Co."
+  },
+  {
+    "slug": "blue-berry-hill",
+    "name": "Blue Berry Hill",
+    "zip": "78102",
+    "county": "Bee Co."
+  },
+  {
+    "slug": "blue-mound",
+    "name": "Blue Mound",
+    "zip": "76131",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "blue-ridge",
+    "name": "Blue Ridge",
+    "zip": "75424",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "blum",
+    "name": "Blum",
+    "zip": "76627",
+    "county": "Hill Co."
+  },
+  {
+    "slug": "boerne",
+    "name": "Boerne",
+    "zip": "78006",
+    "county": "Kendall Co."
+  },
+  {
+    "slug": "bogata",
+    "name": "Bogata",
+    "zip": "75417",
+    "county": "Red River Co."
+  },
+  {
+    "slug": "boling",
+    "name": "Boling",
+    "zip": "77420",
+    "county": "Wharton Co."
+  },
+  {
+    "slug": "bolivar-peninsula",
+    "name": "Bolivar Peninsula",
+    "zip": "77650",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "bonham",
+    "name": "Bonham",
+    "zip": "75418",
+    "county": "Fannin Co."
+  },
+  {
+    "slug": "booker",
+    "name": "Booker",
+    "zip": "79005",
+    "county": "Lipscomb Co."
+  },
+  {
+    "slug": "borger",
+    "name": "Borger",
+    "zip": "79007",
+    "county": "Hutchinson Co."
+  },
+  {
+    "slug": "bovina",
+    "name": "Bovina",
+    "zip": "79009",
+    "county": "Parmer Co."
+  },
+  {
+    "slug": "bowie",
+    "name": "Bowie",
+    "zip": "76230",
+    "county": "Montague Co."
+  },
+  {
+    "slug": "boyd",
+    "name": "Boyd",
+    "zip": "76023",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "brackettville",
+    "name": "Brackettville",
+    "zip": "78832",
+    "county": "Kinney Co."
+  },
+  {
+    "slug": "brady",
+    "name": "Brady",
+    "zip": "76825",
+    "county": "McCulloch Co."
+  },
+  {
+    "slug": "brazoria",
+    "name": "Brazoria",
+    "zip": "77422",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "brazos-country",
+    "name": "Brazos Country",
+    "zip": "77474",
+    "county": "Austin Co."
+  },
+  {
+    "slug": "breckenridge",
+    "name": "Breckenridge",
+    "zip": "76424",
+    "county": "Stephens Co."
+  },
+  {
+    "slug": "bremond",
+    "name": "Bremond",
+    "zip": "76629",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "brenham",
+    "name": "Brenham",
+    "zip": "77833",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "briar",
+    "name": "Briar",
+    "zip": "76023",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "briarcliff",
+    "name": "Briarcliff",
+    "zip": "78669",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "briaroaks",
+    "name": "Briaroaks",
+    "zip": "76028",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "bridge-city",
+    "name": "Bridge City",
+    "zip": "77611",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "76426",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "bristol",
+    "name": "Bristol",
+    "zip": "75119",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "bronte",
+    "name": "Bronte",
+    "zip": "76933",
+    "county": "Coke Co."
+  },
+  {
+    "slug": "brookshire",
+    "name": "Brookshire",
+    "zip": "77423",
+    "county": "Waller Co."
+  },
+  {
+    "slug": "brookside-village",
+    "name": "Brookside Village",
+    "zip": "77581",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "brownfield",
+    "name": "Brownfield",
+    "zip": "79316",
+    "county": "Terry Co."
+  },
+  {
+    "slug": "brownsboro",
+    "name": "Brownsboro",
+    "zip": "75756",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "78521",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "brownwood",
+    "name": "Brownwood",
+    "zip": "76801",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "bruceville-eddy",
+    "name": "Bruceville-Eddy",
+    "zip": "76524",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "brushy-creek",
+    "name": "Brushy Creek",
+    "zip": "78681",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "bryan",
+    "name": "Bryan",
+    "zip": "77808",
+    "county": "Brazos Co."
+  },
+  {
+    "slug": "bryson",
+    "name": "Bryson",
+    "zip": "76427",
+    "county": "Jack Co."
+  },
+  {
+    "slug": "buchanan-dam",
+    "name": "Buchanan Dam",
+    "zip": "78609",
+    "county": "Llano Co."
+  },
+  {
+    "slug": "buchanan-lake-village",
+    "name": "Buchanan Lake Village",
+    "zip": "78672",
+    "county": "Llano Co."
+  },
+  {
+    "slug": "buckholts",
+    "name": "Buckholts",
+    "zip": "76518",
+    "county": "Milam Co."
+  },
+  {
+    "slug": "buda",
+    "name": "Buda",
+    "zip": "78610",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "zip": "75831",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "buffalo-gap",
+    "name": "Buffalo Gap",
+    "zip": "79508",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "buffalo-springs",
+    "name": "Buffalo Springs",
+    "zip": "79404",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "bullard",
+    "name": "Bullard",
+    "zip": "75757",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "bulverde",
+    "name": "Bulverde",
+    "zip": "78163",
+    "county": "Comal Co."
+  },
+  {
+    "slug": "buna",
+    "name": "Buna",
+    "zip": "77612",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "bunker-hill-village",
+    "name": "Bunker Hill Village",
+    "zip": "77024",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "burkburnett",
+    "name": "Burkburnett",
+    "zip": "76354",
+    "county": "Wichita Co."
+  },
+  {
+    "slug": "burke",
+    "name": "Burke",
+    "zip": "75941",
+    "county": "Angelina Co."
+  },
+  {
+    "slug": "burleson",
+    "name": "Burleson",
+    "zip": "76028",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "burnet",
+    "name": "Burnet",
+    "zip": "78611",
+    "county": "Burnet Co."
+  },
+  {
+    "slug": "bushland",
+    "name": "Bushland",
+    "zip": "79124",
+    "county": "Potter Co."
+  },
+  {
+    "slug": "cactus",
+    "name": "Cactus",
+    "zip": "79013",
+    "county": "Moore Co."
+  },
+  {
+    "slug": "caddo-mills",
+    "name": "Caddo Mills",
+    "zip": "75135",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "caldwell",
+    "name": "Caldwell",
+    "zip": "77836",
+    "county": "Burleson Co."
+  },
+  {
+    "slug": "callender-lake",
+    "name": "Callender Lake",
+    "zip": "75778",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "calvert",
+    "name": "Calvert",
+    "zip": "77837",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "cameron",
+    "name": "Cameron",
+    "zip": "76520",
+    "county": "Milam Co."
+  },
+  {
+    "slug": "cameron-park",
+    "name": "Cameron Park",
+    "zip": "78526",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "camp-swift",
+    "name": "Camp Swift",
+    "zip": "78602",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "camp-wood",
+    "name": "Camp Wood",
+    "zip": "78833",
+    "county": "Real Co."
+  },
+  {
+    "slug": "campbell",
+    "name": "Campbell",
+    "zip": "75422",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "canadian",
+    "name": "Canadian",
+    "zip": "79014",
+    "county": "Hemphill Co."
+  },
+  {
+    "slug": "canton",
+    "name": "Canton",
+    "zip": "75103",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "canutillo",
+    "name": "Canutillo",
+    "zip": "79835",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "canyon",
+    "name": "Canyon",
+    "zip": "79016",
+    "county": "Randall Co."
+  },
+  {
+    "slug": "canyon-creek",
+    "name": "Canyon Creek",
+    "zip": "76048",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "canyon-lake",
+    "name": "Canyon Lake",
+    "zip": "78623",
+    "county": "Comal Co."
+  },
+  {
+    "slug": "carlsbad",
+    "name": "Carlsbad",
+    "zip": "76934",
+    "county": "Tom Green Co."
+  },
+  {
+    "slug": "carrizo-hill",
+    "name": "Carrizo Hill",
+    "zip": "78834",
+    "county": "Dimmit Co."
+  },
+  {
+    "slug": "carrizo-springs",
+    "name": "Carrizo Springs",
+    "zip": "78834",
+    "county": "Dimmit Co."
+  },
+  {
+    "slug": "carrollton",
+    "name": "Carrollton",
+    "zip": "75007",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "carter",
+    "name": "Carter",
+    "zip": "76085",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "carthage",
+    "name": "Carthage",
+    "zip": "75633",
+    "county": "Panola Co."
+  },
+  {
+    "slug": "castle-hills",
+    "name": "Castle Hills",
+    "zip": "78213",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "castroville",
+    "name": "Castroville",
+    "zip": "78009",
+    "county": "Medina Co."
+  },
+  {
+    "slug": "cedar-creek",
+    "name": "Cedar Creek",
+    "zip": "78612",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "cedar-hill",
+    "name": "Cedar Hill",
+    "zip": "75104",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "cedar-park",
+    "name": "Cedar Park",
+    "zip": "78613",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "celeste",
+    "name": "Celeste",
+    "zip": "75423",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "celina",
+    "name": "Celina",
+    "zip": "75009",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "center",
+    "name": "Center",
+    "zip": "75935",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "center-point",
+    "name": "Center Point",
+    "zip": "78010",
+    "county": "Kerr Co."
+  },
+  {
+    "slug": "centerville",
+    "name": "Centerville",
+    "zip": "75833",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "central-gardens",
+    "name": "Central Gardens",
+    "zip": "77627",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "csar-chvez",
+    "name": "César Chávez",
+    "zip": "78542",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "chandler",
+    "name": "Chandler",
+    "zip": "75758",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "channelview",
+    "name": "Channelview",
+    "zip": "77530",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "charlotte",
+    "name": "Charlotte",
+    "zip": "78011",
+    "county": "Atascosa Co."
+  },
+  {
+    "slug": "chico",
+    "name": "Chico",
+    "zip": "76431",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "childress",
+    "name": "Childress",
+    "zip": "79201",
+    "county": "Childress Co."
+  },
+  {
+    "slug": "chillicothe",
+    "name": "Chillicothe",
+    "zip": "79225",
+    "county": "Hardeman Co."
+  },
+  {
+    "slug": "chilton",
+    "name": "Chilton",
+    "zip": "76632",
+    "county": "Falls Co."
+  },
+  {
+    "slug": "china",
+    "name": "China",
+    "zip": "77613",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "china-grove",
+    "name": "China Grove",
+    "zip": "78263",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "china-spring",
+    "name": "China Spring",
+    "zip": "76633",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "chireno",
+    "name": "Chireno",
+    "zip": "75937",
+    "county": "Nacogdoches Co."
+  },
+  {
+    "slug": "cibolo",
+    "name": "Cibolo",
+    "zip": "78124",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "cienegas-terrace",
+    "name": "Cienegas Terrace",
+    "zip": "78840",
+    "county": "Val Verde Co."
+  },
+  {
+    "slug": "cinco-ranch",
+    "name": "Cinco Ranch",
+    "zip": "77494",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "circle-d-kc-estates",
+    "name": "Circle D-KC Estates",
+    "zip": "78659",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "cisco",
+    "name": "Cisco",
+    "zip": "76437",
+    "county": "Eastland Co."
+  },
+  {
+    "slug": "citrus-city",
+    "name": "Citrus City",
+    "zip": "78574",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "clarendon",
+    "name": "Clarendon",
+    "zip": "79226",
+    "county": "Donley Co."
+  },
+  {
+    "slug": "clarksville",
+    "name": "Clarksville",
+    "zip": "75426",
+    "county": "Red River Co."
+  },
+  {
+    "slug": "clarksville-city",
+    "name": "Clarksville City",
+    "zip": "75604",
+    "county": "Gregg Co."
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "zip": "79019",
+    "county": "Armstrong Co."
+  },
+  {
+    "slug": "clear-lake-shores",
+    "name": "Clear Lake Shores",
+    "zip": "77565",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "cleburne",
+    "name": "Cleburne",
+    "zip": "76033",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "77327",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "clifton",
+    "name": "Clifton",
+    "zip": "76634",
+    "county": "Bosque Co."
+  },
+  {
+    "slug": "clint",
+    "name": "Clint",
+    "zip": "79836",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "cloverleaf",
+    "name": "Cloverleaf",
+    "zip": "77015",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "clute",
+    "name": "Clute",
+    "zip": "77531",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "clyde",
+    "name": "Clyde",
+    "zip": "79510",
+    "county": "Callahan Co."
+  },
+  {
+    "slug": "coahoma",
+    "name": "Coahoma",
+    "zip": "79720",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "cockrell-hill",
+    "name": "Cockrell Hill",
+    "zip": "75211",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "coldspring",
+    "name": "Coldspring",
+    "zip": "77331",
+    "county": "San Jacinto Co."
+  },
+  {
+    "slug": "coleman",
+    "name": "Coleman",
+    "zip": "76834",
+    "county": "Coleman Co."
+  },
+  {
+    "slug": "college-station",
+    "name": "College Station",
+    "zip": "77843",
+    "county": "Brazos Co."
+  },
+  {
+    "slug": "colleyville",
+    "name": "Colleyville",
+    "zip": "76034",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "collinsville",
+    "name": "Collinsville",
+    "zip": "76233",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "colmesneil",
+    "name": "Colmesneil",
+    "zip": "75938",
+    "county": "Tyler Co."
+  },
+  {
+    "slug": "colorado-city",
+    "name": "Colorado City",
+    "zip": "79512",
+    "county": "Mitchell Co."
+  },
+  {
+    "slug": "columbus",
+    "name": "Columbus",
+    "zip": "78934",
+    "county": "Colorado Co."
+  },
+  {
+    "slug": "comanche",
+    "name": "Comanche",
+    "zip": "76442",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "combes",
+    "name": "Combes",
+    "zip": "78550",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "combine",
+    "name": "Combine",
+    "zip": "75159",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "comfort",
+    "name": "Comfort",
+    "zip": "78013",
+    "county": "Kendall Co."
+  },
+  {
+    "slug": "commerce",
+    "name": "Commerce",
+    "zip": "75428",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "como",
+    "name": "Como",
+    "zip": "75431",
+    "county": "Hopkins Co."
+  },
+  {
+    "slug": "conroe",
+    "name": "Conroe",
+    "zip": "77384",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "converse",
+    "name": "Converse",
+    "zip": "78109",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "coolidge",
+    "name": "Coolidge",
+    "zip": "76635",
+    "county": "Limestone Co."
+  },
+  {
+    "slug": "cooper",
+    "name": "Cooper",
+    "zip": "75432",
+    "county": "Delta Co."
+  },
+  {
+    "slug": "coppell",
+    "name": "Coppell",
+    "zip": "75019",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "copper-canyon",
+    "name": "Copper Canyon",
+    "zip": "76226",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "copperas-cove",
+    "name": "Copperas Cove",
+    "zip": "76522",
+    "county": "Coryell Co."
+  },
+  {
+    "slug": "corinth",
+    "name": "Corinth",
+    "zip": "76208",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "corpus-christi",
+    "name": "Corpus Christi",
+    "zip": "78373",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "corrigan",
+    "name": "Corrigan",
+    "zip": "75939",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "corsicana",
+    "name": "Corsicana",
+    "zip": "75110",
+    "county": "Navarro Co."
+  },
+  {
+    "slug": "cottonwood-shores",
+    "name": "Cottonwood Shores",
+    "zip": "78657",
+    "county": "Burnet Co."
+  },
+  {
+    "slug": "cotulla",
+    "name": "Cotulla",
+    "zip": "78014",
+    "county": "La Salle Co."
+  },
+  {
+    "slug": "coupland",
+    "name": "Coupland",
+    "zip": "78615",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "coyote-acres",
+    "name": "Coyote Acres",
+    "zip": "78332",
+    "county": "Jim Wells Co."
+  },
+  {
+    "slug": "crandall",
+    "name": "Crandall",
+    "zip": "75114",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "crane",
+    "name": "Crane",
+    "zip": "79731",
+    "county": "Crane Co."
+  },
+  {
+    "slug": "crawford",
+    "name": "Crawford",
+    "zip": "76638",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "cresson",
+    "name": "Cresson",
+    "zip": "76049",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "crockett",
+    "name": "Crockett",
+    "zip": "75835",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "crosby",
+    "name": "Crosby",
+    "zip": "77532",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "crosbyton",
+    "name": "Crosbyton",
+    "zip": "79322",
+    "county": "Crosby Co."
+  },
+  {
+    "slug": "cross-mountain",
+    "name": "Cross Mountain",
+    "zip": "78256",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "cross-plains",
+    "name": "Cross Plains",
+    "zip": "76443",
+    "county": "Callahan Co."
+  },
+  {
+    "slug": "cross-roads",
+    "name": "Cross Roads",
+    "zip": "76227",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "cross-timber",
+    "name": "Cross Timber",
+    "zip": "76028",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "crowell",
+    "name": "Crowell",
+    "zip": "79227",
+    "county": "Foard Co."
+  },
+  {
+    "slug": "crowley",
+    "name": "Crowley",
+    "zip": "76036",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "crystal-city",
+    "name": "Crystal City",
+    "zip": "78839",
+    "county": "Zavala Co."
+  },
+  {
+    "slug": "cuero",
+    "name": "Cuero",
+    "zip": "77954",
+    "county": "DeWitt Co."
+  },
+  {
+    "slug": "cumby",
+    "name": "Cumby",
+    "zip": "75433",
+    "county": "Hopkins Co."
+  },
+  {
+    "slug": "cumings",
+    "name": "Cumings",
+    "zip": "77471",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "cushing",
+    "name": "Cushing",
+    "zip": "75760",
+    "county": "Nacogdoches Co."
+  },
+  {
+    "slug": "cut-and-shoot",
+    "name": "Cut and Shoot",
+    "zip": "77303",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "dhanis",
+    "name": "D'Hanis",
+    "zip": "78861",
+    "county": "Medina Co."
+  },
+  {
+    "slug": "daingerfield",
+    "name": "Daingerfield",
+    "zip": "75638",
+    "county": "Morris Co."
+  },
+  {
+    "slug": "daisetta",
+    "name": "Daisetta",
+    "zip": "77533",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "dalhart",
+    "name": "Dalhart",
+    "zip": "79022",
+    "county": "Dallam Co."
+  },
+  {
+    "slug": "dallas",
+    "name": "Dallas",
+    "zip": "75098",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "dalworthington-gardens",
+    "name": "Dalworthington Gardens",
+    "zip": "76016",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "danbury",
+    "name": "Danbury",
+    "zip": "77534",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "dawson",
+    "name": "Dawson",
+    "zip": "76639",
+    "county": "Navarro Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "77535",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "de-kalb",
+    "name": "De Kalb",
+    "zip": "75559",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "de-leon",
+    "name": "De Leon",
+    "zip": "76444",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "decatur",
+    "name": "Decatur",
+    "zip": "76234",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "decordova",
+    "name": "DeCordova",
+    "zip": "76049",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "deer-park",
+    "name": "Deer Park",
+    "zip": "77571",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "deerwood",
+    "name": "Deerwood",
+    "zip": "77306",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "del-rio",
+    "name": "Del Rio",
+    "zip": "78840",
+    "county": "Val Verde Co."
+  },
+  {
+    "slug": "denison",
+    "name": "Denison",
+    "zip": "75020",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "dennis",
+    "name": "Dennis",
+    "zip": "76087",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "denton",
+    "name": "Denton",
+    "zip": "76207",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "denver-city",
+    "name": "Denver City",
+    "zip": "79323",
+    "county": "Yoakum Co."
+  },
+  {
+    "slug": "deport",
+    "name": "Deport",
+    "zip": "75435",
+    "county": "Lamar Co."
+  },
+  {
+    "slug": "desoto",
+    "name": "DeSoto",
+    "zip": "75115",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "detroit",
+    "name": "Detroit",
+    "zip": "75436",
+    "county": "Red River Co."
+  },
+  {
+    "slug": "devine",
+    "name": "Devine",
+    "zip": "78016",
+    "county": "Medina Co."
+  },
+  {
+    "slug": "deweyville",
+    "name": "Deweyville",
+    "zip": "77614",
+    "county": "Newton Co."
+  },
+  {
+    "slug": "diboll",
+    "name": "Diboll",
+    "zip": "75941",
+    "county": "Angelina Co."
+  },
+  {
+    "slug": "dickinson",
+    "name": "Dickinson",
+    "zip": "77539",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "dilley",
+    "name": "Dilley",
+    "zip": "78017",
+    "county": "Frio Co."
+  },
+  {
+    "slug": "dimmitt",
+    "name": "Dimmitt",
+    "zip": "79027",
+    "county": "Castro Co."
+  },
+  {
+    "slug": "doffing",
+    "name": "Doffing",
+    "zip": "78574",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "donna",
+    "name": "Donna",
+    "zip": "78537",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "doolittle",
+    "name": "Doolittle",
+    "zip": "78542",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "double-horn",
+    "name": "Double Horn",
+    "zip": "78669",
+    "county": "Burnet Co."
+  },
+  {
+    "slug": "double-oak",
+    "name": "Double Oak",
+    "zip": "75077",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "dripping-springs",
+    "name": "Dripping Springs",
+    "zip": "78620",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "driscoll",
+    "name": "Driscoll",
+    "zip": "78351",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "dublin",
+    "name": "Dublin",
+    "zip": "76446",
+    "county": "Erath Co."
+  },
+  {
+    "slug": "dumas",
+    "name": "Dumas",
+    "zip": "79029",
+    "county": "Moore Co."
+  },
+  {
+    "slug": "duncanville",
+    "name": "Duncanville",
+    "zip": "75116",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "eagle-lake",
+    "name": "Eagle Lake",
+    "zip": "77434",
+    "county": "Colorado Co."
+  },
+  {
+    "slug": "eagle-pass",
+    "name": "Eagle Pass",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "early",
+    "name": "Early",
+    "zip": "76802",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "earth",
+    "name": "Earth",
+    "zip": "79031",
+    "county": "Lamb Co."
+  },
+  {
+    "slug": "east-alto-bonito",
+    "name": "East Alto Bonito",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "east-bernard",
+    "name": "East Bernard",
+    "zip": "77435",
+    "county": "Wharton Co."
+  },
+  {
+    "slug": "east-mountain",
+    "name": "East Mountain",
+    "zip": "75604",
+    "county": "Upshur Co."
+  },
+  {
+    "slug": "east-tawakoni",
+    "name": "East Tawakoni",
+    "zip": "75453",
+    "county": "Rains Co."
+  },
+  {
+    "slug": "eastland",
+    "name": "Eastland",
+    "zip": "76448",
+    "county": "Eastland Co."
+  },
+  {
+    "slug": "ector",
+    "name": "Ector",
+    "zip": "75439",
+    "county": "Fannin Co."
+  },
+  {
+    "slug": "edcouch",
+    "name": "Edcouch",
+    "zip": "78538",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "eden",
+    "name": "Eden",
+    "zip": "76837",
+    "county": "Concho Co."
+  },
+  {
+    "slug": "edgecliff-village",
+    "name": "Edgecliff Village",
+    "zip": "76134",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "edgewood",
+    "name": "Edgewood",
+    "zip": "75117",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "edinburg",
+    "name": "Edinburg",
+    "zip": "78539",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "edna",
+    "name": "Edna",
+    "zip": "77957",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "eidson-road",
+    "name": "Eidson Road",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "el-campo",
+    "name": "El Campo",
+    "zip": "77437",
+    "county": "Wharton Co."
+  },
+  {
+    "slug": "el-cenizo",
+    "name": "El Cenizo",
+    "zip": "78046",
+    "county": "Webb Co."
+  },
+  {
+    "slug": "el-lago",
+    "name": "El Lago",
+    "zip": "77586",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "el-paso",
+    "name": "El Paso",
+    "zip": "79901",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "el-refugio",
+    "name": "El Refugio",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "eldorado",
+    "name": "Eldorado",
+    "zip": "76936",
+    "county": "Schleicher Co."
+  },
+  {
+    "slug": "electra",
+    "name": "Electra",
+    "zip": "76360",
+    "county": "Wichita Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "78621",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "elkhart",
+    "name": "Elkhart",
+    "zip": "75839",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "elm-creek",
+    "name": "Elm Creek",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "elmendorf",
+    "name": "Elmendorf",
+    "zip": "78112",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "elmo",
+    "name": "Elmo",
+    "zip": "75161",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "elsa",
+    "name": "Elsa",
+    "zip": "78543",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "emerald-bay",
+    "name": "Emerald Bay",
+    "zip": "75757",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "emory",
+    "name": "Emory",
+    "zip": "75440",
+    "county": "Rains Co."
+  },
+  {
+    "slug": "encantada-ranchito-el-calaboz",
+    "name": "Encantada-Ranchito-El Calaboz",
+    "zip": "78586",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "encinal",
+    "name": "Encinal",
+    "zip": "78019",
+    "county": "La Salle Co."
+  },
+  {
+    "slug": "ennis",
+    "name": "Ennis",
+    "zip": "75119",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "escobares",
+    "name": "Escobares",
+    "zip": "78584",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "euless",
+    "name": "Euless",
+    "zip": "76040",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "eustace",
+    "name": "Eustace",
+    "zip": "75124",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "evadale",
+    "name": "Evadale",
+    "zip": "77615",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "evant",
+    "name": "Evant",
+    "zip": "76525",
+    "county": "Coryell Co."
+  },
+  {
+    "slug": "everman",
+    "name": "Everman",
+    "zip": "76140",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "fabens",
+    "name": "Fabens",
+    "zip": "79838",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "fabrica",
+    "name": "Fabrica",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "fair-oaks-ranch",
+    "name": "Fair Oaks Ranch",
+    "zip": "78015",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "fairchilds",
+    "name": "Fairchilds",
+    "zip": "77461",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "zip": "75840",
+    "county": "Freestone Co."
+  },
+  {
+    "slug": "fairview",
+    "name": "Fairview",
+    "zip": "75069",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "falcon-lake-estates",
+    "name": "Falcon Lake Estates",
+    "zip": "78076",
+    "county": "Zapata Co."
+  },
+  {
+    "slug": "falfurrias",
+    "name": "Falfurrias",
+    "zip": "78355",
+    "county": "Brooks Co."
+  },
+  {
+    "slug": "falls-city",
+    "name": "Falls City",
+    "zip": "78113",
+    "county": "Karnes Co."
+  },
+  {
+    "slug": "fannett",
+    "name": "Fannett",
+    "zip": "77705",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "farmers-branch",
+    "name": "Farmers Branch",
+    "zip": "75234",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "farmersville",
+    "name": "Farmersville",
+    "zip": "75442",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "farwell",
+    "name": "Farwell",
+    "zip": "79325",
+    "county": "Parmer Co."
+  },
+  {
+    "slug": "fate",
+    "name": "Fate",
+    "zip": "75087",
+    "county": "Rockwall Co."
+  },
+  {
+    "slug": "ferris",
+    "name": "Ferris",
+    "zip": "75146",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "fifth-street",
+    "name": "Fifth Street",
+    "zip": "77477",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "flat",
+    "name": "Flat",
+    "zip": "76528",
+    "county": "Coryell Co."
+  },
+  {
+    "slug": "flatonia",
+    "name": "Flatonia",
+    "zip": "78941",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "zip": "76527",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "floresville",
+    "name": "Floresville",
+    "zip": "78114",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "flower-mound",
+    "name": "Flower Mound",
+    "zip": "75022",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "floydada",
+    "name": "Floydada",
+    "zip": "79235",
+    "county": "Floyd Co."
+  },
+  {
+    "slug": "forest-heights",
+    "name": "Forest Heights",
+    "zip": "77632",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "forest-hill",
+    "name": "Forest Hill",
+    "zip": "76140",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "forney",
+    "name": "Forney",
+    "zip": "75126",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "fort-bliss",
+    "name": "Fort Bliss",
+    "zip": "79906",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "fort-clark-springs",
+    "name": "Fort Clark Springs",
+    "zip": "78832",
+    "county": "Kinney Co."
+  },
+  {
+    "slug": "fort-davis",
+    "name": "Fort Davis",
+    "zip": "79734",
+    "county": "Jeff Davis Co."
+  },
+  {
+    "slug": "fort-hancock",
+    "name": "Fort Hancock",
+    "zip": "79839",
+    "county": "Hudspeth Co."
+  },
+  {
+    "slug": "fort-hood",
+    "name": "Fort Hood",
+    "zip": "76544",
+    "county": "Coryell Co."
+  },
+  {
+    "slug": "fort-stockton",
+    "name": "Fort Stockton",
+    "zip": "79735",
+    "county": "Pecos Co."
+  },
+  {
+    "slug": "fort-worth",
+    "name": "Fort Worth",
+    "zip": "76164",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "four-corners",
+    "name": "Four Corners",
+    "zip": "77498",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "77856",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "frankston",
+    "name": "Frankston",
+    "zip": "75763",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "fredericksburg",
+    "name": "Fredericksburg",
+    "zip": "78624",
+    "county": "Gillespie Co."
+  },
+  {
+    "slug": "freeport",
+    "name": "Freeport",
+    "zip": "77541",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "freer",
+    "name": "Freer",
+    "zip": "78357",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "fresno",
+    "name": "Fresno",
+    "zip": "77545",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "friendswood",
+    "name": "Friendswood",
+    "zip": "77546",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "friona",
+    "name": "Friona",
+    "zip": "79035",
+    "county": "Parmer Co."
+  },
+  {
+    "slug": "frisco",
+    "name": "Frisco",
+    "zip": "75034",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "fritch",
+    "name": "Fritch",
+    "zip": "79036",
+    "county": "Hutchinson Co."
+  },
+  {
+    "slug": "frost",
+    "name": "Frost",
+    "zip": "76641",
+    "county": "Navarro Co."
+  },
+  {
+    "slug": "fruitvale",
+    "name": "Fruitvale",
+    "zip": "75127",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "fulshear",
+    "name": "Fulshear",
+    "zip": "77441",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "fulton",
+    "name": "Fulton",
+    "zip": "78358",
+    "county": "Aransas Co."
+  },
+  {
+    "slug": "gainesville",
+    "name": "Gainesville",
+    "zip": "76240",
+    "county": "Cooke Co."
+  },
+  {
+    "slug": "galena-park",
+    "name": "Galena Park",
+    "zip": "77015",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "galveston",
+    "name": "Galveston",
+    "zip": "77551",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "ganado",
+    "name": "Ganado",
+    "zip": "77962",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "garden-ridge",
+    "name": "Garden Ridge",
+    "zip": "78266",
+    "county": "Comal Co."
+  },
+  {
+    "slug": "gardendale",
+    "name": "Gardendale",
+    "zip": "79758",
+    "county": "Ector Co."
+  },
+  {
+    "slug": "garfield",
+    "name": "Garfield",
+    "zip": "78617",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "garland",
+    "name": "Garland",
+    "zip": "75043",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "garrett",
+    "name": "Garrett",
+    "zip": "75119",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "garrison",
+    "name": "Garrison",
+    "zip": "75946",
+    "county": "Nacogdoches Co."
+  },
+  {
+    "slug": "garza-salinas-ii",
+    "name": "Garza-Salinas II",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "gatesville",
+    "name": "Gatesville",
+    "zip": "76528",
+    "county": "Coryell Co."
+  },
+  {
+    "slug": "george-west",
+    "name": "George West",
+    "zip": "78022",
+    "county": "Live Oak Co."
+  },
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "zip": "78633",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "geronimo",
+    "name": "Geronimo",
+    "zip": "78155",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "gholson",
+    "name": "Gholson",
+    "zip": "76705",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "giddings",
+    "name": "Giddings",
+    "zip": "78942",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "gilmer",
+    "name": "Gilmer",
+    "zip": "75645",
+    "county": "Upshur Co."
+  },
+  {
+    "slug": "gladewater",
+    "name": "Gladewater",
+    "zip": "75647",
+    "county": "Gregg Co."
+  },
+  {
+    "slug": "glen-rose",
+    "name": "Glen Rose",
+    "zip": "76043",
+    "county": "Somervell Co."
+  },
+  {
+    "slug": "glenn-heights",
+    "name": "Glenn Heights",
+    "zip": "75154",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "glidden",
+    "name": "Glidden",
+    "zip": "78934",
+    "county": "Colorado Co."
+  },
+  {
+    "slug": "godley",
+    "name": "Godley",
+    "zip": "76044",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "goldthwaite",
+    "name": "Goldthwaite",
+    "zip": "76844",
+    "county": "Mills Co."
+  },
+  {
+    "slug": "goliad",
+    "name": "Goliad",
+    "zip": "77963",
+    "county": "Goliad Co."
+  },
+  {
+    "slug": "golinda",
+    "name": "Golinda",
+    "zip": "76655",
+    "county": "Falls Co."
+  },
+  {
+    "slug": "gonzales",
+    "name": "Gonzales",
+    "zip": "78629",
+    "county": "Gonzales Co."
+  },
+  {
+    "slug": "gordon",
+    "name": "Gordon",
+    "zip": "76453",
+    "county": "Palo Pinto Co."
+  },
+  {
+    "slug": "gorman",
+    "name": "Gorman",
+    "zip": "76454",
+    "county": "Eastland Co."
+  },
+  {
+    "slug": "graford",
+    "name": "Graford",
+    "zip": "76449",
+    "county": "Palo Pinto Co."
+  },
+  {
+    "slug": "graham",
+    "name": "Graham",
+    "zip": "76450",
+    "county": "Young Co."
+  },
+  {
+    "slug": "granbury",
+    "name": "Granbury",
+    "zip": "76048",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "grand-prairie",
+    "name": "Grand Prairie",
+    "zip": "75052",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "grand-saline",
+    "name": "Grand Saline",
+    "zip": "75140",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "grandview",
+    "name": "Grandview",
+    "zip": "76050",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "granger",
+    "name": "Granger",
+    "zip": "76530",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "grangerland",
+    "name": "Grangerland",
+    "zip": "77302",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "granite-shoals",
+    "name": "Granite Shoals",
+    "zip": "78654",
+    "county": "Burnet Co."
+  },
+  {
+    "slug": "grape-creek",
+    "name": "Grape Creek",
+    "zip": "76901",
+    "county": "Tom Green Co."
+  },
+  {
+    "slug": "grapeland",
+    "name": "Grapeland",
+    "zip": "75844",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "grapevine",
+    "name": "Grapevine",
+    "zip": "75261",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "75401",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "gregory",
+    "name": "Gregory",
+    "zip": "78359",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "grey-forest",
+    "name": "Grey Forest",
+    "zip": "78023",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "groesbeck",
+    "name": "Groesbeck",
+    "zip": "76642",
+    "county": "Limestone Co."
+  },
+  {
+    "slug": "groves",
+    "name": "Groves",
+    "zip": "77619",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "groveton",
+    "name": "Groveton",
+    "zip": "75845",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "gruver",
+    "name": "Gruver",
+    "zip": "79040",
+    "county": "Hansford Co."
+  },
+  {
+    "slug": "gun-barrel-city",
+    "name": "Gun Barrel City",
+    "zip": "75156",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "gunter",
+    "name": "Gunter",
+    "zip": "76271",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "gustine",
+    "name": "Gustine",
+    "zip": "76455",
+    "county": "Comanche Co."
+  },
+  {
+    "slug": "hackberry",
+    "name": "Hackberry",
+    "zip": "75036",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "hale-center",
+    "name": "Hale Center",
+    "zip": "79041",
+    "county": "Hale Co."
+  },
+  {
+    "slug": "hallettsville",
+    "name": "Hallettsville",
+    "zip": "77964",
+    "county": "Lavaca Co."
+  },
+  {
+    "slug": "hallsburg",
+    "name": "Hallsburg",
+    "zip": "76682",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "hallsville",
+    "name": "Hallsville",
+    "zip": "75650",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "haltom-city",
+    "name": "Haltom City",
+    "zip": "76137",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "hamilton",
+    "name": "Hamilton",
+    "zip": "76531",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "hamlin",
+    "name": "Hamlin",
+    "zip": "79520",
+    "county": "Jones Co."
+  },
+  {
+    "slug": "hamshire",
+    "name": "Hamshire",
+    "zip": "77622",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "happy",
+    "name": "Happy",
+    "zip": "79042",
+    "county": "Swisher Co."
+  },
+  {
+    "slug": "hardin",
+    "name": "Hardin",
+    "zip": "77575",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "hargill",
+    "name": "Hargill",
+    "zip": "78549",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "harker-heights",
+    "name": "Harker Heights",
+    "zip": "76548",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "harlingen",
+    "name": "Harlingen",
+    "zip": "78550",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "harper",
+    "name": "Harper",
+    "zip": "78631",
+    "county": "Gillespie Co."
+  },
+  {
+    "slug": "hart",
+    "name": "Hart",
+    "zip": "79043",
+    "county": "Castro Co."
+  },
+  {
+    "slug": "haskell",
+    "name": "Haskell",
+    "zip": "79521",
+    "county": "Haskell Co."
+  },
+  {
+    "slug": "haslet",
+    "name": "Haslet",
+    "zip": "76052",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "hawk-cove",
+    "name": "Hawk Cove",
+    "zip": "75474",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "hawkins",
+    "name": "Hawkins",
+    "zip": "75765",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "hearne",
+    "name": "Hearne",
+    "zip": "77859",
+    "county": "Robertson Co."
+  },
+  {
+    "slug": "heartland",
+    "name": "Heartland",
+    "zip": "75114",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "heath",
+    "name": "Heath",
+    "zip": "75032",
+    "county": "Rockwall Co."
+  },
+  {
+    "slug": "hebbronville",
+    "name": "Hebbronville",
+    "zip": "78361",
+    "county": "Jim Hogg Co."
+  },
+  {
+    "slug": "hedwig-village",
+    "name": "Hedwig Village",
+    "zip": "77024",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "heidelberg",
+    "name": "Heidelberg",
+    "zip": "78570",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "helotes",
+    "name": "Helotes",
+    "zip": "78023",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "hemphill",
+    "name": "Hemphill",
+    "zip": "75948",
+    "county": "Sabine Co."
+  },
+  {
+    "slug": "hempstead",
+    "name": "Hempstead",
+    "zip": "77445",
+    "county": "Waller Co."
+  },
+  {
+    "slug": "henderson",
+    "name": "Henderson",
+    "zip": "75652",
+    "county": "Rusk Co."
+  },
+  {
+    "slug": "henrietta",
+    "name": "Henrietta",
+    "zip": "76365",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "hereford",
+    "name": "Hereford",
+    "zip": "79045",
+    "county": "Deaf Smith Co."
+  },
+  {
+    "slug": "hewitt",
+    "name": "Hewitt",
+    "zip": "76643",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "hickory-creek",
+    "name": "Hickory Creek",
+    "zip": "75065",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "hico",
+    "name": "Hico",
+    "zip": "76457",
+    "county": "Hamilton Co."
+  },
+  {
+    "slug": "hidalgo",
+    "name": "Hidalgo",
+    "zip": "78557",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "hideaway",
+    "name": "Hideaway",
+    "zip": "75771",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "highland-park",
+    "name": "Highland Park",
+    "zip": "75205",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "highland-village",
+    "name": "Highland Village",
+    "zip": "75077",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "highlands",
+    "name": "Highlands",
+    "zip": "77562",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "hill-country-village",
+    "name": "Hill Country Village",
+    "zip": "78232",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "hillsboro",
+    "name": "Hillsboro",
+    "zip": "76645",
+    "county": "Hill Co."
+  },
+  {
+    "slug": "hilltop-lakes",
+    "name": "Hilltop Lakes",
+    "zip": "77871",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "hilshire-village",
+    "name": "Hilshire Village",
+    "zip": "77055",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "hitchcock",
+    "name": "Hitchcock",
+    "zip": "77510",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "holiday-lakes",
+    "name": "Holiday Lakes",
+    "zip": "77515",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "holland",
+    "name": "Holland",
+    "zip": "76534",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "holliday",
+    "name": "Holliday",
+    "zip": "76366",
+    "county": "Archer Co."
+  },
+  {
+    "slug": "holly-lake-ranch",
+    "name": "Holly Lake Ranch",
+    "zip": "75765",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "hollywood-park",
+    "name": "Hollywood Park",
+    "zip": "78232",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "homestead-meadows-north",
+    "name": "Homestead Meadows North",
+    "zip": "79938",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "homestead-meadows-south",
+    "name": "Homestead Meadows South",
+    "zip": "79938",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "hondo",
+    "name": "Hondo",
+    "zip": "78861",
+    "county": "Medina Co."
+  },
+  {
+    "slug": "honey-grove",
+    "name": "Honey Grove",
+    "zip": "75446",
+    "county": "Fannin Co."
+  },
+  {
+    "slug": "hooks",
+    "name": "Hooks",
+    "zip": "75561",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "horizon-city",
+    "name": "Horizon City",
+    "zip": "79928",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "hornsby-bend",
+    "name": "Hornsby Bend",
+    "zip": "78725",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "horseshoe-bay",
+    "name": "Horseshoe Bay",
+    "zip": "78657",
+    "county": "Llano Co."
+  },
+  {
+    "slug": "horseshoe-bend",
+    "name": "Horseshoe Bend",
+    "zip": "76087",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "houston",
+    "name": "Houston",
+    "zip": "77069",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "howe",
+    "name": "Howe",
+    "zip": "75459",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "hubbard",
+    "name": "Hubbard",
+    "zip": "76648",
+    "county": "Hill Co."
+  },
+  {
+    "slug": "hudson",
+    "name": "Hudson",
+    "zip": "75904",
+    "county": "Angelina Co."
+  },
+  {
+    "slug": "hudson-bend",
+    "name": "Hudson Bend",
+    "zip": "78734",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "hudson-oaks",
+    "name": "Hudson Oaks",
+    "zip": "76087",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "hughes-springs",
+    "name": "Hughes Springs",
+    "zip": "75656",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "humble",
+    "name": "Humble",
+    "zip": "77338",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "hunters-creek-village",
+    "name": "Hunters Creek Village",
+    "zip": "77024",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "huntington",
+    "name": "Huntington",
+    "zip": "75949",
+    "county": "Angelina Co."
+  },
+  {
+    "slug": "huntsville",
+    "name": "Huntsville",
+    "zip": "77341",
+    "county": "Walker Co."
+  },
+  {
+    "slug": "hurst",
+    "name": "Hurst",
+    "zip": "76054",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "hutchins",
+    "name": "Hutchins",
+    "zip": "75141",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "hutto",
+    "name": "Hutto",
+    "zip": "78634",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "idalou",
+    "name": "Idalou",
+    "zip": "79329",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "indian-hills",
+    "name": "Indian Hills",
+    "zip": "78570",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "indian-lake",
+    "name": "Indian Lake",
+    "zip": "78566",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "indian-springs",
+    "name": "Indian Springs",
+    "zip": "77351",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "inez",
+    "name": "Inez",
+    "zip": "77968",
+    "county": "Victoria Co."
+  },
+  {
+    "slug": "ingleside",
+    "name": "Ingleside",
+    "zip": "78374",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "ingleside-on-the-bay",
+    "name": "Ingleside on the Bay",
+    "zip": "78362",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "ingram",
+    "name": "Ingram",
+    "zip": "78025",
+    "county": "Kerr Co."
+  },
+  {
+    "slug": "iowa-colony",
+    "name": "Iowa Colony",
+    "zip": "77583",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "iowa-park",
+    "name": "Iowa Park",
+    "zip": "76367",
+    "county": "Wichita Co."
+  },
+  {
+    "slug": "iraan",
+    "name": "Iraan",
+    "zip": "79744",
+    "county": "Pecos Co."
+  },
+  {
+    "slug": "irving",
+    "name": "Irving",
+    "zip": "75063",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "italy",
+    "name": "Italy",
+    "zip": "76651",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "itasca",
+    "name": "Itasca",
+    "zip": "76055",
+    "county": "Hill Co."
+  },
+  {
+    "slug": "ivanhoe",
+    "name": "Ivanhoe",
+    "zip": "75979",
+    "county": "Tyler Co."
+  },
+  {
+    "slug": "jacinto-city",
+    "name": "Jacinto City",
+    "zip": "77029",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "jacksboro",
+    "name": "Jacksboro",
+    "zip": "76458",
+    "county": "Jack Co."
+  },
+  {
+    "slug": "jacksonville",
+    "name": "Jacksonville",
+    "zip": "75766",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "jamaica-beach",
+    "name": "Jamaica Beach",
+    "zip": "77554",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "jarrell",
+    "name": "Jarrell",
+    "zip": "76537",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "zip": "75951",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "jefferson",
+    "name": "Jefferson",
+    "zip": "75657",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "jersey-village",
+    "name": "Jersey Village",
+    "zip": "77065",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "jewett",
+    "name": "Jewett",
+    "zip": "75846",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "joaquin",
+    "name": "Joaquin",
+    "zip": "75954",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "johnson-city",
+    "name": "Johnson City",
+    "zip": "78636",
+    "county": "Blanco Co."
+  },
+  {
+    "slug": "jones-creek",
+    "name": "Jones Creek",
+    "zip": "77541",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "jonestown",
+    "name": "Jonestown",
+    "zip": "78641",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "josephine",
+    "name": "Josephine",
+    "zip": "75173",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "joshua",
+    "name": "Joshua",
+    "zip": "76058",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "jourdanton",
+    "name": "Jourdanton",
+    "zip": "78026",
+    "county": "Atascosa Co."
+  },
+  {
+    "slug": "juarez",
+    "name": "Juarez",
+    "zip": "78552",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "junction",
+    "name": "Junction",
+    "zip": "76849",
+    "county": "Kimble Co."
+  },
+  {
+    "slug": "justin",
+    "name": "Justin",
+    "zip": "76247",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "karnes-city",
+    "name": "Karnes City",
+    "zip": "78118",
+    "county": "Karnes Co."
+  },
+  {
+    "slug": "katy",
+    "name": "Katy",
+    "zip": "77493",
+    "county": "Waller Co."
+  },
+  {
+    "slug": "kaufman",
+    "name": "Kaufman",
+    "zip": "75142",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "keene",
+    "name": "Keene",
+    "zip": "76059",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "keller",
+    "name": "Keller",
+    "zip": "76248",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "kemah",
+    "name": "Kemah",
+    "zip": "77565",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "kemp",
+    "name": "Kemp",
+    "zip": "75143",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "kempner",
+    "name": "Kempner",
+    "zip": "76539",
+    "county": "Lampasas Co."
+  },
+  {
+    "slug": "kenedy",
+    "name": "Kenedy",
+    "zip": "78119",
+    "county": "Karnes Co."
+  },
+  {
+    "slug": "kenefick",
+    "name": "Kenefick",
+    "zip": "77535",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "kennedale",
+    "name": "Kennedale",
+    "zip": "76060",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "kerens",
+    "name": "Kerens",
+    "zip": "75144",
+    "county": "Navarro Co."
+  },
+  {
+    "slug": "kermit",
+    "name": "Kermit",
+    "zip": "79745",
+    "county": "Winkler Co."
+  },
+  {
+    "slug": "kerrville",
+    "name": "Kerrville",
+    "zip": "78028",
+    "county": "Kerr Co."
+  },
+  {
+    "slug": "kilgore",
+    "name": "Kilgore",
+    "zip": "75662",
+    "county": "Gregg Co."
+  },
+  {
+    "slug": "killeen",
+    "name": "Killeen",
+    "zip": "76541",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "kingsland",
+    "name": "Kingsland",
+    "zip": "78639",
+    "county": "Llano Co."
+  },
+  {
+    "slug": "kingsville",
+    "name": "Kingsville",
+    "zip": "78363",
+    "county": "Kleberg Co."
+  },
+  {
+    "slug": "kirby",
+    "name": "Kirby",
+    "zip": "78219",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "kirbyville",
+    "name": "Kirbyville",
+    "zip": "75956",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "knippa",
+    "name": "Knippa",
+    "zip": "78870",
+    "county": "Uvalde Co."
+  },
+  {
+    "slug": "knox-city",
+    "name": "Knox City",
+    "zip": "79529",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "kosse",
+    "name": "Kosse",
+    "zip": "76653",
+    "county": "Limestone Co."
+  },
+  {
+    "slug": "kountze",
+    "name": "Kountze",
+    "zip": "77625",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "kress",
+    "name": "Kress",
+    "zip": "79052",
+    "county": "Swisher Co."
+  },
+  {
+    "slug": "krugerville",
+    "name": "Krugerville",
+    "zip": "76227",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "krum",
+    "name": "Krum",
+    "zip": "76249",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "kurten",
+    "name": "Kurten",
+    "zip": "77808",
+    "county": "Brazos Co."
+  },
+  {
+    "slug": "kyle",
+    "name": "Kyle",
+    "zip": "78666",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "la-blanca",
+    "name": "La Blanca",
+    "zip": "78558",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "la-feria",
+    "name": "La Feria",
+    "zip": "78559",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "la-grange",
+    "name": "La Grange",
+    "zip": "78945",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "la-grulla",
+    "name": "La Grulla",
+    "zip": "78548",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "la-homa",
+    "name": "La Homa",
+    "zip": "78574",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "la-joya",
+    "name": "La Joya",
+    "zip": "78560",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "la-marque",
+    "name": "La Marque",
+    "zip": "77563",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "la-paloma",
+    "name": "La Paloma",
+    "zip": "78586",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "la-paloma-lost-creek",
+    "name": "La Paloma-Lost Creek",
+    "zip": "78380",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "la-porte",
+    "name": "La Porte",
+    "zip": "77571",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "la-pryor",
+    "name": "La Pryor",
+    "zip": "78872",
+    "county": "Zavala Co."
+  },
+  {
+    "slug": "la-puerta",
+    "name": "La Puerta",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "la-tina-ranch",
+    "name": "La Tina Ranch",
+    "zip": "78583",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "la-vernia",
+    "name": "La Vernia",
+    "zip": "78121",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "la-villa",
+    "name": "La Villa",
+    "zip": "78562",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "lackland-afb",
+    "name": "Lackland AFB",
+    "zip": "78236",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "lacoste",
+    "name": "LaCoste",
+    "zip": "78039",
+    "county": "Medina Co."
+  },
+  {
+    "slug": "lacy-lakeview",
+    "name": "Lacy-Lakeview",
+    "zip": "76640",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "ladonia",
+    "name": "Ladonia",
+    "zip": "75449",
+    "county": "Fannin Co."
+  },
+  {
+    "slug": "lago-vista",
+    "name": "Lago Vista",
+    "zip": "78645",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "laguna-heights",
+    "name": "Laguna Heights",
+    "zip": "78578",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "laguna-park",
+    "name": "Laguna Park",
+    "zip": "76634",
+    "county": "Bosque Co."
+  },
+  {
+    "slug": "laguna-vista",
+    "name": "Laguna Vista",
+    "zip": "78578",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "lake-brownwood",
+    "name": "Lake Brownwood",
+    "zip": "76801",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "lake-bryan",
+    "name": "Lake Bryan",
+    "zip": "77807",
+    "county": "Brazos Co."
+  },
+  {
+    "slug": "lake-cherokee",
+    "name": "Lake Cherokee",
+    "zip": "75603",
+    "county": "Rusk Co."
+  },
+  {
+    "slug": "lake-city",
+    "name": "Lake City",
+    "zip": "78368",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "lake-colorado-city",
+    "name": "Lake Colorado City",
+    "zip": "79512",
+    "county": "Mitchell Co."
+  },
+  {
+    "slug": "lake-dallas",
+    "name": "Lake Dallas",
+    "zip": "75065",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "lake-dunlap",
+    "name": "Lake Dunlap",
+    "zip": "78130",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "lake-jackson",
+    "name": "Lake Jackson",
+    "zip": "77515",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "lake-kiowa",
+    "name": "Lake Kiowa",
+    "zip": "76240",
+    "county": "Cooke Co."
+  },
+  {
+    "slug": "lake-medina-shores",
+    "name": "Lake Medina Shores",
+    "zip": "78003",
+    "county": "Bandera Co."
+  },
+  {
+    "slug": "lake-tanglewood",
+    "name": "Lake Tanglewood",
+    "zip": "79118",
+    "county": "Randall Co."
+  },
+  {
+    "slug": "lake-worth",
+    "name": "Lake Worth",
+    "zip": "76135",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "lakehills",
+    "name": "Lakehills",
+    "zip": "78063",
+    "county": "Bandera Co."
+  },
+  {
+    "slug": "lakeport",
+    "name": "Lakeport",
+    "zip": "75603",
+    "county": "Gregg Co."
+  },
+  {
+    "slug": "lakeside",
+    "name": "Lakeside",
+    "zip": "76135",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "lakeside-city",
+    "name": "Lakeside City",
+    "zip": "76308",
+    "county": "Archer Co."
+  },
+  {
+    "slug": "lakeway",
+    "name": "Lakeway",
+    "zip": "78738",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "lakewood-village",
+    "name": "Lakewood Village",
+    "zip": "75068",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "lamar",
+    "name": "Lamar",
+    "zip": "78382",
+    "county": "Aransas Co."
+  },
+  {
+    "slug": "lamesa",
+    "name": "Lamesa",
+    "zip": "79331",
+    "county": "Dawson Co."
+  },
+  {
+    "slug": "lampasas",
+    "name": "Lampasas",
+    "zip": "76550",
+    "county": "Lampasas Co."
+  },
+  {
+    "slug": "lancaster",
+    "name": "Lancaster",
+    "zip": "75146",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "lantana",
+    "name": "Lantana",
+    "zip": "76226",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "laredo",
+    "name": "Laredo",
+    "zip": "78046",
+    "county": "Webb Co."
+  },
+  {
+    "slug": "las-lomas",
+    "name": "Las Lomas",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "las-palmas-ii",
+    "name": "Las Palmas II",
+    "zip": "78552",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "las-quintas-fronterizas",
+    "name": "Las Quintas Fronterizas",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "lasara",
+    "name": "Lasara",
+    "zip": "78580",
+    "county": "Willacy Co."
+  },
+  {
+    "slug": "laughlin-afb",
+    "name": "Laughlin AFB",
+    "zip": "78843",
+    "county": "Val Verde Co."
+  },
+  {
+    "slug": "laureles",
+    "name": "Laureles",
+    "zip": "78566",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "lavon",
+    "name": "Lavon",
+    "zip": "75166",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "league-city",
+    "name": "League City",
+    "zip": "77573",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "leander",
+    "name": "Leander",
+    "zip": "78641",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "leary",
+    "name": "Leary",
+    "zip": "75561",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "lefors",
+    "name": "Lefors",
+    "zip": "79054",
+    "county": "Gray Co."
+  },
+  {
+    "slug": "leming",
+    "name": "Leming",
+    "zip": "78064",
+    "county": "Atascosa Co."
+  },
+  {
+    "slug": "leon-valley",
+    "name": "Leon Valley",
+    "zip": "78238",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "leonard",
+    "name": "Leonard",
+    "zip": "75452",
+    "county": "Fannin Co."
+  },
+  {
+    "slug": "levelland",
+    "name": "Levelland",
+    "zip": "79336",
+    "county": "Hockley Co."
+  },
+  {
+    "slug": "lewisville",
+    "name": "Lewisville",
+    "zip": "75067",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "78947",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "liberty",
+    "name": "Liberty",
+    "zip": "77575",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "liberty-city",
+    "name": "Liberty City",
+    "zip": "75662",
+    "county": "Gregg Co."
+  },
+  {
+    "slug": "liberty-hill",
+    "name": "Liberty Hill",
+    "zip": "78642",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "lindale",
+    "name": "Lindale",
+    "zip": "75706",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "linden",
+    "name": "Linden",
+    "zip": "75563",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "lindsay",
+    "name": "Lindsay",
+    "zip": "76240",
+    "county": "Cooke Co."
+  },
+  {
+    "slug": "linn",
+    "name": "Linn",
+    "zip": "78563",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "little-cypress",
+    "name": "Little Cypress",
+    "zip": "77632",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "little-elm",
+    "name": "Little Elm",
+    "zip": "75068",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "little-river-academy",
+    "name": "Little River-Academy",
+    "zip": "76554",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "littlefield",
+    "name": "Littlefield",
+    "zip": "79339",
+    "county": "Lamb Co."
+  },
+  {
+    "slug": "live-oak",
+    "name": "Live Oak",
+    "zip": "78233",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "liverpool",
+    "name": "Liverpool",
+    "zip": "77577",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "livingston",
+    "name": "Livingston",
+    "zip": "77351",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "llano",
+    "name": "Llano",
+    "zip": "78643",
+    "county": "Llano Co."
+  },
+  {
+    "slug": "llano-grande",
+    "name": "Llano Grande",
+    "zip": "78596",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "lockhart",
+    "name": "Lockhart",
+    "zip": "78644",
+    "county": "Caldwell Co."
+  },
+  {
+    "slug": "lockney",
+    "name": "Lockney",
+    "zip": "79241",
+    "county": "Floyd Co."
+  },
+  {
+    "slug": "log-cabin",
+    "name": "Log Cabin",
+    "zip": "75148",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "lolita",
+    "name": "Lolita",
+    "zip": "77971",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "lometa",
+    "name": "Lometa",
+    "zip": "76853",
+    "county": "Lampasas Co."
+  },
+  {
+    "slug": "lone-oak",
+    "name": "Lone Oak",
+    "zip": "75453",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "lone-star",
+    "name": "Lone Star",
+    "zip": "75668",
+    "county": "Morris Co."
+  },
+  {
+    "slug": "longview",
+    "name": "Longview",
+    "zip": "75602",
+    "county": "Gregg Co."
+  },
+  {
+    "slug": "lopezville",
+    "name": "Lopezville",
+    "zip": "78589",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "loraine",
+    "name": "Loraine",
+    "zip": "79532",
+    "county": "Mitchell Co."
+  },
+  {
+    "slug": "lorena",
+    "name": "Lorena",
+    "zip": "76655",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "lorenzo",
+    "name": "Lorenzo",
+    "zip": "79343",
+    "county": "Crosby Co."
+  },
+  {
+    "slug": "los-ebanos",
+    "name": "Los Ebanos",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "los-fresnos",
+    "name": "Los Fresnos",
+    "zip": "78566",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "los-indios",
+    "name": "Los Indios",
+    "zip": "78586",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "lott",
+    "name": "Lott",
+    "zip": "76656",
+    "county": "Falls Co."
+  },
+  {
+    "slug": "louise",
+    "name": "Louise",
+    "zip": "77455",
+    "county": "Wharton Co."
+  },
+  {
+    "slug": "lovelady",
+    "name": "Lovelady",
+    "zip": "75851",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "lowry-crossing",
+    "name": "Lowry Crossing",
+    "zip": "75069",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "lubbock",
+    "name": "Lubbock",
+    "zip": "79406",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "lucas",
+    "name": "Lucas",
+    "zip": "75002",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "lufkin",
+    "name": "Lufkin",
+    "zip": "75904",
+    "county": "Angelina Co."
+  },
+  {
+    "slug": "luling",
+    "name": "Luling",
+    "zip": "78648",
+    "county": "Caldwell Co."
+  },
+  {
+    "slug": "lumberton",
+    "name": "Lumberton",
+    "zip": "77657",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "lyford",
+    "name": "Lyford",
+    "zip": "78569",
+    "county": "Willacy Co."
+  },
+  {
+    "slug": "lyons",
+    "name": "Lyons",
+    "zip": "77863",
+    "county": "Burleson Co."
+  },
+  {
+    "slug": "lytle",
+    "name": "Lytle",
+    "zip": "78052",
+    "county": "Atascosa Co."
+  },
+  {
+    "slug": "mabank",
+    "name": "Mabank",
+    "zip": "75143",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "madisonville",
+    "name": "Madisonville",
+    "zip": "77864",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "magnolia",
+    "name": "Magnolia",
+    "zip": "77354",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "malakoff",
+    "name": "Malakoff",
+    "zip": "75148",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "manchaca",
+    "name": "Manchaca",
+    "zip": "78748",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "manor",
+    "name": "Manor",
+    "zip": "78653",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "mansfield",
+    "name": "Mansfield",
+    "zip": "76063",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "manvel",
+    "name": "Manvel",
+    "zip": "77578",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "marble-falls",
+    "name": "Marble Falls",
+    "zip": "78654",
+    "county": "Burnet Co."
+  },
+  {
+    "slug": "marfa",
+    "name": "Marfa",
+    "zip": "79843",
+    "county": "Presidio Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "78124",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "markham",
+    "name": "Markham",
+    "zip": "77456",
+    "county": "Matagorda Co."
+  },
+  {
+    "slug": "marlin",
+    "name": "Marlin",
+    "zip": "76661",
+    "county": "Falls Co."
+  },
+  {
+    "slug": "marshall",
+    "name": "Marshall",
+    "zip": "75672",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "mart",
+    "name": "Mart",
+    "zip": "76664",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "martindale",
+    "name": "Martindale",
+    "zip": "78655",
+    "county": "Caldwell Co."
+  },
+  {
+    "slug": "mason",
+    "name": "Mason",
+    "zip": "76856",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "matador",
+    "name": "Matador",
+    "zip": "79244",
+    "county": "Motley Co."
+  },
+  {
+    "slug": "mathis",
+    "name": "Mathis",
+    "zip": "78368",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "maud",
+    "name": "Maud",
+    "zip": "75567",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "mauriceville",
+    "name": "Mauriceville",
+    "zip": "77632",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "maypearl",
+    "name": "Maypearl",
+    "zip": "75167",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "mcallen",
+    "name": "McAllen",
+    "zip": "78573",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "mccamey",
+    "name": "McCamey",
+    "zip": "79752",
+    "county": "Upton Co."
+  },
+  {
+    "slug": "mcdade",
+    "name": "McDade",
+    "zip": "78650",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "mcgregor",
+    "name": "McGregor",
+    "zip": "76657",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "mckinney",
+    "name": "McKinney",
+    "zip": "75069",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "mckinney-acres",
+    "name": "McKinney Acres",
+    "zip": "79714",
+    "county": "Andrews Co."
+  },
+  {
+    "slug": "mclean",
+    "name": "McLean",
+    "zip": "79057",
+    "county": "Gray Co."
+  },
+  {
+    "slug": "mclendon-chisholm",
+    "name": "McLendon-Chisholm",
+    "zip": "75032",
+    "county": "Rockwall Co."
+  },
+  {
+    "slug": "mcqueeney",
+    "name": "McQueeney",
+    "zip": "78123",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "meadow",
+    "name": "Meadow",
+    "zip": "79345",
+    "county": "Terry Co."
+  },
+  {
+    "slug": "meadowlakes",
+    "name": "Meadowlakes",
+    "zip": "78654",
+    "county": "Burnet Co."
+  },
+  {
+    "slug": "meadows-place",
+    "name": "Meadows Place",
+    "zip": "77477",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "medina",
+    "name": "Medina",
+    "zip": "78076",
+    "county": "Zapata Co."
+  },
+  {
+    "slug": "melissa",
+    "name": "Melissa",
+    "zip": "75454",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "memphis",
+    "name": "Memphis",
+    "zip": "79245",
+    "county": "Hall Co."
+  },
+  {
+    "slug": "menard",
+    "name": "Menard",
+    "zip": "76859",
+    "county": "Menard Co."
+  },
+  {
+    "slug": "mercedes",
+    "name": "Mercedes",
+    "zip": "78570",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "meridian",
+    "name": "Meridian",
+    "zip": "76665",
+    "county": "Bosque Co."
+  },
+  {
+    "slug": "merkel",
+    "name": "Merkel",
+    "zip": "79536",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "mertzon",
+    "name": "Mertzon",
+    "zip": "76941",
+    "county": "Irion Co."
+  },
+  {
+    "slug": "mesquite",
+    "name": "Mesquite",
+    "zip": "75149",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "mexia",
+    "name": "Mexia",
+    "zip": "76667",
+    "county": "Limestone Co."
+  },
+  {
+    "slug": "mi-ranchito-estate",
+    "name": "Mi Ranchito Estate",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "midland",
+    "name": "Midland",
+    "zip": "79701",
+    "county": "Midland Co."
+  },
+  {
+    "slug": "midlothian",
+    "name": "Midlothian",
+    "zip": "76065",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "midway-north",
+    "name": "Midway North",
+    "zip": "78537",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "midway-south",
+    "name": "Midway South",
+    "zip": "78537",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "mikes",
+    "name": "Mikes",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "mila-doce",
+    "name": "Mila Doce",
+    "zip": "78570",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "milam",
+    "name": "Milam",
+    "zip": "75948",
+    "county": "Sabine Co."
+  },
+  {
+    "slug": "milano",
+    "name": "Milano",
+    "zip": "76556",
+    "county": "Milam Co."
+  },
+  {
+    "slug": "miles",
+    "name": "Miles",
+    "zip": "76861",
+    "county": "Runnels Co."
+  },
+  {
+    "slug": "milford",
+    "name": "Milford",
+    "zip": "76670",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "mineola",
+    "name": "Mineola",
+    "zip": "75773",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "mineral-wells",
+    "name": "Mineral Wells",
+    "zip": "76088",
+    "county": "Palo Pinto Co."
+  },
+  {
+    "slug": "mission",
+    "name": "Mission",
+    "zip": "78574",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "mission-bend",
+    "name": "Mission Bend",
+    "zip": "77083",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "missouri-city",
+    "name": "Missouri City",
+    "zip": "77545",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "monahans",
+    "name": "Monahans",
+    "zip": "79756",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "mont-belvieu",
+    "name": "Mont Belvieu",
+    "zip": "77523",
+    "county": "Chambers Co."
+  },
+  {
+    "slug": "monte-alto",
+    "name": "Monte Alto",
+    "zip": "78538",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "montgomery",
+    "name": "Montgomery",
+    "zip": "77356",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "moody",
+    "name": "Moody",
+    "zip": "76557",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "morgans-point-resort",
+    "name": "Morgan's Point Resort",
+    "zip": "76513",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "morton",
+    "name": "Morton",
+    "zip": "79346",
+    "county": "Cochran Co."
+  },
+  {
+    "slug": "moulton",
+    "name": "Moulton",
+    "zip": "77975",
+    "county": "Lavaca Co."
+  },
+  {
+    "slug": "mount-pleasant",
+    "name": "Mount Pleasant",
+    "zip": "75455",
+    "county": "Titus Co."
+  },
+  {
+    "slug": "mount-vernon",
+    "name": "Mount Vernon",
+    "zip": "75457",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "mountain-city",
+    "name": "Mountain City",
+    "zip": "78610",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "muenster",
+    "name": "Muenster",
+    "zip": "76252",
+    "county": "Cooke Co."
+  },
+  {
+    "slug": "muleshoe",
+    "name": "Muleshoe",
+    "zip": "79347",
+    "county": "Bailey Co."
+  },
+  {
+    "slug": "munday",
+    "name": "Munday",
+    "zip": "76371",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "muniz",
+    "name": "Muniz",
+    "zip": "78542",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "murillo",
+    "name": "Murillo",
+    "zip": "78542",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "murphy",
+    "name": "Murphy",
+    "zip": "75094",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "mustang-ridge",
+    "name": "Mustang Ridge",
+    "zip": "78747",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "myrtle-springs",
+    "name": "Myrtle Springs",
+    "zip": "75169",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "nacogdoches",
+    "name": "Nacogdoches",
+    "zip": "75962",
+    "county": "Nacogdoches Co."
+  },
+  {
+    "slug": "naples",
+    "name": "Naples",
+    "zip": "75568",
+    "county": "Morris Co."
+  },
+  {
+    "slug": "nash",
+    "name": "Nash",
+    "zip": "75569",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "nassau-bay",
+    "name": "Nassau Bay",
+    "zip": "77058",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "natalia",
+    "name": "Natalia",
+    "zip": "78059",
+    "county": "Medina Co."
+  },
+  {
+    "slug": "navasota",
+    "name": "Navasota",
+    "zip": "77868",
+    "county": "Grimes Co."
+  },
+  {
+    "slug": "nederland",
+    "name": "Nederland",
+    "zip": "77627",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "needville",
+    "name": "Needville",
+    "zip": "77461",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "nevada",
+    "name": "Nevada",
+    "zip": "75173",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "new-berlin",
+    "name": "New Berlin",
+    "zip": "78124",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "new-boston",
+    "name": "New Boston",
+    "zip": "75570",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "new-braunfels",
+    "name": "New Braunfels",
+    "zip": "78132",
+    "county": "Comal Co."
+  },
+  {
+    "slug": "new-chapel-hill",
+    "name": "New Chapel Hill",
+    "zip": "75707",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "new-deal",
+    "name": "New Deal",
+    "zip": "79350",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "new-fairview",
+    "name": "New Fairview",
+    "zip": "76078",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "new-hope",
+    "name": "New Hope",
+    "zip": "75071",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "new-london",
+    "name": "New London",
+    "zip": "75682",
+    "county": "Rusk Co."
+  },
+  {
+    "slug": "new-summerfield",
+    "name": "New Summerfield",
+    "zip": "75766",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "new-waverly",
+    "name": "New Waverly",
+    "zip": "77358",
+    "county": "Walker Co."
+  },
+  {
+    "slug": "newark",
+    "name": "Newark",
+    "zip": "76071",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "newcastle",
+    "name": "Newcastle",
+    "zip": "76372",
+    "county": "Young Co."
+  },
+  {
+    "slug": "newton",
+    "name": "Newton",
+    "zip": "75966",
+    "county": "Newton Co."
+  },
+  {
+    "slug": "niederwald",
+    "name": "Niederwald",
+    "zip": "78640",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "nina",
+    "name": "Nina",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "nixon",
+    "name": "Nixon",
+    "zip": "78140",
+    "county": "Gonzales Co."
+  },
+  {
+    "slug": "nocona",
+    "name": "Nocona",
+    "zip": "76255",
+    "county": "Montague Co."
+  },
+  {
+    "slug": "nocona-hills",
+    "name": "Nocona Hills",
+    "zip": "76255",
+    "county": "Montague Co."
+  },
+  {
+    "slug": "nolanville",
+    "name": "Nolanville",
+    "zip": "76559",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "normangee",
+    "name": "Normangee",
+    "zip": "77871",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "north-alamo",
+    "name": "North Alamo",
+    "zip": "78589",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "north-pearsall",
+    "name": "North Pearsall",
+    "zip": "78061",
+    "county": "Frio Co."
+  },
+  {
+    "slug": "north-richland-hills",
+    "name": "North Richland Hills",
+    "zip": "76180",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "north-san-pedro",
+    "name": "North San Pedro",
+    "zip": "78380",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "northlake",
+    "name": "Northlake",
+    "zip": "76226",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "odonnell",
+    "name": "O'Donnell",
+    "zip": "79351",
+    "county": "Lynn Co."
+  },
+  {
+    "slug": "oak-grove",
+    "name": "Oak Grove",
+    "zip": "75142",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "oak-leaf",
+    "name": "Oak Leaf",
+    "zip": "75154",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "oak-point",
+    "name": "Oak Point",
+    "zip": "75068",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "oak-ridge",
+    "name": "Oak Ridge",
+    "zip": "75142",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "oak-ridge-north",
+    "name": "Oak Ridge North",
+    "zip": "77385",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "oak-trail-shores",
+    "name": "Oak Trail Shores",
+    "zip": "76048",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "oakwood",
+    "name": "Oakwood",
+    "zip": "75855",
+    "county": "Leon Co."
+  },
+  {
+    "slug": "odem",
+    "name": "Odem",
+    "zip": "78370",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "odessa",
+    "name": "Odessa",
+    "zip": "79762",
+    "county": "Ector Co."
+  },
+  {
+    "slug": "oglesby",
+    "name": "Oglesby",
+    "zip": "76561",
+    "county": "Coryell Co."
+  },
+  {
+    "slug": "old-river-winfree",
+    "name": "Old River-Winfree",
+    "zip": "77523",
+    "county": "Chambers Co."
+  },
+  {
+    "slug": "olivarez",
+    "name": "Olivarez",
+    "zip": "78599",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "olivia-lopez-de-gutierrez",
+    "name": "Olivia Lopez de Gutierrez",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "olmito",
+    "name": "Olmito",
+    "zip": "78575",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "olmos-park",
+    "name": "Olmos Park",
+    "zip": "78212",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "olney",
+    "name": "Olney",
+    "zip": "76374",
+    "county": "Young Co."
+  },
+  {
+    "slug": "olton",
+    "name": "Olton",
+    "zip": "79064",
+    "county": "Lamb Co."
+  },
+  {
+    "slug": "omaha",
+    "name": "Omaha",
+    "zip": "75571",
+    "county": "Morris Co."
+  },
+  {
+    "slug": "onalaska",
+    "name": "Onalaska",
+    "zip": "77360",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "orange",
+    "name": "Orange",
+    "zip": "77630",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "orange-grove",
+    "name": "Orange Grove",
+    "zip": "78372",
+    "county": "Jim Wells Co."
+  },
+  {
+    "slug": "orason",
+    "name": "Orason",
+    "zip": "78566",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "ore-city",
+    "name": "Ore City",
+    "zip": "75683",
+    "county": "Upshur Co."
+  },
+  {
+    "slug": "overton",
+    "name": "Overton",
+    "zip": "75684",
+    "county": "Rusk Co."
+  },
+  {
+    "slug": "ovilla",
+    "name": "Ovilla",
+    "zip": "75154",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "oyster-creek",
+    "name": "Oyster Creek",
+    "zip": "77541",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "ozona",
+    "name": "Ozona",
+    "zip": "76943",
+    "county": "Crockett Co."
+  },
+  {
+    "slug": "paducah",
+    "name": "Paducah",
+    "zip": "79248",
+    "county": "Cottle Co."
+  },
+  {
+    "slug": "palacios",
+    "name": "Palacios",
+    "zip": "77465",
+    "county": "Matagorda Co."
+  },
+  {
+    "slug": "palestine",
+    "name": "Palestine",
+    "zip": "75801",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "palm-valley",
+    "name": "Palm Valley",
+    "zip": "78552",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "palmer",
+    "name": "Palmer",
+    "zip": "75152",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "palmhurst",
+    "name": "Palmhurst",
+    "zip": "78573",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "palmview",
+    "name": "Palmview",
+    "zip": "78574",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "palmview-south",
+    "name": "Palmview South",
+    "zip": "78572",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "paloma-creek",
+    "name": "Paloma Creek",
+    "zip": "76227",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "paloma-creek-south",
+    "name": "Paloma Creek South",
+    "zip": "75068",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "pampa",
+    "name": "Pampa",
+    "zip": "79065",
+    "county": "Gray Co."
+  },
+  {
+    "slug": "panhandle",
+    "name": "Panhandle",
+    "zip": "79068",
+    "county": "Carson Co."
+  },
+  {
+    "slug": "panorama-village",
+    "name": "Panorama Village",
+    "zip": "77304",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "pantego",
+    "name": "Pantego",
+    "zip": "76013",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "zip": "75462",
+    "county": "Lamar Co."
+  },
+  {
+    "slug": "parker",
+    "name": "Parker",
+    "zip": "75002",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "pasadena",
+    "name": "Pasadena",
+    "zip": "77058",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "pattison",
+    "name": "Pattison",
+    "zip": "77423",
+    "county": "Waller Co."
+  },
+  {
+    "slug": "patton-village",
+    "name": "Patton Village",
+    "zip": "77372",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "payne-springs",
+    "name": "Payne Springs",
+    "zip": "75124",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "pearland",
+    "name": "Pearland",
+    "zip": "77047",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "pearsall",
+    "name": "Pearsall",
+    "zip": "78061",
+    "county": "Frio Co."
+  },
+  {
+    "slug": "peaster",
+    "name": "Peaster",
+    "zip": "76088",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "pecan-acres",
+    "name": "Pecan Acres",
+    "zip": "76071",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "pecan-grove",
+    "name": "Pecan Grove",
+    "zip": "77406",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "pecan-hill",
+    "name": "Pecan Hill",
+    "zip": "75154",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "pecan-plantation",
+    "name": "Pecan Plantation",
+    "zip": "76049",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "pelican-bay",
+    "name": "Pelican Bay",
+    "zip": "76020",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "pendleton",
+    "name": "Pendleton",
+    "zip": "76501",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "penitas",
+    "name": "Penitas",
+    "zip": "78576",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "perezville",
+    "name": "Perezville",
+    "zip": "78572",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "perryton",
+    "name": "Perryton",
+    "zip": "79070",
+    "county": "Ochiltree Co."
+  },
+  {
+    "slug": "petersburg",
+    "name": "Petersburg",
+    "zip": "79250",
+    "county": "Hale Co."
+  },
+  {
+    "slug": "pettus",
+    "name": "Pettus",
+    "zip": "78146",
+    "county": "Bee Co."
+  },
+  {
+    "slug": "pflugerville",
+    "name": "Pflugerville",
+    "zip": "78660",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "pharr",
+    "name": "Pharr",
+    "zip": "78577",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "pilot-point",
+    "name": "Pilot Point",
+    "zip": "75009",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "pine-harbor",
+    "name": "Pine Harbor",
+    "zip": "75657",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "pine-island",
+    "name": "Pine Island",
+    "zip": "77445",
+    "county": "Waller Co."
+  },
+  {
+    "slug": "pinehurst",
+    "name": "Pinehurst",
+    "zip": "77354",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "pineland",
+    "name": "Pineland",
+    "zip": "75968",
+    "county": "Sabine Co."
+  },
+  {
+    "slug": "pinewood-estates",
+    "name": "Pinewood Estates",
+    "zip": "77659",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "piney-point-village",
+    "name": "Piney Point Village",
+    "zip": "77024",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "pittsburg",
+    "name": "Pittsburg",
+    "zip": "75686",
+    "county": "Camp Co."
+  },
+  {
+    "slug": "plains",
+    "name": "Plains",
+    "zip": "79355",
+    "county": "Yoakum Co."
+  },
+  {
+    "slug": "plainview",
+    "name": "Plainview",
+    "zip": "79072",
+    "county": "Hale Co."
+  },
+  {
+    "slug": "plano",
+    "name": "Plano",
+    "zip": "75093",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "plantersville",
+    "name": "Plantersville",
+    "zip": "77363",
+    "county": "Grimes Co."
+  },
+  {
+    "slug": "pleak",
+    "name": "Pleak",
+    "zip": "77471",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "pleasant-hill",
+    "name": "Pleasant Hill",
+    "zip": "75939",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "pleasanton",
+    "name": "Pleasanton",
+    "zip": "78064",
+    "county": "Atascosa Co."
+  },
+  {
+    "slug": "plum",
+    "name": "Plum",
+    "zip": "78963",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "plum-grove",
+    "name": "Plum Grove",
+    "zip": "77327",
+    "county": "Liberty Co."
+  },
+  {
+    "slug": "poetry",
+    "name": "Poetry",
+    "zip": "75160",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "point",
+    "name": "Point",
+    "zip": "75472",
+    "county": "Rains Co."
+  },
+  {
+    "slug": "point-blank",
+    "name": "Point Blank",
+    "zip": "77364",
+    "county": "San Jacinto Co."
+  },
+  {
+    "slug": "point-venture",
+    "name": "Point Venture",
+    "zip": "78645",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "ponder",
+    "name": "Ponder",
+    "zip": "76259",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "port-aransas",
+    "name": "Port Aransas",
+    "zip": "78373",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "port-arthur",
+    "name": "Port Arthur",
+    "zip": "77655",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "port-isabel",
+    "name": "Port Isabel",
+    "zip": "78578",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "port-lavaca",
+    "name": "Port Lavaca",
+    "zip": "77979",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "port-neches",
+    "name": "Port Neches",
+    "zip": "77651",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "port-oconnor",
+    "name": "Port O'Connor",
+    "zip": "77982",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "porter-heights",
+    "name": "Porter Heights",
+    "zip": "77365",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "portland",
+    "name": "Portland",
+    "zip": "78374",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "post",
+    "name": "Post",
+    "zip": "79356",
+    "county": "Garza Co."
+  },
+  {
+    "slug": "poteet",
+    "name": "Poteet",
+    "zip": "78065",
+    "county": "Atascosa Co."
+  },
+  {
+    "slug": "poth",
+    "name": "Poth",
+    "zip": "78147",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "potosi",
+    "name": "Potosi",
+    "zip": "79602",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "pottsboro",
+    "name": "Pottsboro",
+    "zip": "75076",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "powderly",
+    "name": "Powderly",
+    "zip": "75473",
+    "county": "Lamar Co."
+  },
+  {
+    "slug": "prairie-view",
+    "name": "Prairie View",
+    "zip": "77446",
+    "county": "Waller Co."
+  },
+  {
+    "slug": "premont",
+    "name": "Premont",
+    "zip": "78375",
+    "county": "Jim Wells Co."
+  },
+  {
+    "slug": "presidio",
+    "name": "Presidio",
+    "zip": "79845",
+    "county": "Presidio Co."
+  },
+  {
+    "slug": "preston",
+    "name": "Preston",
+    "zip": "75076",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "primera",
+    "name": "Primera",
+    "zip": "78552",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "princeton",
+    "name": "Princeton",
+    "zip": "75407",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "progreso",
+    "name": "Progreso",
+    "zip": "78579",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "prosper",
+    "name": "Prosper",
+    "zip": "75078",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "providence-village",
+    "name": "Providence Village",
+    "zip": "76227",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "pueblo-nuevo",
+    "name": "Pueblo Nuevo",
+    "zip": "78043",
+    "county": "Webb Co."
+  },
+  {
+    "slug": "quail-creek",
+    "name": "Quail Creek",
+    "zip": "77905",
+    "county": "Victoria Co."
+  },
+  {
+    "slug": "quanah",
+    "name": "Quanah",
+    "zip": "79252",
+    "county": "Hardeman Co."
+  },
+  {
+    "slug": "queen-city",
+    "name": "Queen City",
+    "zip": "75572",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "quinlan",
+    "name": "Quinlan",
+    "zip": "75474",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "quitman",
+    "name": "Quitman",
+    "zip": "75783",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "ralls",
+    "name": "Ralls",
+    "zip": "79357",
+    "county": "Crosby Co."
+  },
+  {
+    "slug": "rancho-alegre",
+    "name": "Rancho Alegre",
+    "zip": "78332",
+    "county": "Jim Wells Co."
+  },
+  {
+    "slug": "rancho-banquete",
+    "name": "Rancho Banquete",
+    "zip": "78380",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "rancho-viejo",
+    "name": "Rancho Viejo",
+    "zip": "78575",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "ranchos-penitas-west",
+    "name": "Ranchos Penitas West",
+    "zip": "78045",
+    "county": "Webb Co."
+  },
+  {
+    "slug": "randolph-afb",
+    "name": "Randolph AFB",
+    "zip": "78148",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "ranger",
+    "name": "Ranger",
+    "zip": "76470",
+    "county": "Eastland Co."
+  },
+  {
+    "slug": "rankin",
+    "name": "Rankin",
+    "zip": "79778",
+    "county": "Upton Co."
+  },
+  {
+    "slug": "ransom-canyon",
+    "name": "Ransom Canyon",
+    "zip": "79366",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "raymondville",
+    "name": "Raymondville",
+    "zip": "78580",
+    "county": "Willacy Co."
+  },
+  {
+    "slug": "red-lick",
+    "name": "Red Lick",
+    "zip": "75503",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "red-oak",
+    "name": "Red Oak",
+    "zip": "75154",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "redland",
+    "name": "Redland",
+    "zip": "75904",
+    "county": "Angelina Co."
+  },
+  {
+    "slug": "redwater",
+    "name": "Redwater",
+    "zip": "75567",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "redwood",
+    "name": "Redwood",
+    "zip": "78666",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "refugio",
+    "name": "Refugio",
+    "zip": "78377",
+    "county": "Refugio Co."
+  },
+  {
+    "slug": "reid-hope-king",
+    "name": "Reid Hope King",
+    "zip": "78521",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "rendon",
+    "name": "Rendon",
+    "zip": "76028",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "reno",
+    "name": "Reno",
+    "zip": "75462",
+    "county": "Lamar Co."
+  },
+  {
+    "slug": "retreat",
+    "name": "Retreat",
+    "zip": "75110",
+    "county": "Navarro Co."
+  },
+  {
+    "slug": "rhome",
+    "name": "Rhome",
+    "zip": "76078",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "ricardo",
+    "name": "Ricardo",
+    "zip": "78363",
+    "county": "Kleberg Co."
+  },
+  {
+    "slug": "rice",
+    "name": "Rice",
+    "zip": "75155",
+    "county": "Navarro Co."
+  },
+  {
+    "slug": "rice-tracts",
+    "name": "Rice Tracts",
+    "zip": "78586",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "richardson",
+    "name": "Richardson",
+    "zip": "75081",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "richland-hills",
+    "name": "Richland Hills",
+    "zip": "76118",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "zip": "77406",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "richwood",
+    "name": "Richwood",
+    "zip": "77515",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "riesel",
+    "name": "Riesel",
+    "zip": "76682",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "rio-bravo",
+    "name": "Rio Bravo",
+    "zip": "78046",
+    "county": "Webb Co."
+  },
+  {
+    "slug": "rio-grande-city",
+    "name": "Rio Grande City",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "rio-hondo",
+    "name": "Rio Hondo",
+    "zip": "78583",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "rio-vista",
+    "name": "Rio Vista",
+    "zip": "76093",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "rising-star",
+    "name": "Rising Star",
+    "zip": "76471",
+    "county": "Eastland Co."
+  },
+  {
+    "slug": "river-oaks",
+    "name": "River Oaks",
+    "zip": "76114",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "77320",
+    "county": "Walker Co."
+  },
+  {
+    "slug": "riviera",
+    "name": "Riviera",
+    "zip": "78379",
+    "county": "Kleberg Co."
+  },
+  {
+    "slug": "road-runner",
+    "name": "Road Runner",
+    "zip": "76272",
+    "county": "Cooke Co."
+  },
+  {
+    "slug": "roanoke",
+    "name": "Roanoke",
+    "zip": "76262",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "robert-lee",
+    "name": "Robert Lee",
+    "zip": "76945",
+    "county": "Coke Co."
+  },
+  {
+    "slug": "robinson",
+    "name": "Robinson",
+    "zip": "76655",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "robstown",
+    "name": "Robstown",
+    "zip": "78380",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "roby",
+    "name": "Roby",
+    "zip": "79543",
+    "county": "Fisher Co."
+  },
+  {
+    "slug": "rockdale",
+    "name": "Rockdale",
+    "zip": "76567",
+    "county": "Milam Co."
+  },
+  {
+    "slug": "rockport",
+    "name": "Rockport",
+    "zip": "78382",
+    "county": "Aransas Co."
+  },
+  {
+    "slug": "rocksprings",
+    "name": "Rocksprings",
+    "zip": "78880",
+    "county": "Edwards Co."
+  },
+  {
+    "slug": "rockwall",
+    "name": "Rockwall",
+    "zip": "75032",
+    "county": "Rockwall Co."
+  },
+  {
+    "slug": "rockwell-place",
+    "name": "Rockwell Place",
+    "zip": "79118",
+    "county": "Randall Co."
+  },
+  {
+    "slug": "rogers",
+    "name": "Rogers",
+    "zip": "76569",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "rollingwood",
+    "name": "Rollingwood",
+    "zip": "78746",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "roma",
+    "name": "Roma",
+    "zip": "78584",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "roman-forest",
+    "name": "Roman Forest",
+    "zip": "77357",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "rosanky",
+    "name": "Rosanky",
+    "zip": "78953",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "roscoe",
+    "name": "Roscoe",
+    "zip": "79545",
+    "county": "Nolan Co."
+  },
+  {
+    "slug": "rosebud",
+    "name": "Rosebud",
+    "zip": "76570",
+    "county": "Falls Co."
+  },
+  {
+    "slug": "rosenberg",
+    "name": "Rosenberg",
+    "zip": "77471",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "rosharon",
+    "name": "Rosharon",
+    "zip": "77583",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "rosita",
+    "name": "Rosita",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "rotan",
+    "name": "Rotan",
+    "zip": "79546",
+    "county": "Fisher Co."
+  },
+  {
+    "slug": "round-rock",
+    "name": "Round Rock",
+    "zip": "78681",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "rowlett",
+    "name": "Rowlett",
+    "zip": "75089",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "roxton",
+    "name": "Roxton",
+    "zip": "75477",
+    "county": "Lamar Co."
+  },
+  {
+    "slug": "royse-city",
+    "name": "Royse City",
+    "zip": "75189",
+    "county": "Rockwall Co."
+  },
+  {
+    "slug": "rule",
+    "name": "Rule",
+    "zip": "79547",
+    "county": "Haskell Co."
+  },
+  {
+    "slug": "runaway-bay",
+    "name": "Runaway Bay",
+    "zip": "76426",
+    "county": "Wise Co."
+  },
+  {
+    "slug": "runge",
+    "name": "Runge",
+    "zip": "78151",
+    "county": "Karnes Co."
+  },
+  {
+    "slug": "rusk",
+    "name": "Rusk",
+    "zip": "75785",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "sabinal",
+    "name": "Sabinal",
+    "zip": "78881",
+    "county": "Uvalde Co."
+  },
+  {
+    "slug": "sachse",
+    "name": "Sachse",
+    "zip": "75048",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "saginaw",
+    "name": "Saginaw",
+    "zip": "76131",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "salado",
+    "name": "Salado",
+    "zip": "76571",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "salida-del-sol-estates",
+    "name": "Salida del Sol Estates",
+    "zip": "78576",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "sam-rayburn",
+    "name": "Sam Rayburn",
+    "zip": "75931",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "san-angelo",
+    "name": "San Angelo",
+    "zip": "76905",
+    "county": "Tom Green Co."
+  },
+  {
+    "slug": "san-antonio",
+    "name": "San Antonio",
+    "zip": "78112",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "san-augustine",
+    "name": "San Augustine",
+    "zip": "75972",
+    "county": "San Augustine Co."
+  },
+  {
+    "slug": "san-benito",
+    "name": "San Benito",
+    "zip": "78586",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "san-carlos",
+    "name": "San Carlos",
+    "zip": "78542",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "san-diego",
+    "name": "San Diego",
+    "zip": "78384",
+    "county": "Duval Co."
+  },
+  {
+    "slug": "san-elizario",
+    "name": "San Elizario",
+    "zip": "79849",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "san-felipe",
+    "name": "San Felipe",
+    "zip": "77474",
+    "county": "Austin Co."
+  },
+  {
+    "slug": "san-juan",
+    "name": "San Juan",
+    "zip": "78589",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "san-leon",
+    "name": "San Leon",
+    "zip": "77539",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "san-marcos",
+    "name": "San Marcos",
+    "zip": "78666",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "san-perlita",
+    "name": "San Perlita",
+    "zip": "78580",
+    "county": "Willacy Co."
+  },
+  {
+    "slug": "san-saba",
+    "name": "San Saba",
+    "zip": "76877",
+    "county": "San Saba Co."
+  },
+  {
+    "slug": "san-ygnacio",
+    "name": "San Ygnacio",
+    "zip": "78067",
+    "county": "Zapata Co."
+  },
+  {
+    "slug": "sand-springs",
+    "name": "Sand Springs",
+    "zip": "79720",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "sanderson",
+    "name": "Sanderson",
+    "zip": "79848",
+    "county": "Terrell Co."
+  },
+  {
+    "slug": "sandy-hollow-escondidas",
+    "name": "Sandy Hollow-Escondidas",
+    "zip": "78380",
+    "county": "Nueces Co."
+  },
+  {
+    "slug": "sandy-oaks",
+    "name": "Sandy Oaks",
+    "zip": "78112",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "sanger",
+    "name": "Sanger",
+    "zip": "76266",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "sansom-park",
+    "name": "Sansom Park",
+    "zip": "76114",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "santa-anna",
+    "name": "Santa Anna",
+    "zip": "76878",
+    "county": "Coleman Co."
+  },
+  {
+    "slug": "santa-clara",
+    "name": "Santa Clara",
+    "zip": "78124",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "santa-cruz",
+    "name": "Santa Cruz",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "santa-fe",
+    "name": "Santa Fe",
+    "zip": "77517",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "santa-maria",
+    "name": "Santa Maria",
+    "zip": "78592",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "santa-rita-ranch",
+    "name": "Santa Rita Ranch",
+    "zip": "78642",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "santa-rosa",
+    "name": "Santa Rosa",
+    "zip": "78593",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "sargent",
+    "name": "Sargent",
+    "zip": "77414",
+    "county": "Matagorda Co."
+  },
+  {
+    "slug": "savannah",
+    "name": "Savannah",
+    "zip": "76227",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "savoy",
+    "name": "Savoy",
+    "zip": "75479",
+    "county": "Fannin Co."
+  },
+  {
+    "slug": "scenic-oaks",
+    "name": "Scenic Oaks",
+    "zip": "78255",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "schertz",
+    "name": "Schertz",
+    "zip": "78108",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "schulenburg",
+    "name": "Schulenburg",
+    "zip": "78956",
+    "county": "Fayette Co."
+  },
+  {
+    "slug": "scissors",
+    "name": "Scissors",
+    "zip": "78537",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "scotland",
+    "name": "Scotland",
+    "zip": "76379",
+    "county": "Archer Co."
+  },
+  {
+    "slug": "scurry",
+    "name": "Scurry",
+    "zip": "75158",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "seabrook",
+    "name": "Seabrook",
+    "zip": "77586",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "seadrift",
+    "name": "Seadrift",
+    "zip": "77983",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "seagoville",
+    "name": "Seagoville",
+    "zip": "75159",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "seagraves",
+    "name": "Seagraves",
+    "zip": "79359",
+    "county": "Gaines Co."
+  },
+  {
+    "slug": "sealy",
+    "name": "Sealy",
+    "zip": "77474",
+    "county": "Austin Co."
+  },
+  {
+    "slug": "sebastian",
+    "name": "Sebastian",
+    "zip": "78594",
+    "county": "Willacy Co."
+  },
+  {
+    "slug": "seco-mines",
+    "name": "Seco Mines",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "seguin",
+    "name": "Seguin",
+    "zip": "78155",
+    "county": "Guadalupe Co."
+  },
+  {
+    "slug": "seis-lagos",
+    "name": "Seis Lagos",
+    "zip": "75098",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "selma",
+    "name": "Selma",
+    "zip": "78154",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "seminole",
+    "name": "Seminole",
+    "zip": "79360",
+    "county": "Gaines Co."
+  },
+  {
+    "slug": "serenada",
+    "name": "Serenada",
+    "zip": "78633",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "seth-ward",
+    "name": "Seth Ward",
+    "zip": "79072",
+    "county": "Hale Co."
+  },
+  {
+    "slug": "seven-points",
+    "name": "Seven Points",
+    "zip": "75143",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "seymour",
+    "name": "Seymour",
+    "zip": "76380",
+    "county": "Baylor Co."
+  },
+  {
+    "slug": "shady-hollow",
+    "name": "Shady Hollow",
+    "zip": "78748",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "shady-shores",
+    "name": "Shady Shores",
+    "zip": "76208",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "shadybrook",
+    "name": "Shadybrook",
+    "zip": "75757",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "shallowater",
+    "name": "Shallowater",
+    "zip": "79363",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "shamrock",
+    "name": "Shamrock",
+    "zip": "79079",
+    "county": "Wheeler Co."
+  },
+  {
+    "slug": "shavano-park",
+    "name": "Shavano Park",
+    "zip": "78231",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "sheldon",
+    "name": "Sheldon",
+    "zip": "77049",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "shenandoah",
+    "name": "Shenandoah",
+    "zip": "77381",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "shepherd",
+    "name": "Shepherd",
+    "zip": "77371",
+    "county": "San Jacinto Co."
+  },
+  {
+    "slug": "sherman",
+    "name": "Sherman",
+    "zip": "75092",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "sherwood-shores",
+    "name": "Sherwood Shores",
+    "zip": "76245",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "shiner",
+    "name": "Shiner",
+    "zip": "77984",
+    "county": "Lavaca Co."
+  },
+  {
+    "slug": "shoreacres",
+    "name": "Shoreacres",
+    "zip": "77571",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "sierra-blanca",
+    "name": "Sierra Blanca",
+    "zip": "79851",
+    "county": "Hudspeth Co."
+  },
+  {
+    "slug": "siesta-acres",
+    "name": "Siesta Acres",
+    "zip": "78852",
+    "county": "Maverick Co."
+  },
+  {
+    "slug": "siesta-shores",
+    "name": "Siesta Shores",
+    "zip": "78076",
+    "county": "Zapata Co."
+  },
+  {
+    "slug": "silsbee",
+    "name": "Silsbee",
+    "zip": "77656",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "silverton",
+    "name": "Silverton",
+    "zip": "79257",
+    "county": "Briscoe Co."
+  },
+  {
+    "slug": "simonton",
+    "name": "Simonton",
+    "zip": "77485",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "sinton",
+    "name": "Sinton",
+    "zip": "78387",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "skidmore",
+    "name": "Skidmore",
+    "zip": "78389",
+    "county": "Bee Co."
+  },
+  {
+    "slug": "slaton",
+    "name": "Slaton",
+    "zip": "79364",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "smiley",
+    "name": "Smiley",
+    "zip": "78159",
+    "county": "Gonzales Co."
+  },
+  {
+    "slug": "smithville",
+    "name": "Smithville",
+    "zip": "78957",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "snook",
+    "name": "Snook",
+    "zip": "77878",
+    "county": "Burleson Co."
+  },
+  {
+    "slug": "snyder",
+    "name": "Snyder",
+    "zip": "79549",
+    "county": "Scurry Co."
+  },
+  {
+    "slug": "socorro",
+    "name": "Socorro",
+    "zip": "79927",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "solis",
+    "name": "Solis",
+    "zip": "78559",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "somerset",
+    "name": "Somerset",
+    "zip": "78069",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "somerville",
+    "name": "Somerville",
+    "zip": "77879",
+    "county": "Burleson Co."
+  },
+  {
+    "slug": "sonora",
+    "name": "Sonora",
+    "zip": "76950",
+    "county": "Sutton Co."
+  },
+  {
+    "slug": "sonterra",
+    "name": "Sonterra",
+    "zip": "76537",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "sour-lake",
+    "name": "Sour Lake",
+    "zip": "77659",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "south-alamo",
+    "name": "South Alamo",
+    "zip": "78516",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "south-houston",
+    "name": "South Houston",
+    "zip": "77587",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "south-la-paloma",
+    "name": "South La Paloma",
+    "zip": "78372",
+    "county": "Jim Wells Co."
+  },
+  {
+    "slug": "south-padre-island",
+    "name": "South Padre Island",
+    "zip": "78597",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "south-point",
+    "name": "South Point",
+    "zip": "78521",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "southlake",
+    "name": "Southlake",
+    "zip": "76092",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "southmayd",
+    "name": "Southmayd",
+    "zip": "75092",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "southside-place",
+    "name": "Southside Place",
+    "zip": "77025",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "southwest-sandhill",
+    "name": "Southwest Sandhill",
+    "zip": "79756",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "sparks",
+    "name": "Sparks",
+    "zip": "79928",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "spearman",
+    "name": "Spearman",
+    "zip": "79081",
+    "county": "Hansford Co."
+  },
+  {
+    "slug": "splendora",
+    "name": "Splendora",
+    "zip": "77372",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "spring",
+    "name": "Spring",
+    "zip": "77373",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "spring-valley-village",
+    "name": "Spring Valley Village",
+    "zip": "77024",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "springtown",
+    "name": "Springtown",
+    "zip": "76082",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "spur",
+    "name": "Spur",
+    "zip": "79370",
+    "county": "Dickens Co."
+  },
+  {
+    "slug": "st-hedwig",
+    "name": "St. Hedwig",
+    "zip": "78152",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "st-jo",
+    "name": "St. Jo",
+    "zip": "76265",
+    "county": "Montague Co."
+  },
+  {
+    "slug": "st-paul",
+    "name": "St. Paul",
+    "zip": "75098",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "stafford",
+    "name": "Stafford",
+    "zip": "77477",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "stagecoach",
+    "name": "Stagecoach",
+    "zip": "77355",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "stamford",
+    "name": "Stamford",
+    "zip": "79553",
+    "county": "Haskell Co."
+  },
+  {
+    "slug": "stanton",
+    "name": "Stanton",
+    "zip": "79782",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "star-harbor",
+    "name": "Star Harbor",
+    "zip": "75148",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "steiner-ranch",
+    "name": "Steiner Ranch",
+    "zip": "78732",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "stephenville",
+    "name": "Stephenville",
+    "zip": "76401",
+    "county": "Erath Co."
+  },
+  {
+    "slug": "sterling-city",
+    "name": "Sterling City",
+    "zip": "76951",
+    "county": "Sterling Co."
+  },
+  {
+    "slug": "stinnett",
+    "name": "Stinnett",
+    "zip": "79083",
+    "county": "Hutchinson Co."
+  },
+  {
+    "slug": "stockdale",
+    "name": "Stockdale",
+    "zip": "78160",
+    "county": "Wilson Co."
+  },
+  {
+    "slug": "stockton-bend",
+    "name": "Stockton Bend",
+    "zip": "76048",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "stonewall",
+    "name": "Stonewall",
+    "zip": "78624",
+    "county": "Gillespie Co."
+  },
+  {
+    "slug": "stowell",
+    "name": "Stowell",
+    "zip": "77665",
+    "county": "Chambers Co."
+  },
+  {
+    "slug": "stratford",
+    "name": "Stratford",
+    "zip": "79084",
+    "county": "Sherman Co."
+  },
+  {
+    "slug": "strawn",
+    "name": "Strawn",
+    "zip": "76475",
+    "county": "Palo Pinto Co."
+  },
+  {
+    "slug": "sudan",
+    "name": "Sudan",
+    "zip": "79371",
+    "county": "Lamb Co."
+  },
+  {
+    "slug": "sugar-land",
+    "name": "Sugar Land",
+    "zip": "77498",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "sullivan-city",
+    "name": "Sullivan City",
+    "zip": "78595",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "sulphur-springs",
+    "name": "Sulphur Springs",
+    "zip": "75482",
+    "county": "Hopkins Co."
+  },
+  {
+    "slug": "sundown",
+    "name": "Sundown",
+    "zip": "79336",
+    "county": "Hockley Co."
+  },
+  {
+    "slug": "sunnyvale",
+    "name": "Sunnyvale",
+    "zip": "75182",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "sunray",
+    "name": "Sunray",
+    "zip": "79086",
+    "county": "Moore Co."
+  },
+  {
+    "slug": "sunrise-beach-village",
+    "name": "Sunrise Beach Village",
+    "zip": "78643",
+    "county": "Llano Co."
+  },
+  {
+    "slug": "sunrise-shores",
+    "name": "Sunrise Shores",
+    "zip": "75758",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "sunset",
+    "name": "Sunset",
+    "zip": "76270",
+    "county": "Montague Co."
+  },
+  {
+    "slug": "sunset-valley",
+    "name": "Sunset Valley",
+    "zip": "78745",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "surfside-beach",
+    "name": "Surfside Beach",
+    "zip": "77541",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "sweeny",
+    "name": "Sweeny",
+    "zip": "77480",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "sweetwater",
+    "name": "Sweetwater",
+    "zip": "79556",
+    "county": "Nolan Co."
+  },
+  {
+    "slug": "taft",
+    "name": "Taft",
+    "zip": "78390",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "taft-southwest",
+    "name": "Taft Southwest",
+    "zip": "78390",
+    "county": "San Patricio Co."
+  },
+  {
+    "slug": "tahoka",
+    "name": "Tahoka",
+    "zip": "79373",
+    "county": "Lynn Co."
+  },
+  {
+    "slug": "talco",
+    "name": "Talco",
+    "zip": "75487",
+    "county": "Titus Co."
+  },
+  {
+    "slug": "talty",
+    "name": "Talty",
+    "zip": "75126",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "tatum",
+    "name": "Tatum",
+    "zip": "75691",
+    "county": "Rusk Co."
+  },
+  {
+    "slug": "taylor",
+    "name": "Taylor",
+    "zip": "76574",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "taylor-lake-village",
+    "name": "Taylor Lake Village",
+    "zip": "77586",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "teague",
+    "name": "Teague",
+    "zip": "75860",
+    "county": "Freestone Co."
+  },
+  {
+    "slug": "temple",
+    "name": "Temple",
+    "zip": "76501",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "tenaha",
+    "name": "Tenaha",
+    "zip": "75974",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "terrell",
+    "name": "Terrell",
+    "zip": "75160",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "terrell-hills",
+    "name": "Terrell Hills",
+    "zip": "78209",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "texarkana",
+    "name": "Texarkana",
+    "zip": "75501",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "texas-city",
+    "name": "Texas City",
+    "zip": "77591",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "the-colony",
+    "name": "The Colony",
+    "zip": "75036",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "the-hills",
+    "name": "The Hills",
+    "zip": "78738",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "the-homesteads",
+    "name": "The Homesteads",
+    "zip": "76009",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "the-woodlands",
+    "name": "The Woodlands",
+    "zip": "77381",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "thorndale",
+    "name": "Thorndale",
+    "zip": "76577",
+    "county": "Milam Co."
+  },
+  {
+    "slug": "thornton",
+    "name": "Thornton",
+    "zip": "76687",
+    "county": "Limestone Co."
+  },
+  {
+    "slug": "thrall",
+    "name": "Thrall",
+    "zip": "76578",
+    "county": "Williamson Co."
+  },
+  {
+    "slug": "three-rivers",
+    "name": "Three Rivers",
+    "zip": "78071",
+    "county": "Live Oak Co."
+  },
+  {
+    "slug": "throckmorton",
+    "name": "Throckmorton",
+    "zip": "76483",
+    "county": "Throckmorton Co."
+  },
+  {
+    "slug": "thunderbird-bay",
+    "name": "Thunderbird Bay",
+    "zip": "76857",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "tiki-island",
+    "name": "Tiki Island",
+    "zip": "77554",
+    "county": "Galveston Co."
+  },
+  {
+    "slug": "timbercreek-canyon",
+    "name": "Timbercreek Canyon",
+    "zip": "79118",
+    "county": "Randall Co."
+  },
+  {
+    "slug": "timberwood-park",
+    "name": "Timberwood Park",
+    "zip": "78260",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "timpson",
+    "name": "Timpson",
+    "zip": "75975",
+    "county": "Shelby Co."
+  },
+  {
+    "slug": "tioga",
+    "name": "Tioga",
+    "zip": "76271",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "tivoli",
+    "name": "Tivoli",
+    "zip": "77990",
+    "county": "Refugio Co."
+  },
+  {
+    "slug": "tolar",
+    "name": "Tolar",
+    "zip": "76476",
+    "county": "Hood Co."
+  },
+  {
+    "slug": "tom-bean",
+    "name": "Tom Bean",
+    "zip": "75489",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "tomball",
+    "name": "Tomball",
+    "zip": "77375",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "tool",
+    "name": "Tool",
+    "zip": "75143",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "tornillo",
+    "name": "Tornillo",
+    "zip": "79853",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "travis-ranch",
+    "name": "Travis Ranch",
+    "zip": "75126",
+    "county": "Kaufman Co."
+  },
+  {
+    "slug": "trenton",
+    "name": "Trenton",
+    "zip": "75490",
+    "county": "Fannin Co."
+  },
+  {
+    "slug": "trinidad",
+    "name": "Trinidad",
+    "zip": "75163",
+    "county": "Henderson Co."
+  },
+  {
+    "slug": "trinity",
+    "name": "Trinity",
+    "zip": "75862",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "trophy-club",
+    "name": "Trophy Club",
+    "zip": "76262",
+    "county": "Denton Co."
+  },
+  {
+    "slug": "troup",
+    "name": "Troup",
+    "zip": "75789",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "zip": "76501",
+    "county": "Bell Co."
+  },
+  {
+    "slug": "tulia",
+    "name": "Tulia",
+    "zip": "79088",
+    "county": "Swisher Co."
+  },
+  {
+    "slug": "tuscola",
+    "name": "Tuscola",
+    "zip": "79562",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "tye",
+    "name": "Tye",
+    "zip": "79563",
+    "county": "Taylor Co."
+  },
+  {
+    "slug": "tyler",
+    "name": "Tyler",
+    "zip": "75709",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "uhland",
+    "name": "Uhland",
+    "zip": "78640",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "union-grove",
+    "name": "Union Grove",
+    "zip": "75647",
+    "county": "Upshur Co."
+  },
+  {
+    "slug": "union-valley",
+    "name": "Union Valley",
+    "zip": "75189",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "universal-city",
+    "name": "Universal City",
+    "zip": "78148",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "university-park",
+    "name": "University Park",
+    "zip": "75225",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "uvalde",
+    "name": "Uvalde",
+    "zip": "78801",
+    "county": "Uvalde Co."
+  },
+  {
+    "slug": "uvalde-estates",
+    "name": "Uvalde Estates",
+    "zip": "78801",
+    "county": "Uvalde Co."
+  },
+  {
+    "slug": "val-verde-park",
+    "name": "Val Verde Park",
+    "zip": "78840",
+    "county": "Val Verde Co."
+  },
+  {
+    "slug": "valle-vista",
+    "name": "Valle Vista",
+    "zip": "78582",
+    "county": "Starr Co."
+  },
+  {
+    "slug": "valley-mills",
+    "name": "Valley Mills",
+    "zip": "76689",
+    "county": "Bosque Co."
+  },
+  {
+    "slug": "valley-view",
+    "name": "Valley View",
+    "zip": "76272",
+    "county": "Cooke Co."
+  },
+  {
+    "slug": "van",
+    "name": "Van",
+    "zip": "75790",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "van-alstyne",
+    "name": "Van Alstyne",
+    "zip": "75495",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "van-horn",
+    "name": "Van Horn",
+    "zip": "79855",
+    "county": "Culberson Co."
+  },
+  {
+    "slug": "van-vleck",
+    "name": "Van Vleck",
+    "zip": "77482",
+    "county": "Matagorda Co."
+  },
+  {
+    "slug": "vega",
+    "name": "Vega",
+    "zip": "79092",
+    "county": "Oldham Co."
+  },
+  {
+    "slug": "venus",
+    "name": "Venus",
+    "zip": "76084",
+    "county": "Johnson Co."
+  },
+  {
+    "slug": "vernon",
+    "name": "Vernon",
+    "zip": "76384",
+    "county": "Wilbarger Co."
+  },
+  {
+    "slug": "victoria",
+    "name": "Victoria",
+    "zip": "77901",
+    "county": "Victoria Co."
+  },
+  {
+    "slug": "vidor",
+    "name": "Vidor",
+    "zip": "77662",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "vinton",
+    "name": "Vinton",
+    "zip": "79821",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "volente",
+    "name": "Volente",
+    "zip": "78641",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "von-ormy",
+    "name": "Von Ormy",
+    "zip": "78073",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "waco",
+    "name": "Waco",
+    "zip": "76798",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "wadsworth",
+    "name": "Wadsworth",
+    "zip": "77483",
+    "county": "Matagorda Co."
+  },
+  {
+    "slug": "waelder",
+    "name": "Waelder",
+    "zip": "78959",
+    "county": "Gonzales Co."
+  },
+  {
+    "slug": "wake-village",
+    "name": "Wake Village",
+    "zip": "75501",
+    "county": "Bowie Co."
+  },
+  {
+    "slug": "waller",
+    "name": "Waller",
+    "zip": "77445",
+    "county": "Waller Co."
+  },
+  {
+    "slug": "wallis",
+    "name": "Wallis",
+    "zip": "77485",
+    "county": "Austin Co."
+  },
+  {
+    "slug": "walnut-springs",
+    "name": "Walnut Springs",
+    "zip": "76690",
+    "county": "Bosque Co."
+  },
+  {
+    "slug": "warren",
+    "name": "Warren",
+    "zip": "77664",
+    "county": "Tyler Co."
+  },
+  {
+    "slug": "waskom",
+    "name": "Waskom",
+    "zip": "75692",
+    "county": "Harrison Co."
+  },
+  {
+    "slug": "watauga",
+    "name": "Watauga",
+    "zip": "76148",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "waxahachie",
+    "name": "Waxahachie",
+    "zip": "75167",
+    "county": "Ellis Co."
+  },
+  {
+    "slug": "weatherford",
+    "name": "Weatherford",
+    "zip": "76086",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "webster",
+    "name": "Webster",
+    "zip": "77598",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "weimar",
+    "name": "Weimar",
+    "zip": "78962",
+    "county": "Colorado Co."
+  },
+  {
+    "slug": "wellington",
+    "name": "Wellington",
+    "zip": "79095",
+    "county": "Collingsworth Co."
+  },
+  {
+    "slug": "wells",
+    "name": "Wells",
+    "zip": "75976",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "wells-branch",
+    "name": "Wells Branch",
+    "zip": "78728",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "weslaco",
+    "name": "Weslaco",
+    "zip": "78599",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "west",
+    "name": "West",
+    "zip": "76691",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "west-columbia",
+    "name": "West Columbia",
+    "zip": "77486",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "west-lake-hills",
+    "name": "West Lake Hills",
+    "zip": "78746",
+    "county": "Travis Co."
+  },
+  {
+    "slug": "west-livingston",
+    "name": "West Livingston",
+    "zip": "77351",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "west-odessa",
+    "name": "West Odessa",
+    "zip": "79763",
+    "county": "Ector Co."
+  },
+  {
+    "slug": "west-orange",
+    "name": "West Orange",
+    "zip": "77630",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "west-sharyland",
+    "name": "West Sharyland",
+    "zip": "78573",
+    "county": "Hidalgo Co."
+  },
+  {
+    "slug": "west-tawakoni",
+    "name": "West Tawakoni",
+    "zip": "75474",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "west-university-place",
+    "name": "West University Place",
+    "zip": "77005",
+    "county": "Harris Co."
+  },
+  {
+    "slug": "western-lake",
+    "name": "Western Lake",
+    "zip": "76087",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "westlake",
+    "name": "Westlake",
+    "zip": "76248",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "westminster",
+    "name": "Westminster",
+    "zip": "75409",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "weston-lakes",
+    "name": "Weston Lakes",
+    "zip": "77441",
+    "county": "Fort Bend Co."
+  },
+  {
+    "slug": "westover-hills",
+    "name": "Westover Hills",
+    "zip": "76107",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "westway",
+    "name": "Westway",
+    "zip": "79835",
+    "county": "El Paso Co."
+  },
+  {
+    "slug": "westwood-shores",
+    "name": "Westwood Shores",
+    "zip": "75862",
+    "county": "Trinity Co."
+  },
+  {
+    "slug": "westworth-village",
+    "name": "Westworth Village",
+    "zip": "76114",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "wharton",
+    "name": "Wharton",
+    "zip": "77488",
+    "county": "Wharton Co."
+  },
+  {
+    "slug": "wheeler",
+    "name": "Wheeler",
+    "zip": "79096",
+    "county": "Wheeler Co."
+  },
+  {
+    "slug": "white-deer",
+    "name": "White Deer",
+    "zip": "79097",
+    "county": "Carson Co."
+  },
+  {
+    "slug": "white-oak",
+    "name": "White Oak",
+    "zip": "75693",
+    "county": "Gregg Co."
+  },
+  {
+    "slug": "white-settlement",
+    "name": "White Settlement",
+    "zip": "76108",
+    "county": "Tarrant Co."
+  },
+  {
+    "slug": "whitehouse",
+    "name": "Whitehouse",
+    "zip": "75791",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "whitesboro",
+    "name": "Whitesboro",
+    "zip": "76273",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "whitewright",
+    "name": "Whitewright",
+    "zip": "75491",
+    "county": "Grayson Co."
+  },
+  {
+    "slug": "whitney",
+    "name": "Whitney",
+    "zip": "76692",
+    "county": "Hill Co."
+  },
+  {
+    "slug": "wichita-falls",
+    "name": "Wichita Falls",
+    "zip": "76309",
+    "county": "Wichita Co."
+  },
+  {
+    "slug": "wickett",
+    "name": "Wickett",
+    "zip": "79788",
+    "county": "Ward Co."
+  },
+  {
+    "slug": "wild-peach-village",
+    "name": "Wild Peach Village",
+    "zip": "77422",
+    "county": "Brazoria Co."
+  },
+  {
+    "slug": "wildwood",
+    "name": "Wildwood",
+    "zip": "77625",
+    "county": "Hardin Co."
+  },
+  {
+    "slug": "willis",
+    "name": "Willis",
+    "zip": "77378",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "willow-grove",
+    "name": "Willow Grove",
+    "zip": "76712",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "willow-park",
+    "name": "Willow Park",
+    "zip": "76087",
+    "county": "Parker Co."
+  },
+  {
+    "slug": "wills-point",
+    "name": "Wills Point",
+    "zip": "75169",
+    "county": "Van Zandt Co."
+  },
+  {
+    "slug": "wilmer",
+    "name": "Wilmer",
+    "zip": "75146",
+    "county": "Dallas Co."
+  },
+  {
+    "slug": "wimberley",
+    "name": "Wimberley",
+    "zip": "78676",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "windcrest",
+    "name": "Windcrest",
+    "zip": "78239",
+    "county": "Bexar Co."
+  },
+  {
+    "slug": "winfield",
+    "name": "Winfield",
+    "zip": "75493",
+    "county": "Titus Co."
+  },
+  {
+    "slug": "wink",
+    "name": "Wink",
+    "zip": "79789",
+    "county": "Winkler Co."
+  },
+  {
+    "slug": "winnie",
+    "name": "Winnie",
+    "zip": "77665",
+    "county": "Chambers Co."
+  },
+  {
+    "slug": "winnsboro",
+    "name": "Winnsboro",
+    "zip": "75494",
+    "county": "Wood Co."
+  },
+  {
+    "slug": "winona",
+    "name": "Winona",
+    "zip": "75792",
+    "county": "Smith Co."
+  },
+  {
+    "slug": "winters",
+    "name": "Winters",
+    "zip": "79567",
+    "county": "Runnels Co."
+  },
+  {
+    "slug": "wolfe-city",
+    "name": "Wolfe City",
+    "zip": "75496",
+    "county": "Hunt Co."
+  },
+  {
+    "slug": "wolfforth",
+    "name": "Wolfforth",
+    "zip": "79382",
+    "county": "Lubbock Co."
+  },
+  {
+    "slug": "woodbranch",
+    "name": "Woodbranch",
+    "zip": "77357",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "woodcreek",
+    "name": "Woodcreek",
+    "zip": "78676",
+    "county": "Hays Co."
+  },
+  {
+    "slug": "woodsboro",
+    "name": "Woodsboro",
+    "zip": "78393",
+    "county": "Refugio Co."
+  },
+  {
+    "slug": "woodville",
+    "name": "Woodville",
+    "zip": "75979",
+    "county": "Tyler Co."
+  },
+  {
+    "slug": "woodway",
+    "name": "Woodway",
+    "zip": "76712",
+    "county": "McLennan Co."
+  },
+  {
+    "slug": "wortham",
+    "name": "Wortham",
+    "zip": "76693",
+    "county": "Freestone Co."
+  },
+  {
+    "slug": "wyldwood",
+    "name": "Wyldwood",
+    "zip": "78612",
+    "county": "Bastrop Co."
+  },
+  {
+    "slug": "wylie",
+    "name": "Wylie",
+    "zip": "75098",
+    "county": "Collin Co."
+  },
+  {
+    "slug": "yoakum",
+    "name": "Yoakum",
+    "zip": "77995",
+    "county": "Lavaca Co."
+  },
+  {
+    "slug": "yorktown",
+    "name": "Yorktown",
+    "zip": "78164",
+    "county": "DeWitt Co."
+  },
+  {
+    "slug": "zapata",
+    "name": "Zapata",
+    "zip": "78076",
+    "county": "Zapata Co."
+  },
+  {
+    "slug": "zavalla",
+    "name": "Zavalla",
+    "zip": "75980",
+    "county": "Angelina Co."
+  }
+]

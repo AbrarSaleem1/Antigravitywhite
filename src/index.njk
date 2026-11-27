@@ -1,0 +1,464 @@
+---
+layout: layouts/base.njk
+title: "Local Electrician & Electrical Repair Services | Local Electrical Repair Pros"
+metaDesc: "Need a trusted local electrician? We provide fast, safe home electrical repairs, breaker panel upgrades, house rewiring, custom lighting, and 24/7 emergency dispatch."
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{{ site.name }}",
+  "url": "{{ site.domain }}/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "{{ site.domain }}/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Electrician", "LocalBusiness"],
+  "name": "{{ site.name }}",
+  "url": "{{ site.domain }}/",
+  "image": "{{ site.domain }}{{ site.heroImage }}",
+  "telephone": "{{ site.phoneFormatted }}",
+  "priceRange": "{{ site.priceRange }}",
+  "areaServed": "US",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.domain }}/" }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    {% for service in site.services %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "item": {
+        "@type": "Service",
+        "name": "{{ service.name }}",
+        "url": "{{ site.domain }}/services/{{ service.slug }}/",
+        "description": "{{ service.shortDesc }}"
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How quickly can an electrician arrive at my home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For urgent electrical emergencies like sparking panels, sudden total power loss, or burning odors, our emergency dispatch team provides immediate priority response 24/7. For standard repairs, lighting additions, and scheduled panel upgrades, we offer convenient same-day and next-day appointment windows tailored around your personal schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are my circuit breakers frequently tripping when running multiple appliances?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Frequent breaker trips indicate that your branch circuit is drawing more amperage than the wire and breaker are rated to carry safely. When modern high-draw devices like air fryers, space heaters, or microwave ovens share a single 15-amp line, the breaker automatically cuts power to prevent the wires from overheating inside your walls. Our electricians can balance your circuit loads or run new dedicated home lines."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know if my older home needs to be rewired?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Homes constructed prior to the late 1970s often contain ungrounded two-conductor wiring, knob-and-tube circuits, or hazardous single-strand aluminum wiring. Key warning signs include two-prong outlets throughout the house, flickering lights, discolored wall plates, blown fuses, and burning smells. Our comprehensive electrical safety inspection evaluates your hidden wiring to confirm code compliance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide upfront pricing before any work begins?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, absolutely. Local Electrical Repair Pros operates under a strict transparent flat-rate pricing guarantee. Our licensed electrician thoroughly inspects the issue upon arrival, explains the necessary repairs in clear terms, and provides a firm written quote before touching a single wire. You never have to worry about unexpected travel fees or surprise hourly overtime."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are all of your electricians licensed and insured?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every technician dispatched to your residence is a licensed master or journeyman electrician who has passed thorough background checks and drug screenings. We carry comprehensive general liability and workers' compensation insurance, ensuring that your home and property are fully protected throughout every repair and installation."
+      }
+    }
+  ]
+}
+</script>
+
+<div class="rs-banner" style="border-bottom: 5px solid var(--primary);">
+  <div class="container">
+    <div class="banner-row">
+      <div class="banner-content-col">
+        <div class="banner-content">
+          <div class="sub-label"><i class="ph ph-lightning" style="font-size:14px"></i> Certified Local Electricians Available 24/7</div>
+          <h1 class="title">Dependable Local <span>Electricians</span> For Your Home</h1>
+          <p class="description">
+            Electrical malfunctions inside your home can jeopardize your family's safety and bring your everyday routine to an unexpected halt. At <strong>{{ site.name }}</strong>, our team of fully licensed, background-checked electricians delivers prompt, professional electrical repairs, comprehensive panel upgrades, whole-home rewiring, custom lighting installations, and emergency troubleshooting. We arrive in fully equipped mobile service vans stocked with high-grade copper conductors, breakers, GFCI receptacles, and diagnostic meters, allowing us to resolve most residential electrical hazards in a single visit with 100% upfront flat-rate pricing.
+          </p>
+          <div class="btn-part">
+            <a class="readon orange" href="tel:{{ site.phoneTel }}"><i class="ph ph-phone-call" style="font-size:18px"></i> Call {{ site.phoneFormatted }} </a>
+            <a class="readon outline" href="/services/"><i class="ph ph-list-magnifying-glass" style="font-size:18px"></i> View All Services</a>
+          </div>
+          <div class="hero-features" style="display:flex;gap:18px;margin-top:24px;flex-wrap:wrap;font-size:13.5px;color:rgba(255,255,255,0.9);font-weight:600">
+            <span><i class="ph ph-check-circle" style="color:var(--primary);margin-right:6px"></i>Same-Day Service Calls</span>
+            <span><i class="ph ph-check-circle" style="color:var(--primary);margin-right:6px"></i>Upfront Flat Quotes</span>
+            <span><i class="ph ph-check-circle" style="color:var(--primary);margin-right:6px"></i>Fully Licensed & Insured</span>
+          </div>
+        </div>
+      </div>
+      <div class="banner-img-box">
+        <img src="{{ site.heroImage }}" alt="Licensed local electrician working on a residential breaker panel" loading="eager" fetchpriority="high" decoding="async">
+        <div class="banner-badge">
+          <div class="big">24/7</div>
+          <div class="small">Emergency Service</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-counter">
+  <div class="container">
+    <div class="counter-grid">
+      <div class="counter-list">
+        <div class="counter-text">
+          <div class="counter-icon"><i class="ph ph-lightning" style="font-size:28px;color:var(--primary)"></i></div>
+          <div class="counter-number">
+            <h5 class="title">50,000+ Homes Restored</h5>
+            <div class="count-row" style="font-size: 14px; font-weight: normal; margin-top: 5px; color: var(--text-muted)">Reliable power restored safely for families nationwide.</div>
+          </div>
+        </div>
+      </div>
+      <div class="counter-list">
+        <div class="counter-text">
+          <div class="counter-icon"><i class="ph ph-seal-check" style="font-size:28px;color:var(--primary)"></i></div>
+          <div class="counter-number">
+            <h5 class="title">100% Certified Electricians</h5>
+            <div class="count-row" style="font-size: 14px; font-weight: normal; margin-top: 5px; color: var(--text-muted)">Master and journeyman technicians trained on National Electrical Code.</div>
+          </div>
+        </div>
+      </div>
+      <div class="counter-list">
+        <div class="counter-text">
+          <div class="counter-icon"><i class="ph ph-clock" style="font-size:28px;color:var(--primary)"></i></div>
+          <div class="counter-number">
+            <h5 class="title">Rapid Local Dispatch</h5>
+            <div class="count-row" style="font-size: 14px; font-weight: normal; margin-top: 5px; color: var(--text-muted)">Same-day visits and 24/7 priority emergency response.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-services">
+  <div class="container">
+    <div class="sec-title4" style="text-align:center; max-width: 820px; margin: 0 auto 40px;">
+      <div class="sub-line" style="margin: 0 auto 12px;"></div>
+      <span class="sub-text"><i class="ph ph-sparkle" style="font-size:14px"></i> Comprehensive Residential Solutions</span>
+      <h2>Our Core Electrical Services</h2>
+      <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+        From simple wall switch replacements to major whole-house service heavy-ups and complete copper rewiring, our licensed local electricians handle every project with meticulous care, rigorous code compliance, and unwavering safety standards.
+      </p>
+    </div>
+    <div class="services-row">
+      <div class="services-slider">
+        {% for service in site.services %}
+        <div class="services-item">
+          <a href="/services/{{ service.slug }}/" class="card-link" aria-label="View {{ service.name }}"></a>
+          <div class="services-icon-bar">
+            <div class="svc-icon"><i class="ph {{ service.icon }}"></i></div>
+            <strong style="font-size:14px;color:var(--primary);font-weight:700">{{ service.name }}</strong>
+          </div>
+          <div class="services-content">
+            <h3 class="title"><a href="/services/{{ service.slug }}/">{{ service.name }}</a></h3>
+            <p class="description">{{ service.shortDesc }}</p>
+            <div class="services-btn">
+              <a href="tel:{{ site.phoneTel }}">
+                <span class="btn-text">Call {{ site.phoneFormatted }}</span>
+                <span class="arrow-icon"><i class="ph ph-arrow-right" style="font-size:12px"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      <div style="margin-top:40px;text-align:center">
+        <a href="/services/" class="readon orange" style="padding:14px 34px;font-size:15px">
+          <i class="ph ph-squares-four" style="font-size:18px"></i> Explore All Electrical Services
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-choose" style="background:var(--gray-bg); padding: 70px 0;">
+  <div class="container">
+    <div style="max-width: 900px; margin: 0 auto;">
+      <div class="sec-title4" style="text-align: center; margin-bottom: 45px;">
+        <div class="sub-line" style="margin: 0 auto 12px;"></div>
+        <span class="sub-text"><i class="ph ph-shield-warning" style="font-size:14px"></i> Electrical Safety Awareness</span>
+        <h2>5 Warning Signs Your Home Has Hidden Electrical Hazards</h2>
+        <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+          Electrical fires claim hundreds of residential structures each year across the United States. Many of these tragedies can be completely averted if homeowners know how to recognize the subtle early warning signs of electrical failure before catastrophic sparking occurs.
+        </p>
+      </div>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+        <div style="background: var(--white); padding: 28px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 28px; margin-bottom: 12px;">⚡</div>
+          <h4 style="font-size: 18px; color: var(--text-dark); margin-bottom: 10px;">Flickering or Dimming Lights</h4>
+          <p style="font-size: 14.5px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            When bathroom fixtures or ceiling lights momentarily dip whenever your refrigerator or central air conditioner kicks on, your electrical circuits are experiencing voltage drop caused by overloaded service wiring or corroded meter connections.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 28px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 28px; margin-bottom: 12px;">🔥</div>
+          <h4 style="font-size: 18px; color: var(--text-dark); margin-bottom: 10px;">Warm or Discolored Outlets</h4>
+          <p style="font-size: 14.5px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Receptacles or wall plates that feel noticeably warm to the touch, exhibit yellowish-brown scorch marks, or emit a faint burning plastic smell represent active resistive heating and need to be shut off at the breaker immediately.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 28px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 28px; margin-bottom: 12px;">🔊</div>
+          <h4 style="font-size: 18px; color: var(--text-dark); margin-bottom: 10px;">Buzzing or Crackling Breaker Boxes</h4>
+          <p style="font-size: 14.5px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            A properly functioning circuit breaker operates completely silently. If your breaker box hums, buzzes, or makes rapid clicking noises, loose bus bar contacts or failing breaker switches are causing dangerous internal arcing.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 28px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 28px; margin-bottom: 12px;">🚫</div>
+          <h4 style="font-size: 18px; color: var(--text-dark); margin-bottom: 10px;">Breakers That Refuse to Reset</h4>
+          <p style="font-size: 14.5px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            If flipping a tripped breaker back into the ON position causes it to immediately snap back to OFF with a sharp pop, do not force it held down. The breaker is successfully protecting your home from a dead short or ground fault that requires professional diagnostics.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 28px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 28px; margin-bottom: 12px;">🔌</div>
+          <h4 style="font-size: 18px; color: var(--text-dark); margin-bottom: 10px;">Ungrounded Two-Prong Outlets</h4>
+          <p style="font-size: 14.5px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Outlets that lack the round third grounding hole cannot safely discharge stray electrical current. This leaves modern home electronics, computers, and kitchen appliances unprotected against voltage spikes and increases the risk of electrocution.
+          </p>
+        </div>
+
+        <div style="background: var(--white); padding: 28px; border-radius: var(--radius-md); border: 1px solid var(--gray-200); box-shadow: var(--shadow-sm);">
+          <div style="font-size: 28px; margin-bottom: 12px;">⚠️</div>
+          <h4 style="font-size: 18px; color: var(--text-dark); margin-bottom: 10px;">Tingling Sensation on Appliances</h4>
+          <p style="font-size: 14.5px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Feeling a slight static shock or mild vibrational tingle when touching the metal chassis of a refrigerator, microwave, or kitchen sink faucet indicates a severe ground fault leaking stray voltage across your home's metallic pathways.
+          </p>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 36px;">
+        <a href="tel:{{ site.phoneTel }}" class="readon orange" style="padding: 14px 32px;">
+          <i class="ph ph-phone-call" style="font-size: 18px;"></i> Call {{ site.phoneFormatted }} For an Immediate Safety Inspection
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-choose" style="padding: 70px 0;">
+  <div class="container">
+    <div class="choose-grid">
+      <div class="choose-img">
+        <img src="{{ site.stateHeroImage }}" alt="Licensed Electrician inspecting home breaker panel" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <div class="sec-title4">
+          <div class="sub-line"></div>
+          <span class="sub-text"><i class="ph ph-wrench" style="font-size:13px"></i> Professional Craftsmanship</span>
+          <h2>Our 4-Step Electrical Safety & Repair Process</h2>
+          <p>
+            When you invite an electrician into your home, you deserve complete transparency, absolute punctuality, and flawless execution. Here is exactly how we deliver an exceptional customer experience on every service call:
+          </p>
+        </div>
+        
+        <div style="display: flex; flex-direction: column; gap: 18px; margin-top: 24px;">
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <div style="background: var(--primary); color: #fff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">1</div>
+            <div>
+              <h4 style="margin: 0 0 6px; font-size: 17px; color: var(--text-dark);">Convenient Call & Rapid Dispatch</h4>
+              <p style="margin: 0; font-size: 14px; color: var(--text-body); line-height: 1.6;">Our courteous customer support team answers your call 24/7, listens to your electrical concerns, and schedules a certified electrician within a precise, guaranteed arrival window.</p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <div style="background: var(--primary); color: #fff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">2</div>
+            <div>
+              <h4 style="margin: 0 0 6px; font-size: 17px; color: var(--text-dark);">In-Home Diagnosis & Upfront Quote</h4>
+              <p style="margin: 0; font-size: 14px; color: var(--text-body); line-height: 1.6;">Our electrician arrives on time in uniform, uses specialized diagnostic meters to pinpoint the root issue, and presents you with a clear flat-rate quote before performing any work.</p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <div style="background: var(--primary); color: #fff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">3</div>
+            <div>
+              <h4 style="margin: 0 0 6px; font-size: 17px; color: var(--text-dark);">Code-Compliant Precision Repair</h4>
+              <p style="margin: 0; font-size: 14px; color: var(--text-body); line-height: 1.6;">Using high-grade copper materials and modern techniques, we complete your electrical repair or installation strictly adhering to local municipal codes and the National Electrical Code.</p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <div style="background: var(--primary); color: #fff; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;">4</div>
+            <div>
+              <h4 style="margin: 0 0 6px; font-size: 17px; color: var(--text-dark);">Rigorous Testing & Spotless Cleanup</h4>
+              <p style="margin: 0; font-size: 14px; color: var(--text-body); line-height: 1.6;">We test the repaired circuit under full load, verify grounding continuity, clean up our workspace completely, and walk you through the finished work with a comprehensive warranty.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-map" style="padding: 70px 0; background: var(--gray-bg);">
+  <div class="container">
+    <div class="sec-title4" style="text-align: center; max-width: 820px; margin: 0 auto 35px;">
+      <div class="sub-line" style="margin: 0 auto 12px;"></div>
+      <span class="sub-text"><i class="ph ph-map-trifold" style="font-size:14px"></i> Nationwide Local Coverage</span>
+      <h2>Find a Licensed Electrician Near You</h2>
+      <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+        We proudly serve homeowners across 49 US states and more than 30,000 cities. Click on your state below to explore licensed local electricians and residential electrical repair services in your community.
+      </p>
+    </div>
+    {% include "components/usa-map.njk" %}
+  </div>
+</div>
+
+<div class="rs-faq" style="padding: 70px 0;">
+  <div class="container">
+    <div class="sec-title4" style="text-align: center; max-width: 820px; margin: 0 auto 40px;">
+      <div class="sub-line" style="margin: 0 auto 12px;"></div>
+      <span class="sub-text"><i class="ph ph-chat-circle-dots" style="font-size:14px"></i> Homeowner Electrical Knowledge</span>
+      <h2>Frequently Asked Questions About Home Electrical Repairs</h2>
+      <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+        Have questions about your home's breaker panel, wiring safety, or when to call an electrician? Here are clear, expert answers to the most common questions our team receives every day.
+      </p>
+    </div>
+    
+    <div style="max-width: 860px; margin: 0 auto;">
+      <div class="accordion">
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="true">
+            How quickly can an electrician arrive at my home? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>For urgent electrical emergencies like sparking panels, sudden total power loss, or burning odors, our emergency dispatch team provides immediate priority response 24/7. For standard repairs, lighting additions, and scheduled panel upgrades, we offer convenient same-day and next-day appointment windows tailored around your personal schedule.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            Why are my circuit breakers frequently tripping when running multiple appliances? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>Frequent breaker trips indicate that your branch circuit is drawing more amperage than the wire and breaker are rated to carry safely. When modern high-draw devices like air fryers, space heaters, or microwave ovens share a single 15-amp line, the breaker automatically cuts power to prevent the wires from overheating inside your walls. Our electricians can balance your circuit loads or run new dedicated home lines.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            How do I know if my older home needs to be rewired? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>Homes constructed prior to the late 1970s often contain ungrounded two-conductor wiring, knob-and-tube circuits, or hazardous single-strand aluminum wiring. Key warning signs include two-prong outlets throughout the house, flickering lights, discolored wall plates, blown fuses, and burning smells. Our comprehensive electrical safety inspection evaluates your hidden wiring to confirm code compliance.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            Do you provide upfront pricing before any work begins? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>Yes, absolutely. Local Electrical Repair Pros operates under a strict transparent flat-rate pricing guarantee. Our licensed electrician thoroughly inspects the issue upon arrival, explains the necessary repairs in clear terms, and provides a firm written quote before touching a single wire. You never have to worry about unexpected travel fees or surprise hourly overtime.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            Are all of your electricians licensed and insured? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>Every technician dispatched to your residence is a licensed master or journeyman electrician who has passed thorough background checks and drug screenings. We carry comprehensive general liability and workers' compensation insurance, ensuring that your home and property are fully protected throughout every repair and installation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-testimonial" style="background: var(--gray-bg); padding: 70px 0;">
+  <div class="container">
+    <div class="sec-inner-title" style="text-align: center; margin-bottom: 40px;">
+      <span class="sub-text"><i class="ph ph-star" style="font-size:13px"></i> Customer Experiences</span>
+      <h2>What Homeowners Say About Our Electrical Services</h2>
+      <p style="color: var(--text-body); max-width: 600px; margin: 10px auto 0;">Real reviews from residential customers who trusted our licensed local electricians for repairs, panel upgrades, and emergency calls.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-item">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Our main electrical panel started buzzing loudly on a Sunday afternoon, and half our kitchen lost power. Local Electrical Repair Pros had an emergency electrician at our front door within 45 minutes. He diagnosed a loose bus connection, explained everything clearly, and fixed it on the spot. Truly saved us from a potential fire."</p>
+        <div class="testi-author"><i class="ph ph-user-circle" style="font-size:14px;margin-right:4px"></i> Michael S.</div>
+        <div class="testi-loc">Verified Homeowner</div>
+      </div>
+      <div class="testi-item">
+        <div class="testi-stars">★★★★★</div>
+        <p>"We bought an older 1960s home that still had ungrounded two-prong outlets and a small 100-amp fuse box. Their team upgraded our entire service to a modern 200-amp panel and ran dedicated copper circuits for our new EV charger. The electricians were prompt, polite, and left the basement cleaner than they found it."</p>
+        <div class="testi-author"><i class="ph ph-user-circle" style="font-size:14px;margin-right:4px"></i> Jennifer R.</div>
+        <div class="testi-loc">Verified Homeowner</div>
+      </div>
+      <div class="testi-item">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I wanted recessed LED lighting installed in our living room and dark kitchen corridors. The electrician mapped out the beam angles, installed dimmer controls, and fished all the wires without cutting a single extra hole in our ceiling drywall. Outstanding attention to detail and honest pricing."</p>
+        <div class="testi-author"><i class="ph ph-user-circle" style="font-size:14px;margin-right:4px"></i> David B.</div>
+        <div class="testi-loc">Verified Homeowner</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="cta-strip">
+  <div class="container">
+    <h2>Need Safe, Professional Electrical Work Today?</h2>
+    <p>Our licensed electricians are standing by to solve your electrical problems quickly and affordably. Call our 24/7 hotline for immediate dispatch.</p>
+    <a class="readon orange" href="tel:{{ site.phoneTel }}"><i class="ph ph-phone-call" style="font-size:18px"></i> {{ site.phoneFormatted }} — Call Now For Same-Day Help</a>
+  </div>
+</div>

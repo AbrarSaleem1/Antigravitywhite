@@ -1,0 +1,2192 @@
+[
+  {
+    "slug": "abbeville",
+    "name": "Abbeville",
+    "zip": "70510",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "abita-springs",
+    "name": "Abita Springs",
+    "zip": "70420",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "addis",
+    "name": "Addis",
+    "zip": "70710",
+    "county": "West Baton Rouge Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "70711",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "alexandria",
+    "name": "Alexandria",
+    "zip": "71302",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "ama",
+    "name": "Ama",
+    "zip": "70031",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "amelia",
+    "name": "Amelia",
+    "zip": "70380",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "amite-city",
+    "name": "Amite City",
+    "zip": "70422",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "anacoco",
+    "name": "Anacoco",
+    "zip": "71403",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "arabi",
+    "name": "Arabi",
+    "zip": "70032",
+    "county": "St. Bernard Co."
+  },
+  {
+    "slug": "arcadia",
+    "name": "Arcadia",
+    "zip": "71001",
+    "county": "Bienville Co."
+  },
+  {
+    "slug": "arnaudville",
+    "name": "Arnaudville",
+    "zip": "70512",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "avondale",
+    "name": "Avondale",
+    "zip": "70094",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "baker",
+    "name": "Baker",
+    "zip": "70714",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "baldwin",
+    "name": "Baldwin",
+    "zip": "70514",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "ball",
+    "name": "Ball",
+    "zip": "71405",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "banks-springs",
+    "name": "Banks Springs",
+    "zip": "71418",
+    "county": "Caldwell Co."
+  },
+  {
+    "slug": "barataria",
+    "name": "Barataria",
+    "zip": "70036",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "basile",
+    "name": "Basile",
+    "zip": "70515",
+    "county": "Evangeline Co."
+  },
+  {
+    "slug": "bastrop",
+    "name": "Bastrop",
+    "zip": "71220",
+    "county": "Morehouse Co."
+  },
+  {
+    "slug": "baton-rouge",
+    "name": "Baton Rouge",
+    "zip": "70836",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "bawcomville",
+    "name": "Bawcomville",
+    "zip": "71292",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "bayou-blue",
+    "name": "Bayou Blue",
+    "zip": "70359",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "bayou-cane",
+    "name": "Bayou Cane",
+    "zip": "70360",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "bayou-country-club",
+    "name": "Bayou Country Club",
+    "zip": "70301",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "bayou-gauche",
+    "name": "Bayou Gauche",
+    "zip": "70030",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "bayou-lourse",
+    "name": "Bayou L'Ourse",
+    "zip": "70380",
+    "county": "Assumption Co."
+  },
+  {
+    "slug": "bayou-vista",
+    "name": "Bayou Vista",
+    "zip": "70380",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "belle-chasse",
+    "name": "Belle Chasse",
+    "zip": "70037",
+    "county": "Plaquemines Co."
+  },
+  {
+    "slug": "belle-rose",
+    "name": "Belle Rose",
+    "zip": "70346",
+    "county": "Assumption Co."
+  },
+  {
+    "slug": "benton",
+    "name": "Benton",
+    "zip": "71006",
+    "county": "Bossier Co."
+  },
+  {
+    "slug": "bernice",
+    "name": "Bernice",
+    "zip": "71222",
+    "county": "Union Co."
+  },
+  {
+    "slug": "berwick",
+    "name": "Berwick",
+    "zip": "70342",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "blanchard",
+    "name": "Blanchard",
+    "zip": "71009",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "bogalusa",
+    "name": "Bogalusa",
+    "zip": "70427",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "boothville",
+    "name": "Boothville",
+    "zip": "70041",
+    "county": "Plaquemines Co."
+  },
+  {
+    "slug": "bossier-city",
+    "name": "Bossier City",
+    "zip": "71112",
+    "county": "Bossier Co."
+  },
+  {
+    "slug": "bourg",
+    "name": "Bourg",
+    "zip": "70343",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "boutte",
+    "name": "Boutte",
+    "zip": "70080",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "boyce",
+    "name": "Boyce",
+    "zip": "71409",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "breaux-bridge",
+    "name": "Breaux Bridge",
+    "zip": "70517",
+    "county": "St. Martin Co."
+  },
+  {
+    "slug": "bridge-city",
+    "name": "Bridge City",
+    "zip": "70094",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "broussard",
+    "name": "Broussard",
+    "zip": "70518",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "brownfields",
+    "name": "Brownfields",
+    "zip": "70811",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "71292",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "brusly",
+    "name": "Brusly",
+    "zip": "70719",
+    "county": "West Baton Rouge Co."
+  },
+  {
+    "slug": "bunkie",
+    "name": "Bunkie",
+    "zip": "71322",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "buras",
+    "name": "Buras",
+    "zip": "70041",
+    "county": "Plaquemines Co."
+  },
+  {
+    "slug": "cade",
+    "name": "Cade",
+    "zip": "70518",
+    "county": "St. Martin Co."
+  },
+  {
+    "slug": "campti",
+    "name": "Campti",
+    "zip": "71411",
+    "county": "Natchitoches Co."
+  },
+  {
+    "slug": "cankton",
+    "name": "Cankton",
+    "zip": "70584",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "carencro",
+    "name": "Carencro",
+    "zip": "70520",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "carlyss",
+    "name": "Carlyss",
+    "zip": "70665",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "catahoula",
+    "name": "Catahoula",
+    "zip": "70582",
+    "county": "St. Martin Co."
+  },
+  {
+    "slug": "cecilia",
+    "name": "Cecilia",
+    "zip": "70512",
+    "county": "St. Martin Co."
+  },
+  {
+    "slug": "center-point",
+    "name": "Center Point",
+    "zip": "71323",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "centerville",
+    "name": "Centerville",
+    "zip": "70522",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "central",
+    "name": "Central",
+    "zip": "70770",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "chackbay",
+    "name": "Chackbay",
+    "zip": "70301",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "chalmette",
+    "name": "Chalmette",
+    "zip": "70043",
+    "county": "St. Bernard Co."
+  },
+  {
+    "slug": "charenton",
+    "name": "Charenton",
+    "zip": "70544",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "chatham",
+    "name": "Chatham",
+    "zip": "71226",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "chauvin",
+    "name": "Chauvin",
+    "zip": "70344",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "cheneyville",
+    "name": "Cheneyville",
+    "zip": "71325",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "choctaw",
+    "name": "Choctaw",
+    "zip": "70301",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "choudrant",
+    "name": "Choudrant",
+    "zip": "71227",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "church-point",
+    "name": "Church Point",
+    "zip": "70525",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "claiborne",
+    "name": "Claiborne",
+    "zip": "71291",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "clarks",
+    "name": "Clarks",
+    "zip": "71415",
+    "county": "Caldwell Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "70722",
+    "county": "East Feliciana Co."
+  },
+  {
+    "slug": "colfax",
+    "name": "Colfax",
+    "zip": "71417",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "cotton-valley",
+    "name": "Cotton Valley",
+    "zip": "71018",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "cottonport",
+    "name": "Cottonport",
+    "zip": "71327",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "coushatta",
+    "name": "Coushatta",
+    "zip": "71019",
+    "county": "Red River Co."
+  },
+  {
+    "slug": "covington",
+    "name": "Covington",
+    "zip": "70433",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "crescent",
+    "name": "Crescent",
+    "zip": "70764",
+    "county": "Iberville Co."
+  },
+  {
+    "slug": "crowley",
+    "name": "Crowley",
+    "zip": "70526",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "cullen",
+    "name": "Cullen",
+    "zip": "71021",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "cut-off",
+    "name": "Cut Off",
+    "zip": "70345",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "delcambre",
+    "name": "Delcambre",
+    "zip": "70528",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "delhi",
+    "name": "Delhi",
+    "zip": "71232",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "denham-springs",
+    "name": "Denham Springs",
+    "zip": "70726",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "dequincy",
+    "name": "DeQuincy",
+    "zip": "70633",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "deridder",
+    "name": "DeRidder",
+    "zip": "70634",
+    "county": "Beauregard Co."
+  },
+  {
+    "slug": "des-allemands",
+    "name": "Des Allemands",
+    "zip": "70030",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "destrehan",
+    "name": "Destrehan",
+    "zip": "70047",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "deville",
+    "name": "Deville",
+    "zip": "71328",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "donaldsonville",
+    "name": "Donaldsonville",
+    "zip": "70346",
+    "county": "Ascension Co."
+  },
+  {
+    "slug": "doyline",
+    "name": "Doyline",
+    "zip": "71023",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "dubach",
+    "name": "Dubach",
+    "zip": "71235",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "dulac",
+    "name": "Dulac",
+    "zip": "70353",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "duson",
+    "name": "Duson",
+    "zip": "70529",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "eastwood",
+    "name": "Eastwood",
+    "zip": "71037",
+    "county": "Bossier Co."
+  },
+  {
+    "slug": "eden-isle",
+    "name": "Eden Isle",
+    "zip": "70458",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "edgard",
+    "name": "Edgard",
+    "zip": "70049",
+    "county": "St. John the Baptist Co."
+  },
+  {
+    "slug": "egan",
+    "name": "Egan",
+    "zip": "70531",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "elmwood",
+    "name": "Elmwood",
+    "zip": "70121",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "elton",
+    "name": "Elton",
+    "zip": "70532",
+    "county": "Jefferson Davis Co."
+  },
+  {
+    "slug": "empire",
+    "name": "Empire",
+    "zip": "70041",
+    "county": "Plaquemines Co."
+  },
+  {
+    "slug": "epps",
+    "name": "Epps",
+    "zip": "71237",
+    "county": "West Carroll Co."
+  },
+  {
+    "slug": "erath",
+    "name": "Erath",
+    "zip": "70533",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "erwinville",
+    "name": "Erwinville",
+    "zip": "70767",
+    "county": "West Baton Rouge Co."
+  },
+  {
+    "slug": "estelle",
+    "name": "Estelle",
+    "zip": "70072",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "estherwood",
+    "name": "Estherwood",
+    "zip": "70534",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "eunice",
+    "name": "Eunice",
+    "zip": "70535",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "farmerville",
+    "name": "Farmerville",
+    "zip": "71241",
+    "county": "Union Co."
+  },
+  {
+    "slug": "ferriday",
+    "name": "Ferriday",
+    "zip": "71334",
+    "county": "Concordia Co."
+  },
+  {
+    "slug": "fifth-ward",
+    "name": "Fifth Ward",
+    "zip": "71351",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "florien",
+    "name": "Florien",
+    "zip": "71429",
+    "county": "Sabine Co."
+  },
+  {
+    "slug": "folsom",
+    "name": "Folsom",
+    "zip": "70437",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "fordoche",
+    "name": "Fordoche",
+    "zip": "70732",
+    "county": "Pointe Coupee Co."
+  },
+  {
+    "slug": "forest-hill",
+    "name": "Forest Hill",
+    "zip": "71430",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "fort-polk-north",
+    "name": "Fort Polk North",
+    "zip": "71459",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "fort-polk-south",
+    "name": "Fort Polk South",
+    "zip": "70656",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "70538",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "franklinton",
+    "name": "Franklinton",
+    "zip": "70438",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "french-settlement",
+    "name": "French Settlement",
+    "zip": "70733",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "galliano",
+    "name": "Galliano",
+    "zip": "70354",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "gardere",
+    "name": "Gardere",
+    "zip": "70820",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "garyville",
+    "name": "Garyville",
+    "zip": "70076",
+    "county": "St. John the Baptist Co."
+  },
+  {
+    "slug": "gibsland",
+    "name": "Gibsland",
+    "zip": "71028",
+    "county": "Bienville Co."
+  },
+  {
+    "slug": "gillis",
+    "name": "Gillis",
+    "zip": "70611",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "glenmora",
+    "name": "Glenmora",
+    "zip": "71433",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "golden-meadow",
+    "name": "Golden Meadow",
+    "zip": "70357",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "gonzales",
+    "name": "Gonzales",
+    "zip": "70737",
+    "county": "Ascension Co."
+  },
+  {
+    "slug": "grambling",
+    "name": "Grambling",
+    "zip": "71245",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "gramercy",
+    "name": "Gramercy",
+    "zip": "70052",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "grand-coteau",
+    "name": "Grand Coteau",
+    "zip": "70541",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "grand-isle",
+    "name": "Grand Isle",
+    "zip": "70358",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "grand-point",
+    "name": "Grand Point",
+    "zip": "70763",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "gray",
+    "name": "Gray",
+    "zip": "70359",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "grayson",
+    "name": "Grayson",
+    "zip": "71435",
+    "county": "Caldwell Co."
+  },
+  {
+    "slug": "greensburg",
+    "name": "Greensburg",
+    "zip": "70441",
+    "county": "St. Helena Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "71033",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "gretna",
+    "name": "Gretna",
+    "zip": "70056",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "gueydan",
+    "name": "Gueydan",
+    "zip": "70542",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "hackberry",
+    "name": "Hackberry",
+    "zip": "70645",
+    "county": "Cameron Co."
+  },
+  {
+    "slug": "hahnville",
+    "name": "Hahnville",
+    "zip": "70057",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "hammond",
+    "name": "Hammond",
+    "zip": "70402",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "harahan",
+    "name": "Harahan",
+    "zip": "70123",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "harvey",
+    "name": "Harvey",
+    "zip": "70058",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "haughton",
+    "name": "Haughton",
+    "zip": "71037",
+    "county": "Bossier Co."
+  },
+  {
+    "slug": "haynesville",
+    "name": "Haynesville",
+    "zip": "71038",
+    "county": "Claiborne Co."
+  },
+  {
+    "slug": "henderson",
+    "name": "Henderson",
+    "zip": "70517",
+    "county": "St. Martin Co."
+  },
+  {
+    "slug": "hessmer",
+    "name": "Hessmer",
+    "zip": "71341",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "hester",
+    "name": "Hester",
+    "zip": "70743",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "hodge",
+    "name": "Hodge",
+    "zip": "71247",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "homer",
+    "name": "Homer",
+    "zip": "71040",
+    "county": "Claiborne Co."
+  },
+  {
+    "slug": "hornbeck",
+    "name": "Hornbeck",
+    "zip": "71439",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "houma",
+    "name": "Houma",
+    "zip": "70363",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "independence",
+    "name": "Independence",
+    "zip": "70443",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "inniswold",
+    "name": "Inniswold",
+    "zip": "70809",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "iota",
+    "name": "Iota",
+    "zip": "70543",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "iowa",
+    "name": "Iowa",
+    "zip": "70647",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "70748",
+    "county": "East Feliciana Co."
+  },
+  {
+    "slug": "jean-lafitte",
+    "name": "Jean Lafitte",
+    "zip": "70067",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "jeanerette",
+    "name": "Jeanerette",
+    "zip": "70544",
+    "county": "Iberia Co."
+  },
+  {
+    "slug": "jefferson",
+    "name": "Jefferson",
+    "zip": "70121",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "jena",
+    "name": "Jena",
+    "zip": "71342",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "jennings",
+    "name": "Jennings",
+    "zip": "70546",
+    "county": "Jefferson Davis Co."
+  },
+  {
+    "slug": "jonesboro",
+    "name": "Jonesboro",
+    "zip": "71251",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "jonesville",
+    "name": "Jonesville",
+    "zip": "71343",
+    "county": "Catahoula Co."
+  },
+  {
+    "slug": "junction-city",
+    "name": "Junction City",
+    "zip": "71749",
+    "county": "Union Co."
+  },
+  {
+    "slug": "kaplan",
+    "name": "Kaplan",
+    "zip": "70548",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "kenner",
+    "name": "Kenner",
+    "zip": "70065",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "kentwood",
+    "name": "Kentwood",
+    "zip": "70444",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "killian",
+    "name": "Killian",
+    "zip": "70462",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "kinder",
+    "name": "Kinder",
+    "zip": "70648",
+    "county": "Allen Co."
+  },
+  {
+    "slug": "kraemer",
+    "name": "Kraemer",
+    "zip": "70301",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "krotz-springs",
+    "name": "Krotz Springs",
+    "zip": "70750",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "labadieville",
+    "name": "Labadieville",
+    "zip": "70301",
+    "county": "Assumption Co."
+  },
+  {
+    "slug": "lacombe",
+    "name": "Lacombe",
+    "zip": "70445",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "lafayette",
+    "name": "Lafayette",
+    "zip": "70508",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "lafitte",
+    "name": "Lafitte",
+    "zip": "70067",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "lafourche-crossing",
+    "name": "Lafourche Crossing",
+    "zip": "70301",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "lake-arthur",
+    "name": "Lake Arthur",
+    "zip": "70549",
+    "county": "Jefferson Davis Co."
+  },
+  {
+    "slug": "lake-charles",
+    "name": "Lake Charles",
+    "zip": "70605",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "lake-providence",
+    "name": "Lake Providence",
+    "zip": "71254",
+    "county": "East Carroll Co."
+  },
+  {
+    "slug": "lakeshore",
+    "name": "Lakeshore",
+    "zip": "71203",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "lakeview",
+    "name": "Lakeview",
+    "zip": "71107",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "laplace",
+    "name": "Laplace",
+    "zip": "70068",
+    "county": "St. John the Baptist Co."
+  },
+  {
+    "slug": "larose",
+    "name": "Larose",
+    "zip": "70373",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "lawtell",
+    "name": "Lawtell",
+    "zip": "70570",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "lebeau",
+    "name": "Lebeau",
+    "zip": "70589",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "lecompte",
+    "name": "Lecompte",
+    "zip": "71346",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "leesville",
+    "name": "Leesville",
+    "zip": "71446",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "lemannville",
+    "name": "Lemannville",
+    "zip": "70346",
+    "county": "Ascension Co."
+  },
+  {
+    "slug": "leonville",
+    "name": "Leonville",
+    "zip": "70512",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "livingston",
+    "name": "Livingston",
+    "zip": "70754",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "livonia",
+    "name": "Livonia",
+    "zip": "70757",
+    "county": "Pointe Coupee Co."
+  },
+  {
+    "slug": "lockport",
+    "name": "Lockport",
+    "zip": "70374",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "lockport-heights",
+    "name": "Lockport Heights",
+    "zip": "70374",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "logansport",
+    "name": "Logansport",
+    "zip": "71049",
+    "county": "De Soto Co."
+  },
+  {
+    "slug": "loreauville",
+    "name": "Loreauville",
+    "zip": "70552",
+    "county": "Iberia Co."
+  },
+  {
+    "slug": "luling",
+    "name": "Luling",
+    "zip": "70070",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "lutcher",
+    "name": "Lutcher",
+    "zip": "70071",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "lydia",
+    "name": "Lydia",
+    "zip": "70560",
+    "county": "Iberia Co."
+  },
+  {
+    "slug": "madisonville",
+    "name": "Madisonville",
+    "zip": "70447",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "mamou",
+    "name": "Mamou",
+    "zip": "70554",
+    "county": "Evangeline Co."
+  },
+  {
+    "slug": "mandeville",
+    "name": "Mandeville",
+    "zip": "70448",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "mangham",
+    "name": "Mangham",
+    "zip": "71259",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "mansfield",
+    "name": "Mansfield",
+    "zip": "71052",
+    "county": "De Soto Co."
+  },
+  {
+    "slug": "mansura",
+    "name": "Mansura",
+    "zip": "71350",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "many",
+    "name": "Many",
+    "zip": "71449",
+    "county": "Sabine Co."
+  },
+  {
+    "slug": "maringouin",
+    "name": "Maringouin",
+    "zip": "70757",
+    "county": "Iberville Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "71260",
+    "county": "Union Co."
+  },
+  {
+    "slug": "marksville",
+    "name": "Marksville",
+    "zip": "71351",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "marrero",
+    "name": "Marrero",
+    "zip": "70072",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "martin",
+    "name": "Martin",
+    "zip": "71019",
+    "county": "Red River Co."
+  },
+  {
+    "slug": "mathews",
+    "name": "Mathews",
+    "zip": "70394",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "maurice",
+    "name": "Maurice",
+    "zip": "70555",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "melville",
+    "name": "Melville",
+    "zip": "71353",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "mer-rouge",
+    "name": "Mer Rouge",
+    "zip": "71261",
+    "county": "Morehouse Co."
+  },
+  {
+    "slug": "meraux",
+    "name": "Meraux",
+    "zip": "70075",
+    "county": "St. Bernard Co."
+  },
+  {
+    "slug": "mermentau",
+    "name": "Mermentau",
+    "zip": "70556",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "merrydale",
+    "name": "Merrydale",
+    "zip": "70812",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "merryville",
+    "name": "Merryville",
+    "zip": "70653",
+    "county": "Beauregard Co."
+  },
+  {
+    "slug": "metairie",
+    "name": "Metairie",
+    "zip": "70002",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "midway",
+    "name": "Midway",
+    "zip": "71342",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "70592",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "minden",
+    "name": "Minden",
+    "zip": "71055",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "minorca",
+    "name": "Minorca",
+    "zip": "71373",
+    "county": "Concordia Co."
+  },
+  {
+    "slug": "monroe",
+    "name": "Monroe",
+    "zip": "71212",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "montegut",
+    "name": "Montegut",
+    "zip": "70377",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "montgomery",
+    "name": "Montgomery",
+    "zip": "71454",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "monticello",
+    "name": "Monticello",
+    "zip": "70814",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "montz",
+    "name": "Montz",
+    "zip": "70068",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "mooringsport",
+    "name": "Mooringsport",
+    "zip": "71060",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "moreauville",
+    "name": "Moreauville",
+    "zip": "71355",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "morgan-city",
+    "name": "Morgan City",
+    "zip": "70380",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "morganza",
+    "name": "Morganza",
+    "zip": "70759",
+    "county": "Pointe Coupee Co."
+  },
+  {
+    "slug": "morse",
+    "name": "Morse",
+    "zip": "70559",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "moss-bluff",
+    "name": "Moss Bluff",
+    "zip": "70611",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "natalbany",
+    "name": "Natalbany",
+    "zip": "70466",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "natchez",
+    "name": "Natchez",
+    "zip": "71457",
+    "county": "Natchitoches Co."
+  },
+  {
+    "slug": "natchitoches",
+    "name": "Natchitoches",
+    "zip": "71457",
+    "county": "Natchitoches Co."
+  },
+  {
+    "slug": "new-iberia",
+    "name": "New Iberia",
+    "zip": "70560",
+    "county": "Iberia Co."
+  },
+  {
+    "slug": "new-llano",
+    "name": "New Llano",
+    "zip": "71446",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "new-orleans",
+    "name": "New Orleans",
+    "zip": "70139",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "new-orleans-station",
+    "name": "New Orleans Station",
+    "zip": "70037",
+    "county": "Plaquemines Co."
+  },
+  {
+    "slug": "new-roads",
+    "name": "New Roads",
+    "zip": "70760",
+    "county": "Pointe Coupee Co."
+  },
+  {
+    "slug": "new-sarpy",
+    "name": "New Sarpy",
+    "zip": "70047",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "newellton",
+    "name": "Newellton",
+    "zip": "71357",
+    "county": "Tensas Co."
+  },
+  {
+    "slug": "norco",
+    "name": "Norco",
+    "zip": "70079",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "north-hodge",
+    "name": "North Hodge",
+    "zip": "71268",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "north-vacherie",
+    "name": "North Vacherie",
+    "zip": "70090",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "oak-grove",
+    "name": "Oak Grove",
+    "zip": "71263",
+    "county": "West Carroll Co."
+  },
+  {
+    "slug": "oak-hills-place",
+    "name": "Oak Hills Place",
+    "zip": "70810",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "oakdale",
+    "name": "Oakdale",
+    "zip": "71463",
+    "county": "Allen Co."
+  },
+  {
+    "slug": "oberlin",
+    "name": "Oberlin",
+    "zip": "70655",
+    "county": "Allen Co."
+  },
+  {
+    "slug": "oil-city",
+    "name": "Oil City",
+    "zip": "71061",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "old-jefferson",
+    "name": "Old Jefferson",
+    "zip": "70817",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "olla",
+    "name": "Olla",
+    "zip": "71465",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "opelousas",
+    "name": "Opelousas",
+    "zip": "70570",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "oretta",
+    "name": "Oretta",
+    "zip": "70660",
+    "county": "Beauregard Co."
+  },
+  {
+    "slug": "ossun",
+    "name": "Ossun",
+    "zip": "70520",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "paincourtville",
+    "name": "Paincourtville",
+    "zip": "70390",
+    "county": "Assumption Co."
+  },
+  {
+    "slug": "paradis",
+    "name": "Paradis",
+    "zip": "70080",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "parks",
+    "name": "Parks",
+    "zip": "70582",
+    "county": "St. Martin Co."
+  },
+  {
+    "slug": "patterson",
+    "name": "Patterson",
+    "zip": "70392",
+    "county": "St. Mary Co."
+  },
+  {
+    "slug": "paulina",
+    "name": "Paulina",
+    "zip": "70763",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "pearl-river",
+    "name": "Pearl River",
+    "zip": "70452",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "perry",
+    "name": "Perry",
+    "zip": "70510",
+    "county": "Vermilion Co."
+  },
+  {
+    "slug": "pierre-part",
+    "name": "Pierre Part",
+    "zip": "70339",
+    "county": "Assumption Co."
+  },
+  {
+    "slug": "pine-prairie",
+    "name": "Pine Prairie",
+    "zip": "70576",
+    "county": "Evangeline Co."
+  },
+  {
+    "slug": "pineville",
+    "name": "Pineville",
+    "zip": "71360",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "pitkin",
+    "name": "Pitkin",
+    "zip": "70656",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "plain-dealing",
+    "name": "Plain Dealing",
+    "zip": "71064",
+    "county": "Bossier Co."
+  },
+  {
+    "slug": "plaquemine",
+    "name": "Plaquemine",
+    "zip": "70764",
+    "county": "Iberville Co."
+  },
+  {
+    "slug": "pleasant-hill",
+    "name": "Pleasant Hill",
+    "zip": "71065",
+    "county": "Sabine Co."
+  },
+  {
+    "slug": "point-place",
+    "name": "Point Place",
+    "zip": "71457",
+    "county": "Natchitoches Co."
+  },
+  {
+    "slug": "pollock",
+    "name": "Pollock",
+    "zip": "71407",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "ponchatoula",
+    "name": "Ponchatoula",
+    "zip": "70454",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "port-allen",
+    "name": "Port Allen",
+    "zip": "70767",
+    "county": "West Baton Rouge Co."
+  },
+  {
+    "slug": "port-barre",
+    "name": "Port Barre",
+    "zip": "70577",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "port-sulphur",
+    "name": "Port Sulphur",
+    "zip": "70083",
+    "county": "Plaquemines Co."
+  },
+  {
+    "slug": "port-vincent",
+    "name": "Port Vincent",
+    "zip": "70726",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "poydras",
+    "name": "Poydras",
+    "zip": "70040",
+    "county": "St. Bernard Co."
+  },
+  {
+    "slug": "prairieville",
+    "name": "Prairieville",
+    "zip": "70769",
+    "county": "Ascension Co."
+  },
+  {
+    "slug": "presquille",
+    "name": "Presquille",
+    "zip": "70343",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "prien",
+    "name": "Prien",
+    "zip": "70605",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "raceland",
+    "name": "Raceland",
+    "zip": "70394",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "rayne",
+    "name": "Rayne",
+    "zip": "70578",
+    "county": "Acadia Co."
+  },
+  {
+    "slug": "rayville",
+    "name": "Rayville",
+    "zip": "71269",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "red-chute",
+    "name": "Red Chute",
+    "zip": "71037",
+    "county": "Bossier Co."
+  },
+  {
+    "slug": "reddell",
+    "name": "Reddell",
+    "zip": "70580",
+    "county": "Evangeline Co."
+  },
+  {
+    "slug": "reserve",
+    "name": "Reserve",
+    "zip": "70068",
+    "county": "St. John the Baptist Co."
+  },
+  {
+    "slug": "richwood",
+    "name": "Richwood",
+    "zip": "71202",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "ridgecrest",
+    "name": "Ridgecrest",
+    "zip": "71334",
+    "county": "Concordia Co."
+  },
+  {
+    "slug": "ringgold",
+    "name": "Ringgold",
+    "zip": "71068",
+    "county": "Bienville Co."
+  },
+  {
+    "slug": "river-ridge",
+    "name": "River Ridge",
+    "zip": "70123",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "rosedale",
+    "name": "Rosedale",
+    "zip": "70757",
+    "county": "Iberville Co."
+  },
+  {
+    "slug": "roseland",
+    "name": "Roseland",
+    "zip": "70456",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "rosepine",
+    "name": "Rosepine",
+    "zip": "70659",
+    "county": "Vernon Co."
+  },
+  {
+    "slug": "ruston",
+    "name": "Ruston",
+    "zip": "71272",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "sarepta",
+    "name": "Sarepta",
+    "zip": "71071",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "schriever",
+    "name": "Schriever",
+    "zip": "70301",
+    "county": "Terrebonne Co."
+  },
+  {
+    "slug": "scott",
+    "name": "Scott",
+    "zip": "70583",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "shenandoah",
+    "name": "Shenandoah",
+    "zip": "70817",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "shreveport",
+    "name": "Shreveport",
+    "zip": "71129",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "sibley",
+    "name": "Sibley",
+    "zip": "71073",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "sicily-island",
+    "name": "Sicily Island",
+    "zip": "71368",
+    "county": "Catahoula Co."
+  },
+  {
+    "slug": "simmesport",
+    "name": "Simmesport",
+    "zip": "71369",
+    "county": "Avoyelles Co."
+  },
+  {
+    "slug": "simsboro",
+    "name": "Simsboro",
+    "zip": "71275",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "slaughter",
+    "name": "Slaughter",
+    "zip": "70777",
+    "county": "East Feliciana Co."
+  },
+  {
+    "slug": "slidell",
+    "name": "Slidell",
+    "zip": "70460",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "sorrento",
+    "name": "Sorrento",
+    "zip": "70778",
+    "county": "Ascension Co."
+  },
+  {
+    "slug": "south-mansfield",
+    "name": "South Mansfield",
+    "zip": "71052",
+    "county": "De Soto Co."
+  },
+  {
+    "slug": "south-vacherie",
+    "name": "South Vacherie",
+    "zip": "70090",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "spokane",
+    "name": "Spokane",
+    "zip": "71334",
+    "county": "Concordia Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "70462",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "springhill",
+    "name": "Springhill",
+    "zip": "71075",
+    "county": "Webster Co."
+  },
+  {
+    "slug": "st-francisville",
+    "name": "St. Francisville",
+    "zip": "70775",
+    "county": "West Feliciana Co."
+  },
+  {
+    "slug": "st-gabriel",
+    "name": "St. Gabriel",
+    "zip": "70721",
+    "county": "Iberville Co."
+  },
+  {
+    "slug": "st-james",
+    "name": "St. James",
+    "zip": "70086",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "st-joseph",
+    "name": "St. Joseph",
+    "zip": "71366",
+    "county": "Tensas Co."
+  },
+  {
+    "slug": "st-martinville",
+    "name": "St. Martinville",
+    "zip": "70582",
+    "county": "St. Martin Co."
+  },
+  {
+    "slug": "st-rose",
+    "name": "St. Rose",
+    "zip": "70047",
+    "county": "St. Charles Co."
+  },
+  {
+    "slug": "start",
+    "name": "Start",
+    "zip": "71264",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "sterlington",
+    "name": "Sterlington",
+    "zip": "71280",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "stonewall",
+    "name": "Stonewall",
+    "zip": "71078",
+    "county": "De Soto Co."
+  },
+  {
+    "slug": "sulphur",
+    "name": "Sulphur",
+    "zip": "70663",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "sun",
+    "name": "Sun",
+    "zip": "70463",
+    "county": "St. Tammany Co."
+  },
+  {
+    "slug": "sunset",
+    "name": "Sunset",
+    "zip": "70584",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "supreme",
+    "name": "Supreme",
+    "zip": "70390",
+    "county": "Assumption Co."
+  },
+  {
+    "slug": "swartz",
+    "name": "Swartz",
+    "zip": "71203",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "tallulah",
+    "name": "Tallulah",
+    "zip": "71282",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "tangipahoa",
+    "name": "Tangipahoa",
+    "zip": "70465",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "terrytown",
+    "name": "Terrytown",
+    "zip": "70056",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "thibodaux",
+    "name": "Thibodaux",
+    "zip": "70301",
+    "county": "Lafourche Co."
+  },
+  {
+    "slug": "tickfaw",
+    "name": "Tickfaw",
+    "zip": "70466",
+    "county": "Tangipahoa Co."
+  },
+  {
+    "slug": "timberlane",
+    "name": "Timberlane",
+    "zip": "70056",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "urania",
+    "name": "Urania",
+    "zip": "71480",
+    "county": "LaSalle Co."
+  },
+  {
+    "slug": "ventress",
+    "name": "Ventress",
+    "zip": "70783",
+    "county": "Pointe Coupee Co."
+  },
+  {
+    "slug": "vidalia",
+    "name": "Vidalia",
+    "zip": "71373",
+    "county": "Concordia Co."
+  },
+  {
+    "slug": "vienna",
+    "name": "Vienna",
+    "zip": "71235",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "vienna-bend",
+    "name": "Vienna Bend",
+    "zip": "71457",
+    "county": "Natchitoches Co."
+  },
+  {
+    "slug": "village-st-george",
+    "name": "Village St. George",
+    "zip": "70810",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "ville-platte",
+    "name": "Ville Platte",
+    "zip": "70586",
+    "county": "Evangeline Co."
+  },
+  {
+    "slug": "vinton",
+    "name": "Vinton",
+    "zip": "70668",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "violet",
+    "name": "Violet",
+    "zip": "70092",
+    "county": "St. Bernard Co."
+  },
+  {
+    "slug": "vivian",
+    "name": "Vivian",
+    "zip": "71082",
+    "county": "Caddo Co."
+  },
+  {
+    "slug": "waggaman",
+    "name": "Waggaman",
+    "zip": "70094",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "walker",
+    "name": "Walker",
+    "zip": "70785",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "wallace",
+    "name": "Wallace",
+    "zip": "70090",
+    "county": "St. John the Baptist Co."
+  },
+  {
+    "slug": "wallace-ridge",
+    "name": "Wallace Ridge",
+    "zip": "71343",
+    "county": "Catahoula Co."
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "zip": "70589",
+    "county": "St. Landry Co."
+  },
+  {
+    "slug": "waterproof",
+    "name": "Waterproof",
+    "zip": "71375",
+    "county": "Tensas Co."
+  },
+  {
+    "slug": "watson",
+    "name": "Watson",
+    "zip": "70786",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "welcome",
+    "name": "Welcome",
+    "zip": "70086",
+    "county": "St. James Co."
+  },
+  {
+    "slug": "welsh",
+    "name": "Welsh",
+    "zip": "70591",
+    "county": "Jefferson Davis Co."
+  },
+  {
+    "slug": "west-monroe",
+    "name": "West Monroe",
+    "zip": "71291",
+    "county": "Ouachita Co."
+  },
+  {
+    "slug": "westlake",
+    "name": "Westlake",
+    "zip": "70669",
+    "county": "Calcasieu Co."
+  },
+  {
+    "slug": "westminster",
+    "name": "Westminster",
+    "zip": "70809",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "westwego",
+    "name": "Westwego",
+    "zip": "70094",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "white-castle",
+    "name": "White Castle",
+    "zip": "70788",
+    "county": "Iberville Co."
+  },
+  {
+    "slug": "wilson",
+    "name": "Wilson",
+    "zip": "70789",
+    "county": "East Feliciana Co."
+  },
+  {
+    "slug": "winnfield",
+    "name": "Winnfield",
+    "zip": "71483",
+    "county": "Winn Co."
+  },
+  {
+    "slug": "winnsboro",
+    "name": "Winnsboro",
+    "zip": "71295",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "wisner",
+    "name": "Wisner",
+    "zip": "71378",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "woodmere",
+    "name": "Woodmere",
+    "zip": "70058",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "woodworth",
+    "name": "Woodworth",
+    "zip": "71485",
+    "county": "Rapides Co."
+  },
+  {
+    "slug": "youngsville",
+    "name": "Youngsville",
+    "zip": "70592",
+    "county": "Lafayette Co."
+  },
+  {
+    "slug": "zachary",
+    "name": "Zachary",
+    "zip": "70791",
+    "county": "East Baton Rouge Co."
+  },
+  {
+    "slug": "zwolle",
+    "name": "Zwolle",
+    "zip": "71486",
+    "county": "Sabine Co."
+  }
+]

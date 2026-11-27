@@ -1,0 +1,710 @@
+[
+  {
+    "slug": "acushnet-center",
+    "name": "Acushnet Center",
+    "zip": "02743",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "attleboro",
+    "name": "Attleboro",
+    "zip": "02703",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "baldwinville",
+    "name": "Baldwinville",
+    "zip": "01436",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "beverly",
+    "name": "Beverly",
+    "zip": "01965",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "bliss-corner",
+    "name": "Bliss Corner",
+    "zip": "02748",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "boston",
+    "name": "Boston",
+    "zip": "02120",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "brockton",
+    "name": "Brockton",
+    "zip": "02301",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "buzzards-bay",
+    "name": "Buzzards Bay",
+    "zip": "02532",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "cambridge",
+    "name": "Cambridge",
+    "zip": "02142",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "cedar-crest",
+    "name": "Cedar Crest",
+    "zip": "02050",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "chelsea",
+    "name": "Chelsea",
+    "zip": "02150",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "chicopee",
+    "name": "Chicopee",
+    "zip": "01020",
+    "county": "Hampden Co."
+  },
+  {
+    "slug": "cochituate",
+    "name": "Cochituate",
+    "zip": "01778",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "cordaville",
+    "name": "Cordaville",
+    "zip": "01772",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "dennis-port",
+    "name": "Dennis Port",
+    "zip": "02639",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "devens",
+    "name": "Devens",
+    "zip": "01434",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "east-dennis",
+    "name": "East Dennis",
+    "zip": "02638",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "east-douglas",
+    "name": "East Douglas",
+    "zip": "01516",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "east-falmouth",
+    "name": "East Falmouth",
+    "zip": "02536",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "east-harwich",
+    "name": "East Harwich",
+    "zip": "02645",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "east-pepperell",
+    "name": "East Pepperell",
+    "zip": "01463",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "east-sandwich",
+    "name": "East Sandwich",
+    "zip": "02537",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "everett",
+    "name": "Everett",
+    "zip": "02149",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "fall-river",
+    "name": "Fall River",
+    "zip": "02724",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "fiskdale",
+    "name": "Fiskdale",
+    "zip": "01518",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "fitchburg",
+    "name": "Fitchburg",
+    "zip": "01420",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "forestdale",
+    "name": "Forestdale",
+    "zip": "02644",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "framingham",
+    "name": "Framingham",
+    "zip": "01701",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "gardner",
+    "name": "Gardner",
+    "zip": "01440",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "gloucester",
+    "name": "Gloucester",
+    "zip": "01930",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "green-harbor",
+    "name": "Green Harbor",
+    "zip": "02050",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "hanscom-afb",
+    "name": "Hanscom AFB",
+    "zip": "01731",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "harwich-center",
+    "name": "Harwich Center",
+    "zip": "02645",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "harwich-port",
+    "name": "Harwich Port",
+    "zip": "02645",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "haverhill",
+    "name": "Haverhill",
+    "zip": "01832",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "holyoke",
+    "name": "Holyoke",
+    "zip": "01040",
+    "county": "Hampden Co."
+  },
+  {
+    "slug": "housatonic",
+    "name": "Housatonic",
+    "zip": "01236",
+    "county": "Berkshire Co."
+  },
+  {
+    "slug": "lawrence",
+    "name": "Lawrence",
+    "zip": "01843",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "leominster",
+    "name": "Leominster",
+    "zip": "01453",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "littleton-common",
+    "name": "Littleton Common",
+    "zip": "01460",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "lowell",
+    "name": "Lowell",
+    "zip": "01851",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "lynn",
+    "name": "Lynn",
+    "zip": "01905",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "malden",
+    "name": "Malden",
+    "zip": "02148",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "mansfield-center",
+    "name": "Mansfield Center",
+    "zip": "02048",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "marion-center",
+    "name": "Marion Center",
+    "zip": "02738",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "marlborough",
+    "name": "Marlborough",
+    "zip": "01752",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "marshfield-hills",
+    "name": "Marshfield Hills",
+    "zip": "02050",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "mashpee-neck",
+    "name": "Mashpee Neck",
+    "zip": "02649",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "mattapoisett-center",
+    "name": "Mattapoisett Center",
+    "zip": "02739",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "medford",
+    "name": "Medford",
+    "zip": "02155",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "melrose",
+    "name": "Melrose",
+    "zip": "02176",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "middleborough-center",
+    "name": "Middleborough Center",
+    "zip": "02346",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "millers-falls",
+    "name": "Millers Falls",
+    "zip": "01349",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "millis-clicquot",
+    "name": "Millis-Clicquot",
+    "zip": "02054",
+    "county": "Norfolk Co."
+  },
+  {
+    "slug": "monson-center",
+    "name": "Monson Center",
+    "zip": "01057",
+    "county": "Hampden Co."
+  },
+  {
+    "slug": "monument-beach",
+    "name": "Monument Beach",
+    "zip": "02532",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "new-bedford",
+    "name": "New Bedford",
+    "zip": "02740",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "new-seabury",
+    "name": "New Seabury",
+    "zip": "02649",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "newburyport",
+    "name": "Newburyport",
+    "zip": "01950",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "newton",
+    "name": "Newton",
+    "zip": "02464",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "north-adams",
+    "name": "North Adams",
+    "zip": "01247",
+    "county": "Berkshire Co."
+  },
+  {
+    "slug": "north-eastham",
+    "name": "North Eastham",
+    "zip": "02642",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "north-falmouth",
+    "name": "North Falmouth",
+    "zip": "02556",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "north-lakeville",
+    "name": "North Lakeville",
+    "zip": "02347",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "north-pembroke",
+    "name": "North Pembroke",
+    "zip": "02359",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "north-plymouth",
+    "name": "North Plymouth",
+    "zip": "02360",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "north-scituate",
+    "name": "North Scituate",
+    "zip": "02066",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "north-seekonk",
+    "name": "North Seekonk",
+    "zip": "02771",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "north-westport",
+    "name": "North Westport",
+    "zip": "02790",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "northampton",
+    "name": "Northampton",
+    "zip": "01060",
+    "county": "Hampshire Co."
+  },
+  {
+    "slug": "northwest-harwich",
+    "name": "Northwest Harwich",
+    "zip": "02671",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "norton-center",
+    "name": "Norton Center",
+    "zip": "02766",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "oak-bluffs",
+    "name": "Oak Bluffs",
+    "zip": "02557",
+    "county": "Dukes Co."
+  },
+  {
+    "slug": "ocean-bluff-brant-rock",
+    "name": "Ocean Bluff-Brant Rock",
+    "zip": "02050",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "ocean-grove",
+    "name": "Ocean Grove",
+    "zip": "02777",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "onset",
+    "name": "Onset",
+    "zip": "02558",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "peabody",
+    "name": "Peabody",
+    "zip": "01960",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "pinehurst",
+    "name": "Pinehurst",
+    "zip": "01821",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "pittsfield",
+    "name": "Pittsfield",
+    "zip": "01201",
+    "county": "Berkshire Co."
+  },
+  {
+    "slug": "pocasset",
+    "name": "Pocasset",
+    "zip": "02559",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "quincy",
+    "name": "Quincy",
+    "zip": "02169",
+    "county": "Norfolk Co."
+  },
+  {
+    "slug": "raynham-center",
+    "name": "Raynham Center",
+    "zip": "02767",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "revere",
+    "name": "Revere",
+    "zip": "02151",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "sagamore",
+    "name": "Sagamore",
+    "zip": "02561",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "salem",
+    "name": "Salem",
+    "zip": "01970",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "seabrook",
+    "name": "Seabrook",
+    "zip": "02649",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "shelburne-falls",
+    "name": "Shelburne Falls",
+    "zip": "01370",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "smith-mills",
+    "name": "Smith Mills",
+    "zip": "02747",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "somerville",
+    "name": "Somerville",
+    "zip": "02144",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "south-ashburnham",
+    "name": "South Ashburnham",
+    "zip": "01430",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "south-deerfield",
+    "name": "South Deerfield",
+    "zip": "01373",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "south-dennis",
+    "name": "South Dennis",
+    "zip": "02660",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "south-duxbury",
+    "name": "South Duxbury",
+    "zip": "02332",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "south-lancaster",
+    "name": "South Lancaster",
+    "zip": "01523",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "south-yarmouth",
+    "name": "South Yarmouth",
+    "zip": "02673",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "01151",
+    "county": "Hampden Co."
+  },
+  {
+    "slug": "taunton",
+    "name": "Taunton",
+    "zip": "02780",
+    "county": "Bristol Co."
+  },
+  {
+    "slug": "teaticket",
+    "name": "Teaticket",
+    "zip": "02536",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "the-pinehills",
+    "name": "The Pinehills",
+    "zip": "02360",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "turners-falls",
+    "name": "Turners Falls",
+    "zip": "01376",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "vineyard-haven",
+    "name": "Vineyard Haven",
+    "zip": "02568",
+    "county": "Dukes Co."
+  },
+  {
+    "slug": "waltham",
+    "name": "Waltham",
+    "zip": "02453",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "wareham-center",
+    "name": "Wareham Center",
+    "zip": "02571",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "west-chatham",
+    "name": "West Chatham",
+    "zip": "02633",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "west-concord",
+    "name": "West Concord",
+    "zip": "01742",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "west-dennis",
+    "name": "West Dennis",
+    "zip": "02670",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "west-falmouth",
+    "name": "West Falmouth",
+    "zip": "02540",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "west-wareham",
+    "name": "West Wareham",
+    "zip": "02576",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "west-warren",
+    "name": "West Warren",
+    "zip": "01092",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "west-yarmouth",
+    "name": "West Yarmouth",
+    "zip": "02673",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "westfield",
+    "name": "Westfield",
+    "zip": "01085",
+    "county": "Hampden Co."
+  },
+  {
+    "slug": "weweantic",
+    "name": "Weweantic",
+    "zip": "02571",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "white-island-shores",
+    "name": "White Island Shores",
+    "zip": "02538",
+    "county": "Plymouth Co."
+  },
+  {
+    "slug": "whitinsville",
+    "name": "Whitinsville",
+    "zip": "01588",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "woburn",
+    "name": "Woburn",
+    "zip": "01801",
+    "county": "Middlesex Co."
+  },
+  {
+    "slug": "woods-hole",
+    "name": "Woods Hole",
+    "zip": "02543",
+    "county": "Barnstable Co."
+  },
+  {
+    "slug": "worcester",
+    "name": "Worcester",
+    "zip": "01608",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "yarmouth-port",
+    "name": "Yarmouth Port",
+    "zip": "02675",
+    "county": "Barnstable Co."
+  }
+]

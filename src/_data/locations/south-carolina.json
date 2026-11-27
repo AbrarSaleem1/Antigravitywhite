@@ -1,0 +1,2024 @@
+[
+  {
+    "slug": "abbeville",
+    "name": "Abbeville",
+    "zip": "29620",
+    "county": "Abbeville Co."
+  },
+  {
+    "slug": "aiken",
+    "name": "Aiken",
+    "zip": "29801",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "allendale",
+    "name": "Allendale",
+    "zip": "29810",
+    "county": "Allendale Co."
+  },
+  {
+    "slug": "anderson",
+    "name": "Anderson",
+    "zip": "29625",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "andrews",
+    "name": "Andrews",
+    "zip": "29510",
+    "county": "Georgetown Co."
+  },
+  {
+    "slug": "arcadia",
+    "name": "Arcadia",
+    "zip": "29320",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "arcadia-lakes",
+    "name": "Arcadia Lakes",
+    "zip": "29223",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "arial",
+    "name": "Arial",
+    "zip": "29640",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "arkwright",
+    "name": "Arkwright",
+    "zip": "29376",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "arthurtown",
+    "name": "Arthurtown",
+    "zip": "29201",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "awendaw",
+    "name": "Awendaw",
+    "zip": "29429",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "aynor",
+    "name": "Aynor",
+    "zip": "29544",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "bamberg",
+    "name": "Bamberg",
+    "zip": "29003",
+    "county": "Bamberg Co."
+  },
+  {
+    "slug": "barnwell",
+    "name": "Barnwell",
+    "zip": "29812",
+    "county": "Barnwell Co."
+  },
+  {
+    "slug": "batesburg-leesville",
+    "name": "Batesburg-Leesville",
+    "zip": "29070",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "baxter-village",
+    "name": "Baxter Village",
+    "zip": "29708",
+    "county": "York Co."
+  },
+  {
+    "slug": "beaufort",
+    "name": "Beaufort",
+    "zip": "29902",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "beech-island",
+    "name": "Beech Island",
+    "zip": "29842",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "belton",
+    "name": "Belton",
+    "zip": "29627",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "belvedere",
+    "name": "Belvedere",
+    "zip": "29841",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "ben-avon",
+    "name": "Ben Avon",
+    "zip": "29302",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "bennettsville",
+    "name": "Bennettsville",
+    "zip": "29512",
+    "county": "Marlboro Co."
+  },
+  {
+    "slug": "berea",
+    "name": "Berea",
+    "zip": "29617",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "bishopville",
+    "name": "Bishopville",
+    "zip": "29010",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "blacksburg",
+    "name": "Blacksburg",
+    "zip": "29702",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "blackville",
+    "name": "Blackville",
+    "zip": "29817",
+    "county": "Barnwell Co."
+  },
+  {
+    "slug": "bluffton",
+    "name": "Bluffton",
+    "zip": "29910",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "blythewood",
+    "name": "Blythewood",
+    "zip": "29016",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "boiling-springs",
+    "name": "Boiling Springs",
+    "zip": "29316",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "bonneau",
+    "name": "Bonneau",
+    "zip": "29431",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "bonneau-beach",
+    "name": "Bonneau Beach",
+    "zip": "29431",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "bowman",
+    "name": "Bowman",
+    "zip": "29018",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "branchville",
+    "name": "Branchville",
+    "zip": "29432",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "briarcliffe-acres",
+    "name": "Briarcliffe Acres",
+    "zip": "29572",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "brookdale",
+    "name": "Brookdale",
+    "zip": "29115",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "brunson",
+    "name": "Brunson",
+    "zip": "29911",
+    "county": "Hampton Co."
+  },
+  {
+    "slug": "bucksport",
+    "name": "Bucksport",
+    "zip": "29527",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "zip": "29321",
+    "county": "Union Co."
+  },
+  {
+    "slug": "buford",
+    "name": "Buford",
+    "zip": "29720",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "burnettown",
+    "name": "Burnettown",
+    "zip": "29829",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "burton",
+    "name": "Burton",
+    "zip": "29902",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "calhoun-falls",
+    "name": "Calhoun Falls",
+    "zip": "29628",
+    "county": "Abbeville Co."
+  },
+  {
+    "slug": "camden",
+    "name": "Camden",
+    "zip": "29020",
+    "county": "Kershaw Co."
+  },
+  {
+    "slug": "camp-croft",
+    "name": "Camp Croft",
+    "zip": "29302",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "campobello",
+    "name": "Campobello",
+    "zip": "29356",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "cane-savannah",
+    "name": "Cane Savannah",
+    "zip": "29154",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "capitol-view",
+    "name": "Capitol View",
+    "zip": "29209",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "carlisle",
+    "name": "Carlisle",
+    "zip": "29031",
+    "county": "Union Co."
+  },
+  {
+    "slug": "carolina-forest",
+    "name": "Carolina Forest",
+    "zip": "29579",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "cash",
+    "name": "Cash",
+    "zip": "29520",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "catawba",
+    "name": "Catawba",
+    "zip": "29704",
+    "county": "York Co."
+  },
+  {
+    "slug": "cateechee",
+    "name": "Cateechee",
+    "zip": "29630",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "cayce",
+    "name": "Cayce",
+    "zip": "29209",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "centenary",
+    "name": "Centenary",
+    "zip": "29571",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "centerville",
+    "name": "Centerville",
+    "zip": "29625",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "central",
+    "name": "Central",
+    "zip": "29630",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "chapin",
+    "name": "Chapin",
+    "zip": "29036",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "charleston",
+    "name": "Charleston",
+    "zip": "29414",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "cheraw",
+    "name": "Cheraw",
+    "zip": "29520",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "cherryvale",
+    "name": "Cherryvale",
+    "zip": "29154",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "chesnee",
+    "name": "Chesnee",
+    "zip": "29323",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "29706",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "chesterfield",
+    "name": "Chesterfield",
+    "zip": "29709",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "chickasaw-point",
+    "name": "Chickasaw Point",
+    "zip": "29693",
+    "county": "Oconee Co."
+  },
+  {
+    "slug": "city-view",
+    "name": "City View",
+    "zip": "29611",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "clearwater",
+    "name": "Clearwater",
+    "zip": "29841",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "clemson",
+    "name": "Clemson",
+    "zip": "29631",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "clemson-university",
+    "name": "Clemson University",
+    "zip": "29631",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "clifton",
+    "name": "Clifton",
+    "zip": "29324",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "29325",
+    "county": "Laurens Co."
+  },
+  {
+    "slug": "clio",
+    "name": "Clio",
+    "zip": "29525",
+    "county": "Marlboro Co."
+  },
+  {
+    "slug": "clover",
+    "name": "Clover",
+    "zip": "29710",
+    "county": "York Co."
+  },
+  {
+    "slug": "columbia",
+    "name": "Columbia",
+    "zip": "29203",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "conestee",
+    "name": "Conestee",
+    "zip": "29605",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "conway",
+    "name": "Conway",
+    "zip": "29527",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "cottageville",
+    "name": "Cottageville",
+    "zip": "29435",
+    "county": "Colleton Co."
+  },
+  {
+    "slug": "coward",
+    "name": "Coward",
+    "zip": "29530",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "cowpens",
+    "name": "Cowpens",
+    "zip": "29330",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "cross-hill",
+    "name": "Cross Hill",
+    "zip": "29332",
+    "county": "Laurens Co."
+  },
+  {
+    "slug": "dale",
+    "name": "Dale",
+    "zip": "29940",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "dalzell",
+    "name": "Dalzell",
+    "zip": "29040",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "darlington",
+    "name": "Darlington",
+    "zip": "29532",
+    "county": "Darlington Co."
+  },
+  {
+    "slug": "daufuskie-island",
+    "name": "Daufuskie Island",
+    "zip": "29915",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "debordieu-colony",
+    "name": "DeBordieu Colony",
+    "zip": "29440",
+    "county": "Georgetown Co."
+  },
+  {
+    "slug": "denmark",
+    "name": "Denmark",
+    "zip": "29042",
+    "county": "Bamberg Co."
+  },
+  {
+    "slug": "dentsville",
+    "name": "Dentsville",
+    "zip": "29223",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "dillon",
+    "name": "Dillon",
+    "zip": "29536",
+    "county": "Dillon Co."
+  },
+  {
+    "slug": "dovesville",
+    "name": "Dovesville",
+    "zip": "29540",
+    "county": "Darlington Co."
+  },
+  {
+    "slug": "drayton",
+    "name": "Drayton",
+    "zip": "29333",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "due-west",
+    "name": "Due West",
+    "zip": "29639",
+    "county": "Abbeville Co."
+  },
+  {
+    "slug": "dunbar",
+    "name": "Dunbar",
+    "zip": "29440",
+    "county": "Georgetown Co."
+  },
+  {
+    "slug": "duncan",
+    "name": "Duncan",
+    "zip": "29334",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "dunean",
+    "name": "Dunean",
+    "zip": "29611",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "easley",
+    "name": "Easley",
+    "zip": "29642",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "east-camden",
+    "name": "East Camden",
+    "zip": "29020",
+    "county": "Kershaw Co."
+  },
+  {
+    "slug": "east-gaffney",
+    "name": "East Gaffney",
+    "zip": "29340",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "east-sumter",
+    "name": "East Sumter",
+    "zip": "29153",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "eastover",
+    "name": "Eastover",
+    "zip": "29044",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "edgefield",
+    "name": "Edgefield",
+    "zip": "29824",
+    "county": "Edgefield Co."
+  },
+  {
+    "slug": "edisto",
+    "name": "Edisto",
+    "zip": "29115",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "edisto-beach",
+    "name": "Edisto Beach",
+    "zip": "29438",
+    "county": "Colleton Co."
+  },
+  {
+    "slug": "edmund",
+    "name": "Edmund",
+    "zip": "29073",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "29720",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "elliott",
+    "name": "Elliott",
+    "zip": "29046",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "elloree",
+    "name": "Elloree",
+    "zip": "29047",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "estill",
+    "name": "Estill",
+    "zip": "29918",
+    "county": "Hampton Co."
+  },
+  {
+    "slug": "eureka-mill",
+    "name": "Eureka Mill",
+    "zip": "29706",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "fairfax",
+    "name": "Fairfax",
+    "zip": "29827",
+    "county": "Allendale Co."
+  },
+  {
+    "slug": "fairforest",
+    "name": "Fairforest",
+    "zip": "29301",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "fairview-crossroads",
+    "name": "Fairview Crossroads",
+    "zip": "29070",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "finklea",
+    "name": "Finklea",
+    "zip": "29569",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "five-forks",
+    "name": "Five Forks",
+    "zip": "29681",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "zip": "29505",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "folly-beach",
+    "name": "Folly Beach",
+    "zip": "29439",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "forest-acres",
+    "name": "Forest Acres",
+    "zip": "29206",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "forestbrook",
+    "name": "Forestbrook",
+    "zip": "29588",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "fort-lawn",
+    "name": "Fort Lawn",
+    "zip": "29714",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "fort-mill",
+    "name": "Fort Mill",
+    "zip": "29715",
+    "county": "York Co."
+  },
+  {
+    "slug": "fountain-inn",
+    "name": "Fountain Inn",
+    "zip": "29644",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "fripp-island",
+    "name": "Fripp Island",
+    "zip": "29920",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "furman",
+    "name": "Furman",
+    "zip": "29918",
+    "county": "Hampton Co."
+  },
+  {
+    "slug": "gadsden",
+    "name": "Gadsden",
+    "zip": "29052",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "gaffney",
+    "name": "Gaffney",
+    "zip": "29341",
+    "county": "Cherokee Co."
+  },
+  {
+    "slug": "gantt",
+    "name": "Gantt",
+    "zip": "29673",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "garden-city",
+    "name": "Garden City",
+    "zip": "29575",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "gaston",
+    "name": "Gaston",
+    "zip": "29053",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "gayle-mill",
+    "name": "Gayle Mill",
+    "zip": "29706",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "zip": "29440",
+    "county": "Georgetown Co."
+  },
+  {
+    "slug": "gilbert",
+    "name": "Gilbert",
+    "zip": "29054",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "gloverville",
+    "name": "Gloverville",
+    "zip": "29828",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "golden-grove",
+    "name": "Golden Grove",
+    "zip": "29673",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "goose-creek",
+    "name": "Goose Creek",
+    "zip": "29486",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "graniteville",
+    "name": "Graniteville",
+    "zip": "29829",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "gray-court",
+    "name": "Gray Court",
+    "zip": "29645",
+    "county": "Laurens Co."
+  },
+  {
+    "slug": "great-falls",
+    "name": "Great Falls",
+    "zip": "29055",
+    "county": "Chester Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "29614",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "29649",
+    "county": "Greenwood Co."
+  },
+  {
+    "slug": "greer",
+    "name": "Greer",
+    "zip": "29651",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "hamer",
+    "name": "Hamer",
+    "zip": "29547",
+    "county": "Dillon Co."
+  },
+  {
+    "slug": "hampton",
+    "name": "Hampton",
+    "zip": "29924",
+    "county": "Hampton Co."
+  },
+  {
+    "slug": "hanahan",
+    "name": "Hanahan",
+    "zip": "29410",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "hardeeville",
+    "name": "Hardeeville",
+    "zip": "29927",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "harleyville",
+    "name": "Harleyville",
+    "zip": "29448",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "hartsville",
+    "name": "Hartsville",
+    "zip": "29550",
+    "county": "Darlington Co."
+  },
+  {
+    "slug": "heath-springs",
+    "name": "Heath Springs",
+    "zip": "29058",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "helena",
+    "name": "Helena",
+    "zip": "29108",
+    "county": "Newberry Co."
+  },
+  {
+    "slug": "hemingway",
+    "name": "Hemingway",
+    "zip": "29554",
+    "county": "Williamsburg Co."
+  },
+  {
+    "slug": "hilltop",
+    "name": "Hilltop",
+    "zip": "29303",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "hilton-head-island",
+    "name": "Hilton Head Island",
+    "zip": "29928",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "holly-hill",
+    "name": "Holly Hill",
+    "zip": "29059",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "hollywood",
+    "name": "Hollywood",
+    "zip": "29470",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "homeland-park",
+    "name": "Homeland Park",
+    "zip": "29626",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "homewood",
+    "name": "Homewood",
+    "zip": "29526",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "honea-path",
+    "name": "Honea Path",
+    "zip": "29654",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "hopkins",
+    "name": "Hopkins",
+    "zip": "29061",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "india-hook",
+    "name": "India Hook",
+    "zip": "29732",
+    "county": "York Co."
+  },
+  {
+    "slug": "inman",
+    "name": "Inman",
+    "zip": "29349",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "inman-mills",
+    "name": "Inman Mills",
+    "zip": "29349",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "irmo",
+    "name": "Irmo",
+    "zip": "29212",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "irwin",
+    "name": "Irwin",
+    "zip": "29720",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "isle-of-palms",
+    "name": "Isle of Palms",
+    "zip": "29451",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "iva",
+    "name": "Iva",
+    "zip": "29655",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "29831",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "james-island",
+    "name": "James Island",
+    "zip": "29412",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "jefferson",
+    "name": "Jefferson",
+    "zip": "29718",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "joanna",
+    "name": "Joanna",
+    "zip": "29351",
+    "county": "Laurens Co."
+  },
+  {
+    "slug": "johnsonville",
+    "name": "Johnsonville",
+    "zip": "29555",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "johnston",
+    "name": "Johnston",
+    "zip": "29832",
+    "county": "Edgefield Co."
+  },
+  {
+    "slug": "jonesville",
+    "name": "Jonesville",
+    "zip": "29353",
+    "county": "Union Co."
+  },
+  {
+    "slug": "judson",
+    "name": "Judson",
+    "zip": "29611",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "keowee-key",
+    "name": "Keowee Key",
+    "zip": "29676",
+    "county": "Oconee Co."
+  },
+  {
+    "slug": "kershaw",
+    "name": "Kershaw",
+    "zip": "29067",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "kiawah-island",
+    "name": "Kiawah Island",
+    "zip": "29455",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "kingstree",
+    "name": "Kingstree",
+    "zip": "29556",
+    "county": "Williamsburg Co."
+  },
+  {
+    "slug": "la-france",
+    "name": "La France",
+    "zip": "29670",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "ladson",
+    "name": "Ladson",
+    "zip": "29456",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "lake-city",
+    "name": "Lake City",
+    "zip": "29560",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "lake-murray-of-richland",
+    "name": "Lake Murray of Richland",
+    "zip": "29177",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "lake-secession",
+    "name": "Lake Secession",
+    "zip": "29620",
+    "county": "Abbeville Co."
+  },
+  {
+    "slug": "lake-view",
+    "name": "Lake View",
+    "zip": "29563",
+    "county": "Dillon Co."
+  },
+  {
+    "slug": "lake-wylie",
+    "name": "Lake Wylie",
+    "zip": "29745",
+    "county": "York Co."
+  },
+  {
+    "slug": "lakewood",
+    "name": "Lakewood",
+    "zip": "29150",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "lamar",
+    "name": "Lamar",
+    "zip": "29069",
+    "county": "Darlington Co."
+  },
+  {
+    "slug": "lancaster",
+    "name": "Lancaster",
+    "zip": "29720",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "landrum",
+    "name": "Landrum",
+    "zip": "29356",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "langley",
+    "name": "Langley",
+    "zip": "29851",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "latta",
+    "name": "Latta",
+    "zip": "29565",
+    "county": "Dillon Co."
+  },
+  {
+    "slug": "laurel-bay",
+    "name": "Laurel Bay",
+    "zip": "29906",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "laurens",
+    "name": "Laurens",
+    "zip": "29360",
+    "county": "Laurens Co."
+  },
+  {
+    "slug": "lesslie",
+    "name": "Lesslie",
+    "zip": "29704",
+    "county": "York Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "29072",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "liberty",
+    "name": "Liberty",
+    "zip": "29657",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "lincolnville",
+    "name": "Lincolnville",
+    "zip": "29485",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "litchfield-beach",
+    "name": "Litchfield Beach",
+    "zip": "29585",
+    "county": "Georgetown Co."
+  },
+  {
+    "slug": "little-river",
+    "name": "Little River",
+    "zip": "29566",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "little-rock",
+    "name": "Little Rock",
+    "zip": "29536",
+    "county": "Dillon Co."
+  },
+  {
+    "slug": "loris",
+    "name": "Loris",
+    "zip": "29569",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "lugoff",
+    "name": "Lugoff",
+    "zip": "29078",
+    "county": "Kershaw Co."
+  },
+  {
+    "slug": "lyman",
+    "name": "Lyman",
+    "zip": "29385",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "lynchburg",
+    "name": "Lynchburg",
+    "zip": "29080",
+    "county": "Lee Co."
+  },
+  {
+    "slug": "manning",
+    "name": "Manning",
+    "zip": "29102",
+    "county": "Clarendon Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "29571",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "mauldin",
+    "name": "Mauldin",
+    "zip": "29662",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "mayesville",
+    "name": "Mayesville",
+    "zip": "29104",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "mayo",
+    "name": "Mayo",
+    "zip": "29368",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "mcbee",
+    "name": "McBee",
+    "zip": "29101",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "mcclellanville",
+    "name": "McClellanville",
+    "zip": "29458",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "mccoll",
+    "name": "McColl",
+    "zip": "29570",
+    "county": "Marlboro Co."
+  },
+  {
+    "slug": "mccormick",
+    "name": "McCormick",
+    "zip": "29899",
+    "county": "McCormick Co."
+  },
+  {
+    "slug": "meggett",
+    "name": "Meggett",
+    "zip": "29449",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "monarch-mill",
+    "name": "Monarch Mill",
+    "zip": "29379",
+    "county": "Union Co."
+  },
+  {
+    "slug": "moncks-corner",
+    "name": "Moncks Corner",
+    "zip": "29461",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "mount-pleasant",
+    "name": "Mount Pleasant",
+    "zip": "29466",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "mullins",
+    "name": "Mullins",
+    "zip": "29574",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "murphys-estates",
+    "name": "Murphys Estates",
+    "zip": "29860",
+    "county": "Edgefield Co."
+  },
+  {
+    "slug": "murrells-inlet",
+    "name": "Murrells Inlet",
+    "zip": "29576",
+    "county": "Georgetown Co."
+  },
+  {
+    "slug": "myrtle-beach",
+    "name": "Myrtle Beach",
+    "zip": "29572",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "new-ellenton",
+    "name": "New Ellenton",
+    "zip": "29809",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "newberry",
+    "name": "Newberry",
+    "zip": "29108",
+    "county": "Newberry Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "29732",
+    "county": "York Co."
+  },
+  {
+    "slug": "newtown",
+    "name": "Newtown",
+    "zip": "29536",
+    "county": "Dillon Co."
+  },
+  {
+    "slug": "ninety-six",
+    "name": "Ninety Six",
+    "zip": "29666",
+    "county": "Greenwood Co."
+  },
+  {
+    "slug": "norris",
+    "name": "Norris",
+    "zip": "29630",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "north",
+    "name": "North",
+    "zip": "29112",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "north-augusta",
+    "name": "North Augusta",
+    "zip": "29841",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "north-charleston",
+    "name": "North Charleston",
+    "zip": "29420",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "north-hartsville",
+    "name": "North Hartsville",
+    "zip": "29550",
+    "county": "Darlington Co."
+  },
+  {
+    "slug": "north-myrtle-beach",
+    "name": "North Myrtle Beach",
+    "zip": "29582",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "north-santee",
+    "name": "North Santee",
+    "zip": "29148",
+    "county": "Clarendon Co."
+  },
+  {
+    "slug": "northlake",
+    "name": "Northlake",
+    "zip": "29625",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "oak-grove",
+    "name": "Oak Grove",
+    "zip": "29073",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "29154",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "olanta",
+    "name": "Olanta",
+    "zip": "29114",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "olympia",
+    "name": "Olympia",
+    "zip": "29201",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "orangeburg",
+    "name": "Orangeburg",
+    "zip": "29118",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "pacolet",
+    "name": "Pacolet",
+    "zip": "29372",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "pageland",
+    "name": "Pageland",
+    "zip": "29728",
+    "county": "Chesterfield Co."
+  },
+  {
+    "slug": "pamplico",
+    "name": "Pamplico",
+    "zip": "29583",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "parker",
+    "name": "Parker",
+    "zip": "29617",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "pelion",
+    "name": "Pelion",
+    "zip": "29123",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "pelzer",
+    "name": "Pelzer",
+    "zip": "29669",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "pendleton",
+    "name": "Pendleton",
+    "zip": "29670",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "pickens",
+    "name": "Pickens",
+    "zip": "29671",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "piedmont",
+    "name": "Piedmont",
+    "zip": "29673",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "pimlico",
+    "name": "Pimlico",
+    "zip": "29461",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "pine-ridge",
+    "name": "Pine Ridge",
+    "zip": "29053",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "pinewood",
+    "name": "Pinewood",
+    "zip": "29125",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "pinopolis",
+    "name": "Pinopolis",
+    "zip": "29461",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "port-royal",
+    "name": "Port Royal",
+    "zip": "29902",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "powdersville",
+    "name": "Powdersville",
+    "zip": "29673",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "privateer",
+    "name": "Privateer",
+    "zip": "29154",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "prosperity",
+    "name": "Prosperity",
+    "zip": "29127",
+    "county": "Newberry Co."
+  },
+  {
+    "slug": "quinby",
+    "name": "Quinby",
+    "zip": "29506",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "ravenel",
+    "name": "Ravenel",
+    "zip": "29470",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "red-bank",
+    "name": "Red Bank",
+    "zip": "29073",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "red-hill",
+    "name": "Red Hill",
+    "zip": "29588",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "reidville",
+    "name": "Reidville",
+    "zip": "29334",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "ridge-spring",
+    "name": "Ridge Spring",
+    "zip": "29129",
+    "county": "Saluda Co."
+  },
+  {
+    "slug": "ridgeland",
+    "name": "Ridgeland",
+    "zip": "29936",
+    "county": "Jasper Co."
+  },
+  {
+    "slug": "ridgeville",
+    "name": "Ridgeville",
+    "zip": "29472",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "riverview",
+    "name": "Riverview",
+    "zip": "29708",
+    "county": "York Co."
+  },
+  {
+    "slug": "rock-hill",
+    "name": "Rock Hill",
+    "zip": "29732",
+    "county": "York Co."
+  },
+  {
+    "slug": "roebuck",
+    "name": "Roebuck",
+    "zip": "29369",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "saluda",
+    "name": "Saluda",
+    "zip": "29138",
+    "county": "Saluda Co."
+  },
+  {
+    "slug": "sandy-springs",
+    "name": "Sandy Springs",
+    "zip": "29670",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "sangaree",
+    "name": "Sangaree",
+    "zip": "29486",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "sans-souci",
+    "name": "Sans Souci",
+    "zip": "29617",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "santee",
+    "name": "Santee",
+    "zip": "29142",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "saxon",
+    "name": "Saxon",
+    "zip": "29378",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "scranton",
+    "name": "Scranton",
+    "zip": "29591",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "seabrook",
+    "name": "Seabrook",
+    "zip": "29940",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "seabrook-island",
+    "name": "Seabrook Island",
+    "zip": "29455",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "seneca",
+    "name": "Seneca",
+    "zip": "29672",
+    "county": "Oconee Co."
+  },
+  {
+    "slug": "seven-oaks",
+    "name": "Seven Oaks",
+    "zip": "29212",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "shell-point",
+    "name": "Shell Point",
+    "zip": "29906",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "simpsonville",
+    "name": "Simpsonville",
+    "zip": "29680",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "six-mile",
+    "name": "Six Mile",
+    "zip": "29682",
+    "county": "Pickens Co."
+  },
+  {
+    "slug": "slater-marietta",
+    "name": "Slater-Marietta",
+    "zip": "29661",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "socastee",
+    "name": "Socastee",
+    "zip": "29588",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "south-congaree",
+    "name": "South Congaree",
+    "zip": "29170",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "south-sumter",
+    "name": "South Sumter",
+    "zip": "29150",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "southern-shops",
+    "name": "Southern Shops",
+    "zip": "29303",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "spartanburg",
+    "name": "Spartanburg",
+    "zip": "29302",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "springdale",
+    "name": "Springdale",
+    "zip": "29170",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "29146",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "st-andrews",
+    "name": "St. Andrews",
+    "zip": "29212",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "st-george",
+    "name": "St. George",
+    "zip": "29477",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "st-matthews",
+    "name": "St. Matthews",
+    "zip": "29135",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "st-stephen",
+    "name": "St. Stephen",
+    "zip": "29479",
+    "county": "Berkeley Co."
+  },
+  {
+    "slug": "stateburg",
+    "name": "Stateburg",
+    "zip": "29040",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "sullivans-island",
+    "name": "Sullivan's Island",
+    "zip": "29482",
+    "county": "Charleston Co."
+  },
+  {
+    "slug": "summerton",
+    "name": "Summerton",
+    "zip": "29148",
+    "county": "Clarendon Co."
+  },
+  {
+    "slug": "summerville",
+    "name": "Summerville",
+    "zip": "29485",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "summit",
+    "name": "Summit",
+    "zip": "29070",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "sumter",
+    "name": "Sumter",
+    "zip": "29154",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "surfside-beach",
+    "name": "Surfside Beach",
+    "zip": "29575",
+    "county": "Horry Co."
+  },
+  {
+    "slug": "swansea",
+    "name": "Swansea",
+    "zip": "29160",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "taylors",
+    "name": "Taylors",
+    "zip": "29687",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "tega-cay",
+    "name": "Tega Cay",
+    "zip": "29708",
+    "county": "York Co."
+  },
+  {
+    "slug": "the-cliffs-valley",
+    "name": "The Cliffs Valley",
+    "zip": "29690",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "tigerville",
+    "name": "Tigerville",
+    "zip": "29690",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "timmonsville",
+    "name": "Timmonsville",
+    "zip": "29161",
+    "county": "Florence Co."
+  },
+  {
+    "slug": "travelers-rest",
+    "name": "Travelers Rest",
+    "zip": "29617",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "turbeville",
+    "name": "Turbeville",
+    "zip": "29162",
+    "county": "Clarendon Co."
+  },
+  {
+    "slug": "union",
+    "name": "Union",
+    "zip": "29379",
+    "county": "Union Co."
+  },
+  {
+    "slug": "unity",
+    "name": "Unity",
+    "zip": "29720",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "utica",
+    "name": "Utica",
+    "zip": "29678",
+    "county": "Oconee Co."
+  },
+  {
+    "slug": "valley-falls",
+    "name": "Valley Falls",
+    "zip": "29303",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "van-wyck",
+    "name": "Van Wyck",
+    "zip": "29720",
+    "county": "Lancaster Co."
+  },
+  {
+    "slug": "varnville",
+    "name": "Varnville",
+    "zip": "29944",
+    "county": "Hampton Co."
+  },
+  {
+    "slug": "wade-hampton",
+    "name": "Wade Hampton",
+    "zip": "29615",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "wagener",
+    "name": "Wagener",
+    "zip": "29164",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "walhalla",
+    "name": "Walhalla",
+    "zip": "29691",
+    "county": "Oconee Co."
+  },
+  {
+    "slug": "wallace",
+    "name": "Wallace",
+    "zip": "29596",
+    "county": "Marlboro Co."
+  },
+  {
+    "slug": "walterboro",
+    "name": "Walterboro",
+    "zip": "29488",
+    "county": "Colleton Co."
+  },
+  {
+    "slug": "ware-shoals",
+    "name": "Ware Shoals",
+    "zip": "29692",
+    "county": "Greenwood Co."
+  },
+  {
+    "slug": "warrenville",
+    "name": "Warrenville",
+    "zip": "29851",
+    "county": "Aiken Co."
+  },
+  {
+    "slug": "watts-mills",
+    "name": "Watts Mills",
+    "zip": "29360",
+    "county": "Laurens Co."
+  },
+  {
+    "slug": "wedgefield",
+    "name": "Wedgefield",
+    "zip": "29168",
+    "county": "Sumter Co."
+  },
+  {
+    "slug": "welcome",
+    "name": "Welcome",
+    "zip": "29611",
+    "county": "Greenville Co."
+  },
+  {
+    "slug": "wellford",
+    "name": "Wellford",
+    "zip": "29377",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "west-columbia",
+    "name": "West Columbia",
+    "zip": "29170",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "west-pelzer",
+    "name": "West Pelzer",
+    "zip": "29669",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "westminster",
+    "name": "Westminster",
+    "zip": "29693",
+    "county": "Oconee Co."
+  },
+  {
+    "slug": "white-knoll",
+    "name": "White Knoll",
+    "zip": "29073",
+    "county": "Lexington Co."
+  },
+  {
+    "slug": "whitmire",
+    "name": "Whitmire",
+    "zip": "29178",
+    "county": "Newberry Co."
+  },
+  {
+    "slug": "whitney",
+    "name": "Whitney",
+    "zip": "29303",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "wilkinson-heights",
+    "name": "Wilkinson Heights",
+    "zip": "29115",
+    "county": "Orangeburg Co."
+  },
+  {
+    "slug": "williamston",
+    "name": "Williamston",
+    "zip": "29697",
+    "county": "Anderson Co."
+  },
+  {
+    "slug": "williston",
+    "name": "Williston",
+    "zip": "29853",
+    "county": "Barnwell Co."
+  },
+  {
+    "slug": "winnsboro",
+    "name": "Winnsboro",
+    "zip": "29180",
+    "county": "Fairfield Co."
+  },
+  {
+    "slug": "winnsboro-mills",
+    "name": "Winnsboro Mills",
+    "zip": "29180",
+    "county": "Fairfield Co."
+  },
+  {
+    "slug": "woodfield",
+    "name": "Woodfield",
+    "zip": "29223",
+    "county": "Richland Co."
+  },
+  {
+    "slug": "woodruff",
+    "name": "Woodruff",
+    "zip": "29388",
+    "county": "Spartanburg Co."
+  },
+  {
+    "slug": "wyboo",
+    "name": "Wyboo",
+    "zip": "29102",
+    "county": "Clarendon Co."
+  },
+  {
+    "slug": "yemassee",
+    "name": "Yemassee",
+    "zip": "29945",
+    "county": "Beaufort Co."
+  },
+  {
+    "slug": "york",
+    "name": "York",
+    "zip": "29745",
+    "county": "York Co."
+  }
+]

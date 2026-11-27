@@ -1,0 +1,1682 @@
+[
+  {
+    "slug": "aguila",
+    "name": "Aguila",
+    "zip": "85320",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "ajo",
+    "name": "Ajo",
+    "zip": "85321",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "ak-chin-village",
+    "name": "Ak-Chin Village",
+    "zip": "85139",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "anthem",
+    "name": "Anthem",
+    "zip": "85086",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "apache-junction",
+    "name": "Apache Junction",
+    "zip": "85119",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "arivaca",
+    "name": "Arivaca",
+    "zip": "85601",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "arivaca-junction",
+    "name": "Arivaca Junction",
+    "zip": "85645",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "arizona-city",
+    "name": "Arizona City",
+    "zip": "85193",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "arizona-village",
+    "name": "Arizona Village",
+    "zip": "86440",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "ash-fork",
+    "name": "Ash Fork",
+    "zip": "86320",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "avenue-b-and-c",
+    "name": "Avenue B and C",
+    "zip": "85364",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "avondale",
+    "name": "Avondale",
+    "zip": "85353",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "avra-valley",
+    "name": "Avra Valley",
+    "zip": "85653",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "bagdad",
+    "name": "Bagdad",
+    "zip": "86321",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "beaver-dam",
+    "name": "Beaver Dam",
+    "zip": "86432",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "bellemont",
+    "name": "Bellemont",
+    "zip": "86015",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "benson",
+    "name": "Benson",
+    "zip": "85602",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "bisbee",
+    "name": "Bisbee",
+    "zip": "85603",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "black-canyon-city",
+    "name": "Black Canyon City",
+    "zip": "85324",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "blackwater",
+    "name": "Blackwater",
+    "zip": "85147",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "blue-ridge",
+    "name": "Blue Ridge",
+    "zip": "86024",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "bluewater",
+    "name": "Bluewater",
+    "zip": "85344",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "bouse",
+    "name": "Bouse",
+    "zip": "85325",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "brenda",
+    "name": "Brenda",
+    "zip": "85348",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "buckeye",
+    "name": "Buckeye",
+    "zip": "85326",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "bullhead-city",
+    "name": "Bullhead City",
+    "zip": "86442",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "burnside",
+    "name": "Burnside",
+    "zip": "86505",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "bylas",
+    "name": "Bylas",
+    "zip": "85530",
+    "county": "Graham Co."
+  },
+  {
+    "slug": "cactus-flats",
+    "name": "Cactus Flats",
+    "zip": "85546",
+    "county": "Graham Co."
+  },
+  {
+    "slug": "cactus-forest",
+    "name": "Cactus Forest",
+    "zip": "85132",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "cameron",
+    "name": "Cameron",
+    "zip": "86020",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "camp-verde",
+    "name": "Camp Verde",
+    "zip": "86322",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "canyon-day",
+    "name": "Canyon Day",
+    "zip": "85941",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "carefree",
+    "name": "Carefree",
+    "zip": "85377",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "casa-blanca",
+    "name": "Casa Blanca",
+    "zip": "85138",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "casa-grande",
+    "name": "Casa Grande",
+    "zip": "85194",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "casas-adobes",
+    "name": "Casas Adobes",
+    "zip": "85704",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "catalina",
+    "name": "Catalina",
+    "zip": "85739",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "catalina-foothills",
+    "name": "Catalina Foothills",
+    "zip": "85750",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "cave-creek",
+    "name": "Cave Creek",
+    "zip": "85331",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "centennial-park",
+    "name": "Centennial Park",
+    "zip": "86021",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "central-heights-midland-city",
+    "name": "Central Heights-Midland City",
+    "zip": "85501",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "chandler",
+    "name": "Chandler",
+    "zip": "85248",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "chilchinbito",
+    "name": "Chilchinbito",
+    "zip": "86033",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "chinle",
+    "name": "Chinle",
+    "zip": "86503",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "chino-valley",
+    "name": "Chino Valley",
+    "zip": "86323",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "cibecue",
+    "name": "Cibecue",
+    "zip": "85911",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "cienega-springs",
+    "name": "Cienega Springs",
+    "zip": "85344",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "circle-city",
+    "name": "Circle City",
+    "zip": "85342",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "citrus-park",
+    "name": "Citrus Park",
+    "zip": "85355",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "clarkdale",
+    "name": "Clarkdale",
+    "zip": "86324",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "claypool",
+    "name": "Claypool",
+    "zip": "85539",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "clifton",
+    "name": "Clifton",
+    "zip": "85533",
+    "county": "Greenlee Co."
+  },
+  {
+    "slug": "colorado-city",
+    "name": "Colorado City",
+    "zip": "86021",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "congress",
+    "name": "Congress",
+    "zip": "85332",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "coolidge",
+    "name": "Coolidge",
+    "zip": "85194",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "cordes-lakes",
+    "name": "Cordes Lakes",
+    "zip": "86333",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "cornville",
+    "name": "Cornville",
+    "zip": "86325",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "corona-de-tucson",
+    "name": "Corona de Tucson",
+    "zip": "85641",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "cottonwood",
+    "name": "Cottonwood",
+    "zip": "86326",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "dennehotso",
+    "name": "Dennehotso",
+    "zip": "86535",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "desert-hills",
+    "name": "Desert Hills",
+    "zip": "86404",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "dewey-humboldt",
+    "name": "Dewey-Humboldt",
+    "zip": "86329",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "dilkon",
+    "name": "Dilkon",
+    "zip": "86047",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "dolan-springs",
+    "name": "Dolan Springs",
+    "zip": "86441",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "doney-park",
+    "name": "Doney Park",
+    "zip": "86004",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "donovan-estates",
+    "name": "Donovan Estates",
+    "zip": "85364",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "douglas",
+    "name": "Douglas",
+    "zip": "85608",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "drexel-heights",
+    "name": "Drexel Heights",
+    "zip": "85757",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "dudleyville",
+    "name": "Dudleyville",
+    "zip": "85192",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "duncan",
+    "name": "Duncan",
+    "zip": "85534",
+    "county": "Greenlee Co."
+  },
+  {
+    "slug": "eagar",
+    "name": "Eagar",
+    "zip": "85938",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "ehrenberg",
+    "name": "Ehrenberg",
+    "zip": "85334",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "el-mirage",
+    "name": "El Mirage",
+    "zip": "85335",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "el-prado-estates",
+    "name": "El Prado Estates",
+    "zip": "85365",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "eloy",
+    "name": "Eloy",
+    "zip": "85131",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "first-mesa",
+    "name": "First Mesa",
+    "zip": "86042",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "flagstaff",
+    "name": "Flagstaff",
+    "zip": "86011",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "zip": "85132",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "flowing-wells",
+    "name": "Flowing Wells",
+    "zip": "85705",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "fort-defiance",
+    "name": "Fort Defiance",
+    "zip": "86504",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "fort-mohave",
+    "name": "Fort Mohave",
+    "zip": "86426",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "fort-valley",
+    "name": "Fort Valley",
+    "zip": "86001",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "fortuna-foothills",
+    "name": "Fortuna Foothills",
+    "zip": "85367",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "fountain-hills",
+    "name": "Fountain Hills",
+    "zip": "85268",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "fredonia",
+    "name": "Fredonia",
+    "zip": "86022",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "gadsden",
+    "name": "Gadsden",
+    "zip": "85336",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "ganado",
+    "name": "Ganado",
+    "zip": "86505",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "gila-bend",
+    "name": "Gila Bend",
+    "zip": "85337",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "gila-crossing",
+    "name": "Gila Crossing",
+    "zip": "85339",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "gilbert",
+    "name": "Gilbert",
+    "zip": "85233",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "gisela",
+    "name": "Gisela",
+    "zip": "85541",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "glendale",
+    "name": "Glendale",
+    "zip": "85301",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "globe",
+    "name": "Globe",
+    "zip": "85501",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "gold-canyon",
+    "name": "Gold Canyon",
+    "zip": "85118",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "golden-shores",
+    "name": "Golden Shores",
+    "zip": "86436",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "golden-valley",
+    "name": "Golden Valley",
+    "zip": "86413",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "goodyear",
+    "name": "Goodyear",
+    "zip": "85139",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "grand-canyon-village",
+    "name": "Grand Canyon Village",
+    "zip": "86023",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "green-valley",
+    "name": "Green Valley",
+    "zip": "85622",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "guadalupe",
+    "name": "Guadalupe",
+    "zip": "85283",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "heber-overgaard",
+    "name": "Heber-Overgaard",
+    "zip": "85933",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "holbrook",
+    "name": "Holbrook",
+    "zip": "86025",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "hondah",
+    "name": "Hondah",
+    "zip": "85930",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "hotevilla-bacavi",
+    "name": "Hotevilla-Bacavi",
+    "zip": "86030",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "houck",
+    "name": "Houck",
+    "zip": "86506",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "huachuca-city",
+    "name": "Huachuca City",
+    "zip": "85616",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "icehouse-canyon",
+    "name": "Icehouse Canyon",
+    "zip": "85501",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "joseph-city",
+    "name": "Joseph City",
+    "zip": "86032",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "kachina-village",
+    "name": "Kachina Village",
+    "zip": "86005",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "kaibab-estates-west",
+    "name": "Kaibab Estates West",
+    "zip": "86320",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "kaibito",
+    "name": "Kaibito",
+    "zip": "86053",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "kayenta",
+    "name": "Kayenta",
+    "zip": "86033",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "kearny",
+    "name": "Kearny",
+    "zip": "85137",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "kingman",
+    "name": "Kingman",
+    "zip": "86409",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "komatke",
+    "name": "Komatke",
+    "zip": "85339",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "kykotsmovi-village",
+    "name": "Kykotsmovi Village",
+    "zip": "86039",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "la-paz-valley",
+    "name": "La Paz Valley",
+    "zip": "85346",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "lake-havasu-city",
+    "name": "Lake Havasu City",
+    "zip": "86403",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "lake-montezuma",
+    "name": "Lake Montezuma",
+    "zip": "86335",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "lake-of-the-woods",
+    "name": "Lake of the Woods",
+    "zip": "85929",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "lechee",
+    "name": "LeChee",
+    "zip": "86040",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "leupp",
+    "name": "Leupp",
+    "zip": "86035",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "linden",
+    "name": "Linden",
+    "zip": "85901",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "litchfield-park",
+    "name": "Litchfield Park",
+    "zip": "85340",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "low-mountain",
+    "name": "Low Mountain",
+    "zip": "86520",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "lukachukai",
+    "name": "Lukachukai",
+    "zip": "86507",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "mammoth",
+    "name": "Mammoth",
+    "zip": "85623",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "many-farms",
+    "name": "Many Farms",
+    "zip": "86538",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "marana",
+    "name": "Marana",
+    "zip": "85653",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "maricopa",
+    "name": "Maricopa",
+    "zip": "85138",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "maricopa-colony",
+    "name": "Maricopa Colony",
+    "zip": "85339",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "mayer",
+    "name": "Mayer",
+    "zip": "86333",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "mcnary",
+    "name": "McNary",
+    "zip": "85930",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "meadview",
+    "name": "Meadview",
+    "zip": "86444",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "mesa",
+    "name": "Mesa",
+    "zip": "85208",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "mesa-del-caballo",
+    "name": "Mesa del Caballo",
+    "zip": "85541",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "mescal",
+    "name": "Mescal",
+    "zip": "85602",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "mesquite-creek",
+    "name": "Mesquite Creek",
+    "zip": "86440",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "miami",
+    "name": "Miami",
+    "zip": "85539",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "miracle-valley",
+    "name": "Miracle Valley",
+    "zip": "85615",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "moenkopi",
+    "name": "Moenkopi",
+    "zip": "86045",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "mohave-valley",
+    "name": "Mohave Valley",
+    "zip": "86440",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "morenci",
+    "name": "Morenci",
+    "zip": "85540",
+    "county": "Greenlee Co."
+  },
+  {
+    "slug": "mountain-view-ranches",
+    "name": "Mountain View Ranches",
+    "zip": "86004",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "mountainaire",
+    "name": "Mountainaire",
+    "zip": "86005",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "munds-park",
+    "name": "Munds Park",
+    "zip": "86017",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "naco",
+    "name": "Naco",
+    "zip": "85620",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "nazlini",
+    "name": "Nazlini",
+    "zip": "86540",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "nelson",
+    "name": "Nelson",
+    "zip": "85653",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "new-kingman-butler",
+    "name": "New Kingman-Butler",
+    "zip": "86409",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "new-river",
+    "name": "New River",
+    "zip": "85086",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "nogales",
+    "name": "Nogales",
+    "zip": "85621",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "north-fork",
+    "name": "North Fork",
+    "zip": "85941",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "oracle",
+    "name": "Oracle",
+    "zip": "85623",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "oro-valley",
+    "name": "Oro Valley",
+    "zip": "85755",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "page",
+    "name": "Page",
+    "zip": "86040",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "paradise-valley",
+    "name": "Paradise Valley",
+    "zip": "85253",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "parker",
+    "name": "Parker",
+    "zip": "85344",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "parker-strip",
+    "name": "Parker Strip",
+    "zip": "85344",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "parks",
+    "name": "Parks",
+    "zip": "86046",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "patagonia",
+    "name": "Patagonia",
+    "zip": "85624",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "paulden",
+    "name": "Paulden",
+    "zip": "86323",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "payson",
+    "name": "Payson",
+    "zip": "85541",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "peach-springs",
+    "name": "Peach Springs",
+    "zip": "86434",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "peeples-valley",
+    "name": "Peeples Valley",
+    "zip": "86332",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "peoria",
+    "name": "Peoria",
+    "zip": "85373",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "peridot",
+    "name": "Peridot",
+    "zip": "85542",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "phoenix",
+    "name": "Phoenix",
+    "zip": "85009",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "picture-rocks",
+    "name": "Picture Rocks",
+    "zip": "85653",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "pima",
+    "name": "Pima",
+    "zip": "85543",
+    "county": "Graham Co."
+  },
+  {
+    "slug": "pine",
+    "name": "Pine",
+    "zip": "85544",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "pinetop-country-club",
+    "name": "Pinetop Country Club",
+    "zip": "85935",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "pinetop-lakeside",
+    "name": "Pinetop-Lakeside",
+    "zip": "85935",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "pinon",
+    "name": "Pinon",
+    "zip": "86510",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "pirtleville",
+    "name": "Pirtleville",
+    "zip": "85626",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "prescott",
+    "name": "Prescott",
+    "zip": "86305",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "prescott-valley",
+    "name": "Prescott Valley",
+    "zip": "86327",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "quartzsite",
+    "name": "Quartzsite",
+    "zip": "85346",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "queen-creek",
+    "name": "Queen Creek",
+    "zip": "85142",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "queen-valley",
+    "name": "Queen Valley",
+    "zip": "85118",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "rainbow-city",
+    "name": "Rainbow City",
+    "zip": "85941",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "rancho-mesa-verde",
+    "name": "Rancho Mesa Verde",
+    "zip": "85350",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "red-lake",
+    "name": "Red Lake",
+    "zip": "86046",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "red-mesa",
+    "name": "Red Mesa",
+    "zip": "86514",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "red-rock",
+    "name": "Red Rock",
+    "zip": "85131",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "rincon-valley",
+    "name": "Rincon Valley",
+    "zip": "85747",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "rio-rico",
+    "name": "Rio Rico",
+    "zip": "85640",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "rio-verde",
+    "name": "Rio Verde",
+    "zip": "85263",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "rock-point",
+    "name": "Rock Point",
+    "zip": "86545",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "roosevelt-estates",
+    "name": "Roosevelt Estates",
+    "zip": "85545",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "round-rock",
+    "name": "Round Rock",
+    "zip": "86547",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "sacaton",
+    "name": "Sacaton",
+    "zip": "85147",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "saddlebrooke",
+    "name": "Saddlebrooke",
+    "zip": "85623",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "safford",
+    "name": "Safford",
+    "zip": "85546",
+    "county": "Graham Co."
+  },
+  {
+    "slug": "sahuarita",
+    "name": "Sahuarita",
+    "zip": "85629",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "salome",
+    "name": "Salome",
+    "zip": "85348",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "san-carlos",
+    "name": "San Carlos",
+    "zip": "85550",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "san-luis",
+    "name": "San Luis",
+    "zip": "85336",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "san-manuel",
+    "name": "San Manuel",
+    "zip": "85631",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "san-tan-valley",
+    "name": "San Tan Valley",
+    "zip": "85143",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "sanders",
+    "name": "Sanders",
+    "zip": "86512",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "santa-rosa",
+    "name": "Santa Rosa",
+    "zip": "85634",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "sawmill",
+    "name": "Sawmill",
+    "zip": "86504",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "scenic",
+    "name": "Scenic",
+    "zip": "86432",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "scottsdale",
+    "name": "Scottsdale",
+    "zip": "85259",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "second-mesa",
+    "name": "Second Mesa",
+    "zip": "86043",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "sedona",
+    "name": "Sedona",
+    "zip": "86336",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "seligman",
+    "name": "Seligman",
+    "zip": "86337",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "sells",
+    "name": "Sells",
+    "zip": "85634",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "seven-mile",
+    "name": "Seven Mile",
+    "zip": "85941",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "shongopovi",
+    "name": "Shongopovi",
+    "zip": "86043",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "show-low",
+    "name": "Show Low",
+    "zip": "85901",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "sierra-vista",
+    "name": "Sierra Vista",
+    "zip": "85650",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "sierra-vista-southeast",
+    "name": "Sierra Vista Southeast",
+    "zip": "85650",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "six-shooter-canyon",
+    "name": "Six Shooter Canyon",
+    "zip": "85501",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "zip": "85937",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "solomon",
+    "name": "Solomon",
+    "zip": "85551",
+    "county": "Graham Co."
+  },
+  {
+    "slug": "somerton",
+    "name": "Somerton",
+    "zip": "85350",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "sonoita",
+    "name": "Sonoita",
+    "zip": "85637",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "south-tucson",
+    "name": "South Tucson",
+    "zip": "85713",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "spring-valley",
+    "name": "Spring Valley",
+    "zip": "86333",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "springerville",
+    "name": "Springerville",
+    "zip": "85938",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "st-david",
+    "name": "St. David",
+    "zip": "85630",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "st-johns",
+    "name": "St. Johns",
+    "zip": "85936",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "st-michaels",
+    "name": "St. Michaels",
+    "zip": "86511",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "star-valley",
+    "name": "Star Valley",
+    "zip": "85541",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "strawberry",
+    "name": "Strawberry",
+    "zip": "85544",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "summit",
+    "name": "Summit",
+    "zip": "85756",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "sun-city",
+    "name": "Sun City",
+    "zip": "85373",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "sun-city-west",
+    "name": "Sun City West",
+    "zip": "85375",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "sun-lakes",
+    "name": "Sun Lakes",
+    "zip": "85248",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "sunsites",
+    "name": "Sunsites",
+    "zip": "85625",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "superior",
+    "name": "Superior",
+    "zip": "85173",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "surprise",
+    "name": "Surprise",
+    "zip": "85361",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "swift-trail-junction",
+    "name": "Swift Trail Junction",
+    "zip": "85546",
+    "county": "Graham Co."
+  },
+  {
+    "slug": "tacna",
+    "name": "Tacna",
+    "zip": "85356",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "tanque-verde",
+    "name": "Tanque Verde",
+    "zip": "85749",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "taylor",
+    "name": "Taylor",
+    "zip": "85939",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "teec-nos-pos",
+    "name": "Teec Nos Pos",
+    "zip": "86514",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "tempe",
+    "name": "Tempe",
+    "zip": "85281",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "thatcher",
+    "name": "Thatcher",
+    "zip": "85552",
+    "county": "Graham Co."
+  },
+  {
+    "slug": "three-points",
+    "name": "Three Points",
+    "zip": "85735",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "timberline-fernwood",
+    "name": "Timberline-Fernwood",
+    "zip": "86004",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "tolleson",
+    "name": "Tolleson",
+    "zip": "85353",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "tombstone",
+    "name": "Tombstone",
+    "zip": "85638",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "tonto-basin",
+    "name": "Tonto Basin",
+    "zip": "85553",
+    "county": "Gila Co."
+  },
+  {
+    "slug": "tsaile",
+    "name": "Tsaile",
+    "zip": "86556",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "tuba-city",
+    "name": "Tuba City",
+    "zip": "86045",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "tubac",
+    "name": "Tubac",
+    "zip": "85646",
+    "county": "Santa Cruz Co."
+  },
+  {
+    "slug": "tucson",
+    "name": "Tucson",
+    "zip": "85705",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "tucson-estates",
+    "name": "Tucson Estates",
+    "zip": "85713",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "tucson-mountains",
+    "name": "Tucson Mountains",
+    "zip": "85743",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "turkey-creek",
+    "name": "Turkey Creek",
+    "zip": "85941",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "upper-santan-village",
+    "name": "Upper Santan Village",
+    "zip": "85147",
+    "county": "Pinal Co."
+  },
+  {
+    "slug": "vail",
+    "name": "Vail",
+    "zip": "85641",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "valencia-west",
+    "name": "Valencia West",
+    "zip": "85757",
+    "county": "Pima Co."
+  },
+  {
+    "slug": "valle-vista",
+    "name": "Valle Vista",
+    "zip": "86401",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "verde-village",
+    "name": "Verde Village",
+    "zip": "86326",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "vicksburg",
+    "name": "Vicksburg",
+    "zip": "85325",
+    "county": "La Paz Co."
+  },
+  {
+    "slug": "village-of-oak-creek",
+    "name": "Village of Oak Creek",
+    "zip": "86351",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "wagon-wheel",
+    "name": "Wagon Wheel",
+    "zip": "85929",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "walnut-creek",
+    "name": "Walnut Creek",
+    "zip": "86413",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "wellton",
+    "name": "Wellton",
+    "zip": "85356",
+    "county": "Yuma Co."
+  },
+  {
+    "slug": "whetstone",
+    "name": "Whetstone",
+    "zip": "85616",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "white-mountain-lake",
+    "name": "White Mountain Lake",
+    "zip": "85912",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "whitecone",
+    "name": "Whitecone",
+    "zip": "86031",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "whiteriver",
+    "name": "Whiteriver",
+    "zip": "85941",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "wickenburg",
+    "name": "Wickenburg",
+    "zip": "85390",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "wilhoit",
+    "name": "Wilhoit",
+    "zip": "86332",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "willcox",
+    "name": "Willcox",
+    "zip": "85643",
+    "county": "Cochise Co."
+  },
+  {
+    "slug": "williams",
+    "name": "Williams",
+    "zip": "86046",
+    "county": "Coconino Co."
+  },
+  {
+    "slug": "williamson",
+    "name": "Williamson",
+    "zip": "86305",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "willow-valley",
+    "name": "Willow Valley",
+    "zip": "86440",
+    "county": "Mohave Co."
+  },
+  {
+    "slug": "window-rock",
+    "name": "Window Rock",
+    "zip": "86515",
+    "county": "Apache Co."
+  },
+  {
+    "slug": "winslow",
+    "name": "Winslow",
+    "zip": "86047",
+    "county": "Navajo Co."
+  },
+  {
+    "slug": "wittmann",
+    "name": "Wittmann",
+    "zip": "85361",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "yarnell",
+    "name": "Yarnell",
+    "zip": "85362",
+    "county": "Yavapai Co."
+  },
+  {
+    "slug": "youngtown",
+    "name": "Youngtown",
+    "zip": "85363",
+    "county": "Maricopa Co."
+  },
+  {
+    "slug": "yuma",
+    "name": "Yuma",
+    "zip": "85365",
+    "county": "Yuma Co."
+  }
+]

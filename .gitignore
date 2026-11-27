@@ -1,0 +1,8 @@
+node_modules/
+_site/
+.DS_Store
+Thumbs.db
+*.log
+scratch_*.csv
+scratch_*.js
+prune_cities_by_population.js

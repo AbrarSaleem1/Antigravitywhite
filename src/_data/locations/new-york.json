@@ -1,0 +1,4736 @@
+[
+  {
+    "slug": "adams-center",
+    "name": "Adams Center",
+    "zip": "13606",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "airmont",
+    "name": "Airmont",
+    "zip": "10901",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "akron",
+    "name": "Akron",
+    "zip": "14001",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "akwesasne",
+    "name": "Akwesasne",
+    "zip": "13683",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "12208",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "albertson",
+    "name": "Albertson",
+    "zip": "11507",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "albion",
+    "name": "Albion",
+    "zip": "14411",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "alexandria-bay",
+    "name": "Alexandria Bay",
+    "zip": "13607",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "altamont",
+    "name": "Altamont",
+    "zip": "12009",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "amagansett",
+    "name": "Amagansett",
+    "zip": "11937",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "amityville",
+    "name": "Amityville",
+    "zip": "11701",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "amsterdam",
+    "name": "Amsterdam",
+    "zip": "12010",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "angola",
+    "name": "Angola",
+    "zip": "14006",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "angola-on-the-lake",
+    "name": "Angola on the Lake",
+    "zip": "14006",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "apalachin",
+    "name": "Apalachin",
+    "zip": "13732",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "aquebogue",
+    "name": "Aquebogue",
+    "zip": "11931",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "ardsley",
+    "name": "Ardsley",
+    "zip": "10502",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "arkport",
+    "name": "Arkport",
+    "zip": "14807",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "12603",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "armonk",
+    "name": "Armonk",
+    "zip": "10504",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "asharoken",
+    "name": "Asharoken",
+    "zip": "11768",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "atlantic-beach",
+    "name": "Atlantic Beach",
+    "zip": "11509",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "13021",
+    "county": "Cayuga Co."
+  },
+  {
+    "slug": "averill-park",
+    "name": "Averill Park",
+    "zip": "12018",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "baiting-hollow",
+    "name": "Baiting Hollow",
+    "zip": "11933",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "baldwin",
+    "name": "Baldwin",
+    "zip": "11510",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "baldwinsville",
+    "name": "Baldwinsville",
+    "zip": "13027",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "ballston-spa",
+    "name": "Ballston Spa",
+    "zip": "12020",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "balmville",
+    "name": "Balmville",
+    "zip": "12550",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "bard-college",
+    "name": "Bard College",
+    "zip": "12504",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "bardonia",
+    "name": "Bardonia",
+    "zip": "10994",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "barnum-island",
+    "name": "Barnum Island",
+    "zip": "11558",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "batavia",
+    "name": "Batavia",
+    "zip": "14020",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "baxter-estates",
+    "name": "Baxter Estates",
+    "zip": "11050",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "bay-park",
+    "name": "Bay Park",
+    "zip": "11518",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "bay-shore",
+    "name": "Bay Shore",
+    "zip": "11706",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "bayport",
+    "name": "Bayport",
+    "zip": "11705",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "bayville",
+    "name": "Bayville",
+    "zip": "11709",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "baywood",
+    "name": "Baywood",
+    "zip": "11706",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "beacon",
+    "name": "Beacon",
+    "zip": "12508",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "beaver-dam-lake",
+    "name": "Beaver Dam Lake",
+    "zip": "12553",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "bedford-hills",
+    "name": "Bedford Hills",
+    "zip": "10507",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "belle-terre",
+    "name": "Belle Terre",
+    "zip": "11777",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "bellerose",
+    "name": "Bellerose",
+    "zip": "11001",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "bellerose-terrace",
+    "name": "Bellerose Terrace",
+    "zip": "11001",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "bellmore",
+    "name": "Bellmore",
+    "zip": "11710",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "bellport",
+    "name": "Bellport",
+    "zip": "11713",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "belmont",
+    "name": "Belmont",
+    "zip": "14813",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "bethpage",
+    "name": "Bethpage",
+    "zip": "11714",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "billington-heights",
+    "name": "Billington Heights",
+    "zip": "14052",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "binghamton",
+    "name": "Binghamton",
+    "zip": "13904",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "binghamton-university",
+    "name": "Binghamton University",
+    "zip": "13902",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "black-river",
+    "name": "Black River",
+    "zip": "13612",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "blasdell",
+    "name": "Blasdell",
+    "zip": "14219",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "blauvelt",
+    "name": "Blauvelt",
+    "zip": "10913",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "bloomfield",
+    "name": "Bloomfield",
+    "zip": "14469",
+    "county": "Ontario Co."
+  },
+  {
+    "slug": "bloomingburg",
+    "name": "Bloomingburg",
+    "zip": "12721",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "blue-point",
+    "name": "Blue Point",
+    "zip": "11715",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "bohemia",
+    "name": "Bohemia",
+    "zip": "11716",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "brasher-falls",
+    "name": "Brasher Falls",
+    "zip": "13613",
+    "county": "St. Lawrence Co."
+  },
+  {
+    "slug": "breesport",
+    "name": "Breesport",
+    "zip": "14838",
+    "county": "Chemung Co."
+  },
+  {
+    "slug": "brewerton",
+    "name": "Brewerton",
+    "zip": "13029",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "brewster",
+    "name": "Brewster",
+    "zip": "10509",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "brewster-heights",
+    "name": "Brewster Heights",
+    "zip": "10509",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "brewster-hill",
+    "name": "Brewster Hill",
+    "zip": "10509",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "briarcliff-manor",
+    "name": "Briarcliff Manor",
+    "zip": "10510",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "bridgehampton",
+    "name": "Bridgehampton",
+    "zip": "11932",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "13030",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "brightwaters",
+    "name": "Brightwaters",
+    "zip": "11718",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "brinckerhoff",
+    "name": "Brinckerhoff",
+    "zip": "12524",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "brockport",
+    "name": "Brockport",
+    "zip": "14420",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "brocton",
+    "name": "Brocton",
+    "zip": "14716",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "bronx",
+    "name": "Bronx",
+    "zip": "10452",
+    "county": "Bronx Co."
+  },
+  {
+    "slug": "bronxville",
+    "name": "Bronxville",
+    "zip": "10708",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "brooklyn",
+    "name": "Brooklyn",
+    "zip": "11229",
+    "county": "Kings Co."
+  },
+  {
+    "slug": "brookville",
+    "name": "Brookville",
+    "zip": "11545",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "brushton",
+    "name": "Brushton",
+    "zip": "12916",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "buchanan",
+    "name": "Buchanan",
+    "zip": "10511",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "zip": "14208",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "cadyville",
+    "name": "Cadyville",
+    "zip": "12918",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "calcium",
+    "name": "Calcium",
+    "zip": "13637",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "calverton",
+    "name": "Calverton",
+    "zip": "11933",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "canastota",
+    "name": "Canastota",
+    "zip": "13032",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "carle-place",
+    "name": "Carle Place",
+    "zip": "11514",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "carthage",
+    "name": "Carthage",
+    "zip": "13619",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "castleton-on-hudson",
+    "name": "Castleton-on-Hudson",
+    "zip": "12033",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "cattaraugus",
+    "name": "Cattaraugus",
+    "zip": "14719",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "cayuga-heights",
+    "name": "Cayuga Heights",
+    "zip": "14850",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "cedarhurst",
+    "name": "Cedarhurst",
+    "zip": "11516",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "celoron",
+    "name": "Celoron",
+    "zip": "14720",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "center-moriches",
+    "name": "Center Moriches",
+    "zip": "11934",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "centereach",
+    "name": "Centereach",
+    "zip": "11720",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "centerport",
+    "name": "Centerport",
+    "zip": "11721",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "central-bridge",
+    "name": "Central Bridge",
+    "zip": "12035",
+    "county": "Schoharie Co."
+  },
+  {
+    "slug": "central-islip",
+    "name": "Central Islip",
+    "zip": "11722",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "central-square",
+    "name": "Central Square",
+    "zip": "13036",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "chadwicks",
+    "name": "Chadwicks",
+    "zip": "13319",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "chappaqua",
+    "name": "Chappaqua",
+    "zip": "10514",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "chaumont",
+    "name": "Chaumont",
+    "zip": "13622",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "chelsea-cove",
+    "name": "Chelsea Cove",
+    "zip": "12533",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "chenango-bridge",
+    "name": "Chenango Bridge",
+    "zip": "13901",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "10918",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "chestertown",
+    "name": "Chestertown",
+    "zip": "12817",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "chestnut-ridge",
+    "name": "Chestnut Ridge",
+    "zip": "10952",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "chittenango",
+    "name": "Chittenango",
+    "zip": "13037",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "churchville",
+    "name": "Churchville",
+    "zip": "14428",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "clarence-center",
+    "name": "Clarence Center",
+    "zip": "14032",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "clark-mills",
+    "name": "Clark Mills",
+    "zip": "13321",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "claverack-red-mills",
+    "name": "Claverack-Red Mills",
+    "zip": "12534",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "13042",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "clifton-gardens",
+    "name": "Clifton Gardens",
+    "zip": "12065",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "clifton-knolls-mill-creek",
+    "name": "Clifton Knolls-Mill Creek",
+    "zip": "12065",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "clifton-springs",
+    "name": "Clifton Springs",
+    "zip": "14432",
+    "county": "Ontario Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "13323",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "clintondale",
+    "name": "Clintondale",
+    "zip": "12515",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "clyde",
+    "name": "Clyde",
+    "zip": "14433",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "cohoes",
+    "name": "Cohoes",
+    "zip": "12047",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "cold-spring",
+    "name": "Cold Spring",
+    "zip": "10516",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "cold-spring-harbor",
+    "name": "Cold Spring Harbor",
+    "zip": "11724",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "commack",
+    "name": "Commack",
+    "zip": "11725",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "conesus-lake",
+    "name": "Conesus Lake",
+    "zip": "14454",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "congers",
+    "name": "Congers",
+    "zip": "10989",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "cooperstown",
+    "name": "Cooperstown",
+    "zip": "13326",
+    "county": "Otsego Co."
+  },
+  {
+    "slug": "copake-lake",
+    "name": "Copake Lake",
+    "zip": "12521",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "copenhagen",
+    "name": "Copenhagen",
+    "zip": "13626",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "copiague",
+    "name": "Copiague",
+    "zip": "11726",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "coram",
+    "name": "Coram",
+    "zip": "11727",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "corfu",
+    "name": "Corfu",
+    "zip": "14036",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "corning",
+    "name": "Corning",
+    "zip": "14830",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "cornwall-on-hudson",
+    "name": "Cornwall-on-Hudson",
+    "zip": "12520",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "cortland",
+    "name": "Cortland",
+    "zip": "13045",
+    "county": "Cortland Co."
+  },
+  {
+    "slug": "cortland-west",
+    "name": "Cortland West",
+    "zip": "13045",
+    "county": "Cortland Co."
+  },
+  {
+    "slug": "country-knolls",
+    "name": "Country Knolls",
+    "zip": "12019",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "crest-view-heights",
+    "name": "Crest View Heights",
+    "zip": "13760",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "crompond",
+    "name": "Crompond",
+    "zip": "10598",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "croton-on-hudson",
+    "name": "Croton-on-Hudson",
+    "zip": "10520",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "crown-heights",
+    "name": "Crown Heights",
+    "zip": "12601",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "crugers",
+    "name": "Crugers",
+    "zip": "10520",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "crystal-beach",
+    "name": "Crystal Beach",
+    "zip": "14424",
+    "county": "Ontario Co."
+  },
+  {
+    "slug": "cumberland-head",
+    "name": "Cumberland Head",
+    "zip": "12901",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "cutchogue",
+    "name": "Cutchogue",
+    "zip": "11935",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "dansville",
+    "name": "Dansville",
+    "zip": "14437",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "de-witt",
+    "name": "De Witt",
+    "zip": "13214",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "deer-park",
+    "name": "Deer Park",
+    "zip": "11729",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "delevan",
+    "name": "Delevan",
+    "zip": "14042",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "depew",
+    "name": "Depew",
+    "zip": "14043",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "dexter",
+    "name": "Dexter",
+    "zip": "13634",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "dix-hills",
+    "name": "Dix Hills",
+    "zip": "11746",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "dobbs-ferry",
+    "name": "Dobbs Ferry",
+    "zip": "10522",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "dolgeville",
+    "name": "Dolgeville",
+    "zip": "13329",
+    "county": "Herkimer Co."
+  },
+  {
+    "slug": "dover-plains",
+    "name": "Dover Plains",
+    "zip": "12522",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "dundee",
+    "name": "Dundee",
+    "zip": "14837",
+    "county": "Yates Co."
+  },
+  {
+    "slug": "dunkirk",
+    "name": "Dunkirk",
+    "zip": "14048",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "durhamville",
+    "name": "Durhamville",
+    "zip": "13054",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "earlville",
+    "name": "Earlville",
+    "zip": "13332",
+    "county": "Chenango Co."
+  },
+  {
+    "slug": "east-atlantic-beach",
+    "name": "East Atlantic Beach",
+    "zip": "11561",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "east-aurora",
+    "name": "East Aurora",
+    "zip": "14052",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "east-farmingdale",
+    "name": "East Farmingdale",
+    "zip": "11798",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-glenville",
+    "name": "East Glenville",
+    "zip": "12008",
+    "county": "Schenectady Co."
+  },
+  {
+    "slug": "east-hampton-north",
+    "name": "East Hampton North",
+    "zip": "11937",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-herkimer",
+    "name": "East Herkimer",
+    "zip": "13350",
+    "county": "Herkimer Co."
+  },
+  {
+    "slug": "east-hills",
+    "name": "East Hills",
+    "zip": "11577",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "east-islip",
+    "name": "East Islip",
+    "zip": "11730",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-ithaca",
+    "name": "East Ithaca",
+    "zip": "14850",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "east-marion",
+    "name": "East Marion",
+    "zip": "11939",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-massapequa",
+    "name": "East Massapequa",
+    "zip": "11762",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "east-meadow",
+    "name": "East Meadow",
+    "zip": "11554",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "east-moriches",
+    "name": "East Moriches",
+    "zip": "11940",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-northport",
+    "name": "East Northport",
+    "zip": "11768",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-norwich",
+    "name": "East Norwich",
+    "zip": "11732",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "east-patchogue",
+    "name": "East Patchogue",
+    "zip": "11772",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-quogue",
+    "name": "East Quogue",
+    "zip": "11942",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-randolph",
+    "name": "East Randolph",
+    "zip": "14772",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "east-rochester",
+    "name": "East Rochester",
+    "zip": "14445",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "east-rockaway",
+    "name": "East Rockaway",
+    "zip": "11518",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "east-setauket",
+    "name": "East Setauket",
+    "zip": "11733",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-shoreham",
+    "name": "East Shoreham",
+    "zip": "11792",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "east-syracuse",
+    "name": "East Syracuse",
+    "zip": "13057",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "east-williston",
+    "name": "East Williston",
+    "zip": "11596",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "eastport",
+    "name": "Eastport",
+    "zip": "11949",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "eatons-neck",
+    "name": "Eatons Neck",
+    "zip": "11768",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "eggertsville",
+    "name": "Eggertsville",
+    "zip": "14226",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "ellenville",
+    "name": "Ellenville",
+    "zip": "12420",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "elma-center",
+    "name": "Elma Center",
+    "zip": "14059",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "elmira",
+    "name": "Elmira",
+    "zip": "14901",
+    "county": "Chemung Co."
+  },
+  {
+    "slug": "elmira-heights",
+    "name": "Elmira Heights",
+    "zip": "14903",
+    "county": "Chemung Co."
+  },
+  {
+    "slug": "elmont",
+    "name": "Elmont",
+    "zip": "11003",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "elmsford",
+    "name": "Elmsford",
+    "zip": "10523",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "elwood",
+    "name": "Elwood",
+    "zip": "11743",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "endicott",
+    "name": "Endicott",
+    "zip": "13760",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "endwell",
+    "name": "Endwell",
+    "zip": "13760",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "evans-mills",
+    "name": "Evans Mills",
+    "zip": "13637",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "fair-haven",
+    "name": "Fair Haven",
+    "zip": "13156",
+    "county": "Cayuga Co."
+  },
+  {
+    "slug": "fairmount",
+    "name": "Fairmount",
+    "zip": "13031",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "fairport",
+    "name": "Fairport",
+    "zip": "14450",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "fairview",
+    "name": "Fairview",
+    "zip": "12601",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "falconer",
+    "name": "Falconer",
+    "zip": "14733",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "fallsburg",
+    "name": "Fallsburg",
+    "zip": "12733",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "farmingdale",
+    "name": "Farmingdale",
+    "zip": "11735",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "farmingville",
+    "name": "Farmingville",
+    "zip": "11738",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "fayetteville",
+    "name": "Fayetteville",
+    "zip": "13066",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "fillmore",
+    "name": "Fillmore",
+    "zip": "14735",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "firthcliffe",
+    "name": "Firthcliffe",
+    "zip": "12553",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "flanders",
+    "name": "Flanders",
+    "zip": "11901",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "floral-park",
+    "name": "Floral Park",
+    "zip": "11001",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "florida",
+    "name": "Florida",
+    "zip": "10921",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "flower-hill",
+    "name": "Flower Hill",
+    "zip": "11030",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "fonda",
+    "name": "Fonda",
+    "zip": "12068",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "forest-home",
+    "name": "Forest Home",
+    "zip": "14850",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "forestville",
+    "name": "Forestville",
+    "zip": "14062",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "fort-drum",
+    "name": "Fort Drum",
+    "zip": "13603",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "fort-johnson",
+    "name": "Fort Johnson",
+    "zip": "12010",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "fort-montgomery",
+    "name": "Fort Montgomery",
+    "zip": "10922",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "fort-plain",
+    "name": "Fort Plain",
+    "zip": "13339",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "fort-salonga",
+    "name": "Fort Salonga",
+    "zip": "11768",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "franklin-square",
+    "name": "Franklin Square",
+    "zip": "11010",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "fredonia",
+    "name": "Fredonia",
+    "zip": "14063",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "freedom-plains",
+    "name": "Freedom Plains",
+    "zip": "12569",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "freeport",
+    "name": "Freeport",
+    "zip": "11520",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "frewsburg",
+    "name": "Frewsburg",
+    "zip": "14738",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "fulton",
+    "name": "Fulton",
+    "zip": "13069",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "fultonville",
+    "name": "Fultonville",
+    "zip": "12072",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "galeville",
+    "name": "Galeville",
+    "zip": "13088",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "gananda",
+    "name": "Gananda",
+    "zip": "14568",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "gang-mills",
+    "name": "Gang Mills",
+    "zip": "14870",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "garden-city",
+    "name": "Garden City",
+    "zip": "11530",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "garden-city-park",
+    "name": "Garden City Park",
+    "zip": "11040",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "garden-city-south",
+    "name": "Garden City South",
+    "zip": "11530",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "gardnertown",
+    "name": "Gardnertown",
+    "zip": "12550",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "gasport",
+    "name": "Gasport",
+    "zip": "14067",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "geneva",
+    "name": "Geneva",
+    "zip": "14456",
+    "county": "Ontario Co."
+  },
+  {
+    "slug": "glasco",
+    "name": "Glasco",
+    "zip": "12432",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "glen-cove",
+    "name": "Glen Cove",
+    "zip": "11542",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "glen-head",
+    "name": "Glen Head",
+    "zip": "11542",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "glen-park",
+    "name": "Glen Park",
+    "zip": "13601",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "glens-falls",
+    "name": "Glens Falls",
+    "zip": "12801",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "glens-falls-north",
+    "name": "Glens Falls North",
+    "zip": "12804",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "glenwood-landing",
+    "name": "Glenwood Landing",
+    "zip": "11547",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "gloversville",
+    "name": "Gloversville",
+    "zip": "12078",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "goldens-bridge",
+    "name": "Golden's Bridge",
+    "zip": "10536",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "gordon-heights",
+    "name": "Gordon Heights",
+    "zip": "11763",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "gowanda",
+    "name": "Gowanda",
+    "zip": "14070",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "grandyle-village",
+    "name": "Grandyle Village",
+    "zip": "14072",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "great-bend",
+    "name": "Great Bend",
+    "zip": "13643",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "great-neck",
+    "name": "Great Neck",
+    "zip": "11024",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "great-neck-estates",
+    "name": "Great Neck Estates",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "great-neck-gardens",
+    "name": "Great Neck Gardens",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "great-neck-plaza",
+    "name": "Great Neck Plaza",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "great-river",
+    "name": "Great River",
+    "zip": "11730",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "green-island",
+    "name": "Green Island",
+    "zip": "12183",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "greenlawn",
+    "name": "Greenlawn",
+    "zip": "11740",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "greenport-west",
+    "name": "Greenport West",
+    "zip": "11939",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "greenvale",
+    "name": "Greenvale",
+    "zip": "11548",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "10583",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "greenwood-lake",
+    "name": "Greenwood Lake",
+    "zip": "10925",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "hagaman",
+    "name": "Hagaman",
+    "zip": "12010",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "hailesboro",
+    "name": "Hailesboro",
+    "zip": "13645",
+    "county": "St. Lawrence Co."
+  },
+  {
+    "slug": "halesite",
+    "name": "Halesite",
+    "zip": "11743",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "hamilton-college",
+    "name": "Hamilton College",
+    "zip": "13323",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "hammondsport",
+    "name": "Hammondsport",
+    "zip": "14840",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "hampton-bays",
+    "name": "Hampton Bays",
+    "zip": "11946",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "hampton-manor",
+    "name": "Hampton Manor",
+    "zip": "12144",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "hannawa-falls",
+    "name": "Hannawa Falls",
+    "zip": "13676",
+    "county": "St. Lawrence Co."
+  },
+  {
+    "slug": "harbor-isle",
+    "name": "Harbor Isle",
+    "zip": "11558",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "harriman",
+    "name": "Harriman",
+    "zip": "10926",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "harris-hill",
+    "name": "Harris Hill",
+    "zip": "14221",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "harrison",
+    "name": "Harrison",
+    "zip": "10580",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "hartsdale",
+    "name": "Hartsdale",
+    "zip": "10583",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "hastings-on-hudson",
+    "name": "Hastings-on-Hudson",
+    "zip": "10706",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "hauppauge",
+    "name": "Hauppauge",
+    "zip": "11787",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "haviland",
+    "name": "Haviland",
+    "zip": "12601",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "hawthorne",
+    "name": "Hawthorne",
+    "zip": "10532",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "head-of-the-harbor",
+    "name": "Head of the Harbor",
+    "zip": "11780",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "hemlock",
+    "name": "Hemlock",
+    "zip": "14466",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "heritage-hills",
+    "name": "Heritage Hills",
+    "zip": "10589",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "herricks",
+    "name": "Herricks",
+    "zip": "11040",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "heuvelton",
+    "name": "Heuvelton",
+    "zip": "13654",
+    "county": "St. Lawrence Co."
+  },
+  {
+    "slug": "hewlett",
+    "name": "Hewlett",
+    "zip": "11563",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "hewlett-harbor",
+    "name": "Hewlett Harbor",
+    "zip": "11557",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "hewlett-neck",
+    "name": "Hewlett Neck",
+    "zip": "11598",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "hicksville",
+    "name": "Hicksville",
+    "zip": "11801",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "high-falls",
+    "name": "High Falls",
+    "zip": "12440",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "highland",
+    "name": "Highland",
+    "zip": "12528",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "highland-falls",
+    "name": "Highland Falls",
+    "zip": "10928",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "highland-on-the-lake",
+    "name": "Highland-on-the-Lake",
+    "zip": "14047",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "hillburn",
+    "name": "Hillburn",
+    "zip": "10931",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "hillcrest",
+    "name": "Hillcrest",
+    "zip": "10977",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "hillside",
+    "name": "Hillside",
+    "zip": "12401",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "hillside-lake",
+    "name": "Hillside Lake",
+    "zip": "12590",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "hilton",
+    "name": "Hilton",
+    "zip": "14468",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "holbrook",
+    "name": "Holbrook",
+    "zip": "11741",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "holley",
+    "name": "Holley",
+    "zip": "14470",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "holtsville",
+    "name": "Holtsville",
+    "zip": "11742",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "honeoye",
+    "name": "Honeoye",
+    "zip": "14471",
+    "county": "Ontario Co."
+  },
+  {
+    "slug": "honeoye-falls",
+    "name": "Honeoye Falls",
+    "zip": "14472",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "hoosick-falls",
+    "name": "Hoosick Falls",
+    "zip": "12090",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "hopewell-junction",
+    "name": "Hopewell Junction",
+    "zip": "12533",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "hornell",
+    "name": "Hornell",
+    "zip": "14843",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "horseheads-north",
+    "name": "Horseheads North",
+    "zip": "14845",
+    "county": "Chemung Co."
+  },
+  {
+    "slug": "houghton",
+    "name": "Houghton",
+    "zip": "14744",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "hudson",
+    "name": "Hudson",
+    "zip": "12534",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "hudson-falls",
+    "name": "Hudson Falls",
+    "zip": "12839",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "huntington-bay",
+    "name": "Huntington Bay",
+    "zip": "11743",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "huntington-station",
+    "name": "Huntington Station",
+    "zip": "11746",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "hurleyville",
+    "name": "Hurleyville",
+    "zip": "12747",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "ilion",
+    "name": "Ilion",
+    "zip": "13357",
+    "county": "Herkimer Co."
+  },
+  {
+    "slug": "inwood",
+    "name": "Inwood",
+    "zip": "11559",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "irvington",
+    "name": "Irvington",
+    "zip": "10503",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "island-park",
+    "name": "Island Park",
+    "zip": "11558",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "islandia",
+    "name": "Islandia",
+    "zip": "11749",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "islip-terrace",
+    "name": "Islip Terrace",
+    "zip": "11752",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "ithaca",
+    "name": "Ithaca",
+    "zip": "14853",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "jamesport",
+    "name": "Jamesport",
+    "zip": "11947",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "jamestown",
+    "name": "Jamestown",
+    "zip": "14701",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "jamestown-west",
+    "name": "Jamestown West",
+    "zip": "14701",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "jefferson-heights",
+    "name": "Jefferson Heights",
+    "zip": "12414",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "jefferson-valley-yorktown",
+    "name": "Jefferson Valley-Yorktown",
+    "zip": "10598",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "jericho",
+    "name": "Jericho",
+    "zip": "11753",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "johnson-city",
+    "name": "Johnson City",
+    "zip": "13790",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "johnstown",
+    "name": "Johnstown",
+    "zip": "12095",
+    "county": "Fulton Co."
+  },
+  {
+    "slug": "jordan",
+    "name": "Jordan",
+    "zip": "13080",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "kaser",
+    "name": "Kaser",
+    "zip": "10952",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "katonah",
+    "name": "Katonah",
+    "zip": "10536",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "kauneonga-lake",
+    "name": "Kauneonga Lake",
+    "zip": "12786",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "keeseville",
+    "name": "Keeseville",
+    "zip": "12944",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "kenmore",
+    "name": "Kenmore",
+    "zip": "14217",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "kensington",
+    "name": "Kensington",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "kerhonkson",
+    "name": "Kerhonkson",
+    "zip": "12446",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "keuka-park",
+    "name": "Keuka Park",
+    "zip": "14478",
+    "county": "Yates Co."
+  },
+  {
+    "slug": "kings-park",
+    "name": "Kings Park",
+    "zip": "11754",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "kings-point",
+    "name": "Kings Point",
+    "zip": "11024",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "kingston",
+    "name": "Kingston",
+    "zip": "12401",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "kiryas-joel",
+    "name": "Kiryas Joel",
+    "zip": "10950",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "la-fargeville",
+    "name": "La Fargeville",
+    "zip": "13656",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "lackawanna",
+    "name": "Lackawanna",
+    "zip": "14218",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "lacona",
+    "name": "Lacona",
+    "zip": "13083",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "lake-carmel",
+    "name": "Lake Carmel",
+    "zip": "10512",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "lake-delta",
+    "name": "Lake Delta",
+    "zip": "13363",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "lake-erie-beach",
+    "name": "Lake Erie Beach",
+    "zip": "14006",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "lake-grove",
+    "name": "Lake Grove",
+    "zip": "11755",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "lake-katrine",
+    "name": "Lake Katrine",
+    "zip": "12449",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "lake-mohegan",
+    "name": "Lake Mohegan",
+    "zip": "10547",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "lake-placid",
+    "name": "Lake Placid",
+    "zip": "12946",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "lake-ronkonkoma",
+    "name": "Lake Ronkonkoma",
+    "zip": "11767",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "lake-success",
+    "name": "Lake Success",
+    "zip": "11042",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "lakeland",
+    "name": "Lakeland",
+    "zip": "13209",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "lakeview",
+    "name": "Lakeview",
+    "zip": "11552",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "lakeville",
+    "name": "Lakeville",
+    "zip": "14480",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "lakewood",
+    "name": "Lakewood",
+    "zip": "14750",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "larchmont",
+    "name": "Larchmont",
+    "zip": "10538",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "latham",
+    "name": "Latham",
+    "zip": "12189",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "lattingtown",
+    "name": "Lattingtown",
+    "zip": "11560",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "laurel",
+    "name": "Laurel",
+    "zip": "11948",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "laurel-hollow",
+    "name": "Laurel Hollow",
+    "zip": "11791",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "lawrence",
+    "name": "Lawrence",
+    "zip": "11559",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "levittown",
+    "name": "Levittown",
+    "zip": "11714",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "lido-beach",
+    "name": "Lido Beach",
+    "zip": "11561",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "lime-lake",
+    "name": "Lime Lake",
+    "zip": "14042",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "lincoln-park",
+    "name": "Lincoln Park",
+    "zip": "12401",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "lincolndale",
+    "name": "Lincolndale",
+    "zip": "10589",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "lindenhurst",
+    "name": "Lindenhurst",
+    "zip": "11757",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "little-falls",
+    "name": "Little Falls",
+    "zip": "13365",
+    "county": "Herkimer Co."
+  },
+  {
+    "slug": "liverpool",
+    "name": "Liverpool",
+    "zip": "13088",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "livingston-manor",
+    "name": "Livingston Manor",
+    "zip": "12758",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "lloyd-harbor",
+    "name": "Lloyd Harbor",
+    "zip": "11743",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "loch-sheldrake",
+    "name": "Loch Sheldrake",
+    "zip": "12759",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "lockport",
+    "name": "Lockport",
+    "zip": "14094",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "locust-valley",
+    "name": "Locust Valley",
+    "zip": "11560",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "long-beach",
+    "name": "Long Beach",
+    "zip": "11561",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "lorenz-park",
+    "name": "Lorenz Park",
+    "zip": "12534",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "loudonville",
+    "name": "Loudonville",
+    "zip": "12211",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "lynbrook",
+    "name": "Lynbrook",
+    "zip": "11563",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "lyncourt",
+    "name": "Lyncourt",
+    "zip": "13206",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "lyndonville",
+    "name": "Lyndonville",
+    "zip": "14098",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "lyons-falls",
+    "name": "Lyons Falls",
+    "zip": "13368",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "macdonnell-heights",
+    "name": "MacDonnell Heights",
+    "zip": "12603",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "mahopac",
+    "name": "Mahopac",
+    "zip": "10541",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "malverne",
+    "name": "Malverne",
+    "zip": "11565",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "malverne-park-oaks",
+    "name": "Malverne Park Oaks",
+    "zip": "11565",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "manhasset",
+    "name": "Manhasset",
+    "zip": "11030",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "manhasset-hills",
+    "name": "Manhasset Hills",
+    "zip": "11040",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "manhattan",
+    "name": "Manhattan",
+    "zip": "10169",
+    "county": "New York Co."
+  },
+  {
+    "slug": "manorhaven",
+    "name": "Manorhaven",
+    "zip": "11050",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "manorville",
+    "name": "Manorville",
+    "zip": "11949",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "marcy",
+    "name": "Marcy",
+    "zip": "13403",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "margaretville",
+    "name": "Margaretville",
+    "zip": "12455",
+    "county": "Delaware Co."
+  },
+  {
+    "slug": "mariaville-lake",
+    "name": "Mariaville Lake",
+    "zip": "12053",
+    "county": "Schenectady Co."
+  },
+  {
+    "slug": "marist-college",
+    "name": "Marist College",
+    "zip": "12601",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "marlboro",
+    "name": "Marlboro",
+    "zip": "12542",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "massapequa",
+    "name": "Massapequa",
+    "zip": "11758",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "massapequa-park",
+    "name": "Massapequa Park",
+    "zip": "11762",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "mastic",
+    "name": "Mastic",
+    "zip": "11950",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "mastic-beach",
+    "name": "Mastic Beach",
+    "zip": "11951",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "matinecock",
+    "name": "Matinecock",
+    "zip": "11560",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "mattituck",
+    "name": "Mattituck",
+    "zip": "11952",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "mattydale",
+    "name": "Mattydale",
+    "zip": "13211",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "maybrook",
+    "name": "Maybrook",
+    "zip": "10916",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "mayville",
+    "name": "Mayville",
+    "zip": "14757",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "mcgraw",
+    "name": "McGraw",
+    "zip": "13101",
+    "county": "Cortland Co."
+  },
+  {
+    "slug": "mechanicstown",
+    "name": "Mechanicstown",
+    "zip": "10940",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "mechanicville",
+    "name": "Mechanicville",
+    "zip": "12118",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "medford",
+    "name": "Medford",
+    "zip": "11763",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "medina",
+    "name": "Medina",
+    "zip": "14103",
+    "county": "Orleans Co."
+  },
+  {
+    "slug": "melrose-park",
+    "name": "Melrose Park",
+    "zip": "13021",
+    "county": "Cayuga Co."
+  },
+  {
+    "slug": "melville",
+    "name": "Melville",
+    "zip": "11747",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "menands",
+    "name": "Menands",
+    "zip": "12204",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "merrick",
+    "name": "Merrick",
+    "zip": "11566",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "merritt-park",
+    "name": "Merritt Park",
+    "zip": "12524",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "middle-island",
+    "name": "Middle Island",
+    "zip": "11953",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "middleport",
+    "name": "Middleport",
+    "zip": "14105",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "middletown",
+    "name": "Middletown",
+    "zip": "10940",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "middleville",
+    "name": "Middleville",
+    "zip": "13406",
+    "county": "Herkimer Co."
+  },
+  {
+    "slug": "mill-neck",
+    "name": "Mill Neck",
+    "zip": "11765",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "millbrook",
+    "name": "Millbrook",
+    "zip": "12545",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "miller-place",
+    "name": "Miller Place",
+    "zip": "11764",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "millerton",
+    "name": "Millerton",
+    "zip": "12546",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "millwood",
+    "name": "Millwood",
+    "zip": "10546",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "12547",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "mineola",
+    "name": "Mineola",
+    "zip": "11501",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "mineville",
+    "name": "Mineville",
+    "zip": "12956",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "minoa",
+    "name": "Minoa",
+    "zip": "13116",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "monsey",
+    "name": "Monsey",
+    "zip": "10952",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "montauk",
+    "name": "Montauk",
+    "zip": "11954",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "montebello",
+    "name": "Montebello",
+    "zip": "10901",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "monticello",
+    "name": "Monticello",
+    "zip": "12701",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "montour-falls",
+    "name": "Montour Falls",
+    "zip": "14865",
+    "county": "Schuyler Co."
+  },
+  {
+    "slug": "montrose",
+    "name": "Montrose",
+    "zip": "10548",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "moriches",
+    "name": "Moriches",
+    "zip": "11955",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "morrisonville",
+    "name": "Morrisonville",
+    "zip": "12901",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "morrisville",
+    "name": "Morrisville",
+    "zip": "13408",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "mount-ivy",
+    "name": "Mount Ivy",
+    "zip": "10923",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "mount-kisco",
+    "name": "Mount Kisco",
+    "zip": "10549",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "mount-sinai",
+    "name": "Mount Sinai",
+    "zip": "11766",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "mount-vernon",
+    "name": "Mount Vernon",
+    "zip": "10552",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "mountain-lodge-park",
+    "name": "Mountain Lodge Park",
+    "zip": "10950",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "munsey-park",
+    "name": "Munsey Park",
+    "zip": "11030",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "munsons-corners",
+    "name": "Munsons Corners",
+    "zip": "13045",
+    "county": "Cortland Co."
+  },
+  {
+    "slug": "muttontown",
+    "name": "Muttontown",
+    "zip": "11545",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "myers-corner",
+    "name": "Myers Corner",
+    "zip": "12590",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "nanuet",
+    "name": "Nanuet",
+    "zip": "10954",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "napanoch",
+    "name": "Napanoch",
+    "zip": "12458",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "nassau-lake",
+    "name": "Nassau Lake",
+    "zip": "12123",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "nazareth-college",
+    "name": "Nazareth College",
+    "zip": "14618",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "nedrow",
+    "name": "Nedrow",
+    "zip": "13205",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "nelliston",
+    "name": "Nelliston",
+    "zip": "13428",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "nelsonville",
+    "name": "Nelsonville",
+    "zip": "10516",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "nesconset",
+    "name": "Nesconset",
+    "zip": "11767",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "new-baltimore",
+    "name": "New Baltimore",
+    "zip": "12124",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "new-cassel",
+    "name": "New Cassel",
+    "zip": "11590",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "new-city",
+    "name": "New City",
+    "zip": "10956",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "new-hackensack",
+    "name": "New Hackensack",
+    "zip": "12590",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "new-hamburg",
+    "name": "New Hamburg",
+    "zip": "12590",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "new-hempstead",
+    "name": "New Hempstead",
+    "zip": "10977",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "new-hyde-park",
+    "name": "New Hyde Park",
+    "zip": "11040",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "new-rochelle",
+    "name": "New Rochelle",
+    "zip": "10801",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "new-square",
+    "name": "New Square",
+    "zip": "10977",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "new-york",
+    "name": "New York",
+    "zip": "11229",
+    "county": "Queens Co."
+  },
+  {
+    "slug": "new-york-mills",
+    "name": "New York Mills",
+    "zip": "13417",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "newark",
+    "name": "Newark",
+    "zip": "14513",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "niagara-falls",
+    "name": "Niagara Falls",
+    "zip": "14303",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "niagara-university",
+    "name": "Niagara University",
+    "zip": "14109",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "nissequogue",
+    "name": "Nissequogue",
+    "zip": "11780",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "niverville",
+    "name": "Niverville",
+    "zip": "12184",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "north-amityville",
+    "name": "North Amityville",
+    "zip": "11726",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-babylon",
+    "name": "North Babylon",
+    "zip": "11703",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-ballston-spa",
+    "name": "North Ballston Spa",
+    "zip": "12020",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "north-bay-shore",
+    "name": "North Bay Shore",
+    "zip": "11706",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-bellmore",
+    "name": "North Bellmore",
+    "zip": "11710",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "north-bellport",
+    "name": "North Bellport",
+    "zip": "11713",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-boston",
+    "name": "North Boston",
+    "zip": "14075",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "north-creek",
+    "name": "North Creek",
+    "zip": "12853",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "north-gates",
+    "name": "North Gates",
+    "zip": "14606",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "north-great-river",
+    "name": "North Great River",
+    "zip": "11752",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-haven",
+    "name": "North Haven",
+    "zip": "11963",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-hills",
+    "name": "North Hills",
+    "zip": "11030",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "north-hornell",
+    "name": "North Hornell",
+    "zip": "14843",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "north-lindenhurst",
+    "name": "North Lindenhurst",
+    "zip": "11757",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-massapequa",
+    "name": "North Massapequa",
+    "zip": "11758",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "north-merrick",
+    "name": "North Merrick",
+    "zip": "11566",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "north-new-hyde-park",
+    "name": "North New Hyde Park",
+    "zip": "11042",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "north-patchogue",
+    "name": "North Patchogue",
+    "zip": "11772",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-rose",
+    "name": "North Rose",
+    "zip": "14516",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "north-sea",
+    "name": "North Sea",
+    "zip": "11968",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "north-syracuse",
+    "name": "North Syracuse",
+    "zip": "13212",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "north-tonawanda",
+    "name": "North Tonawanda",
+    "zip": "14120",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "north-valley-stream",
+    "name": "North Valley Stream",
+    "zip": "11580",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "north-wantagh",
+    "name": "North Wantagh",
+    "zip": "11793",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "northeast-ithaca",
+    "name": "Northeast Ithaca",
+    "zip": "14850",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "northport",
+    "name": "Northport",
+    "zip": "11768",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "northville",
+    "name": "Northville",
+    "zip": "11901",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "northwest-harbor",
+    "name": "Northwest Harbor",
+    "zip": "11937",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "northwest-ithaca",
+    "name": "Northwest Ithaca",
+    "zip": "14850",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "norwich",
+    "name": "Norwich",
+    "zip": "13815",
+    "county": "Chenango Co."
+  },
+  {
+    "slug": "norwood",
+    "name": "Norwood",
+    "zip": "13668",
+    "county": "St. Lawrence Co."
+  },
+  {
+    "slug": "noyack",
+    "name": "Noyack",
+    "zip": "11963",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "nyack",
+    "name": "Nyack",
+    "zip": "10960",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "oakdale",
+    "name": "Oakdale",
+    "zip": "11769",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "oceanside",
+    "name": "Oceanside",
+    "zip": "11572",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "odessa",
+    "name": "Odessa",
+    "zip": "14869",
+    "county": "Schuyler Co."
+  },
+  {
+    "slug": "ogdensburg",
+    "name": "Ogdensburg",
+    "zip": "13669",
+    "county": "St. Lawrence Co."
+  },
+  {
+    "slug": "olcott",
+    "name": "Olcott",
+    "zip": "14028",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "old-bethpage",
+    "name": "Old Bethpage",
+    "zip": "11804",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "old-brookville",
+    "name": "Old Brookville",
+    "zip": "11545",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "old-field",
+    "name": "Old Field",
+    "zip": "11733",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "old-forge",
+    "name": "Old Forge",
+    "zip": "13420",
+    "county": "Herkimer Co."
+  },
+  {
+    "slug": "old-westbury",
+    "name": "Old Westbury",
+    "zip": "11568",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "olean",
+    "name": "Olean",
+    "zip": "14760",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "oneida",
+    "name": "Oneida",
+    "zip": "13421",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "oneida-castle",
+    "name": "Oneida Castle",
+    "zip": "13421",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "oneonta",
+    "name": "Oneonta",
+    "zip": "13820",
+    "county": "Otsego Co."
+  },
+  {
+    "slug": "orange-lake",
+    "name": "Orange Lake",
+    "zip": "12586",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "orangeburg",
+    "name": "Orangeburg",
+    "zip": "10962",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "orient",
+    "name": "Orient",
+    "zip": "11957",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "oriskany",
+    "name": "Oriskany",
+    "zip": "13424",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "oriskany-falls",
+    "name": "Oriskany Falls",
+    "zip": "13425",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "oswego",
+    "name": "Oswego",
+    "zip": "13126",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "otisville",
+    "name": "Otisville",
+    "zip": "10963",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "oyster-bay-cove",
+    "name": "Oyster Bay Cove",
+    "zip": "11791",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "painted-post",
+    "name": "Painted Post",
+    "zip": "14870",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "palatine-bridge",
+    "name": "Palatine Bridge",
+    "zip": "13428",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "palenville",
+    "name": "Palenville",
+    "zip": "12463",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "pamelia-center",
+    "name": "Pamelia Center",
+    "zip": "13601",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "patchogue",
+    "name": "Patchogue",
+    "zip": "11772",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "paul-smiths",
+    "name": "Paul Smiths",
+    "zip": "12970",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "peach-lake",
+    "name": "Peach Lake",
+    "zip": "10509",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "pearl-river",
+    "name": "Pearl River",
+    "zip": "10965",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "peconic",
+    "name": "Peconic",
+    "zip": "11958",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "peekskill",
+    "name": "Peekskill",
+    "zip": "10566",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "pelham-manor",
+    "name": "Pelham Manor",
+    "zip": "10803",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "penn-yan",
+    "name": "Penn Yan",
+    "zip": "14527",
+    "county": "Yates Co."
+  },
+  {
+    "slug": "philmont",
+    "name": "Philmont",
+    "zip": "12565",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "phoenix",
+    "name": "Phoenix",
+    "zip": "13135",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "piermont",
+    "name": "Piermont",
+    "zip": "10968",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "pine-bush",
+    "name": "Pine Bush",
+    "zip": "12566",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "pine-valley",
+    "name": "Pine Valley",
+    "zip": "14864",
+    "county": "Chemung Co."
+  },
+  {
+    "slug": "plainedge",
+    "name": "Plainedge",
+    "zip": "11714",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "plainview",
+    "name": "Plainview",
+    "zip": "11803",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "plandome",
+    "name": "Plandome",
+    "zip": "11030",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "plandome-heights",
+    "name": "Plandome Heights",
+    "zip": "11030",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "plandome-manor",
+    "name": "Plandome Manor",
+    "zip": "11030",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "plattsburgh",
+    "name": "Plattsburgh",
+    "zip": "12903",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "plattsburgh-west",
+    "name": "Plattsburgh West",
+    "zip": "12901",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "pleasantville",
+    "name": "Pleasantville",
+    "zip": "10570",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "point-lookout",
+    "name": "Point Lookout",
+    "zip": "11569",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "pomona",
+    "name": "Pomona",
+    "zip": "10901",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "poquott",
+    "name": "Poquott",
+    "zip": "11733",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "port-byron",
+    "name": "Port Byron",
+    "zip": "13140",
+    "county": "Cayuga Co."
+  },
+  {
+    "slug": "port-chester",
+    "name": "Port Chester",
+    "zip": "10573",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "port-dickinson",
+    "name": "Port Dickinson",
+    "zip": "13901",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "port-ewen",
+    "name": "Port Ewen",
+    "zip": "12466",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "port-gibson",
+    "name": "Port Gibson",
+    "zip": "14537",
+    "county": "Ontario Co."
+  },
+  {
+    "slug": "port-jefferson",
+    "name": "Port Jefferson",
+    "zip": "11777",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "port-jefferson-station",
+    "name": "Port Jefferson Station",
+    "zip": "11776",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "port-jervis",
+    "name": "Port Jervis",
+    "zip": "12771",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "port-leyden",
+    "name": "Port Leyden",
+    "zip": "13433",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "port-washington",
+    "name": "Port Washington",
+    "zip": "11050",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "port-washington-north",
+    "name": "Port Washington North",
+    "zip": "11050",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "poughkeepsie",
+    "name": "Poughkeepsie",
+    "zip": "12601",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "pulaski",
+    "name": "Pulaski",
+    "zip": "13142",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "pultneyville",
+    "name": "Pultneyville",
+    "zip": "14589",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "putnam-lake",
+    "name": "Putnam Lake",
+    "zip": "12563",
+    "county": "Putnam Co."
+  },
+  {
+    "slug": "queens",
+    "name": "Queens",
+    "zip": "11385",
+    "county": "Queens Co."
+  },
+  {
+    "slug": "quiogue",
+    "name": "Quiogue",
+    "zip": "11978",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "quogue",
+    "name": "Quogue",
+    "zip": "11959",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "radisson",
+    "name": "Radisson",
+    "zip": "13027",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "ransomville",
+    "name": "Ransomville",
+    "zip": "14131",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "rapids",
+    "name": "Rapids",
+    "zip": "14094",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "ravena",
+    "name": "Ravena",
+    "zip": "12143",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "red-creek",
+    "name": "Red Creek",
+    "zip": "13143",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "red-oaks-mill",
+    "name": "Red Oaks Mill",
+    "zip": "12603",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "remsenburg-speonk",
+    "name": "Remsenburg-Speonk",
+    "zip": "11960",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "rensselaer",
+    "name": "Rensselaer",
+    "zip": "12144",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "rhinecliff",
+    "name": "Rhinecliff",
+    "zip": "12572",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "richburg",
+    "name": "Richburg",
+    "zip": "14715",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "richfield-springs",
+    "name": "Richfield Springs",
+    "zip": "13439",
+    "county": "Otsego Co."
+  },
+  {
+    "slug": "ridge",
+    "name": "Ridge",
+    "zip": "11961",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "rifton",
+    "name": "Rifton",
+    "zip": "12561",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "11901",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "14608",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "rochester-institute-of-technology",
+    "name": "Rochester Institute of Technology",
+    "zip": "14623",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "rock-hill",
+    "name": "Rock Hill",
+    "zip": "12775",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "rockville-centre",
+    "name": "Rockville Centre",
+    "zip": "11570",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "rocky-point",
+    "name": "Rocky Point",
+    "zip": "11764",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "roessleville",
+    "name": "Roessleville",
+    "zip": "12205",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "rome",
+    "name": "Rome",
+    "zip": "13441",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "ronkonkoma",
+    "name": "Ronkonkoma",
+    "zip": "11779",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "roosevelt",
+    "name": "Roosevelt",
+    "zip": "11575",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "roslyn",
+    "name": "Roslyn",
+    "zip": "11576",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "roslyn-estates",
+    "name": "Roslyn Estates",
+    "zip": "11576",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "roslyn-harbor",
+    "name": "Roslyn Harbor",
+    "zip": "11576",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "roslyn-heights",
+    "name": "Roslyn Heights",
+    "zip": "11577",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "round-lake",
+    "name": "Round Lake",
+    "zip": "12151",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "round-top",
+    "name": "Round Top",
+    "zip": "12473",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "rouses-point",
+    "name": "Rouses Point",
+    "zip": "12979",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "ruby",
+    "name": "Ruby",
+    "zip": "12475",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "rushville",
+    "name": "Rushville",
+    "zip": "14544",
+    "county": "Yates Co."
+  },
+  {
+    "slug": "russell-gardens",
+    "name": "Russell Gardens",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "rye-brook",
+    "name": "Rye Brook",
+    "zip": "10573",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "sackets-harbor",
+    "name": "Sackets Harbor",
+    "zip": "13685",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "saddle-rock",
+    "name": "Saddle Rock",
+    "zip": "11023",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "saddle-rock-estates",
+    "name": "Saddle Rock Estates",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "sag-harbor",
+    "name": "Sag Harbor",
+    "zip": "11963",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "saint-john-fisher-college",
+    "name": "Saint John Fisher College",
+    "zip": "14618",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "salamanca",
+    "name": "Salamanca",
+    "zip": "14779",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "salisbury",
+    "name": "Salisbury",
+    "zip": "11590",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "sanborn",
+    "name": "Sanborn",
+    "zip": "14132",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "sand-ridge",
+    "name": "Sand Ridge",
+    "zip": "13132",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "sands-point",
+    "name": "Sands Point",
+    "zip": "11050",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "saranac-lake",
+    "name": "Saranac Lake",
+    "zip": "12983",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "saratoga-springs",
+    "name": "Saratoga Springs",
+    "zip": "12866",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "saugerties-south",
+    "name": "Saugerties South",
+    "zip": "12477",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "savona",
+    "name": "Savona",
+    "zip": "14879",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "sayville",
+    "name": "Sayville",
+    "zip": "11782",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "scarsdale",
+    "name": "Scarsdale",
+    "zip": "10583",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "schenectady",
+    "name": "Schenectady",
+    "zip": "12305",
+    "county": "Schenectady Co."
+  },
+  {
+    "slug": "schenevus",
+    "name": "Schenevus",
+    "zip": "12155",
+    "county": "Otsego Co."
+  },
+  {
+    "slug": "schroon-lake",
+    "name": "Schroon Lake",
+    "zip": "12870",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "schuylerville",
+    "name": "Schuylerville",
+    "zip": "12871",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "scotchtown",
+    "name": "Scotchtown",
+    "zip": "10941",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "scotia",
+    "name": "Scotia",
+    "zip": "12302",
+    "county": "Schenectady Co."
+  },
+  {
+    "slug": "scotts-corners",
+    "name": "Scotts Corners",
+    "zip": "10576",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "scottsville",
+    "name": "Scottsville",
+    "zip": "14546",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "sea-cliff",
+    "name": "Sea Cliff",
+    "zip": "11579",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "seaford",
+    "name": "Seaford",
+    "zip": "11783",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "searingtown",
+    "name": "Searingtown",
+    "zip": "11507",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "selden",
+    "name": "Selden",
+    "zip": "11784",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "seneca-knolls",
+    "name": "Seneca Knolls",
+    "zip": "13027",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "setauket",
+    "name": "Setauket",
+    "zip": "11733",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "sharon-springs",
+    "name": "Sharon Springs",
+    "zip": "13459",
+    "county": "Schoharie Co."
+  },
+  {
+    "slug": "shelter-island-heights",
+    "name": "Shelter Island Heights",
+    "zip": "11964",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "shenorock",
+    "name": "Shenorock",
+    "zip": "10598",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "sherrill",
+    "name": "Sherrill",
+    "zip": "13461",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "shinnecock-hills",
+    "name": "Shinnecock Hills",
+    "zip": "11968",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "shirley",
+    "name": "Shirley",
+    "zip": "11967",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "shokan",
+    "name": "Shokan",
+    "zip": "12481",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "shoreham",
+    "name": "Shoreham",
+    "zip": "11786",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "shortsville",
+    "name": "Shortsville",
+    "zip": "14548",
+    "county": "Ontario Co."
+  },
+  {
+    "slug": "shrub-oak",
+    "name": "Shrub Oak",
+    "zip": "10547",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "siena-college",
+    "name": "Siena College",
+    "zip": "12211",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "silver-creek",
+    "name": "Silver Creek",
+    "zip": "14136",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "silver-springs",
+    "name": "Silver Springs",
+    "zip": "14550",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "sinclairville",
+    "name": "Sinclairville",
+    "zip": "14782",
+    "county": "Chautauqua Co."
+  },
+  {
+    "slug": "sleepy-hollow",
+    "name": "Sleepy Hollow",
+    "zip": "10591",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "sleepy-hollow-lake",
+    "name": "Sleepy Hollow Lake",
+    "zip": "12015",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "sloan",
+    "name": "Sloan",
+    "zip": "14206",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "sloatsburg",
+    "name": "Sloatsburg",
+    "zip": "10974",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "smallwood",
+    "name": "Smallwood",
+    "zip": "12778",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "sodus-point",
+    "name": "Sodus Point",
+    "zip": "14555",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "solvay",
+    "name": "Solvay",
+    "zip": "13209",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "sound-beach",
+    "name": "Sound Beach",
+    "zip": "11789",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "south-blooming-grove",
+    "name": "South Blooming Grove",
+    "zip": "10950",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "south-corning",
+    "name": "South Corning",
+    "zip": "14830",
+    "county": "Steuben Co."
+  },
+  {
+    "slug": "south-dayton",
+    "name": "South Dayton",
+    "zip": "14138",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "south-fallsburg",
+    "name": "South Fallsburg",
+    "zip": "12779",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "south-farmingdale",
+    "name": "South Farmingdale",
+    "zip": "11735",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "south-floral-park",
+    "name": "South Floral Park",
+    "zip": "11001",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "south-glens-falls",
+    "name": "South Glens Falls",
+    "zip": "12803",
+    "county": "Saratoga Co."
+  },
+  {
+    "slug": "south-hempstead",
+    "name": "South Hempstead",
+    "zip": "11550",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "south-hill",
+    "name": "South Hill",
+    "zip": "14850",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "south-huntington",
+    "name": "South Huntington",
+    "zip": "11746",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "south-lansing",
+    "name": "South Lansing",
+    "zip": "14882",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "south-lockport",
+    "name": "South Lockport",
+    "zip": "14094",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "south-valley-stream",
+    "name": "South Valley Stream",
+    "zip": "11581",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "spackenkill",
+    "name": "Spackenkill",
+    "zip": "12603",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "sparkill",
+    "name": "Sparkill",
+    "zip": "10983",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "sparrow-bush",
+    "name": "Sparrow Bush",
+    "zip": "12771",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "spencerport",
+    "name": "Spencerport",
+    "zip": "14559",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "spring-valley",
+    "name": "Spring Valley",
+    "zip": "10952",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "springs",
+    "name": "Springs",
+    "zip": "11937",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "springville",
+    "name": "Springville",
+    "zip": "14141",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "st-bonaventure",
+    "name": "St. Bonaventure",
+    "zip": "14760",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "st-james",
+    "name": "St. James",
+    "zip": "11780",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "stannards",
+    "name": "Stannards",
+    "zip": "14895",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "star-lake",
+    "name": "Star Lake",
+    "zip": "13690",
+    "county": "St. Lawrence Co."
+  },
+  {
+    "slug": "staten-island",
+    "name": "Staten Island",
+    "zip": "10303",
+    "county": "Richmond Co."
+  },
+  {
+    "slug": "stewart-manor",
+    "name": "Stewart Manor",
+    "zip": "11530",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "stone-ridge",
+    "name": "Stone Ridge",
+    "zip": "12484",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "stony-brook",
+    "name": "Stony Brook",
+    "zip": "11790",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "stony-brook-university",
+    "name": "Stony Brook University",
+    "zip": "11790",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "stottville",
+    "name": "Stottville",
+    "zip": "12172",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "strykersville",
+    "name": "Strykersville",
+    "zip": "14145",
+    "county": "Wyoming Co."
+  },
+  {
+    "slug": "suffern",
+    "name": "Suffern",
+    "zip": "10901",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "suny-oswego",
+    "name": "SUNY Oswego",
+    "zip": "13126",
+    "county": "Oswego Co."
+  },
+  {
+    "slug": "sylvan-beach",
+    "name": "Sylvan Beach",
+    "zip": "13157",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "syosset",
+    "name": "Syosset",
+    "zip": "11791",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "syracuse",
+    "name": "Syracuse",
+    "zip": "13210",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "taconic-shores",
+    "name": "Taconic Shores",
+    "zip": "12516",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "tannersville",
+    "name": "Tannersville",
+    "zip": "12485",
+    "county": "Greene Co."
+  },
+  {
+    "slug": "tappan",
+    "name": "Tappan",
+    "zip": "10964",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "tarrytown",
+    "name": "Tarrytown",
+    "zip": "10591",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "terryville",
+    "name": "Terryville",
+    "zip": "11776",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "thiells",
+    "name": "Thiells",
+    "zip": "10984",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "thomaston",
+    "name": "Thomaston",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "thornwood",
+    "name": "Thornwood",
+    "zip": "10594",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "tillson",
+    "name": "Tillson",
+    "zip": "12486",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "tioga-terrace",
+    "name": "Tioga Terrace",
+    "zip": "13732",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "titusville",
+    "name": "Titusville",
+    "zip": "12603",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "tivoli",
+    "name": "Tivoli",
+    "zip": "12583",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "tonawanda",
+    "name": "Tonawanda",
+    "zip": "14150",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "town-line",
+    "name": "Town Line",
+    "zip": "14004",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "tribes-hill",
+    "name": "Tribes Hill",
+    "zip": "12177",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "zip": "12182",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "trumansburg",
+    "name": "Trumansburg",
+    "zip": "14886",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "tuckahoe",
+    "name": "Tuckahoe",
+    "zip": "10707",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "tuxedo-park",
+    "name": "Tuxedo Park",
+    "zip": "10987",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "union-springs",
+    "name": "Union Springs",
+    "zip": "13160",
+    "county": "Cayuga Co."
+  },
+  {
+    "slug": "uniondale",
+    "name": "Uniondale",
+    "zip": "11549",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "unionville",
+    "name": "Unionville",
+    "zip": "10988",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "university-at-buffalo",
+    "name": "University at Buffalo",
+    "zip": "14260",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "university-gardens",
+    "name": "University Gardens",
+    "zip": "11021",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "upper-brookville",
+    "name": "Upper Brookville",
+    "zip": "11545",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "upper-nyack",
+    "name": "Upper Nyack",
+    "zip": "10960",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "utica",
+    "name": "Utica",
+    "zip": "13501",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "vails-gate",
+    "name": "Vails Gate",
+    "zip": "12553",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "valatie",
+    "name": "Valatie",
+    "zip": "12184",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "valhalla",
+    "name": "Valhalla",
+    "zip": "10595",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "valley-cottage",
+    "name": "Valley Cottage",
+    "zip": "10994",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "valley-stream",
+    "name": "Valley Stream",
+    "zip": "11580",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "varna",
+    "name": "Varna",
+    "zip": "14850",
+    "county": "Tompkins Co."
+  },
+  {
+    "slug": "vassar-college",
+    "name": "Vassar College",
+    "zip": "12603",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "verplanck",
+    "name": "Verplanck",
+    "zip": "10596",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "village-green",
+    "name": "Village Green",
+    "zip": "13027",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "village-of-the-branch",
+    "name": "Village of the Branch",
+    "zip": "11787",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "viola",
+    "name": "Viola",
+    "zip": "10901",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "voorheesville",
+    "name": "Voorheesville",
+    "zip": "12186",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "wading-river",
+    "name": "Wading River",
+    "zip": "11933",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "walden",
+    "name": "Walden",
+    "zip": "12586",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "walker-valley",
+    "name": "Walker Valley",
+    "zip": "12566",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "walton-park",
+    "name": "Walton Park",
+    "zip": "10950",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "walworth",
+    "name": "Walworth",
+    "zip": "14568",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "wampsville",
+    "name": "Wampsville",
+    "zip": "13163",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "wanakah",
+    "name": "Wanakah",
+    "zip": "14075",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "wantagh",
+    "name": "Wantagh",
+    "zip": "11793",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "wappingers-falls",
+    "name": "Wappingers Falls",
+    "zip": "12590",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "washington-heights",
+    "name": "Washington Heights",
+    "zip": "10940",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "washington-mills",
+    "name": "Washington Mills",
+    "zip": "13413",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "washingtonville",
+    "name": "Washingtonville",
+    "zip": "10992",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "water-mill",
+    "name": "Water Mill",
+    "zip": "11976",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "watertown",
+    "name": "Watertown",
+    "zip": "13601",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "waterville",
+    "name": "Waterville",
+    "zip": "13480",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "watervliet",
+    "name": "Watervliet",
+    "zip": "12189",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "watkins-glen",
+    "name": "Watkins Glen",
+    "zip": "14891",
+    "county": "Schuyler Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "14892",
+    "county": "Tioga Co."
+  },
+  {
+    "slug": "weedsport",
+    "name": "Weedsport",
+    "zip": "13166",
+    "county": "Cayuga Co."
+  },
+  {
+    "slug": "wesley-hills",
+    "name": "Wesley Hills",
+    "zip": "10901",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "west-babylon",
+    "name": "West Babylon",
+    "zip": "11704",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "west-bay-shore",
+    "name": "West Bay Shore",
+    "zip": "11706",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "west-carthage",
+    "name": "West Carthage",
+    "zip": "13619",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "west-elmira",
+    "name": "West Elmira",
+    "zip": "14903",
+    "county": "Chemung Co."
+  },
+  {
+    "slug": "west-end",
+    "name": "West End",
+    "zip": "13820",
+    "county": "Otsego Co."
+  },
+  {
+    "slug": "west-glens-falls",
+    "name": "West Glens Falls",
+    "zip": "12804",
+    "county": "Warren Co."
+  },
+  {
+    "slug": "west-haverstraw",
+    "name": "West Haverstraw",
+    "zip": "10993",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "west-hempstead",
+    "name": "West Hempstead",
+    "zip": "11552",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "west-hills",
+    "name": "West Hills",
+    "zip": "11743",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "west-hurley",
+    "name": "West Hurley",
+    "zip": "12491",
+    "county": "Ulster Co."
+  },
+  {
+    "slug": "west-islip",
+    "name": "West Islip",
+    "zip": "11795",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "west-nyack",
+    "name": "West Nyack",
+    "zip": "10994",
+    "county": "Rockland Co."
+  },
+  {
+    "slug": "west-point",
+    "name": "West Point",
+    "zip": "10996",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "west-sand-lake",
+    "name": "West Sand Lake",
+    "zip": "12018",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "west-sayville",
+    "name": "West Sayville",
+    "zip": "11769",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "west-valley",
+    "name": "West Valley",
+    "zip": "14171",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "west-winfield",
+    "name": "West Winfield",
+    "zip": "13491",
+    "county": "Herkimer Co."
+  },
+  {
+    "slug": "westbury",
+    "name": "Westbury",
+    "zip": "11590",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "westhampton",
+    "name": "Westhampton",
+    "zip": "11978",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "westhampton-beach",
+    "name": "Westhampton Beach",
+    "zip": "11978",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "westmere",
+    "name": "Westmere",
+    "zip": "12203",
+    "county": "Albany Co."
+  },
+  {
+    "slug": "weston-mills",
+    "name": "Weston Mills",
+    "zip": "14760",
+    "county": "Cattaraugus Co."
+  },
+  {
+    "slug": "westvale",
+    "name": "Westvale",
+    "zip": "13219",
+    "county": "Onondaga Co."
+  },
+  {
+    "slug": "wheatley-heights",
+    "name": "Wheatley Heights",
+    "zip": "11798",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "white-plains",
+    "name": "White Plains",
+    "zip": "10603",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "whitesboro",
+    "name": "Whitesboro",
+    "zip": "13492",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "whitney-point",
+    "name": "Whitney Point",
+    "zip": "13862",
+    "county": "Broome Co."
+  },
+  {
+    "slug": "williamsville",
+    "name": "Williamsville",
+    "zip": "14221",
+    "county": "Erie Co."
+  },
+  {
+    "slug": "williston-park",
+    "name": "Williston Park",
+    "zip": "11596",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "willsboro-point",
+    "name": "Willsboro Point",
+    "zip": "12996",
+    "county": "Essex Co."
+  },
+  {
+    "slug": "wingdale",
+    "name": "Wingdale",
+    "zip": "12594",
+    "county": "Dutchess Co."
+  },
+  {
+    "slug": "woodbourne",
+    "name": "Woodbourne",
+    "zip": "12788",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "woodbury",
+    "name": "Woodbury",
+    "zip": "10917",
+    "county": "Orange Co."
+  },
+  {
+    "slug": "woodmere",
+    "name": "Woodmere",
+    "zip": "11516",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "woodridge",
+    "name": "Woodridge",
+    "zip": "12789",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "woodsburgh",
+    "name": "Woodsburgh",
+    "zip": "11598",
+    "county": "Nassau Co."
+  },
+  {
+    "slug": "wurtsboro",
+    "name": "Wurtsboro",
+    "zip": "12790",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "wynantskill",
+    "name": "Wynantskill",
+    "zip": "12180",
+    "county": "Rensselaer Co."
+  },
+  {
+    "slug": "yaphank",
+    "name": "Yaphank",
+    "zip": "11980",
+    "county": "Suffolk Co."
+  },
+  {
+    "slug": "yonkers",
+    "name": "Yonkers",
+    "zip": "10708",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "yorktown-heights",
+    "name": "Yorktown Heights",
+    "zip": "10598",
+    "county": "Westchester Co."
+  },
+  {
+    "slug": "yorkville",
+    "name": "Yorkville",
+    "zip": "13495",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "youngstown",
+    "name": "Youngstown",
+    "zip": "14174",
+    "county": "Niagara Co."
+  },
+  {
+    "slug": "zena",
+    "name": "Zena",
+    "zip": "12401",
+    "county": "Ulster Co."
+  }
+]

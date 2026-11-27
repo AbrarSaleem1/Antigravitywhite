@@ -1,0 +1,476 @@
+[
+  {
+    "slug": "alamo",
+    "name": "Alamo",
+    "zip": "89001",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "amargosa-valley",
+    "name": "Amargosa Valley",
+    "zip": "89020",
+    "county": "Nye Co."
+  },
+  {
+    "slug": "battle-mountain",
+    "name": "Battle Mountain",
+    "zip": "89820",
+    "county": "Lander Co."
+  },
+  {
+    "slug": "beatty",
+    "name": "Beatty",
+    "zip": "89003",
+    "county": "Nye Co."
+  },
+  {
+    "slug": "boulder-city",
+    "name": "Boulder City",
+    "zip": "89005",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "bunkerville",
+    "name": "Bunkerville",
+    "zip": "89007",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "caliente",
+    "name": "Caliente",
+    "zip": "89008",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "carlin",
+    "name": "Carlin",
+    "zip": "89822",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "carson-city",
+    "name": "Carson City",
+    "zip": "89701",
+    "county": "Carson City Co."
+  },
+  {
+    "slug": "cold-springs",
+    "name": "Cold Springs",
+    "zip": "89508",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "89403",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "east-valley",
+    "name": "East Valley",
+    "zip": "89423",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "elko",
+    "name": "Elko",
+    "zip": "89801",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "ely",
+    "name": "Ely",
+    "zip": "89301",
+    "county": "White Pine Co."
+  },
+  {
+    "slug": "enterprise",
+    "name": "Enterprise",
+    "zip": "89178",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "fallon",
+    "name": "Fallon",
+    "zip": "89406",
+    "county": "Churchill Co."
+  },
+  {
+    "slug": "fallon-station",
+    "name": "Fallon Station",
+    "zip": "89406",
+    "county": "Churchill Co."
+  },
+  {
+    "slug": "fernley",
+    "name": "Fernley",
+    "zip": "89408",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "fish-springs",
+    "name": "Fish Springs",
+    "zip": "89410",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "gardnerville",
+    "name": "Gardnerville",
+    "zip": "89423",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "gardnerville-ranchos",
+    "name": "Gardnerville Ranchos",
+    "zip": "89460",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "genoa",
+    "name": "Genoa",
+    "zip": "89411",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "golden-valley",
+    "name": "Golden Valley",
+    "zip": "89506",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "grass-valley",
+    "name": "Grass Valley",
+    "zip": "89445",
+    "county": "Pershing Co."
+  },
+  {
+    "slug": "hawthorne",
+    "name": "Hawthorne",
+    "zip": "89415",
+    "county": "Mineral Co."
+  },
+  {
+    "slug": "henderson",
+    "name": "Henderson",
+    "zip": "89044",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "incline-village",
+    "name": "Incline Village",
+    "zip": "89451",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "indian-hills",
+    "name": "Indian Hills",
+    "zip": "89705",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "indian-springs",
+    "name": "Indian Springs",
+    "zip": "89018",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "jackpot",
+    "name": "Jackpot",
+    "zip": "89825",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "johnson-lane",
+    "name": "Johnson Lane",
+    "zip": "89423",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "kingsbury",
+    "name": "Kingsbury",
+    "zip": "89449",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "las-vegas",
+    "name": "Las Vegas",
+    "zip": "89146",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "laughlin",
+    "name": "Laughlin",
+    "zip": "89029",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "lemmon-valley",
+    "name": "Lemmon Valley",
+    "zip": "89506",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "lovelock",
+    "name": "Lovelock",
+    "zip": "89419",
+    "county": "Pershing Co."
+  },
+  {
+    "slug": "mcgill",
+    "name": "McGill",
+    "zip": "89318",
+    "county": "White Pine Co."
+  },
+  {
+    "slug": "mesquite",
+    "name": "Mesquite",
+    "zip": "89034",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "minden",
+    "name": "Minden",
+    "zip": "89423",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "moapa-town",
+    "name": "Moapa Town",
+    "zip": "89025",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "moapa-valley",
+    "name": "Moapa Valley",
+    "zip": "89040",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "mogul",
+    "name": "Mogul",
+    "zip": "89523",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "nellis-afb",
+    "name": "Nellis AFB",
+    "zip": "89115",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "north-las-vegas",
+    "name": "North Las Vegas",
+    "zip": "89032",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "osino",
+    "name": "Osino",
+    "zip": "89801",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "owyhee",
+    "name": "Owyhee",
+    "zip": "89832",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "pahrump",
+    "name": "Pahrump",
+    "zip": "89048",
+    "county": "Nye Co."
+  },
+  {
+    "slug": "panaca",
+    "name": "Panaca",
+    "zip": "89042",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "paradise",
+    "name": "Paradise",
+    "zip": "89103",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "pioche",
+    "name": "Pioche",
+    "zip": "89043",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "reno",
+    "name": "Reno",
+    "zip": "89521",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "round-hill-village",
+    "name": "Round Hill Village",
+    "zip": "89448",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "ruhenstroth",
+    "name": "Ruhenstroth",
+    "zip": "89410",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "sandy-valley",
+    "name": "Sandy Valley",
+    "zip": "89019",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "schurz",
+    "name": "Schurz",
+    "zip": "89427",
+    "county": "Mineral Co."
+  },
+  {
+    "slug": "silver-springs",
+    "name": "Silver Springs",
+    "zip": "89429",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "smith-valley",
+    "name": "Smith Valley",
+    "zip": "89444",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "spanish-springs",
+    "name": "Spanish Springs",
+    "zip": "89441",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "sparks",
+    "name": "Sparks",
+    "zip": "89436",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "spring-creek",
+    "name": "Spring Creek",
+    "zip": "89815",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "spring-valley",
+    "name": "Spring Valley",
+    "zip": "89147",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "stagecoach",
+    "name": "Stagecoach",
+    "zip": "89429",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "stateline",
+    "name": "Stateline",
+    "zip": "89449",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "summerlin-south",
+    "name": "Summerlin South",
+    "zip": "89135",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "sun-valley",
+    "name": "Sun Valley",
+    "zip": "89436",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "sunrise-manor",
+    "name": "Sunrise Manor",
+    "zip": "89104",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "tonopah",
+    "name": "Tonopah",
+    "zip": "89049",
+    "county": "Nye Co."
+  },
+  {
+    "slug": "topaz-ranch-estates",
+    "name": "Topaz Ranch Estates",
+    "zip": "89444",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "verdi",
+    "name": "Verdi",
+    "zip": "89523",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "virginia-city",
+    "name": "Virginia City",
+    "zip": "89440",
+    "county": "Storey Co."
+  },
+  {
+    "slug": "wadsworth",
+    "name": "Wadsworth",
+    "zip": "89442",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "washoe-valley",
+    "name": "Washoe Valley",
+    "zip": "89704",
+    "county": "Washoe Co."
+  },
+  {
+    "slug": "wells",
+    "name": "Wells",
+    "zip": "89835",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "west-wendover",
+    "name": "West Wendover",
+    "zip": "89883",
+    "county": "Elko Co."
+  },
+  {
+    "slug": "whitney",
+    "name": "Whitney",
+    "zip": "89122",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "winchester",
+    "name": "Winchester",
+    "zip": "89109",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "winnemucca",
+    "name": "Winnemucca",
+    "zip": "89445",
+    "county": "Humboldt Co."
+  },
+  {
+    "slug": "yerington",
+    "name": "Yerington",
+    "zip": "89447",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "zephyr-cove",
+    "name": "Zephyr Cove",
+    "zip": "89448",
+    "county": "Douglas Co."
+  }
+]

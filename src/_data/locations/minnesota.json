@@ -1,0 +1,3092 @@
+[
+  {
+    "slug": "ada",
+    "name": "Ada",
+    "zip": "56510",
+    "county": "Norman Co."
+  },
+  {
+    "slug": "adams",
+    "name": "Adams",
+    "zip": "55909",
+    "county": "Mower Co."
+  },
+  {
+    "slug": "adrian",
+    "name": "Adrian",
+    "zip": "56110",
+    "county": "Nobles Co."
+  },
+  {
+    "slug": "afton",
+    "name": "Afton",
+    "zip": "55001",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "aitkin",
+    "name": "Aitkin",
+    "zip": "56431",
+    "county": "Aitkin Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "56307",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "albert-lea",
+    "name": "Albert Lea",
+    "zip": "56007",
+    "county": "Freeborn Co."
+  },
+  {
+    "slug": "albertville",
+    "name": "Albertville",
+    "zip": "55301",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "alden",
+    "name": "Alden",
+    "zip": "56009",
+    "county": "Freeborn Co."
+  },
+  {
+    "slug": "alexandria",
+    "name": "Alexandria",
+    "zip": "56308",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "amboy",
+    "name": "Amboy",
+    "zip": "56010",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "andover",
+    "name": "Andover",
+    "zip": "55304",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "annandale",
+    "name": "Annandale",
+    "zip": "55302",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "anoka",
+    "name": "Anoka",
+    "zip": "55303",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "apple-valley",
+    "name": "Apple Valley",
+    "zip": "55124",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "appleton",
+    "name": "Appleton",
+    "zip": "56208",
+    "county": "Swift Co."
+  },
+  {
+    "slug": "arden-hills",
+    "name": "Arden Hills",
+    "zip": "55126",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "argyle",
+    "name": "Argyle",
+    "zip": "56713",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "55307",
+    "county": "Sibley Co."
+  },
+  {
+    "slug": "atwater",
+    "name": "Atwater",
+    "zip": "56209",
+    "county": "Kandiyohi Co."
+  },
+  {
+    "slug": "audubon",
+    "name": "Audubon",
+    "zip": "56511",
+    "county": "Becker Co."
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "zip": "55705",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "austin",
+    "name": "Austin",
+    "zip": "55912",
+    "county": "Mower Co."
+  },
+  {
+    "slug": "avon",
+    "name": "Avon",
+    "zip": "56310",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "babbitt",
+    "name": "Babbitt",
+    "zip": "55706",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "bagley",
+    "name": "Bagley",
+    "zip": "56621",
+    "county": "Clearwater Co."
+  },
+  {
+    "slug": "balaton",
+    "name": "Balaton",
+    "zip": "56115",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "barnesville",
+    "name": "Barnesville",
+    "zip": "56514",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "barnum",
+    "name": "Barnum",
+    "zip": "55707",
+    "county": "Carlton Co."
+  },
+  {
+    "slug": "battle-lake",
+    "name": "Battle Lake",
+    "zip": "56515",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "baudette",
+    "name": "Baudette",
+    "zip": "56623",
+    "county": "Lake of the Woods Co."
+  },
+  {
+    "slug": "baxter",
+    "name": "Baxter",
+    "zip": "56425",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "bayport",
+    "name": "Bayport",
+    "zip": "55003",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "becker",
+    "name": "Becker",
+    "zip": "55308",
+    "county": "Sherburne Co."
+  },
+  {
+    "slug": "belgrade",
+    "name": "Belgrade",
+    "zip": "56312",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "belle-plaine",
+    "name": "Belle Plaine",
+    "zip": "56011",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "bemidji",
+    "name": "Bemidji",
+    "zip": "56601",
+    "county": "Beltrami Co."
+  },
+  {
+    "slug": "benson",
+    "name": "Benson",
+    "zip": "56215",
+    "county": "Swift Co."
+  },
+  {
+    "slug": "bertha",
+    "name": "Bertha",
+    "zip": "56437",
+    "county": "Todd Co."
+  },
+  {
+    "slug": "big-lake",
+    "name": "Big Lake",
+    "zip": "55309",
+    "county": "Sherburne Co."
+  },
+  {
+    "slug": "bird-island",
+    "name": "Bird Island",
+    "zip": "55310",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "biwabik",
+    "name": "Biwabik",
+    "zip": "55705",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "blackduck",
+    "name": "Blackduck",
+    "zip": "56630",
+    "county": "Beltrami Co."
+  },
+  {
+    "slug": "blaine",
+    "name": "Blaine",
+    "zip": "55014",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "blooming-prairie",
+    "name": "Blooming Prairie",
+    "zip": "55917",
+    "county": "Steele Co."
+  },
+  {
+    "slug": "bloomington",
+    "name": "Bloomington",
+    "zip": "55420",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "blue-earth",
+    "name": "Blue Earth",
+    "zip": "56013",
+    "county": "Faribault Co."
+  },
+  {
+    "slug": "bovey",
+    "name": "Bovey",
+    "zip": "55709",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "braham",
+    "name": "Braham",
+    "zip": "55006",
+    "county": "Isanti Co."
+  },
+  {
+    "slug": "brainerd",
+    "name": "Brainerd",
+    "zip": "56401",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "brandon",
+    "name": "Brandon",
+    "zip": "56315",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "breckenridge",
+    "name": "Breckenridge",
+    "zip": "56520",
+    "county": "Wilkin Co."
+  },
+  {
+    "slug": "breezy-point",
+    "name": "Breezy Point",
+    "zip": "56472",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "brewster",
+    "name": "Brewster",
+    "zip": "56119",
+    "county": "Nobles Co."
+  },
+  {
+    "slug": "brooklyn-center",
+    "name": "Brooklyn Center",
+    "zip": "55429",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "brooklyn-park",
+    "name": "Brooklyn Park",
+    "zip": "55429",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "brooten",
+    "name": "Brooten",
+    "zip": "56316",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "browerville",
+    "name": "Browerville",
+    "zip": "56438",
+    "county": "Todd Co."
+  },
+  {
+    "slug": "browns-valley",
+    "name": "Browns Valley",
+    "zip": "56219",
+    "county": "Traverse Co."
+  },
+  {
+    "slug": "brownsdale",
+    "name": "Brownsdale",
+    "zip": "55918",
+    "county": "Mower Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "55919",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "brownton",
+    "name": "Brownton",
+    "zip": "55312",
+    "county": "McLeod Co."
+  },
+  {
+    "slug": "buffalo",
+    "name": "Buffalo",
+    "zip": "55313",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "buffalo-lake",
+    "name": "Buffalo Lake",
+    "zip": "55314",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "buhl",
+    "name": "Buhl",
+    "zip": "55719",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "burnsville",
+    "name": "Burnsville",
+    "zip": "55306",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "butterfield",
+    "name": "Butterfield",
+    "zip": "56120",
+    "county": "Watonwan Co."
+  },
+  {
+    "slug": "byron",
+    "name": "Byron",
+    "zip": "55920",
+    "county": "Olmsted Co."
+  },
+  {
+    "slug": "caledonia",
+    "name": "Caledonia",
+    "zip": "55921",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "cambridge",
+    "name": "Cambridge",
+    "zip": "55008",
+    "county": "Isanti Co."
+  },
+  {
+    "slug": "canby",
+    "name": "Canby",
+    "zip": "56220",
+    "county": "Yellow Medicine Co."
+  },
+  {
+    "slug": "cannon-falls",
+    "name": "Cannon Falls",
+    "zip": "55009",
+    "county": "Goodhue Co."
+  },
+  {
+    "slug": "carlton",
+    "name": "Carlton",
+    "zip": "55718",
+    "county": "Carlton Co."
+  },
+  {
+    "slug": "carver",
+    "name": "Carver",
+    "zip": "55315",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "cass-lake",
+    "name": "Cass Lake",
+    "zip": "56633",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "center-city",
+    "name": "Center City",
+    "zip": "55012",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "centerville",
+    "name": "Centerville",
+    "zip": "55038",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "champlin",
+    "name": "Champlin",
+    "zip": "55316",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "chanhassen",
+    "name": "Chanhassen",
+    "zip": "55331",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "chaska",
+    "name": "Chaska",
+    "zip": "55318",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "chatfield",
+    "name": "Chatfield",
+    "zip": "55923",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "chisago-city",
+    "name": "Chisago City",
+    "zip": "55013",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "chisholm",
+    "name": "Chisholm",
+    "zip": "55719",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "circle-pines",
+    "name": "Circle Pines",
+    "zip": "55014",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "clara-city",
+    "name": "Clara City",
+    "zip": "56222",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "claremont",
+    "name": "Claremont",
+    "zip": "55924",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "clarissa",
+    "name": "Clarissa",
+    "zip": "56440",
+    "county": "Todd Co."
+  },
+  {
+    "slug": "clarkfield",
+    "name": "Clarkfield",
+    "zip": "56223",
+    "county": "Yellow Medicine Co."
+  },
+  {
+    "slug": "clarks-grove",
+    "name": "Clarks Grove",
+    "zip": "56016",
+    "county": "Freeborn Co."
+  },
+  {
+    "slug": "clear-lake",
+    "name": "Clear Lake",
+    "zip": "55319",
+    "county": "Sherburne Co."
+  },
+  {
+    "slug": "clearbrook",
+    "name": "Clearbrook",
+    "zip": "56634",
+    "county": "Clearwater Co."
+  },
+  {
+    "slug": "clearwater",
+    "name": "Clearwater",
+    "zip": "55320",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "cleveland",
+    "name": "Cleveland",
+    "zip": "56017",
+    "county": "Le Sueur Co."
+  },
+  {
+    "slug": "cloquet",
+    "name": "Cloquet",
+    "zip": "55720",
+    "county": "Carlton Co."
+  },
+  {
+    "slug": "cohasset",
+    "name": "Cohasset",
+    "zip": "55721",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "cokato",
+    "name": "Cokato",
+    "zip": "55321",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "cold-spring",
+    "name": "Cold Spring",
+    "zip": "56320",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "coleraine",
+    "name": "Coleraine",
+    "zip": "55709",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "cologne",
+    "name": "Cologne",
+    "zip": "55322",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "columbia-heights",
+    "name": "Columbia Heights",
+    "zip": "55421",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "columbus",
+    "name": "Columbus",
+    "zip": "55025",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "cook",
+    "name": "Cook",
+    "zip": "55723",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "coon-rapids",
+    "name": "Coon Rapids",
+    "zip": "55433",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "corcoran",
+    "name": "Corcoran",
+    "zip": "55340",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "cosmos",
+    "name": "Cosmos",
+    "zip": "56228",
+    "county": "Meeker Co."
+  },
+  {
+    "slug": "cottage-grove",
+    "name": "Cottage Grove",
+    "zip": "55016",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "cottonwood",
+    "name": "Cottonwood",
+    "zip": "56229",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "courtland",
+    "name": "Courtland",
+    "zip": "56021",
+    "county": "Nicollet Co."
+  },
+  {
+    "slug": "credit-river",
+    "name": "Credit River",
+    "zip": "55372",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "crookston",
+    "name": "Crookston",
+    "zip": "56716",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "crosby",
+    "name": "Crosby",
+    "zip": "56441",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "crown-college",
+    "name": "Crown College",
+    "zip": "55375",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "crystal",
+    "name": "Crystal",
+    "zip": "55422",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "danube",
+    "name": "Danube",
+    "zip": "56230",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "dassel",
+    "name": "Dassel",
+    "zip": "55325",
+    "county": "Meeker Co."
+  },
+  {
+    "slug": "dawson",
+    "name": "Dawson",
+    "zip": "56232",
+    "county": "Lac qui Parle Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "55369",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "deephaven",
+    "name": "Deephaven",
+    "zip": "55331",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "deer-river",
+    "name": "Deer River",
+    "zip": "56636",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "deerwood",
+    "name": "Deerwood",
+    "zip": "56444",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "delano",
+    "name": "Delano",
+    "zip": "55328",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "dellwood",
+    "name": "Dellwood",
+    "zip": "55110",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "detroit-lakes",
+    "name": "Detroit Lakes",
+    "zip": "56501",
+    "county": "Becker Co."
+  },
+  {
+    "slug": "dilworth",
+    "name": "Dilworth",
+    "zip": "56529",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "dodge-center",
+    "name": "Dodge Center",
+    "zip": "55927",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "zip": "55929",
+    "county": "Olmsted Co."
+  },
+  {
+    "slug": "duluth",
+    "name": "Duluth",
+    "zip": "55803",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "dundas",
+    "name": "Dundas",
+    "zip": "55019",
+    "county": "Rice Co."
+  },
+  {
+    "slug": "eagan",
+    "name": "Eagan",
+    "zip": "55121",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "eagle-bend",
+    "name": "Eagle Bend",
+    "zip": "56446",
+    "county": "Todd Co."
+  },
+  {
+    "slug": "eagle-lake",
+    "name": "Eagle Lake",
+    "zip": "56024",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "east-bethel",
+    "name": "East Bethel",
+    "zip": "55092",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "east-grand-forks",
+    "name": "East Grand Forks",
+    "zip": "56721",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "east-gull-lake",
+    "name": "East Gull Lake",
+    "zip": "56401",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "eden-prairie",
+    "name": "Eden Prairie",
+    "zip": "55344",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "eden-valley",
+    "name": "Eden Valley",
+    "zip": "55329",
+    "county": "Meeker Co."
+  },
+  {
+    "slug": "edgerton",
+    "name": "Edgerton",
+    "zip": "56128",
+    "county": "Pipestone Co."
+  },
+  {
+    "slug": "edina",
+    "name": "Edina",
+    "zip": "55424",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "elbow-lake",
+    "name": "Elbow Lake",
+    "zip": "56531",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "55932",
+    "county": "Wabasha Co."
+  },
+  {
+    "slug": "elk-river",
+    "name": "Elk River",
+    "zip": "55330",
+    "county": "Sherburne Co."
+  },
+  {
+    "slug": "elko-new-market",
+    "name": "Elko New Market",
+    "zip": "55020",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "ellendale",
+    "name": "Ellendale",
+    "zip": "56026",
+    "county": "Steele Co."
+  },
+  {
+    "slug": "ely",
+    "name": "Ely",
+    "zip": "55731",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "elysian",
+    "name": "Elysian",
+    "zip": "56028",
+    "county": "Le Sueur Co."
+  },
+  {
+    "slug": "emily",
+    "name": "Emily",
+    "zip": "56447",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "empire",
+    "name": "Empire",
+    "zip": "55024",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "esko",
+    "name": "Esko",
+    "zip": "55733",
+    "county": "Carlton Co."
+  },
+  {
+    "slug": "evansville",
+    "name": "Evansville",
+    "zip": "56326",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "eveleth",
+    "name": "Eveleth",
+    "zip": "55734",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "excelsior",
+    "name": "Excelsior",
+    "zip": "55331",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "eyota",
+    "name": "Eyota",
+    "zip": "55934",
+    "county": "Olmsted Co."
+  },
+  {
+    "slug": "fairfax",
+    "name": "Fairfax",
+    "zip": "55332",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "fairmont",
+    "name": "Fairmont",
+    "zip": "56031",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "falcon-heights",
+    "name": "Falcon Heights",
+    "zip": "55113",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "faribault",
+    "name": "Faribault",
+    "zip": "55021",
+    "county": "Rice Co."
+  },
+  {
+    "slug": "farmington",
+    "name": "Farmington",
+    "zip": "55024",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "fergus-falls",
+    "name": "Fergus Falls",
+    "zip": "56537",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "fertile",
+    "name": "Fertile",
+    "zip": "56540",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "floodwood",
+    "name": "Floodwood",
+    "zip": "55736",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "foley",
+    "name": "Foley",
+    "zip": "56329",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "forest-lake",
+    "name": "Forest Lake",
+    "zip": "55025",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "foreston",
+    "name": "Foreston",
+    "zip": "56330",
+    "county": "Mille Lacs Co."
+  },
+  {
+    "slug": "fosston",
+    "name": "Fosston",
+    "zip": "56542",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "fountain",
+    "name": "Fountain",
+    "zip": "55935",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "55333",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "frazee",
+    "name": "Frazee",
+    "zip": "56544",
+    "county": "Becker Co."
+  },
+  {
+    "slug": "freeport",
+    "name": "Freeport",
+    "zip": "56331",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "fridley",
+    "name": "Fridley",
+    "zip": "55421",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "fulda",
+    "name": "Fulda",
+    "zip": "56131",
+    "county": "Murray Co."
+  },
+  {
+    "slug": "gaylord",
+    "name": "Gaylord",
+    "zip": "55334",
+    "county": "Sibley Co."
+  },
+  {
+    "slug": "gem-lake",
+    "name": "Gem Lake",
+    "zip": "55110",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "gibbon",
+    "name": "Gibbon",
+    "zip": "55335",
+    "county": "Sibley Co."
+  },
+  {
+    "slug": "gilbert",
+    "name": "Gilbert",
+    "zip": "55741",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "glencoe",
+    "name": "Glencoe",
+    "zip": "55336",
+    "county": "McLeod Co."
+  },
+  {
+    "slug": "glenville",
+    "name": "Glenville",
+    "zip": "56036",
+    "county": "Freeborn Co."
+  },
+  {
+    "slug": "glenwood",
+    "name": "Glenwood",
+    "zip": "56334",
+    "county": "Pope Co."
+  },
+  {
+    "slug": "glyndon",
+    "name": "Glyndon",
+    "zip": "56547",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "golden-valley",
+    "name": "Golden Valley",
+    "zip": "55422",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "good-thunder",
+    "name": "Good Thunder",
+    "zip": "56037",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "goodhue",
+    "name": "Goodhue",
+    "zip": "55027",
+    "county": "Goodhue Co."
+  },
+  {
+    "slug": "goodview",
+    "name": "Goodview",
+    "zip": "55959",
+    "county": "Winona Co."
+  },
+  {
+    "slug": "graceville",
+    "name": "Graceville",
+    "zip": "56240",
+    "county": "Big Stone Co."
+  },
+  {
+    "slug": "grand-marais",
+    "name": "Grand Marais",
+    "zip": "55604",
+    "county": "Cook Co."
+  },
+  {
+    "slug": "grand-meadow",
+    "name": "Grand Meadow",
+    "zip": "55936",
+    "county": "Mower Co."
+  },
+  {
+    "slug": "grand-rapids",
+    "name": "Grand Rapids",
+    "zip": "55744",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "granite-falls",
+    "name": "Granite Falls",
+    "zip": "56241",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "grant",
+    "name": "Grant",
+    "zip": "55115",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "green-isle",
+    "name": "Green Isle",
+    "zip": "55338",
+    "county": "Sibley Co."
+  },
+  {
+    "slug": "greenbush",
+    "name": "Greenbush",
+    "zip": "56726",
+    "county": "Roseau Co."
+  },
+  {
+    "slug": "greenfield",
+    "name": "Greenfield",
+    "zip": "55373",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "55331",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "grove-city",
+    "name": "Grove City",
+    "zip": "56243",
+    "county": "Meeker Co."
+  },
+  {
+    "slug": "hallock",
+    "name": "Hallock",
+    "zip": "56728",
+    "county": "Kittson Co."
+  },
+  {
+    "slug": "halstad",
+    "name": "Halstad",
+    "zip": "56548",
+    "county": "Norman Co."
+  },
+  {
+    "slug": "ham-lake",
+    "name": "Ham Lake",
+    "zip": "55304",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "hamburg",
+    "name": "Hamburg",
+    "zip": "55339",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "hampton",
+    "name": "Hampton",
+    "zip": "55031",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "hancock",
+    "name": "Hancock",
+    "zip": "56244",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "hanover",
+    "name": "Hanover",
+    "zip": "55341",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "harmony",
+    "name": "Harmony",
+    "zip": "55939",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "harris",
+    "name": "Harris",
+    "zip": "55069",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "hastings",
+    "name": "Hastings",
+    "zip": "55033",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "hawley",
+    "name": "Hawley",
+    "zip": "56549",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "hayfield",
+    "name": "Hayfield",
+    "zip": "55940",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "hector",
+    "name": "Hector",
+    "zip": "55342",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "henderson",
+    "name": "Henderson",
+    "zip": "56044",
+    "county": "Sibley Co."
+  },
+  {
+    "slug": "hendricks",
+    "name": "Hendricks",
+    "zip": "56136",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "henning",
+    "name": "Henning",
+    "zip": "56551",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "hermantown",
+    "name": "Hermantown",
+    "zip": "55814",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "heron-lake",
+    "name": "Heron Lake",
+    "zip": "56137",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "hibbing",
+    "name": "Hibbing",
+    "zip": "55746",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "hill-city",
+    "name": "Hill City",
+    "zip": "55748",
+    "county": "Aitkin Co."
+  },
+  {
+    "slug": "hills",
+    "name": "Hills",
+    "zip": "56138",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "hilltop",
+    "name": "Hilltop",
+    "zip": "55421",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "hinckley",
+    "name": "Hinckley",
+    "zip": "55037",
+    "county": "Pine Co."
+  },
+  {
+    "slug": "hoffman",
+    "name": "Hoffman",
+    "zip": "56339",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "hokah",
+    "name": "Hokah",
+    "zip": "55941",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "holdingford",
+    "name": "Holdingford",
+    "zip": "56340",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "hopkins",
+    "name": "Hopkins",
+    "zip": "55343",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "houston",
+    "name": "Houston",
+    "zip": "55943",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "howard-lake",
+    "name": "Howard Lake",
+    "zip": "55349",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "hoyt-lakes",
+    "name": "Hoyt Lakes",
+    "zip": "55750",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "hugo",
+    "name": "Hugo",
+    "zip": "55038",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "hutchinson",
+    "name": "Hutchinson",
+    "zip": "55350",
+    "county": "McLeod Co."
+  },
+  {
+    "slug": "independence",
+    "name": "Independence",
+    "zip": "55359",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "international-falls",
+    "name": "International Falls",
+    "zip": "56649",
+    "county": "Koochiching Co."
+  },
+  {
+    "slug": "inver-grove-heights",
+    "name": "Inver Grove Heights",
+    "zip": "55077",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "ironton",
+    "name": "Ironton",
+    "zip": "56441",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "isanti",
+    "name": "Isanti",
+    "zip": "55040",
+    "county": "Isanti Co."
+  },
+  {
+    "slug": "isle",
+    "name": "Isle",
+    "zip": "56342",
+    "county": "Mille Lacs Co."
+  },
+  {
+    "slug": "ivanhoe",
+    "name": "Ivanhoe",
+    "zip": "56142",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "56143",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "janesville",
+    "name": "Janesville",
+    "zip": "56048",
+    "county": "Waseca Co."
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "zip": "56144",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "jordan",
+    "name": "Jordan",
+    "zip": "55352",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "karlstad",
+    "name": "Karlstad",
+    "zip": "56732",
+    "county": "Kittson Co."
+  },
+  {
+    "slug": "kasota",
+    "name": "Kasota",
+    "zip": "56050",
+    "county": "Le Sueur Co."
+  },
+  {
+    "slug": "kasson",
+    "name": "Kasson",
+    "zip": "55944",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "keewatin",
+    "name": "Keewatin",
+    "zip": "55769",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "kenyon",
+    "name": "Kenyon",
+    "zip": "55946",
+    "county": "Goodhue Co."
+  },
+  {
+    "slug": "kerkhoven",
+    "name": "Kerkhoven",
+    "zip": "56252",
+    "county": "Swift Co."
+  },
+  {
+    "slug": "kiester",
+    "name": "Kiester",
+    "zip": "56051",
+    "county": "Faribault Co."
+  },
+  {
+    "slug": "kimball",
+    "name": "Kimball",
+    "zip": "55353",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "la-crescent",
+    "name": "La Crescent",
+    "zip": "55947",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "la-prairie",
+    "name": "La Prairie",
+    "zip": "55744",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "lafayette",
+    "name": "Lafayette",
+    "zip": "56054",
+    "county": "Nicollet Co."
+  },
+  {
+    "slug": "lake-benton",
+    "name": "Lake Benton",
+    "zip": "56149",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "lake-city",
+    "name": "Lake City",
+    "zip": "55041",
+    "county": "Wabasha Co."
+  },
+  {
+    "slug": "lake-crystal",
+    "name": "Lake Crystal",
+    "zip": "56055",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "lake-elmo",
+    "name": "Lake Elmo",
+    "zip": "55042",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "lake-park",
+    "name": "Lake Park",
+    "zip": "56554",
+    "county": "Becker Co."
+  },
+  {
+    "slug": "lake-shore",
+    "name": "Lake Shore",
+    "zip": "56468",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "lake-st-croix-beach",
+    "name": "Lake St. Croix Beach",
+    "zip": "55043",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "lakefield",
+    "name": "Lakefield",
+    "zip": "56150",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "lakeland",
+    "name": "Lakeland",
+    "zip": "55043",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "lakeville",
+    "name": "Lakeville",
+    "zip": "55044",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "lamberton",
+    "name": "Lamberton",
+    "zip": "56152",
+    "county": "Redwood Co."
+  },
+  {
+    "slug": "landfall",
+    "name": "Landfall",
+    "zip": "55128",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "lanesboro",
+    "name": "Lanesboro",
+    "zip": "55949",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "lauderdale",
+    "name": "Lauderdale",
+    "zip": "55113",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "le-center",
+    "name": "Le Center",
+    "zip": "56057",
+    "county": "Le Sueur Co."
+  },
+  {
+    "slug": "le-roy",
+    "name": "Le Roy",
+    "zip": "55951",
+    "county": "Mower Co."
+  },
+  {
+    "slug": "le-sueur",
+    "name": "Le Sueur",
+    "zip": "56058",
+    "county": "Le Sueur Co."
+  },
+  {
+    "slug": "lester-prairie",
+    "name": "Lester Prairie",
+    "zip": "55354",
+    "county": "McLeod Co."
+  },
+  {
+    "slug": "lewiston",
+    "name": "Lewiston",
+    "zip": "55952",
+    "county": "Winona Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "55014",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "lilydale",
+    "name": "Lilydale",
+    "zip": "55118",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "lindstrom",
+    "name": "Lindstrom",
+    "zip": "55045",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "lino-lakes",
+    "name": "Lino Lakes",
+    "zip": "55014",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "litchfield",
+    "name": "Litchfield",
+    "zip": "55355",
+    "county": "Meeker Co."
+  },
+  {
+    "slug": "little-canada",
+    "name": "Little Canada",
+    "zip": "55117",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "little-falls",
+    "name": "Little Falls",
+    "zip": "56345",
+    "county": "Morrison Co."
+  },
+  {
+    "slug": "little-rock",
+    "name": "Little Rock",
+    "zip": "56671",
+    "county": "Beltrami Co."
+  },
+  {
+    "slug": "littlefork",
+    "name": "Littlefork",
+    "zip": "56653",
+    "county": "Koochiching Co."
+  },
+  {
+    "slug": "long-lake",
+    "name": "Long Lake",
+    "zip": "55356",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "long-prairie",
+    "name": "Long Prairie",
+    "zip": "56347",
+    "county": "Todd Co."
+  },
+  {
+    "slug": "lonsdale",
+    "name": "Lonsdale",
+    "zip": "55046",
+    "county": "Rice Co."
+  },
+  {
+    "slug": "loretto",
+    "name": "Loretto",
+    "zip": "55357",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "luverne",
+    "name": "Luverne",
+    "zip": "56156",
+    "county": "Rock Co."
+  },
+  {
+    "slug": "mabel",
+    "name": "Mabel",
+    "zip": "55954",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "madelia",
+    "name": "Madelia",
+    "zip": "56062",
+    "county": "Watonwan Co."
+  },
+  {
+    "slug": "madison",
+    "name": "Madison",
+    "zip": "56256",
+    "county": "Lac qui Parle Co."
+  },
+  {
+    "slug": "madison-lake",
+    "name": "Madison Lake",
+    "zip": "56063",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "mahnomen",
+    "name": "Mahnomen",
+    "zip": "56557",
+    "county": "Mahnomen Co."
+  },
+  {
+    "slug": "mahtomedi",
+    "name": "Mahtomedi",
+    "zip": "55110",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "mankato",
+    "name": "Mankato",
+    "zip": "56001",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "mantorville",
+    "name": "Mantorville",
+    "zip": "55955",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "maple-grove",
+    "name": "Maple Grove",
+    "zip": "55369",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "maple-lake",
+    "name": "Maple Lake",
+    "zip": "55358",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "maple-plain",
+    "name": "Maple Plain",
+    "zip": "55359",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "mapleton",
+    "name": "Mapleton",
+    "zip": "56065",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "maplewood",
+    "name": "Maplewood",
+    "zip": "55117",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "marble",
+    "name": "Marble",
+    "zip": "55709",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "marine-on-st-croix",
+    "name": "Marine on St. Croix",
+    "zip": "55047",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "marshall",
+    "name": "Marshall",
+    "zip": "56258",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "martin-lake",
+    "name": "Martin Lake",
+    "zip": "55079",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "mayer",
+    "name": "Mayer",
+    "zip": "55360",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "mazeppa",
+    "name": "Mazeppa",
+    "zip": "55956",
+    "county": "Wabasha Co."
+  },
+  {
+    "slug": "mcgregor",
+    "name": "McGregor",
+    "zip": "55760",
+    "county": "Aitkin Co."
+  },
+  {
+    "slug": "mcintosh",
+    "name": "McIntosh",
+    "zip": "56556",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "medford",
+    "name": "Medford",
+    "zip": "55049",
+    "county": "Steele Co."
+  },
+  {
+    "slug": "medina",
+    "name": "Medina",
+    "zip": "55340",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "melrose",
+    "name": "Melrose",
+    "zip": "56352",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "menahga",
+    "name": "Menahga",
+    "zip": "56464",
+    "county": "Wadena Co."
+  },
+  {
+    "slug": "mendota-heights",
+    "name": "Mendota Heights",
+    "zip": "55120",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "milaca",
+    "name": "Milaca",
+    "zip": "56353",
+    "county": "Mille Lacs Co."
+  },
+  {
+    "slug": "minneapolis",
+    "name": "Minneapolis",
+    "zip": "55404",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "minneota",
+    "name": "Minneota",
+    "zip": "56264",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "minnesota-lake",
+    "name": "Minnesota Lake",
+    "zip": "56068",
+    "county": "Faribault Co."
+  },
+  {
+    "slug": "minnetonka",
+    "name": "Minnetonka",
+    "zip": "55345",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "minnetrista",
+    "name": "Minnetrista",
+    "zip": "55331",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "montevideo",
+    "name": "Montevideo",
+    "zip": "56265",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "montgomery",
+    "name": "Montgomery",
+    "zip": "56069",
+    "county": "Le Sueur Co."
+  },
+  {
+    "slug": "monticello",
+    "name": "Monticello",
+    "zip": "55362",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "montrose",
+    "name": "Montrose",
+    "zip": "55363",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "moorhead",
+    "name": "Moorhead",
+    "zip": "56560",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "moose-lake",
+    "name": "Moose Lake",
+    "zip": "55767",
+    "county": "Carlton Co."
+  },
+  {
+    "slug": "mora",
+    "name": "Mora",
+    "zip": "55051",
+    "county": "Kanabec Co."
+  },
+  {
+    "slug": "morgan",
+    "name": "Morgan",
+    "zip": "56266",
+    "county": "Redwood Co."
+  },
+  {
+    "slug": "morris",
+    "name": "Morris",
+    "zip": "56267",
+    "county": "Stevens Co."
+  },
+  {
+    "slug": "morristown",
+    "name": "Morristown",
+    "zip": "55052",
+    "county": "Rice Co."
+  },
+  {
+    "slug": "motley",
+    "name": "Motley",
+    "zip": "56466",
+    "county": "Morrison Co."
+  },
+  {
+    "slug": "mound",
+    "name": "Mound",
+    "zip": "55364",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "mounds-view",
+    "name": "Mounds View",
+    "zip": "55112",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "mountain-iron",
+    "name": "Mountain Iron",
+    "zip": "55768",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "mountain-lake",
+    "name": "Mountain Lake",
+    "zip": "56159",
+    "county": "Cottonwood Co."
+  },
+  {
+    "slug": "nashwauk",
+    "name": "Nashwauk",
+    "zip": "55769",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "naytahwaush",
+    "name": "Naytahwaush",
+    "zip": "56566",
+    "county": "Mahnomen Co."
+  },
+  {
+    "slug": "new-auburn",
+    "name": "New Auburn",
+    "zip": "55336",
+    "county": "Sibley Co."
+  },
+  {
+    "slug": "new-brighton",
+    "name": "New Brighton",
+    "zip": "55112",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "new-germany",
+    "name": "New Germany",
+    "zip": "55367",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "new-hope",
+    "name": "New Hope",
+    "zip": "55427",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "new-london",
+    "name": "New London",
+    "zip": "56273",
+    "county": "Kandiyohi Co."
+  },
+  {
+    "slug": "new-prague",
+    "name": "New Prague",
+    "zip": "56071",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "new-richland",
+    "name": "New Richland",
+    "zip": "56072",
+    "county": "Waseca Co."
+  },
+  {
+    "slug": "new-ulm",
+    "name": "New Ulm",
+    "zip": "56073",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "new-york-mills",
+    "name": "New York Mills",
+    "zip": "56567",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "55055",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "nicollet",
+    "name": "Nicollet",
+    "zip": "56074",
+    "county": "Nicollet Co."
+  },
+  {
+    "slug": "nisswa",
+    "name": "Nisswa",
+    "zip": "56468",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "north-branch",
+    "name": "North Branch",
+    "zip": "55056",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "north-mankato",
+    "name": "North Mankato",
+    "zip": "56003",
+    "county": "Nicollet Co."
+  },
+  {
+    "slug": "north-oaks",
+    "name": "North Oaks",
+    "zip": "55127",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "north-st-paul",
+    "name": "North St. Paul",
+    "zip": "55109",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "northfield",
+    "name": "Northfield",
+    "zip": "55057",
+    "county": "Rice Co."
+  },
+  {
+    "slug": "norwood-young-america",
+    "name": "Norwood Young America",
+    "zip": "55397",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "nowthen",
+    "name": "Nowthen",
+    "zip": "55303",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "oak-grove",
+    "name": "Oak Grove",
+    "zip": "55011",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "oak-park-heights",
+    "name": "Oak Park Heights",
+    "zip": "55082",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "oakdale",
+    "name": "Oakdale",
+    "zip": "55128",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "olivia",
+    "name": "Olivia",
+    "zip": "56277",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "onamia",
+    "name": "Onamia",
+    "zip": "56359",
+    "county": "Mille Lacs Co."
+  },
+  {
+    "slug": "orono",
+    "name": "Orono",
+    "zip": "55391",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "oronoco",
+    "name": "Oronoco",
+    "zip": "55960",
+    "county": "Olmsted Co."
+  },
+  {
+    "slug": "ortonville",
+    "name": "Ortonville",
+    "zip": "56278",
+    "county": "Big Stone Co."
+  },
+  {
+    "slug": "osakis",
+    "name": "Osakis",
+    "zip": "56360",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "osseo",
+    "name": "Osseo",
+    "zip": "55369",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "otsego",
+    "name": "Otsego",
+    "zip": "55301",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "ottertail",
+    "name": "Ottertail",
+    "zip": "56571",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "owatonna",
+    "name": "Owatonna",
+    "zip": "55060",
+    "county": "Steele Co."
+  },
+  {
+    "slug": "park-rapids",
+    "name": "Park Rapids",
+    "zip": "56470",
+    "county": "Hubbard Co."
+  },
+  {
+    "slug": "parkers-prairie",
+    "name": "Parkers Prairie",
+    "zip": "56361",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "paynesville",
+    "name": "Paynesville",
+    "zip": "56362",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "pelican-rapids",
+    "name": "Pelican Rapids",
+    "zip": "56572",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "pequot-lakes",
+    "name": "Pequot Lakes",
+    "zip": "56472",
+    "county": "Crow Wing Co."
+  },
+  {
+    "slug": "perham",
+    "name": "Perham",
+    "zip": "56573",
+    "county": "Otter Tail Co."
+  },
+  {
+    "slug": "pierz",
+    "name": "Pierz",
+    "zip": "56364",
+    "county": "Morrison Co."
+  },
+  {
+    "slug": "pine-city",
+    "name": "Pine City",
+    "zip": "55063",
+    "county": "Pine Co."
+  },
+  {
+    "slug": "pine-island",
+    "name": "Pine Island",
+    "zip": "55963",
+    "county": "Goodhue Co."
+  },
+  {
+    "slug": "pine-river",
+    "name": "Pine River",
+    "zip": "56474",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "pipestone",
+    "name": "Pipestone",
+    "zip": "56164",
+    "county": "Pipestone Co."
+  },
+  {
+    "slug": "plainview",
+    "name": "Plainview",
+    "zip": "55964",
+    "county": "Wabasha Co."
+  },
+  {
+    "slug": "plymouth",
+    "name": "Plymouth",
+    "zip": "55442",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "ponemah",
+    "name": "Ponemah",
+    "zip": "56666",
+    "county": "Beltrami Co."
+  },
+  {
+    "slug": "preston",
+    "name": "Preston",
+    "zip": "55965",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "princeton",
+    "name": "Princeton",
+    "zip": "55371",
+    "county": "Mille Lacs Co."
+  },
+  {
+    "slug": "prinsburg",
+    "name": "Prinsburg",
+    "zip": "56281",
+    "county": "Kandiyohi Co."
+  },
+  {
+    "slug": "prior-lake",
+    "name": "Prior Lake",
+    "zip": "55372",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "proctor",
+    "name": "Proctor",
+    "zip": "55810",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "ramsey",
+    "name": "Ramsey",
+    "zip": "55303",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "randall",
+    "name": "Randall",
+    "zip": "56475",
+    "county": "Morrison Co."
+  },
+  {
+    "slug": "ranier",
+    "name": "Ranier",
+    "zip": "56668",
+    "county": "Koochiching Co."
+  },
+  {
+    "slug": "raymond",
+    "name": "Raymond",
+    "zip": "56282",
+    "county": "Kandiyohi Co."
+  },
+  {
+    "slug": "red-lake",
+    "name": "Red Lake",
+    "zip": "56671",
+    "county": "Beltrami Co."
+  },
+  {
+    "slug": "red-lake-falls",
+    "name": "Red Lake Falls",
+    "zip": "56750",
+    "county": "Red Lake Co."
+  },
+  {
+    "slug": "red-wing",
+    "name": "Red Wing",
+    "zip": "55089",
+    "county": "Goodhue Co."
+  },
+  {
+    "slug": "redby",
+    "name": "Redby",
+    "zip": "56670",
+    "county": "Beltrami Co."
+  },
+  {
+    "slug": "redwood-falls",
+    "name": "Redwood Falls",
+    "zip": "56283",
+    "county": "Redwood Co."
+  },
+  {
+    "slug": "renville",
+    "name": "Renville",
+    "zip": "56284",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "rice",
+    "name": "Rice",
+    "zip": "56367",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "rice-lake",
+    "name": "Rice Lake",
+    "zip": "55803",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "richfield",
+    "name": "Richfield",
+    "zip": "55423",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "zip": "56368",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "robbinsdale",
+    "name": "Robbinsdale",
+    "zip": "55422",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "55902",
+    "county": "Olmsted Co."
+  },
+  {
+    "slug": "rock-creek",
+    "name": "Rock Creek",
+    "zip": "55063",
+    "county": "Pine Co."
+  },
+  {
+    "slug": "rockford",
+    "name": "Rockford",
+    "zip": "55373",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "rockville",
+    "name": "Rockville",
+    "zip": "56320",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "rogers",
+    "name": "Rogers",
+    "zip": "55374",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "rollingstone",
+    "name": "Rollingstone",
+    "zip": "55969",
+    "county": "Winona Co."
+  },
+  {
+    "slug": "roseau",
+    "name": "Roseau",
+    "zip": "56751",
+    "county": "Roseau Co."
+  },
+  {
+    "slug": "rosemount",
+    "name": "Rosemount",
+    "zip": "55068",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "roseville",
+    "name": "Roseville",
+    "zip": "55113",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "rothsay",
+    "name": "Rothsay",
+    "zip": "56579",
+    "county": "Wilkin Co."
+  },
+  {
+    "slug": "royalton",
+    "name": "Royalton",
+    "zip": "56373",
+    "county": "Morrison Co."
+  },
+  {
+    "slug": "rush-city",
+    "name": "Rush City",
+    "zip": "55069",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "rushford",
+    "name": "Rushford",
+    "zip": "55971",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "rushford-village",
+    "name": "Rushford Village",
+    "zip": "55962",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "sabin",
+    "name": "Sabin",
+    "zip": "56580",
+    "county": "Clay Co."
+  },
+  {
+    "slug": "sacred-heart",
+    "name": "Sacred Heart",
+    "zip": "56285",
+    "county": "Renville Co."
+  },
+  {
+    "slug": "saint-johns-university",
+    "name": "Saint John's University",
+    "zip": "56321",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "sandstone",
+    "name": "Sandstone",
+    "zip": "55072",
+    "county": "Pine Co."
+  },
+  {
+    "slug": "sartell",
+    "name": "Sartell",
+    "zip": "56377",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "sauk-centre",
+    "name": "Sauk Centre",
+    "zip": "56378",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "sauk-rapids",
+    "name": "Sauk Rapids",
+    "zip": "56379",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "savage",
+    "name": "Savage",
+    "zip": "55378",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "scandia",
+    "name": "Scandia",
+    "zip": "55073",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "scanlon",
+    "name": "Scanlon",
+    "zip": "55720",
+    "county": "Carlton Co."
+  },
+  {
+    "slug": "sebeka",
+    "name": "Sebeka",
+    "zip": "56477",
+    "county": "Wadena Co."
+  },
+  {
+    "slug": "shafer",
+    "name": "Shafer",
+    "zip": "55074",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "shakopee",
+    "name": "Shakopee",
+    "zip": "55379",
+    "county": "Scott Co."
+  },
+  {
+    "slug": "sherburn",
+    "name": "Sherburn",
+    "zip": "56171",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "shoreview",
+    "name": "Shoreview",
+    "zip": "55126",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "shorewood",
+    "name": "Shorewood",
+    "zip": "55331",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "silver-bay",
+    "name": "Silver Bay",
+    "zip": "55614",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "silver-lake",
+    "name": "Silver Lake",
+    "zip": "55381",
+    "county": "McLeod Co."
+  },
+  {
+    "slug": "slayton",
+    "name": "Slayton",
+    "zip": "56172",
+    "county": "Murray Co."
+  },
+  {
+    "slug": "sleepy-eye",
+    "name": "Sleepy Eye",
+    "zip": "56085",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "south-st-paul",
+    "name": "South St. Paul",
+    "zip": "55075",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "spicer",
+    "name": "Spicer",
+    "zip": "56288",
+    "county": "Kandiyohi Co."
+  },
+  {
+    "slug": "spring-grove",
+    "name": "Spring Grove",
+    "zip": "55974",
+    "county": "Houston Co."
+  },
+  {
+    "slug": "spring-lake-park",
+    "name": "Spring Lake Park",
+    "zip": "55432",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "spring-park",
+    "name": "Spring Park",
+    "zip": "55384",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "spring-valley",
+    "name": "Spring Valley",
+    "zip": "55975",
+    "county": "Fillmore Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "56087",
+    "county": "Brown Co."
+  },
+  {
+    "slug": "st-anthony",
+    "name": "St. Anthony",
+    "zip": "55421",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "st-augusta",
+    "name": "St. Augusta",
+    "zip": "55320",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "st-bonifacius",
+    "name": "St. Bonifacius",
+    "zip": "55375",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "st-charles",
+    "name": "St. Charles",
+    "zip": "55972",
+    "county": "Winona Co."
+  },
+  {
+    "slug": "st-clair",
+    "name": "St. Clair",
+    "zip": "56080",
+    "county": "Blue Earth Co."
+  },
+  {
+    "slug": "st-cloud",
+    "name": "St. Cloud",
+    "zip": "56304",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "st-francis",
+    "name": "St. Francis",
+    "zip": "55330",
+    "county": "Anoka Co."
+  },
+  {
+    "slug": "st-james",
+    "name": "St. James",
+    "zip": "56081",
+    "county": "Watonwan Co."
+  },
+  {
+    "slug": "st-joseph",
+    "name": "St. Joseph",
+    "zip": "56374",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "st-louis-park",
+    "name": "St. Louis Park",
+    "zip": "55426",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "st-michael",
+    "name": "St. Michael",
+    "zip": "55313",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "st-paul",
+    "name": "St. Paul",
+    "zip": "55114",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "st-paul-park",
+    "name": "St. Paul Park",
+    "zip": "55071",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "st-peter",
+    "name": "St. Peter",
+    "zip": "56082",
+    "county": "Nicollet Co."
+  },
+  {
+    "slug": "st-stephen",
+    "name": "St. Stephen",
+    "zip": "56375",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "stacy",
+    "name": "Stacy",
+    "zip": "55056",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "staples",
+    "name": "Staples",
+    "zip": "56479",
+    "county": "Wadena Co."
+  },
+  {
+    "slug": "starbuck",
+    "name": "Starbuck",
+    "zip": "56381",
+    "county": "Pope Co."
+  },
+  {
+    "slug": "stephen",
+    "name": "Stephen",
+    "zip": "56757",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "stewart",
+    "name": "Stewart",
+    "zip": "55385",
+    "county": "McLeod Co."
+  },
+  {
+    "slug": "stewartville",
+    "name": "Stewartville",
+    "zip": "55976",
+    "county": "Olmsted Co."
+  },
+  {
+    "slug": "stillwater",
+    "name": "Stillwater",
+    "zip": "55082",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "stockton",
+    "name": "Stockton",
+    "zip": "55987",
+    "county": "Winona Co."
+  },
+  {
+    "slug": "sunfish-lake",
+    "name": "Sunfish Lake",
+    "zip": "55118",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "taconite",
+    "name": "Taconite",
+    "zip": "55709",
+    "county": "Itasca Co."
+  },
+  {
+    "slug": "taylors-falls",
+    "name": "Taylors Falls",
+    "zip": "55084",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "the-lakes",
+    "name": "The Lakes",
+    "zip": "56123",
+    "county": "Murray Co."
+  },
+  {
+    "slug": "thief-river-falls",
+    "name": "Thief River Falls",
+    "zip": "56701",
+    "county": "Pennington Co."
+  },
+  {
+    "slug": "tonka-bay",
+    "name": "Tonka Bay",
+    "zip": "55331",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "tracy",
+    "name": "Tracy",
+    "zip": "56175",
+    "county": "Lyon Co."
+  },
+  {
+    "slug": "trimont",
+    "name": "Trimont",
+    "zip": "56176",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "truman",
+    "name": "Truman",
+    "zip": "56088",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "twin-valley",
+    "name": "Twin Valley",
+    "zip": "56584",
+    "county": "Norman Co."
+  },
+  {
+    "slug": "two-harbors",
+    "name": "Two Harbors",
+    "zip": "55616",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "tyler",
+    "name": "Tyler",
+    "zip": "56178",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "vadnais-heights",
+    "name": "Vadnais Heights",
+    "zip": "55127",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "vermillion",
+    "name": "Vermillion",
+    "zip": "55085",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "verndale",
+    "name": "Verndale",
+    "zip": "56481",
+    "county": "Wadena Co."
+  },
+  {
+    "slug": "victoria",
+    "name": "Victoria",
+    "zip": "55386",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "vineland",
+    "name": "Vineland",
+    "zip": "56359",
+    "county": "Mille Lacs Co."
+  },
+  {
+    "slug": "virginia",
+    "name": "Virginia",
+    "zip": "55792",
+    "county": "St. Louis Co."
+  },
+  {
+    "slug": "wabasha",
+    "name": "Wabasha",
+    "zip": "55981",
+    "county": "Wabasha Co."
+  },
+  {
+    "slug": "wabasso",
+    "name": "Wabasso",
+    "zip": "56293",
+    "county": "Redwood Co."
+  },
+  {
+    "slug": "waconia",
+    "name": "Waconia",
+    "zip": "55387",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "wadena",
+    "name": "Wadena",
+    "zip": "56482",
+    "county": "Wadena Co."
+  },
+  {
+    "slug": "waite-park",
+    "name": "Waite Park",
+    "zip": "56387",
+    "county": "Stearns Co."
+  },
+  {
+    "slug": "walker",
+    "name": "Walker",
+    "zip": "56484",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "walnut-grove",
+    "name": "Walnut Grove",
+    "zip": "56180",
+    "county": "Redwood Co."
+  },
+  {
+    "slug": "wanamingo",
+    "name": "Wanamingo",
+    "zip": "55983",
+    "county": "Goodhue Co."
+  },
+  {
+    "slug": "warren",
+    "name": "Warren",
+    "zip": "56762",
+    "county": "Marshall Co."
+  },
+  {
+    "slug": "warroad",
+    "name": "Warroad",
+    "zip": "56763",
+    "county": "Roseau Co."
+  },
+  {
+    "slug": "warsaw",
+    "name": "Warsaw",
+    "zip": "55021",
+    "county": "Rice Co."
+  },
+  {
+    "slug": "waseca",
+    "name": "Waseca",
+    "zip": "56093",
+    "county": "Waseca Co."
+  },
+  {
+    "slug": "watertown",
+    "name": "Watertown",
+    "zip": "55388",
+    "county": "Carver Co."
+  },
+  {
+    "slug": "waterville",
+    "name": "Waterville",
+    "zip": "56096",
+    "county": "Le Sueur Co."
+  },
+  {
+    "slug": "watkins",
+    "name": "Watkins",
+    "zip": "55389",
+    "county": "Meeker Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "55390",
+    "county": "Wright Co."
+  },
+  {
+    "slug": "wayzata",
+    "name": "Wayzata",
+    "zip": "55391",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "welcome",
+    "name": "Welcome",
+    "zip": "56181",
+    "county": "Martin Co."
+  },
+  {
+    "slug": "wells",
+    "name": "Wells",
+    "zip": "56097",
+    "county": "Faribault Co."
+  },
+  {
+    "slug": "west-concord",
+    "name": "West Concord",
+    "zip": "55985",
+    "county": "Dodge Co."
+  },
+  {
+    "slug": "west-st-paul",
+    "name": "West St. Paul",
+    "zip": "55118",
+    "county": "Dakota Co."
+  },
+  {
+    "slug": "westbrook",
+    "name": "Westbrook",
+    "zip": "56183",
+    "county": "Cottonwood Co."
+  },
+  {
+    "slug": "wheaton",
+    "name": "Wheaton",
+    "zip": "56296",
+    "county": "Traverse Co."
+  },
+  {
+    "slug": "white-bear-lake",
+    "name": "White Bear Lake",
+    "zip": "55110",
+    "county": "Ramsey Co."
+  },
+  {
+    "slug": "white-earth",
+    "name": "White Earth",
+    "zip": "56591",
+    "county": "Becker Co."
+  },
+  {
+    "slug": "willernie",
+    "name": "Willernie",
+    "zip": "55090",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "willmar",
+    "name": "Willmar",
+    "zip": "56201",
+    "county": "Kandiyohi Co."
+  },
+  {
+    "slug": "windom",
+    "name": "Windom",
+    "zip": "56101",
+    "county": "Cottonwood Co."
+  },
+  {
+    "slug": "winnebago",
+    "name": "Winnebago",
+    "zip": "56098",
+    "county": "Faribault Co."
+  },
+  {
+    "slug": "winona",
+    "name": "Winona",
+    "zip": "55959",
+    "county": "Winona Co."
+  },
+  {
+    "slug": "winsted",
+    "name": "Winsted",
+    "zip": "55395",
+    "county": "McLeod Co."
+  },
+  {
+    "slug": "winthrop",
+    "name": "Winthrop",
+    "zip": "55396",
+    "county": "Sibley Co."
+  },
+  {
+    "slug": "woodbury",
+    "name": "Woodbury",
+    "zip": "55129",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "woodland",
+    "name": "Woodland",
+    "zip": "55391",
+    "county": "Hennepin Co."
+  },
+  {
+    "slug": "worthington",
+    "name": "Worthington",
+    "zip": "56187",
+    "county": "Nobles Co."
+  },
+  {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "zip": "55092",
+    "county": "Chisago Co."
+  },
+  {
+    "slug": "zimmerman",
+    "name": "Zimmerman",
+    "zip": "55398",
+    "county": "Sherburne Co."
+  },
+  {
+    "slug": "zumbrota",
+    "name": "Zumbrota",
+    "zip": "55992",
+    "county": "Goodhue Co."
+  }
+]

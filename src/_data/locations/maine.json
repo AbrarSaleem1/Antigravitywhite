@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "04210",
+    "county": "Androscoggin Co."
+  },
+  {
+    "slug": "augusta",
+    "name": "Augusta",
+    "zip": "04330",
+    "county": "Kennebec Co."
+  },
+  {
+    "slug": "bangor",
+    "name": "Bangor",
+    "zip": "04401",
+    "county": "Penobscot Co."
+  },
+  {
+    "slug": "bath",
+    "name": "Bath",
+    "zip": "04530",
+    "county": "Sagadahoc Co."
+  },
+  {
+    "slug": "belfast",
+    "name": "Belfast",
+    "zip": "04915",
+    "county": "Waldo Co."
+  },
+  {
+    "slug": "bethel",
+    "name": "Bethel",
+    "zip": "04217",
+    "county": "Oxford Co."
+  },
+  {
+    "slug": "biddeford",
+    "name": "Biddeford",
+    "zip": "04005",
+    "county": "York Co."
+  },
+  {
+    "slug": "bradley",
+    "name": "Bradley",
+    "zip": "04411",
+    "county": "Penobscot Co."
+  },
+  {
+    "slug": "brewer",
+    "name": "Brewer",
+    "zip": "04412",
+    "county": "Penobscot Co."
+  },
+  {
+    "slug": "brownville-junction",
+    "name": "Brownville Junction",
+    "zip": "04414",
+    "county": "Piscataquis Co."
+  },
+  {
+    "slug": "calais",
+    "name": "Calais",
+    "zip": "04619",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "cape-neddick",
+    "name": "Cape Neddick",
+    "zip": "03909",
+    "county": "York Co."
+  },
+  {
+    "slug": "caribou",
+    "name": "Caribou",
+    "zip": "04736",
+    "county": "Aroostook Co."
+  },
+  {
+    "slug": "chisholm",
+    "name": "Chisholm",
+    "zip": "04239",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "corinna",
+    "name": "Corinna",
+    "zip": "04928",
+    "county": "Penobscot Co."
+  },
+  {
+    "slug": "cornish",
+    "name": "Cornish",
+    "zip": "04020",
+    "county": "York Co."
+  },
+  {
+    "slug": "cumberland-center",
+    "name": "Cumberland Center",
+    "zip": "04021",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "dunstan",
+    "name": "Dunstan",
+    "zip": "04074",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "eastport",
+    "name": "Eastport",
+    "zip": "04631",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "ellsworth",
+    "name": "Ellsworth",
+    "zip": "04605",
+    "county": "Hancock Co."
+  },
+  {
+    "slug": "falmouth-foreside",
+    "name": "Falmouth Foreside",
+    "zip": "04105",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "gardiner",
+    "name": "Gardiner",
+    "zip": "04345",
+    "county": "Kennebec Co."
+  },
+  {
+    "slug": "greene",
+    "name": "Greene",
+    "zip": "04236",
+    "county": "Androscoggin Co."
+  },
+  {
+    "slug": "hallowell",
+    "name": "Hallowell",
+    "zip": "04347",
+    "county": "Kennebec Co."
+  },
+  {
+    "slug": "jonesport",
+    "name": "Jonesport",
+    "zip": "04649",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "kezar-falls",
+    "name": "Kezar Falls",
+    "zip": "04047",
+    "county": "York Co."
+  },
+  {
+    "slug": "kingfield",
+    "name": "Kingfield",
+    "zip": "04947",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "kittery-point",
+    "name": "Kittery Point",
+    "zip": "03905",
+    "county": "York Co."
+  },
+  {
+    "slug": "lake-arrowhead",
+    "name": "Lake Arrowhead",
+    "zip": "04048",
+    "county": "York Co."
+  },
+  {
+    "slug": "lewiston",
+    "name": "Lewiston",
+    "zip": "04240",
+    "county": "Androscoggin Co."
+  },
+  {
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "zip": "04250",
+    "county": "Androscoggin Co."
+  },
+  {
+    "slug": "lisbon-falls",
+    "name": "Lisbon Falls",
+    "zip": "04252",
+    "county": "Androscoggin Co."
+  },
+  {
+    "slug": "little-falls",
+    "name": "Little Falls",
+    "zip": "04038",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "mattawamkeag",
+    "name": "Mattawamkeag",
+    "zip": "04459",
+    "county": "Penobscot Co."
+  },
+  {
+    "slug": "north-windham",
+    "name": "North Windham",
+    "zip": "04062",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "old-town",
+    "name": "Old Town",
+    "zip": "04468",
+    "county": "Penobscot Co."
+  },
+  {
+    "slug": "portland",
+    "name": "Portland",
+    "zip": "04101",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "presque-isle",
+    "name": "Presque Isle",
+    "zip": "04769",
+    "county": "Aroostook Co."
+  },
+  {
+    "slug": "rangeley",
+    "name": "Rangeley",
+    "zip": "04970",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "rockland",
+    "name": "Rockland",
+    "zip": "04841",
+    "county": "Knox Co."
+  },
+  {
+    "slug": "sabattus",
+    "name": "Sabattus",
+    "zip": "04280",
+    "county": "Androscoggin Co."
+  },
+  {
+    "slug": "saco",
+    "name": "Saco",
+    "zip": "04072",
+    "county": "York Co."
+  },
+  {
+    "slug": "sanford",
+    "name": "Sanford",
+    "zip": "04073",
+    "county": "York Co."
+  },
+  {
+    "slug": "south-berwick",
+    "name": "South Berwick",
+    "zip": "03908",
+    "county": "York Co."
+  },
+  {
+    "slug": "south-eliot",
+    "name": "South Eliot",
+    "zip": "03903",
+    "county": "York Co."
+  },
+  {
+    "slug": "south-paris",
+    "name": "South Paris",
+    "zip": "04281",
+    "county": "Oxford Co."
+  },
+  {
+    "slug": "south-portland",
+    "name": "South Portland",
+    "zip": "04106",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "south-windham",
+    "name": "South Windham",
+    "zip": "04062",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "steep-falls",
+    "name": "Steep Falls",
+    "zip": "04085",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "turner",
+    "name": "Turner",
+    "zip": "04282",
+    "county": "Androscoggin Co."
+  },
+  {
+    "slug": "veazie",
+    "name": "Veazie",
+    "zip": "04401",
+    "county": "Penobscot Co."
+  },
+  {
+    "slug": "waterville",
+    "name": "Waterville",
+    "zip": "04901",
+    "county": "Kennebec Co."
+  },
+  {
+    "slug": "west-kennebunk",
+    "name": "West Kennebunk",
+    "zip": "04043",
+    "county": "York Co."
+  },
+  {
+    "slug": "westbrook",
+    "name": "Westbrook",
+    "zip": "04092",
+    "county": "Cumberland Co."
+  },
+  {
+    "slug": "york-harbor",
+    "name": "York Harbor",
+    "zip": "03909",
+    "county": "York Co."
+  }
+]

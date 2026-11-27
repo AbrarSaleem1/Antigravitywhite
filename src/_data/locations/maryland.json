@@ -1,0 +1,2282 @@
+[
+  {
+    "slug": "aberdeen",
+    "name": "Aberdeen",
+    "zip": "21001",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "aberdeen-proving-ground",
+    "name": "Aberdeen Proving Ground",
+    "zip": "21005",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "abingdon",
+    "name": "Abingdon",
+    "zip": "21009",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "accokeek",
+    "name": "Accokeek",
+    "zip": "20601",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "adamstown",
+    "name": "Adamstown",
+    "zip": "21710",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "adelphi",
+    "name": "Adelphi",
+    "zip": "20783",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "algonquin",
+    "name": "Algonquin",
+    "zip": "21613",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "andrews-afb",
+    "name": "Andrews AFB",
+    "zip": "20735",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "annapolis",
+    "name": "Annapolis",
+    "zip": "21401",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "annapolis-neck",
+    "name": "Annapolis Neck",
+    "zip": "21403",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "aquasco",
+    "name": "Aquasco",
+    "zip": "20608",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "arbutus",
+    "name": "Arbutus",
+    "zip": "21227",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "arden-on-the-severn",
+    "name": "Arden on the Severn",
+    "zip": "21032",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "arnold",
+    "name": "Arnold",
+    "zip": "21012",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "ashton-sandy-spring",
+    "name": "Ashton-Sandy Spring",
+    "zip": "20861",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "aspen-hill",
+    "name": "Aspen Hill",
+    "zip": "20853",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "baden",
+    "name": "Baden",
+    "zip": "20613",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "bagtown",
+    "name": "Bagtown",
+    "zip": "21740",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "ballenger-creek",
+    "name": "Ballenger Creek",
+    "zip": "21704",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "baltimore",
+    "name": "Baltimore",
+    "zip": "21218",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "baltimore-highlands",
+    "name": "Baltimore Highlands",
+    "zip": "21227",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "barton",
+    "name": "Barton",
+    "zip": "21521",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "bartonsville",
+    "name": "Bartonsville",
+    "zip": "21704",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "beaver-creek",
+    "name": "Beaver Creek",
+    "zip": "21740",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bel-air",
+    "name": "Bel Air",
+    "zip": "21014",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "bel-air-north",
+    "name": "Bel Air North",
+    "zip": "21050",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "bel-air-south",
+    "name": "Bel Air South",
+    "zip": "21009",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "beltsville",
+    "name": "Beltsville",
+    "zip": "20705",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "bensville",
+    "name": "Bensville",
+    "zip": "20603",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "berlin",
+    "name": "Berlin",
+    "zip": "21811",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "berwyn-heights",
+    "name": "Berwyn Heights",
+    "zip": "20740",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "bethesda",
+    "name": "Bethesda",
+    "zip": "20892",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "bishopville",
+    "name": "Bishopville",
+    "zip": "21813",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "bladensburg",
+    "name": "Bladensburg",
+    "zip": "20710",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "boonsboro",
+    "name": "Boonsboro",
+    "zip": "21713",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bowie",
+    "name": "Bowie",
+    "zip": "20720",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "bowleys-quarters",
+    "name": "Bowleys Quarters",
+    "zip": "21220",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "bowling-green",
+    "name": "Bowling Green",
+    "zip": "21502",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "bowmans-addition",
+    "name": "Bowmans Addition",
+    "zip": "21502",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "braddock-heights",
+    "name": "Braddock Heights",
+    "zip": "21703",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "brandywine",
+    "name": "Brandywine",
+    "zip": "20613",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "brentwood",
+    "name": "Brentwood",
+    "zip": "20722",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "brock-hall",
+    "name": "Brock Hall",
+    "zip": "20774",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "brooklyn-park",
+    "name": "Brooklyn Park",
+    "zip": "21225",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "brookmont",
+    "name": "Brookmont",
+    "zip": "20812",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "broomes-island",
+    "name": "Broomes Island",
+    "zip": "20615",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "brown-station",
+    "name": "Brown Station",
+    "zip": "20774",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "brunswick",
+    "name": "Brunswick",
+    "zip": "21758",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "bryans-road",
+    "name": "Bryans Road",
+    "zip": "20646",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "buckeystown",
+    "name": "Buckeystown",
+    "zip": "21710",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "burnt-mills",
+    "name": "Burnt Mills",
+    "zip": "20903",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "burtonsville",
+    "name": "Burtonsville",
+    "zip": "20868",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "butlertown",
+    "name": "Butlertown",
+    "zip": "21678",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "cabin-john",
+    "name": "Cabin John",
+    "zip": "20818",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "california",
+    "name": "California",
+    "zip": "20653",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "callaway",
+    "name": "Callaway",
+    "zip": "20620",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "calvert-beach",
+    "name": "Calvert Beach",
+    "zip": "20685",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "calverton",
+    "name": "Calverton",
+    "zip": "20705",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "cambridge",
+    "name": "Cambridge",
+    "zip": "21613",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "camp-springs",
+    "name": "Camp Springs",
+    "zip": "20744",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "cape-st-claire",
+    "name": "Cape St. Claire",
+    "zip": "21409",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "capitol-heights",
+    "name": "Capitol Heights",
+    "zip": "20743",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "carney",
+    "name": "Carney",
+    "zip": "21234",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "catonsville",
+    "name": "Catonsville",
+    "zip": "21250",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "cavetown",
+    "name": "Cavetown",
+    "zip": "21783",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "cecilton",
+    "name": "Cecilton",
+    "zip": "21913",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "cedar-heights",
+    "name": "Cedar Heights",
+    "zip": "20743",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "cedarville",
+    "name": "Cedarville",
+    "zip": "20613",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "centreville",
+    "name": "Centreville",
+    "zip": "21617",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "charlestown",
+    "name": "Charlestown",
+    "zip": "21901",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "charlotte-hall",
+    "name": "Charlotte Hall",
+    "zip": "20622",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "chesapeake-beach",
+    "name": "Chesapeake Beach",
+    "zip": "20732",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "chesapeake-city",
+    "name": "Chesapeake City",
+    "zip": "21915",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "chesapeake-ranch-estates",
+    "name": "Chesapeake Ranch Estates",
+    "zip": "20657",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "chester",
+    "name": "Chester",
+    "zip": "21619",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "chestertown",
+    "name": "Chestertown",
+    "zip": "21620",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "cheverly",
+    "name": "Cheverly",
+    "zip": "20785",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "chevy-chase",
+    "name": "Chevy Chase",
+    "zip": "20814",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "chevy-chase-section-five",
+    "name": "Chevy Chase Section Five",
+    "zip": "20815",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "chevy-chase-section-three",
+    "name": "Chevy Chase Section Three",
+    "zip": "20815",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "chevy-chase-view",
+    "name": "Chevy Chase View",
+    "zip": "20895",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "chevy-chase-village",
+    "name": "Chevy Chase Village",
+    "zip": "20815",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "chillum",
+    "name": "Chillum",
+    "zip": "20783",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "church-hill",
+    "name": "Church Hill",
+    "zip": "21623",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "clarksburg",
+    "name": "Clarksburg",
+    "zip": "20841",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "20735",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "cloverly",
+    "name": "Cloverly",
+    "zip": "20861",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "cobb-island",
+    "name": "Cobb Island",
+    "zip": "20625",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "cockeysville",
+    "name": "Cockeysville",
+    "zip": "21031",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "colesville",
+    "name": "Colesville",
+    "zip": "20904",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "college-park",
+    "name": "College Park",
+    "zip": "20742",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "colmar-manor",
+    "name": "Colmar Manor",
+    "zip": "20722",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "columbia",
+    "name": "Columbia",
+    "zip": "21044",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "coral-hills",
+    "name": "Coral Hills",
+    "zip": "20743",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "corriganville",
+    "name": "Corriganville",
+    "zip": "21524",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "cottage-city",
+    "name": "Cottage City",
+    "zip": "20722",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "cresaptown",
+    "name": "Cresaptown",
+    "zip": "21502",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "crisfield",
+    "name": "Crisfield",
+    "zip": "21817",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "crofton",
+    "name": "Crofton",
+    "zip": "21054",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "croom",
+    "name": "Croom",
+    "zip": "20613",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "crownsville",
+    "name": "Crownsville",
+    "zip": "21401",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "cumberland",
+    "name": "Cumberland",
+    "zip": "21502",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "damascus",
+    "name": "Damascus",
+    "zip": "20872",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "darlington",
+    "name": "Darlington",
+    "zip": "21034",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "darnestown",
+    "name": "Darnestown",
+    "zip": "20878",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "deale",
+    "name": "Deale",
+    "zip": "20751",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "delmar",
+    "name": "Delmar",
+    "zip": "21875",
+    "county": "Wicomico Co."
+  },
+  {
+    "slug": "denton",
+    "name": "Denton",
+    "zip": "21629",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "derwood",
+    "name": "Derwood",
+    "zip": "20855",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "district-heights",
+    "name": "District Heights",
+    "zip": "20747",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "downsville",
+    "name": "Downsville",
+    "zip": "21795",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "drum-point",
+    "name": "Drum Point",
+    "zip": "20657",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "dundalk",
+    "name": "Dundalk",
+    "zip": "21222",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "dunkirk",
+    "name": "Dunkirk",
+    "zip": "20754",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "east-riverdale",
+    "name": "East Riverdale",
+    "zip": "20781",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "easton",
+    "name": "Easton",
+    "zip": "21601",
+    "county": "Talbot Co."
+  },
+  {
+    "slug": "eden",
+    "name": "Eden",
+    "zip": "21822",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "edgemere",
+    "name": "Edgemere",
+    "zip": "21219",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "edgewater",
+    "name": "Edgewater",
+    "zip": "21037",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "edgewood",
+    "name": "Edgewood",
+    "zip": "21010",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "edmonston",
+    "name": "Edmonston",
+    "zip": "20781",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "eldersburg",
+    "name": "Eldersburg",
+    "zip": "21784",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "elkridge",
+    "name": "Elkridge",
+    "zip": "21075",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "elkton",
+    "name": "Elkton",
+    "zip": "21921",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "ellerslie",
+    "name": "Ellerslie",
+    "zip": "21529",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "ellicott-city",
+    "name": "Ellicott City",
+    "zip": "21042",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "emmitsburg",
+    "name": "Emmitsburg",
+    "zip": "21727",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "essex",
+    "name": "Essex",
+    "zip": "21221",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "fairland",
+    "name": "Fairland",
+    "zip": "20866",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "fairmount-heights",
+    "name": "Fairmount Heights",
+    "zip": "20743",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "fairwood",
+    "name": "Fairwood",
+    "zip": "20720",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "fallston",
+    "name": "Fallston",
+    "zip": "21047",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "federalsburg",
+    "name": "Federalsburg",
+    "zip": "21632",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "ferndale",
+    "name": "Ferndale",
+    "zip": "21061",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "finzel",
+    "name": "Finzel",
+    "zip": "21532",
+    "county": "Garrett Co."
+  },
+  {
+    "slug": "flower-hill",
+    "name": "Flower Hill",
+    "zip": "20879",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "forest-glen",
+    "name": "Forest Glen",
+    "zip": "20910",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "forest-heights",
+    "name": "Forest Heights",
+    "zip": "20745",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "forestville",
+    "name": "Forestville",
+    "zip": "20747",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "fort-meade",
+    "name": "Fort Meade",
+    "zip": "20755",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "fort-washington",
+    "name": "Fort Washington",
+    "zip": "20744",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "fountainhead-orchard-hills",
+    "name": "Fountainhead-Orchard Hills",
+    "zip": "21742",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "four-corners",
+    "name": "Four Corners",
+    "zip": "20901",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "frederick",
+    "name": "Frederick",
+    "zip": "21705",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "friendly",
+    "name": "Friendly",
+    "zip": "20744",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "friendship-heights-village",
+    "name": "Friendship Heights Village",
+    "zip": "20815",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "frostburg",
+    "name": "Frostburg",
+    "zip": "21532",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "fruitland",
+    "name": "Fruitland",
+    "zip": "21826",
+    "county": "Wicomico Co."
+  },
+  {
+    "slug": "fulton",
+    "name": "Fulton",
+    "zip": "20723",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "funkstown",
+    "name": "Funkstown",
+    "zip": "21734",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "gaithersburg",
+    "name": "Gaithersburg",
+    "zip": "20878",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "galena",
+    "name": "Galena",
+    "zip": "21635",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "galesville",
+    "name": "Galesville",
+    "zip": "20765",
+    "county": "�� Anne Arundel Co."
+  },
+  {
+    "slug": "gambrills",
+    "name": "Gambrills",
+    "zip": "21144",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "garrett-park",
+    "name": "Garrett Park",
+    "zip": "20896",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "garrison",
+    "name": "Garrison",
+    "zip": "21117",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "germantown",
+    "name": "Germantown",
+    "zip": "20876",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "glassmanor",
+    "name": "Glassmanor",
+    "zip": "20745",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "glen-burnie",
+    "name": "Glen Burnie",
+    "zip": "21060",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "glenarden",
+    "name": "Glenarden",
+    "zip": "20706",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "glenmont",
+    "name": "Glenmont",
+    "zip": "20906",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "glenn-dale",
+    "name": "Glenn Dale",
+    "zip": "20720",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "golden-beach",
+    "name": "Golden Beach",
+    "zip": "20659",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "grantsville",
+    "name": "Grantsville",
+    "zip": "21536",
+    "county": "Garrett Co."
+  },
+  {
+    "slug": "grasonville",
+    "name": "Grasonville",
+    "zip": "21638",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "green-valley",
+    "name": "Green Valley",
+    "zip": "21770",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "greenbelt",
+    "name": "Greenbelt",
+    "zip": "20770",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "greensboro",
+    "name": "Greensboro",
+    "zip": "21639",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "hagerstown",
+    "name": "Hagerstown",
+    "zip": "21742",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "halfway",
+    "name": "Halfway",
+    "zip": "21740",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "hampstead",
+    "name": "Hampstead",
+    "zip": "21074",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "hampton",
+    "name": "Hampton",
+    "zip": "21286",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "hancock",
+    "name": "Hancock",
+    "zip": "21750",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "havre-de-grace",
+    "name": "Havre de Grace",
+    "zip": "21078",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "hebron",
+    "name": "Hebron",
+    "zip": "21830",
+    "county": "Wicomico Co."
+  },
+  {
+    "slug": "herald-harbor",
+    "name": "Herald Harbor",
+    "zip": "21032",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "highfield-cascade",
+    "name": "Highfield-Cascade",
+    "zip": "21719",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "highland",
+    "name": "Highland",
+    "zip": "20759",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "hillandale",
+    "name": "Hillandale",
+    "zip": "20783",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "hillcrest-heights",
+    "name": "Hillcrest Heights",
+    "zip": "20748",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "honeygo",
+    "name": "Honeygo",
+    "zip": "21128",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "hughesville",
+    "name": "Hughesville",
+    "zip": "20637",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "huntingtown",
+    "name": "Huntingtown",
+    "zip": "20639",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "hurlock",
+    "name": "Hurlock",
+    "zip": "21643",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "hyattsville",
+    "name": "Hyattsville",
+    "zip": "20781",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "ilchester",
+    "name": "Ilchester",
+    "zip": "21043",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "indian-head",
+    "name": "Indian Head",
+    "zip": "20640",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "jarrettsville",
+    "name": "Jarrettsville",
+    "zip": "21084",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "jefferson",
+    "name": "Jefferson",
+    "zip": "21755",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "jessup",
+    "name": "Jessup",
+    "zip": "20701",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "joppatowne",
+    "name": "Joppatowne",
+    "zip": "21085",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "keedysville",
+    "name": "Keedysville",
+    "zip": "21756",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "kemp-mill",
+    "name": "Kemp Mill",
+    "zip": "20902",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "kensington",
+    "name": "Kensington",
+    "zip": "20895",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "kent-narrows",
+    "name": "Kent Narrows",
+    "zip": "21619",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "kettering",
+    "name": "Kettering",
+    "zip": "20774",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "kingstown",
+    "name": "Kingstown",
+    "zip": "21620",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "kingsville",
+    "name": "Kingsville",
+    "zip": "21156",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "konterra",
+    "name": "Konterra",
+    "zip": "20705",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "la-plata",
+    "name": "La Plata",
+    "zip": "20646",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "la-vale",
+    "name": "La Vale",
+    "zip": "21502",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "lake-arbor",
+    "name": "Lake Arbor",
+    "zip": "20721",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "lake-shore",
+    "name": "Lake Shore",
+    "zip": "21122",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "landover",
+    "name": "Landover",
+    "zip": "20784",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "landover-hills",
+    "name": "Landover Hills",
+    "zip": "20784",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "langley-park",
+    "name": "Langley Park",
+    "zip": "20783",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "lanham",
+    "name": "Lanham",
+    "zip": "20706",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "lansdowne",
+    "name": "Lansdowne",
+    "zip": "21227",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "largo",
+    "name": "Largo",
+    "zip": "20774",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "laurel",
+    "name": "Laurel",
+    "zip": "20707",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "layhill",
+    "name": "Layhill",
+    "zip": "20906",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "laytonsville",
+    "name": "Laytonsville",
+    "zip": "20882",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "leisure-world",
+    "name": "Leisure World",
+    "zip": "20906",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "leonardtown",
+    "name": "Leonardtown",
+    "zip": "20650",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "lexington-park",
+    "name": "Lexington Park",
+    "zip": "20653",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "libertytown",
+    "name": "Libertytown",
+    "zip": "21701",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "linganore",
+    "name": "Linganore",
+    "zip": "21774",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "linthicum",
+    "name": "Linthicum",
+    "zip": "21090",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "lochearn",
+    "name": "Lochearn",
+    "zip": "21208",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "lonaconing",
+    "name": "Lonaconing",
+    "zip": "21539",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "long-beach",
+    "name": "Long Beach",
+    "zip": "20685",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "lusby",
+    "name": "Lusby",
+    "zip": "20657",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "lutherville",
+    "name": "Lutherville",
+    "zip": "21093",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "zip": "21102",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "marlboro-meadows",
+    "name": "Marlboro Meadows",
+    "zip": "20774",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "marlboro-village",
+    "name": "Marlboro Village",
+    "zip": "20772",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "marlow-heights",
+    "name": "Marlow Heights",
+    "zip": "20748",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "marlton",
+    "name": "Marlton",
+    "zip": "20772",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "martins-additions",
+    "name": "Martin's Additions",
+    "zip": "20815",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "maryland-city",
+    "name": "Maryland City",
+    "zip": "20724",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "maryland-park",
+    "name": "Maryland Park",
+    "zip": "20743",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "maugansville",
+    "name": "Maugansville",
+    "zip": "21767",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "mayo",
+    "name": "Mayo",
+    "zip": "21037",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "mays-chapel",
+    "name": "Mays Chapel",
+    "zip": "21093",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "mechanicsville",
+    "name": "Mechanicsville",
+    "zip": "20659",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "melwood",
+    "name": "Melwood",
+    "zip": "20772",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "middle-river",
+    "name": "Middle River",
+    "zip": "21220",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "middletown",
+    "name": "Middletown",
+    "zip": "21769",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "midland",
+    "name": "Midland",
+    "zip": "21532",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "milford-mill",
+    "name": "Milford Mill",
+    "zip": "21244",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "millington",
+    "name": "Millington",
+    "zip": "21651",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "mitchellville",
+    "name": "Mitchellville",
+    "zip": "20720",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "monrovia",
+    "name": "Monrovia",
+    "zip": "21770",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "montgomery-village",
+    "name": "Montgomery Village",
+    "zip": "20886",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "morningside",
+    "name": "Morningside",
+    "zip": "20746",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "mount-aetna",
+    "name": "Mount Aetna",
+    "zip": "21742",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "mount-airy",
+    "name": "Mount Airy",
+    "zip": "21771",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "mount-rainier",
+    "name": "Mount Rainier",
+    "zip": "20712",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "mount-savage",
+    "name": "Mount Savage",
+    "zip": "21545",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "mount-vernon",
+    "name": "Mount Vernon",
+    "zip": "21853",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "mountain-lake-park",
+    "name": "Mountain Lake Park",
+    "zip": "21550",
+    "county": "Garrett Co."
+  },
+  {
+    "slug": "myersville",
+    "name": "Myersville",
+    "zip": "21773",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "national-harbor",
+    "name": "National Harbor",
+    "zip": "20745",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "naval-academy",
+    "name": "Naval Academy",
+    "zip": "21402",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "new-carrollton",
+    "name": "New Carrollton",
+    "zip": "20784",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "new-market",
+    "name": "New Market",
+    "zip": "21774",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "new-windsor",
+    "name": "New Windsor",
+    "zip": "21776",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "north-beach",
+    "name": "North Beach",
+    "zip": "20714",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "north-bethesda",
+    "name": "North Bethesda",
+    "zip": "20895",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "north-brentwood",
+    "name": "North Brentwood",
+    "zip": "20722",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "north-chevy-chase",
+    "name": "North Chevy Chase",
+    "zip": "20815",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "north-east",
+    "name": "North East",
+    "zip": "21901",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "north-kensington",
+    "name": "North Kensington",
+    "zip": "20895",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "north-laurel",
+    "name": "North Laurel",
+    "zip": "20723",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "north-potomac",
+    "name": "North Potomac",
+    "zip": "20878",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "21550",
+    "county": "Garrett Co."
+  },
+  {
+    "slug": "ocean-city",
+    "name": "Ocean City",
+    "zip": "21842",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "ocean-pines",
+    "name": "Ocean Pines",
+    "zip": "21811",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "odenton",
+    "name": "Odenton",
+    "zip": "21054",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "olney",
+    "name": "Olney",
+    "zip": "20860",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "overlea",
+    "name": "Overlea",
+    "zip": "21234",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "owings",
+    "name": "Owings",
+    "zip": "20736",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "owings-mills",
+    "name": "Owings Mills",
+    "zip": "21117",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "oxford",
+    "name": "Oxford",
+    "zip": "21654",
+    "county": "Talbot Co."
+  },
+  {
+    "slug": "oxon-hill",
+    "name": "Oxon Hill",
+    "zip": "20744",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "paramount-long-meadow",
+    "name": "Paramount-Long Meadow",
+    "zip": "21742",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "parkville",
+    "name": "Parkville",
+    "zip": "21234",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "parole",
+    "name": "Parole",
+    "zip": "21401",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "pasadena",
+    "name": "Pasadena",
+    "zip": "21122",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "peppermill-village",
+    "name": "Peppermill Village",
+    "zip": "20743",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "perry-hall",
+    "name": "Perry Hall",
+    "zip": "21234",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "perryman",
+    "name": "Perryman",
+    "zip": "21001",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "perryville",
+    "name": "Perryville",
+    "zip": "21903",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "pikesville",
+    "name": "Pikesville",
+    "zip": "21153",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "piney-point",
+    "name": "Piney Point",
+    "zip": "20674",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "pittsville",
+    "name": "Pittsville",
+    "zip": "21850",
+    "county": "Wicomico Co."
+  },
+  {
+    "slug": "pleasant-hills",
+    "name": "Pleasant Hills",
+    "zip": "21085",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "pocomoke-city",
+    "name": "Pocomoke City",
+    "zip": "21851",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "point-of-rocks",
+    "name": "Point of Rocks",
+    "zip": "21777",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "poolesville",
+    "name": "Poolesville",
+    "zip": "20837",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "port-deposit",
+    "name": "Port Deposit",
+    "zip": "21904",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "potomac",
+    "name": "Potomac",
+    "zip": "20817",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "potomac-heights",
+    "name": "Potomac Heights",
+    "zip": "20640",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "potomac-park",
+    "name": "Potomac Park",
+    "zip": "21502",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "preston",
+    "name": "Preston",
+    "zip": "21655",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "prince-frederick",
+    "name": "Prince Frederick",
+    "zip": "20678",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "princess-anne",
+    "name": "Princess Anne",
+    "zip": "21853",
+    "county": "Somerset Co."
+  },
+  {
+    "slug": "pylesville",
+    "name": "Pylesville",
+    "zip": "21132",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "queen-anne",
+    "name": "Queen Anne",
+    "zip": "20716",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "queensland",
+    "name": "Queensland",
+    "zip": "20772",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "queenstown",
+    "name": "Queenstown",
+    "zip": "21658",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "randallstown",
+    "name": "Randallstown",
+    "zip": "21163",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "redland",
+    "name": "Redland",
+    "zip": "20855",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "reisterstown",
+    "name": "Reisterstown",
+    "zip": "21117",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "ridgely",
+    "name": "Ridgely",
+    "zip": "21660",
+    "county": "Caroline Co."
+  },
+  {
+    "slug": "rising-sun",
+    "name": "Rising Sun",
+    "zip": "21911",
+    "county": "Cecil Co."
+  },
+  {
+    "slug": "riva",
+    "name": "Riva",
+    "zip": "21035",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "riverdale-park",
+    "name": "Riverdale Park",
+    "zip": "20737",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "21001",
+    "county": "Harford Co."
+  },
+  {
+    "slug": "riviera-beach",
+    "name": "Riviera Beach",
+    "zip": "21122",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "robinwood",
+    "name": "Robinwood",
+    "zip": "21742",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "rock-hall",
+    "name": "Rock Hall",
+    "zip": "21661",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "rockville",
+    "name": "Rockville",
+    "zip": "20850",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "romancoke",
+    "name": "Romancoke",
+    "zip": "21666",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "rosaryville",
+    "name": "Rosaryville",
+    "zip": "20623",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "rosedale",
+    "name": "Rosedale",
+    "zip": "21237",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "rossville",
+    "name": "Rossville",
+    "zip": "21237",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "salisbury",
+    "name": "Salisbury",
+    "zip": "21804",
+    "county": "Wicomico Co."
+  },
+  {
+    "slug": "savage",
+    "name": "Savage",
+    "zip": "20763",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "scaggsville",
+    "name": "Scaggsville",
+    "zip": "20723",
+    "county": "Howard Co."
+  },
+  {
+    "slug": "seabrook",
+    "name": "Seabrook",
+    "zip": "20706",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "seat-pleasant",
+    "name": "Seat Pleasant",
+    "zip": "20743",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "secretary",
+    "name": "Secretary",
+    "zip": "21664",
+    "county": "Dorchester Co."
+  },
+  {
+    "slug": "severn",
+    "name": "Severn",
+    "zip": "21144",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "severna-park",
+    "name": "Severna Park",
+    "zip": "21122",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "shady-side",
+    "name": "Shady Side",
+    "zip": "20733",
+    "county": "Anne Arundel Co."
+  },
+  {
+    "slug": "sharpsburg",
+    "name": "Sharpsburg",
+    "zip": "21782",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "sharptown",
+    "name": "Sharptown",
+    "zip": "21861",
+    "county": "Wicomico Co."
+  },
+  {
+    "slug": "silver-hill",
+    "name": "Silver Hill",
+    "zip": "20746",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "silver-spring",
+    "name": "Silver Spring",
+    "zip": "20910",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "smithsburg",
+    "name": "Smithsburg",
+    "zip": "21783",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "snow-hill",
+    "name": "Snow Hill",
+    "zip": "21863",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "solomons",
+    "name": "Solomons",
+    "zip": "20688",
+    "county": "Calvert Co."
+  },
+  {
+    "slug": "somerset",
+    "name": "Somerset",
+    "zip": "20815",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "south-kensington",
+    "name": "South Kensington",
+    "zip": "20895",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "south-laurel",
+    "name": "South Laurel",
+    "zip": "20708",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "spencerville",
+    "name": "Spencerville",
+    "zip": "20868",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "spring-ridge",
+    "name": "Spring Ridge",
+    "zip": "21701",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "springdale",
+    "name": "Springdale",
+    "zip": "20721",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "st-george-island",
+    "name": "St. George Island",
+    "zip": "20674",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "st-james",
+    "name": "St. James",
+    "zip": "21781",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "st-michaels",
+    "name": "St. Michaels",
+    "zip": "21663",
+    "county": "Talbot Co."
+  },
+  {
+    "slug": "stevensville",
+    "name": "Stevensville",
+    "zip": "21666",
+    "county": "Queen Anne's Co."
+  },
+  {
+    "slug": "suitland",
+    "name": "Suitland",
+    "zip": "20746",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "summerfield",
+    "name": "Summerfield",
+    "zip": "20785",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "sykesville",
+    "name": "Sykesville",
+    "zip": "21784",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "takoma-park",
+    "name": "Takoma Park",
+    "zip": "20912",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "tall-timbers",
+    "name": "Tall Timbers",
+    "zip": "20692",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "taneytown",
+    "name": "Taneytown",
+    "zip": "21787",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "temple-hills",
+    "name": "Temple Hills",
+    "zip": "20744",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "ten-mile-creek",
+    "name": "Ten Mile Creek",
+    "zip": "20841",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "thurmont",
+    "name": "Thurmont",
+    "zip": "21788",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "tilghman-island",
+    "name": "Tilghman Island",
+    "zip": "21665",
+    "county": "Talbot Co."
+  },
+  {
+    "slug": "timonium",
+    "name": "Timonium",
+    "zip": "21093",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "towson",
+    "name": "Towson",
+    "zip": "21210",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "trappe",
+    "name": "Trappe",
+    "zip": "21673",
+    "county": "Talbot Co."
+  },
+  {
+    "slug": "travilah",
+    "name": "Travilah",
+    "zip": "20854",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "union-bridge",
+    "name": "Union Bridge",
+    "zip": "21791",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "university-park",
+    "name": "University Park",
+    "zip": "20782",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "upper-marlboro",
+    "name": "Upper Marlboro",
+    "zip": "20772",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "urbana",
+    "name": "Urbana",
+    "zip": "21704",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "waldorf",
+    "name": "Waldorf",
+    "zip": "20601",
+    "county": "Charles Co."
+  },
+  {
+    "slug": "walker-mill",
+    "name": "Walker Mill",
+    "zip": "20747",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "walkersville",
+    "name": "Walkersville",
+    "zip": "21793",
+    "county": "Frederick Co."
+  },
+  {
+    "slug": "washington-grove",
+    "name": "Washington Grove",
+    "zip": "20880",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "west-laurel",
+    "name": "West Laurel",
+    "zip": "20707",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "west-ocean-city",
+    "name": "West Ocean City",
+    "zip": "21842",
+    "county": "Worcester Co."
+  },
+  {
+    "slug": "westernport",
+    "name": "Westernport",
+    "zip": "21562",
+    "county": "Allegany Co."
+  },
+  {
+    "slug": "westminster",
+    "name": "Westminster",
+    "zip": "21158",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "westphalia",
+    "name": "Westphalia",
+    "zip": "20774",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "wheaton",
+    "name": "Wheaton",
+    "zip": "20906",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "white-marsh",
+    "name": "White Marsh",
+    "zip": "21128",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "white-oak",
+    "name": "White Oak",
+    "zip": "20904",
+    "county": "Montgomery Co."
+  },
+  {
+    "slug": "wildewood",
+    "name": "Wildewood",
+    "zip": "20619",
+    "county": "St. Mary's Co."
+  },
+  {
+    "slug": "willards",
+    "name": "Willards",
+    "zip": "21874",
+    "county": "Wicomico Co."
+  },
+  {
+    "slug": "williamsport",
+    "name": "Williamsport",
+    "zip": "21795",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "wilson-conococheague",
+    "name": "Wilson-Conococheague",
+    "zip": "21722",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "woodlawn",
+    "name": "Woodlawn",
+    "zip": "21244",
+    "county": "Baltimore Co."
+  },
+  {
+    "slug": "woodmore",
+    "name": "Woodmore",
+    "zip": "20721",
+    "county": "Prince George's Co."
+  },
+  {
+    "slug": "woodsboro",
+    "name": "Woodsboro",
+    "zip": "21798",
+    "county": "Frederick Co."
+  }
+]

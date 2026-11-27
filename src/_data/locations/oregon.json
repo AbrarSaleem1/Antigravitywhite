@@ -1,0 +1,1706 @@
+[
+  {
+    "slug": "adair-village",
+    "name": "Adair Village",
+    "zip": "97330",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "albany",
+    "name": "Albany",
+    "zip": "97321",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "aloha",
+    "name": "Aloha",
+    "zip": "97078",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "altamont",
+    "name": "Altamont",
+    "zip": "97603",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "amity",
+    "name": "Amity",
+    "zip": "97101",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "arlington",
+    "name": "Arlington",
+    "zip": "97812",
+    "county": "Gilliam Co."
+  },
+  {
+    "slug": "ashland",
+    "name": "Ashland",
+    "zip": "97520",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "astoria",
+    "name": "Astoria",
+    "zip": "97103",
+    "county": "Clatsop Co."
+  },
+  {
+    "slug": "athena",
+    "name": "Athena",
+    "zip": "97813",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "aumsville",
+    "name": "Aumsville",
+    "zip": "97325",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "aurora",
+    "name": "Aurora",
+    "zip": "97002",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "baker-city",
+    "name": "Baker City",
+    "zip": "97814",
+    "county": "Baker Co."
+  },
+  {
+    "slug": "bandon",
+    "name": "Bandon",
+    "zip": "97411",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "banks",
+    "name": "Banks",
+    "zip": "97106",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "barview",
+    "name": "Barview",
+    "zip": "97420",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "bay-city",
+    "name": "Bay City",
+    "zip": "97107",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "bayshore",
+    "name": "Bayshore",
+    "zip": "97394",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "bayside-gardens",
+    "name": "Bayside Gardens",
+    "zip": "97131",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "beavercreek",
+    "name": "Beavercreek",
+    "zip": "97045",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "beaverton",
+    "name": "Beaverton",
+    "zip": "97225",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bend",
+    "name": "Bend",
+    "zip": "97702",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "bethany",
+    "name": "Bethany",
+    "zip": "97229",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "boardman",
+    "name": "Boardman",
+    "zip": "97818",
+    "county": "Morrow Co."
+  },
+  {
+    "slug": "boring",
+    "name": "Boring",
+    "zip": "97009",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "brookings",
+    "name": "Brookings",
+    "zip": "97415",
+    "county": "Curry Co."
+  },
+  {
+    "slug": "brownsville",
+    "name": "Brownsville",
+    "zip": "97327",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "bull-mountain",
+    "name": "Bull Mountain",
+    "zip": "97224",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "bunker-hill",
+    "name": "Bunker Hill",
+    "zip": "97420",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "burns",
+    "name": "Burns",
+    "zip": "97720",
+    "county": "Harney Co."
+  },
+  {
+    "slug": "canby",
+    "name": "Canby",
+    "zip": "97013",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "cannon-beach",
+    "name": "Cannon Beach",
+    "zip": "97110",
+    "county": "Clatsop Co."
+  },
+  {
+    "slug": "canyon-city",
+    "name": "Canyon City",
+    "zip": "97820",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "canyonville",
+    "name": "Canyonville",
+    "zip": "97417",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "carlton",
+    "name": "Carlton",
+    "zip": "97111",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "cascade-locks",
+    "name": "Cascade Locks",
+    "zip": "97014",
+    "county": "Hood River Co."
+  },
+  {
+    "slug": "cave-junction",
+    "name": "Cave Junction",
+    "zip": "97523",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "cedar-hills",
+    "name": "Cedar Hills",
+    "zip": "97225",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "cedar-mill",
+    "name": "Cedar Mill",
+    "zip": "97229",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "central-point",
+    "name": "Central Point",
+    "zip": "97502",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "chenoweth",
+    "name": "Chenoweth",
+    "zip": "97058",
+    "county": "Wasco Co."
+  },
+  {
+    "slug": "cherry-grove",
+    "name": "Cherry Grove",
+    "zip": "97119",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "chiloquin",
+    "name": "Chiloquin",
+    "zip": "97624",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "clatskanie",
+    "name": "Clatskanie",
+    "zip": "97016",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "coburg",
+    "name": "Coburg",
+    "zip": "97408",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "columbia-city",
+    "name": "Columbia City",
+    "zip": "97018",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "condon",
+    "name": "Condon",
+    "zip": "97823",
+    "county": "Gilliam Co."
+  },
+  {
+    "slug": "coos-bay",
+    "name": "Coos Bay",
+    "zip": "97459",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "coquille",
+    "name": "Coquille",
+    "zip": "97423",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "cornelius",
+    "name": "Cornelius",
+    "zip": "97113",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "corvallis",
+    "name": "Corvallis",
+    "zip": "97333",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "cottage-grove",
+    "name": "Cottage Grove",
+    "zip": "97424",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "cove",
+    "name": "Cove",
+    "zip": "97824",
+    "county": "Union Co."
+  },
+  {
+    "slug": "creswell",
+    "name": "Creswell",
+    "zip": "97426",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "crooked-river-ranch",
+    "name": "Crooked River Ranch",
+    "zip": "97760",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "culver",
+    "name": "Culver",
+    "zip": "97734",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "dallas",
+    "name": "Dallas",
+    "zip": "97338",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "damascus",
+    "name": "Damascus",
+    "zip": "97089",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "97114",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "depoe-bay",
+    "name": "Depoe Bay",
+    "zip": "97341",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "deschutes-river-woods",
+    "name": "Deschutes River Woods",
+    "zip": "97702",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "dexter",
+    "name": "Dexter",
+    "zip": "97431",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "donald",
+    "name": "Donald",
+    "zip": "97020",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "drain",
+    "name": "Drain",
+    "zip": "97435",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "dufur",
+    "name": "Dufur",
+    "zip": "97021",
+    "county": "Wasco Co."
+  },
+  {
+    "slug": "dundee",
+    "name": "Dundee",
+    "zip": "97115",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "dunes-city",
+    "name": "Dunes City",
+    "zip": "97439",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "dunthorpe",
+    "name": "Dunthorpe",
+    "zip": "97219",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "durham",
+    "name": "Durham",
+    "zip": "97224",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "eagle-crest",
+    "name": "Eagle Crest",
+    "zip": "97756",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "eagle-point",
+    "name": "Eagle Point",
+    "zip": "97524",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "echo",
+    "name": "Echo",
+    "zip": "97826",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "elgin",
+    "name": "Elgin",
+    "zip": "97827",
+    "county": "Union Co."
+  },
+  {
+    "slug": "enterprise",
+    "name": "Enterprise",
+    "zip": "97828",
+    "county": "Wallowa Co."
+  },
+  {
+    "slug": "estacada",
+    "name": "Estacada",
+    "zip": "97023",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "eugene",
+    "name": "Eugene",
+    "zip": "97405",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "fairview",
+    "name": "Fairview",
+    "zip": "97024",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "falcon-heights",
+    "name": "Falcon Heights",
+    "zip": "97603",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "falls-city",
+    "name": "Falls City",
+    "zip": "97344",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "florence",
+    "name": "Florence",
+    "zip": "97439",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "foots-creek",
+    "name": "Foots Creek",
+    "zip": "97525",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "forest-grove",
+    "name": "Forest Grove",
+    "zip": "97116",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "fossil",
+    "name": "Fossil",
+    "zip": "97830",
+    "county": "Wheeler Co."
+  },
+  {
+    "slug": "four-corners",
+    "name": "Four Corners",
+    "zip": "97301",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "garden-home-whitford",
+    "name": "Garden Home-Whitford",
+    "zip": "97223",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "gardiner",
+    "name": "Gardiner",
+    "zip": "97441",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "garibaldi",
+    "name": "Garibaldi",
+    "zip": "97118",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "gaston",
+    "name": "Gaston",
+    "zip": "97119",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "gearhart",
+    "name": "Gearhart",
+    "zip": "97138",
+    "county": "Clatsop Co."
+  },
+  {
+    "slug": "gervais",
+    "name": "Gervais",
+    "zip": "97026",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "gladstone",
+    "name": "Gladstone",
+    "zip": "97027",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "glasgow",
+    "name": "Glasgow",
+    "zip": "97459",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "glendale",
+    "name": "Glendale",
+    "zip": "97442",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "glide",
+    "name": "Glide",
+    "zip": "97443",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "gold-beach",
+    "name": "Gold Beach",
+    "zip": "97444",
+    "county": "Curry Co."
+  },
+  {
+    "slug": "gold-hill",
+    "name": "Gold Hill",
+    "zip": "97525",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "grand-ronde",
+    "name": "Grand Ronde",
+    "zip": "97347",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "grants-pass",
+    "name": "Grants Pass",
+    "zip": "97526",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "green",
+    "name": "Green",
+    "zip": "97471",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "green-meadows",
+    "name": "Green Meadows",
+    "zip": "97801",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "gresham",
+    "name": "Gresham",
+    "zip": "97030",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "halsey",
+    "name": "Halsey",
+    "zip": "97348",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "happy-valley",
+    "name": "Happy Valley",
+    "zip": "97015",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "harbor",
+    "name": "Harbor",
+    "zip": "97415",
+    "county": "Curry Co."
+  },
+  {
+    "slug": "harrisburg",
+    "name": "Harrisburg",
+    "zip": "97446",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "hayesville",
+    "name": "Hayesville",
+    "zip": "97305",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "heceta-beach",
+    "name": "Heceta Beach",
+    "zip": "97439",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "heppner",
+    "name": "Heppner",
+    "zip": "97836",
+    "county": "Morrow Co."
+  },
+  {
+    "slug": "hermiston",
+    "name": "Hermiston",
+    "zip": "97838",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "hillsboro",
+    "name": "Hillsboro",
+    "zip": "97006",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "hines",
+    "name": "Hines",
+    "zip": "97738",
+    "county": "Harney Co."
+  },
+  {
+    "slug": "hood-river",
+    "name": "Hood River",
+    "zip": "97031",
+    "county": "Hood River Co."
+  },
+  {
+    "slug": "hubbard",
+    "name": "Hubbard",
+    "zip": "97032",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "huntington",
+    "name": "Huntington",
+    "zip": "97907",
+    "county": "Baker Co."
+  },
+  {
+    "slug": "independence",
+    "name": "Independence",
+    "zip": "97351",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "irrigon",
+    "name": "Irrigon",
+    "zip": "97844",
+    "county": "Morrow Co."
+  },
+  {
+    "slug": "island-city",
+    "name": "Island City",
+    "zip": "97850",
+    "county": "Union Co."
+  },
+  {
+    "slug": "jacksonville",
+    "name": "Jacksonville",
+    "zip": "97530",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "zip": "97478",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "jefferson",
+    "name": "Jefferson",
+    "zip": "97352",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "jennings-lodge",
+    "name": "Jennings Lodge",
+    "zip": "97267",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "john-day",
+    "name": "John Day",
+    "zip": "97845",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "joseph",
+    "name": "Joseph",
+    "zip": "97846",
+    "county": "Wallowa Co."
+  },
+  {
+    "slug": "junction-city",
+    "name": "Junction City",
+    "zip": "97448",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "juniper-canyon",
+    "name": "Juniper Canyon",
+    "zip": "97754",
+    "county": "Crook Co."
+  },
+  {
+    "slug": "keizer",
+    "name": "Keizer",
+    "zip": "97303",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "keno",
+    "name": "Keno",
+    "zip": "97601",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "king-city",
+    "name": "King City",
+    "zip": "97224",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "klamath-falls",
+    "name": "Klamath Falls",
+    "zip": "97603",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "knappa",
+    "name": "Knappa",
+    "zip": "97103",
+    "county": "Clatsop Co."
+  },
+  {
+    "slug": "la-grande",
+    "name": "La Grande",
+    "zip": "97850",
+    "county": "Union Co."
+  },
+  {
+    "slug": "la-pine",
+    "name": "La Pine",
+    "zip": "97739",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "labish-village",
+    "name": "Labish Village",
+    "zip": "97305",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "lacomb",
+    "name": "Lacomb",
+    "zip": "97355",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "lafayette",
+    "name": "Lafayette",
+    "zip": "97127",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "lake-oswego",
+    "name": "Lake Oswego",
+    "zip": "97034",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "lakeside",
+    "name": "Lakeside",
+    "zip": "97449",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "lakeview",
+    "name": "Lakeview",
+    "zip": "97630",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "lebanon",
+    "name": "Lebanon",
+    "zip": "97355",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "lincoln-beach",
+    "name": "Lincoln Beach",
+    "zip": "97341",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "lincoln-city",
+    "name": "Lincoln City",
+    "zip": "97364",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "lookingglass",
+    "name": "Lookingglass",
+    "zip": "97471",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "lowell",
+    "name": "Lowell",
+    "zip": "97452",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "lyons",
+    "name": "Lyons",
+    "zip": "97358",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "madras",
+    "name": "Madras",
+    "zip": "97741",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "malin",
+    "name": "Malin",
+    "zip": "97632",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "manzanita",
+    "name": "Manzanita",
+    "zip": "97130",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "marlene-village",
+    "name": "Marlene Village",
+    "zip": "97005",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "maywood-park",
+    "name": "Maywood Park",
+    "zip": "97220",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "mcminnville",
+    "name": "McMinnville",
+    "zip": "97128",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "medford",
+    "name": "Medford",
+    "zip": "97504",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "melrose",
+    "name": "Melrose",
+    "zip": "97471",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "merlin",
+    "name": "Merlin",
+    "zip": "97532",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "merrill",
+    "name": "Merrill",
+    "zip": "97633",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "metolius",
+    "name": "Metolius",
+    "zip": "97741",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "metzger",
+    "name": "Metzger",
+    "zip": "97223",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "mill-city",
+    "name": "Mill City",
+    "zip": "97360",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "millersburg",
+    "name": "Millersburg",
+    "zip": "97321",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "milton-freewater",
+    "name": "Milton-Freewater",
+    "zip": "97862",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "milwaukie",
+    "name": "Milwaukie",
+    "zip": "97222",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "mission",
+    "name": "Mission",
+    "zip": "97801",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "molalla",
+    "name": "Molalla",
+    "zip": "97038",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "monmouth",
+    "name": "Monmouth",
+    "zip": "97361",
+    "county": "Polk Co."
+  },
+  {
+    "slug": "monroe",
+    "name": "Monroe",
+    "zip": "97456",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "mosier",
+    "name": "Mosier",
+    "zip": "97040",
+    "county": "Wasco Co."
+  },
+  {
+    "slug": "mount-angel",
+    "name": "Mount Angel",
+    "zip": "97362",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "mount-vernon",
+    "name": "Mount Vernon",
+    "zip": "97865",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "mulino",
+    "name": "Mulino",
+    "zip": "97045",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "myrtle-creek",
+    "name": "Myrtle Creek",
+    "zip": "97457",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "myrtle-point",
+    "name": "Myrtle Point",
+    "zip": "97458",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "neotsu",
+    "name": "Neotsu",
+    "zip": "97368",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "netarts",
+    "name": "Netarts",
+    "zip": "97141",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "new-hope",
+    "name": "New Hope",
+    "zip": "97527",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "newberg",
+    "name": "Newberg",
+    "zip": "97132",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "97365",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "north-bend",
+    "name": "North Bend",
+    "zip": "97459",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "north-plains",
+    "name": "North Plains",
+    "zip": "97133",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "north-powder",
+    "name": "North Powder",
+    "zip": "97867",
+    "county": "Union Co."
+  },
+  {
+    "slug": "nyssa",
+    "name": "Nyssa",
+    "zip": "97913",
+    "county": "Malheur Co."
+  },
+  {
+    "slug": "obrien",
+    "name": "O'Brien",
+    "zip": "97534",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "oak-grove",
+    "name": "Oak Grove",
+    "zip": "97222",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "oak-hills",
+    "name": "Oak Hills",
+    "zip": "97229",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "oakland",
+    "name": "Oakland",
+    "zip": "97462",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "oakridge",
+    "name": "Oakridge",
+    "zip": "97463",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "oatfield",
+    "name": "Oatfield",
+    "zip": "97222",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "oceanside",
+    "name": "Oceanside",
+    "zip": "97134",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "odell",
+    "name": "Odell",
+    "zip": "97031",
+    "county": "Hood River Co."
+  },
+  {
+    "slug": "ontario",
+    "name": "Ontario",
+    "zip": "97914",
+    "county": "Malheur Co."
+  },
+  {
+    "slug": "oregon-city",
+    "name": "Oregon City",
+    "zip": "97045",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "orient",
+    "name": "Orient",
+    "zip": "97080",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "pacific-city",
+    "name": "Pacific City",
+    "zip": "97135",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "pendleton",
+    "name": "Pendleton",
+    "zip": "97801",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "philomath",
+    "name": "Philomath",
+    "zip": "97370",
+    "county": "Benton Co."
+  },
+  {
+    "slug": "phoenix",
+    "name": "Phoenix",
+    "zip": "97535",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "pilot-rock",
+    "name": "Pilot Rock",
+    "zip": "97868",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "port-orford",
+    "name": "Port Orford",
+    "zip": "97465",
+    "county": "Curry Co."
+  },
+  {
+    "slug": "portland",
+    "name": "Portland",
+    "zip": "97227",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "powers",
+    "name": "Powers",
+    "zip": "97466",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "prairie-city",
+    "name": "Prairie City",
+    "zip": "97869",
+    "county": "Grant Co."
+  },
+  {
+    "slug": "prineville",
+    "name": "Prineville",
+    "zip": "97754",
+    "county": "Crook Co."
+  },
+  {
+    "slug": "prineville-lake-acres",
+    "name": "Prineville Lake Acres",
+    "zip": "97754",
+    "county": "Crook Co."
+  },
+  {
+    "slug": "prospect",
+    "name": "Prospect",
+    "zip": "97536",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "rainier",
+    "name": "Rainier",
+    "zip": "97048",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "raleigh-hills",
+    "name": "Raleigh Hills",
+    "zip": "97225",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "redmond",
+    "name": "Redmond",
+    "zip": "97756",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "redwood",
+    "name": "Redwood",
+    "zip": "97527",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "reedsport",
+    "name": "Reedsport",
+    "zip": "97467",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "riddle",
+    "name": "Riddle",
+    "zip": "97469",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "river-road",
+    "name": "River Road",
+    "zip": "97404",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "rivergrove",
+    "name": "Rivergrove",
+    "zip": "97035",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "rockaway-beach",
+    "name": "Rockaway Beach",
+    "zip": "97136",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "rockcreek",
+    "name": "Rockcreek",
+    "zip": "97229",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "rogue-river",
+    "name": "Rogue River",
+    "zip": "97537",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "rose-lodge",
+    "name": "Rose Lodge",
+    "zip": "97368",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "roseburg",
+    "name": "Roseburg",
+    "zip": "97470",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "roseburg-north",
+    "name": "Roseburg North",
+    "zip": "97470",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "ruch",
+    "name": "Ruch",
+    "zip": "97530",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "running-y-ranch",
+    "name": "Running Y Ranch",
+    "zip": "97601",
+    "county": "Klamath Co."
+  },
+  {
+    "slug": "salem",
+    "name": "Salem",
+    "zip": "97302",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "san-marine",
+    "name": "San Marine",
+    "zip": "97498",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "sandy",
+    "name": "Sandy",
+    "zip": "97055",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "santa-clara",
+    "name": "Santa Clara",
+    "zip": "97404",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "saunders-lake",
+    "name": "Saunders Lake",
+    "zip": "97459",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "scappoose",
+    "name": "Scappoose",
+    "zip": "97056",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "scio",
+    "name": "Scio",
+    "zip": "97374",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "seaside",
+    "name": "Seaside",
+    "zip": "97138",
+    "county": "Clatsop Co."
+  },
+  {
+    "slug": "selma",
+    "name": "Selma",
+    "zip": "97538",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "shady-cove",
+    "name": "Shady Cove",
+    "zip": "97539",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "sheridan",
+    "name": "Sheridan",
+    "zip": "97378",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "sherwood",
+    "name": "Sherwood",
+    "zip": "97140",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "siletz",
+    "name": "Siletz",
+    "zip": "97380",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "silverton",
+    "name": "Silverton",
+    "zip": "97381",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "sisters",
+    "name": "Sisters",
+    "zip": "97759",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "south-lebanon",
+    "name": "South Lebanon",
+    "zip": "97355",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "97477",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "st-helens",
+    "name": "St. Helens",
+    "zip": "97051",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "stafford",
+    "name": "Stafford",
+    "zip": "97068",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "stanfield",
+    "name": "Stanfield",
+    "zip": "97875",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "stayton",
+    "name": "Stayton",
+    "zip": "97383",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "sublimity",
+    "name": "Sublimity",
+    "zip": "97385",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "sunriver",
+    "name": "Sunriver",
+    "zip": "97707",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "sutherlin",
+    "name": "Sutherlin",
+    "zip": "97479",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "svensen",
+    "name": "Svensen",
+    "zip": "97103",
+    "county": "Clatsop Co."
+  },
+  {
+    "slug": "sweet-home",
+    "name": "Sweet Home",
+    "zip": "97386",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "takilma",
+    "name": "Takilma",
+    "zip": "97523",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "talent",
+    "name": "Talent",
+    "zip": "97540",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "tangent",
+    "name": "Tangent",
+    "zip": "97389",
+    "county": "Linn Co."
+  },
+  {
+    "slug": "terrebonne",
+    "name": "Terrebonne",
+    "zip": "97760",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "tetherow",
+    "name": "Tetherow",
+    "zip": "97702",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "the-dalles",
+    "name": "The Dalles",
+    "zip": "97058",
+    "county": "Wasco Co."
+  },
+  {
+    "slug": "three-rivers",
+    "name": "Three Rivers",
+    "zip": "97707",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "tigard",
+    "name": "Tigard",
+    "zip": "97224",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "tillamook",
+    "name": "Tillamook",
+    "zip": "97141",
+    "county": "Tillamook Co."
+  },
+  {
+    "slug": "toledo",
+    "name": "Toledo",
+    "zip": "97391",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "trail",
+    "name": "Trail",
+    "zip": "97539",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "tri-city",
+    "name": "Tri-City",
+    "zip": "97457",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "troutdale",
+    "name": "Troutdale",
+    "zip": "97060",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "tualatin",
+    "name": "Tualatin",
+    "zip": "97062",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "tumalo",
+    "name": "Tumalo",
+    "zip": "97703",
+    "county": "Deschutes Co."
+  },
+  {
+    "slug": "turner",
+    "name": "Turner",
+    "zip": "97392",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "umapine",
+    "name": "Umapine",
+    "zip": "97862",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "umatilla",
+    "name": "Umatilla",
+    "zip": "97882",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "union",
+    "name": "Union",
+    "zip": "97883",
+    "county": "Union Co."
+  },
+  {
+    "slug": "vale",
+    "name": "Vale",
+    "zip": "97918",
+    "county": "Malheur Co."
+  },
+  {
+    "slug": "veneta",
+    "name": "Veneta",
+    "zip": "97487",
+    "county": "Lane Co."
+  },
+  {
+    "slug": "vernonia",
+    "name": "Vernonia",
+    "zip": "97064",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "waldport",
+    "name": "Waldport",
+    "zip": "97394",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "wallowa",
+    "name": "Wallowa",
+    "zip": "97885",
+    "county": "Wallowa Co."
+  },
+  {
+    "slug": "warm-springs",
+    "name": "Warm Springs",
+    "zip": "97761",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "warren",
+    "name": "Warren",
+    "zip": "97056",
+    "county": "Columbia Co."
+  },
+  {
+    "slug": "warrenton",
+    "name": "Warrenton",
+    "zip": "97146",
+    "county": "Clatsop Co."
+  },
+  {
+    "slug": "west-haven-sylvan",
+    "name": "West Haven-Sylvan",
+    "zip": "97225",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "west-linn",
+    "name": "West Linn",
+    "zip": "97068",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "west-slope",
+    "name": "West Slope",
+    "zip": "97225",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "weston",
+    "name": "Weston",
+    "zip": "97886",
+    "county": "Umatilla Co."
+  },
+  {
+    "slug": "white-city",
+    "name": "White City",
+    "zip": "97503",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "willamina",
+    "name": "Willamina",
+    "zip": "97396",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "williams",
+    "name": "Williams",
+    "zip": "97544",
+    "county": "Josephine Co."
+  },
+  {
+    "slug": "wilsonville",
+    "name": "Wilsonville",
+    "zip": "97070",
+    "county": "Clackamas Co."
+  },
+  {
+    "slug": "winston",
+    "name": "Winston",
+    "zip": "97496",
+    "county": "Douglas Co."
+  },
+  {
+    "slug": "wood-village",
+    "name": "Wood Village",
+    "zip": "97060",
+    "county": "Multnomah Co."
+  },
+  {
+    "slug": "woodburn",
+    "name": "Woodburn",
+    "zip": "97071",
+    "county": "Marion Co."
+  },
+  {
+    "slug": "yachats",
+    "name": "Yachats",
+    "zip": "97498",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "yamhill",
+    "name": "Yamhill",
+    "zip": "97148",
+    "county": "Yamhill Co."
+  },
+  {
+    "slug": "yoncalla",
+    "name": "Yoncalla",
+    "zip": "97499",
+    "county": "Douglas Co."
+  }
+]

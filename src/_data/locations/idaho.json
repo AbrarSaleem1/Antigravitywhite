@@ -1,0 +1,848 @@
+[
+  {
+    "slug": "aberdeen",
+    "name": "Aberdeen",
+    "zip": "83210",
+    "county": "Bingham Co."
+  },
+  {
+    "slug": "american-falls",
+    "name": "American Falls",
+    "zip": "83211",
+    "county": "Power Co."
+  },
+  {
+    "slug": "ammon",
+    "name": "Ammon",
+    "zip": "83401",
+    "county": "Bonneville Co."
+  },
+  {
+    "slug": "arbon-valley",
+    "name": "Arbon Valley",
+    "zip": "83204",
+    "county": "Power Co."
+  },
+  {
+    "slug": "arco",
+    "name": "Arco",
+    "zip": "83213",
+    "county": "Butte Co."
+  },
+  {
+    "slug": "ashton",
+    "name": "Ashton",
+    "zip": "83420",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "athol",
+    "name": "Athol",
+    "zip": "83801",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "avimor",
+    "name": "Avimor",
+    "zip": "83714",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "bellevue",
+    "name": "Bellevue",
+    "zip": "83313",
+    "county": "Blaine Co."
+  },
+  {
+    "slug": "blackfoot",
+    "name": "Blackfoot",
+    "zip": "83221",
+    "county": "Bingham Co."
+  },
+  {
+    "slug": "boise",
+    "name": "Boise",
+    "zip": "83703",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "bonners-ferry",
+    "name": "Bonners Ferry",
+    "zip": "83805",
+    "county": "Boundary Co."
+  },
+  {
+    "slug": "buhl",
+    "name": "Buhl",
+    "zip": "83316",
+    "county": "Twin Falls Co."
+  },
+  {
+    "slug": "burley",
+    "name": "Burley",
+    "zip": "83318",
+    "county": "Cassia Co."
+  },
+  {
+    "slug": "caldwell",
+    "name": "Caldwell",
+    "zip": "83607",
+    "county": "Canyon Co."
+  },
+  {
+    "slug": "carey",
+    "name": "Carey",
+    "zip": "83320",
+    "county": "Blaine Co."
+  },
+  {
+    "slug": "cascade",
+    "name": "Cascade",
+    "zip": "83611",
+    "county": "Valley Co."
+  },
+  {
+    "slug": "challis",
+    "name": "Challis",
+    "zip": "83226",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "chubbuck",
+    "name": "Chubbuck",
+    "zip": "83202",
+    "county": "Bannock Co."
+  },
+  {
+    "slug": "clark-fork",
+    "name": "Clark Fork",
+    "zip": "83811",
+    "county": "Bonner Co."
+  },
+  {
+    "slug": "clifton",
+    "name": "Clifton",
+    "zip": "83228",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "coeur-dalene",
+    "name": "Coeur d'Alene",
+    "zip": "83815",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "cottonwood",
+    "name": "Cottonwood",
+    "zip": "83522",
+    "county": "Idaho Co."
+  },
+  {
+    "slug": "council",
+    "name": "Council",
+    "zip": "83612",
+    "county": "Adams Co."
+  },
+  {
+    "slug": "craigmont",
+    "name": "Craigmont",
+    "zip": "83523",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "dalton-gardens",
+    "name": "Dalton Gardens",
+    "zip": "83815",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "dayton",
+    "name": "Dayton",
+    "zip": "83286",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "zip": "83864",
+    "county": "Bonner Co."
+  },
+  {
+    "slug": "downey",
+    "name": "Downey",
+    "zip": "83234",
+    "county": "Bannock Co."
+  },
+  {
+    "slug": "driggs",
+    "name": "Driggs",
+    "zip": "83422",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "dubois",
+    "name": "Dubois",
+    "zip": "83423",
+    "county": "Clark Co."
+  },
+  {
+    "slug": "eagle",
+    "name": "Eagle",
+    "zip": "83616",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "emmett",
+    "name": "Emmett",
+    "zip": "83617",
+    "county": "Gem Co."
+  },
+  {
+    "slug": "filer",
+    "name": "Filer",
+    "zip": "83328",
+    "county": "Twin Falls Co."
+  },
+  {
+    "slug": "firth",
+    "name": "Firth",
+    "zip": "83236",
+    "county": "Bingham Co."
+  },
+  {
+    "slug": "fort-hall",
+    "name": "Fort Hall",
+    "zip": "83202",
+    "county": "Bannock Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "83237",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "fruitland",
+    "name": "Fruitland",
+    "zip": "83619",
+    "county": "Payette Co."
+  },
+  {
+    "slug": "garden-city",
+    "name": "Garden City",
+    "zip": "83714",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "genesee",
+    "name": "Genesee",
+    "zip": "83832",
+    "county": "Latah Co."
+  },
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "zip": "83239",
+    "county": "Bear Lake Co."
+  },
+  {
+    "slug": "glenns-ferry",
+    "name": "Glenns Ferry",
+    "zip": "83623",
+    "county": "Elmore Co."
+  },
+  {
+    "slug": "gooding",
+    "name": "Gooding",
+    "zip": "83330",
+    "county": "Gooding Co."
+  },
+  {
+    "slug": "grace",
+    "name": "Grace",
+    "zip": "83241",
+    "county": "Caribou Co."
+  },
+  {
+    "slug": "grangeville",
+    "name": "Grangeville",
+    "zip": "83530",
+    "county": "Idaho Co."
+  },
+  {
+    "slug": "greenleaf",
+    "name": "Greenleaf",
+    "zip": "83626",
+    "county": "Canyon Co."
+  },
+  {
+    "slug": "groveland",
+    "name": "Groveland",
+    "zip": "83221",
+    "county": "Bingham Co."
+  },
+  {
+    "slug": "hagerman",
+    "name": "Hagerman",
+    "zip": "83332",
+    "county": "Gooding Co."
+  },
+  {
+    "slug": "hailey",
+    "name": "Hailey",
+    "zip": "83333",
+    "county": "Blaine Co."
+  },
+  {
+    "slug": "hansen",
+    "name": "Hansen",
+    "zip": "83334",
+    "county": "Twin Falls Co."
+  },
+  {
+    "slug": "hauser",
+    "name": "Hauser",
+    "zip": "83854",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "hayden",
+    "name": "Hayden",
+    "zip": "83835",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "hayden-lake",
+    "name": "Hayden Lake",
+    "zip": "83835",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "hazelton",
+    "name": "Hazelton",
+    "zip": "83335",
+    "county": "Jerome Co."
+  },
+  {
+    "slug": "heyburn",
+    "name": "Heyburn",
+    "zip": "83336",
+    "county": "Minidoka Co."
+  },
+  {
+    "slug": "hidden-springs",
+    "name": "Hidden Springs",
+    "zip": "83714",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "homedale",
+    "name": "Homedale",
+    "zip": "83628",
+    "county": "Owyhee Co."
+  },
+  {
+    "slug": "horseshoe-bend",
+    "name": "Horseshoe Bend",
+    "zip": "83629",
+    "county": "Boise Co."
+  },
+  {
+    "slug": "idaho-city",
+    "name": "Idaho City",
+    "zip": "83631",
+    "county": "Boise Co."
+  },
+  {
+    "slug": "idaho-falls",
+    "name": "Idaho Falls",
+    "zip": "83401",
+    "county": "Bonneville Co."
+  },
+  {
+    "slug": "inkom",
+    "name": "Inkom",
+    "zip": "83245",
+    "county": "Bannock Co."
+  },
+  {
+    "slug": "iona",
+    "name": "Iona",
+    "zip": "83427",
+    "county": "Bonneville Co."
+  },
+  {
+    "slug": "jerome",
+    "name": "Jerome",
+    "zip": "83338",
+    "county": "Jerome Co."
+  },
+  {
+    "slug": "juliaetta",
+    "name": "Juliaetta",
+    "zip": "83535",
+    "county": "Latah Co."
+  },
+  {
+    "slug": "kamiah",
+    "name": "Kamiah",
+    "zip": "83536",
+    "county": "Lewis Co."
+  },
+  {
+    "slug": "kellogg",
+    "name": "Kellogg",
+    "zip": "83837",
+    "county": "Shoshone Co."
+  },
+  {
+    "slug": "ketchum",
+    "name": "Ketchum",
+    "zip": "83340",
+    "county": "Blaine Co."
+  },
+  {
+    "slug": "kimberly",
+    "name": "Kimberly",
+    "zip": "83341",
+    "county": "Twin Falls Co."
+  },
+  {
+    "slug": "kooskia",
+    "name": "Kooskia",
+    "zip": "83539",
+    "county": "Idaho Co."
+  },
+  {
+    "slug": "kootenai",
+    "name": "Kootenai",
+    "zip": "83864",
+    "county": "Bonner Co."
+  },
+  {
+    "slug": "kuna",
+    "name": "Kuna",
+    "zip": "83634",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "lapwai",
+    "name": "Lapwai",
+    "zip": "83540",
+    "county": "Nez Perce Co."
+  },
+  {
+    "slug": "letha",
+    "name": "Letha",
+    "zip": "83636",
+    "county": "Gem Co."
+  },
+  {
+    "slug": "lewiston",
+    "name": "Lewiston",
+    "zip": "83501",
+    "county": "Nez Perce Co."
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "zip": "83401",
+    "county": "Bonneville Co."
+  },
+  {
+    "slug": "mackay",
+    "name": "Mackay",
+    "zip": "83251",
+    "county": "Custer Co."
+  },
+  {
+    "slug": "malad-city",
+    "name": "Malad City",
+    "zip": "83252",
+    "county": "Oneida Co."
+  },
+  {
+    "slug": "marsing",
+    "name": "Marsing",
+    "zip": "83639",
+    "county": "Owyhee Co."
+  },
+  {
+    "slug": "mccall",
+    "name": "McCall",
+    "zip": "83638",
+    "county": "Valley Co."
+  },
+  {
+    "slug": "mccammon",
+    "name": "McCammon",
+    "zip": "83250",
+    "county": "Bannock Co."
+  },
+  {
+    "slug": "melba",
+    "name": "Melba",
+    "zip": "83641",
+    "county": "Canyon Co."
+  },
+  {
+    "slug": "menan",
+    "name": "Menan",
+    "zip": "83434",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "meridian",
+    "name": "Meridian",
+    "zip": "83646",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "middleton",
+    "name": "Middleton",
+    "zip": "83644",
+    "county": "Canyon Co."
+  },
+  {
+    "slug": "montpelier",
+    "name": "Montpelier",
+    "zip": "83254",
+    "county": "Bear Lake Co."
+  },
+  {
+    "slug": "moreland",
+    "name": "Moreland",
+    "zip": "83221",
+    "county": "Bingham Co."
+  },
+  {
+    "slug": "moscow",
+    "name": "Moscow",
+    "zip": "83843",
+    "county": "Latah Co."
+  },
+  {
+    "slug": "mountain-home",
+    "name": "Mountain Home",
+    "zip": "83647",
+    "county": "Elmore Co."
+  },
+  {
+    "slug": "mountain-home-afb",
+    "name": "Mountain Home AFB",
+    "zip": "83648",
+    "county": "Elmore Co."
+  },
+  {
+    "slug": "moyie-springs",
+    "name": "Moyie Springs",
+    "zip": "83845",
+    "county": "Boundary Co."
+  },
+  {
+    "slug": "mullan",
+    "name": "Mullan",
+    "zip": "83846",
+    "county": "Shoshone Co."
+  },
+  {
+    "slug": "nampa",
+    "name": "Nampa",
+    "zip": "83651",
+    "county": "Canyon Co."
+  },
+  {
+    "slug": "new-plymouth",
+    "name": "New Plymouth",
+    "zip": "83655",
+    "county": "Payette Co."
+  },
+  {
+    "slug": "notus",
+    "name": "Notus",
+    "zip": "83656",
+    "county": "Canyon Co."
+  },
+  {
+    "slug": "oakley",
+    "name": "Oakley",
+    "zip": "83346",
+    "county": "Cassia Co."
+  },
+  {
+    "slug": "orofino",
+    "name": "Orofino",
+    "zip": "83544",
+    "county": "Clearwater Co."
+  },
+  {
+    "slug": "osburn",
+    "name": "Osburn",
+    "zip": "83849",
+    "county": "Shoshone Co."
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "zip": "83261",
+    "county": "Bear Lake Co."
+  },
+  {
+    "slug": "parker",
+    "name": "Parker",
+    "zip": "83438",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "parma",
+    "name": "Parma",
+    "zip": "83660",
+    "county": "Canyon Co."
+  },
+  {
+    "slug": "paul",
+    "name": "Paul",
+    "zip": "83347",
+    "county": "Minidoka Co."
+  },
+  {
+    "slug": "payette",
+    "name": "Payette",
+    "zip": "83661",
+    "county": "Payette Co."
+  },
+  {
+    "slug": "pinehurst",
+    "name": "Pinehurst",
+    "zip": "83850",
+    "county": "Shoshone Co."
+  },
+  {
+    "slug": "plummer",
+    "name": "Plummer",
+    "zip": "83851",
+    "county": "Benewah Co."
+  },
+  {
+    "slug": "pocatello",
+    "name": "Pocatello",
+    "zip": "83209",
+    "county": "Bannock Co."
+  },
+  {
+    "slug": "ponderay",
+    "name": "Ponderay",
+    "zip": "83864",
+    "county": "Bonner Co."
+  },
+  {
+    "slug": "post-falls",
+    "name": "Post Falls",
+    "zip": "83854",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "potlatch",
+    "name": "Potlatch",
+    "zip": "83855",
+    "county": "Latah Co."
+  },
+  {
+    "slug": "preston",
+    "name": "Preston",
+    "zip": "83263",
+    "county": "Franklin Co."
+  },
+  {
+    "slug": "priest-river",
+    "name": "Priest River",
+    "zip": "83856",
+    "county": "Bonner Co."
+  },
+  {
+    "slug": "rathdrum",
+    "name": "Rathdrum",
+    "zip": "83858",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "rexburg",
+    "name": "Rexburg",
+    "zip": "83460",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "richfield",
+    "name": "Richfield",
+    "zip": "83349",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "rigby",
+    "name": "Rigby",
+    "zip": "83442",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "ririe",
+    "name": "Ririe",
+    "zip": "83442",
+    "county": "Jefferson Co."
+  },
+  {
+    "slug": "riverside",
+    "name": "Riverside",
+    "zip": "83221",
+    "county": "Bingham Co."
+  },
+  {
+    "slug": "robie-creek",
+    "name": "Robie Creek",
+    "zip": "83716",
+    "county": "Boise Co."
+  },
+  {
+    "slug": "rupert",
+    "name": "Rupert",
+    "zip": "83350",
+    "county": "Minidoka Co."
+  },
+  {
+    "slug": "salmon",
+    "name": "Salmon",
+    "zip": "83467",
+    "county": "Lemhi Co."
+  },
+  {
+    "slug": "sandpoint",
+    "name": "Sandpoint",
+    "zip": "83864",
+    "county": "Bonner Co."
+  },
+  {
+    "slug": "shelley",
+    "name": "Shelley",
+    "zip": "83274",
+    "county": "Bingham Co."
+  },
+  {
+    "slug": "shoshone",
+    "name": "Shoshone",
+    "zip": "83352",
+    "county": "Lincoln Co."
+  },
+  {
+    "slug": "silverton",
+    "name": "Silverton",
+    "zip": "83867",
+    "county": "Shoshone Co."
+  },
+  {
+    "slug": "smelterville",
+    "name": "Smelterville",
+    "zip": "83868",
+    "county": "Shoshone Co."
+  },
+  {
+    "slug": "soda-springs",
+    "name": "Soda Springs",
+    "zip": "83276",
+    "county": "Caribou Co."
+  },
+  {
+    "slug": "spirit-lake",
+    "name": "Spirit Lake",
+    "zip": "83869",
+    "county": "Kootenai Co."
+  },
+  {
+    "slug": "st-anthony",
+    "name": "St. Anthony",
+    "zip": "83445",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "st-maries",
+    "name": "St. Maries",
+    "zip": "83861",
+    "county": "Benewah Co."
+  },
+  {
+    "slug": "star",
+    "name": "Star",
+    "zip": "83669",
+    "county": "Ada Co."
+  },
+  {
+    "slug": "sugar-city",
+    "name": "Sugar City",
+    "zip": "83440",
+    "county": "Madison Co."
+  },
+  {
+    "slug": "sun-valley",
+    "name": "Sun Valley",
+    "zip": "83354",
+    "county": "Blaine Co."
+  },
+  {
+    "slug": "teton",
+    "name": "Teton",
+    "zip": "83451",
+    "county": "Fremont Co."
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "zip": "83871",
+    "county": "Latah Co."
+  },
+  {
+    "slug": "twin-falls",
+    "name": "Twin Falls",
+    "zip": "83301",
+    "county": "Twin Falls Co."
+  },
+  {
+    "slug": "tyhee",
+    "name": "Tyhee",
+    "zip": "83202",
+    "county": "Bannock Co."
+  },
+  {
+    "slug": "ucon",
+    "name": "Ucon",
+    "zip": "83454",
+    "county": "Bonneville Co."
+  },
+  {
+    "slug": "victor",
+    "name": "Victor",
+    "zip": "83455",
+    "county": "Teton Co."
+  },
+  {
+    "slug": "wallace",
+    "name": "Wallace",
+    "zip": "83873",
+    "county": "Shoshone Co."
+  },
+  {
+    "slug": "weiser",
+    "name": "Weiser",
+    "zip": "83672",
+    "county": "Washington Co."
+  },
+  {
+    "slug": "wendell",
+    "name": "Wendell",
+    "zip": "83355",
+    "county": "Gooding Co."
+  },
+  {
+    "slug": "wilder",
+    "name": "Wilder",
+    "zip": "83676",
+    "county": "Canyon Co."
+  }
+]

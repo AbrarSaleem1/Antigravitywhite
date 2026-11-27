@@ -1,0 +1,356 @@
+[
+  {
+    "slug": "arden",
+    "name": "Arden",
+    "zip": "19810",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "bear",
+    "name": "Bear",
+    "zip": "19701",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "bellefonte",
+    "name": "Bellefonte",
+    "zip": "19809",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "bethany-beach",
+    "name": "Bethany Beach",
+    "zip": "19930",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "blades",
+    "name": "Blades",
+    "zip": "19973",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "bridgeville",
+    "name": "Bridgeville",
+    "zip": "19933",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "brookside",
+    "name": "Brookside",
+    "zip": "19713",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "camden",
+    "name": "Camden",
+    "zip": "19934",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "cheswold",
+    "name": "Cheswold",
+    "zip": "19936",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "claymont",
+    "name": "Claymont",
+    "zip": "19703",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "clayton",
+    "name": "Clayton",
+    "zip": "19938",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "dagsboro",
+    "name": "Dagsboro",
+    "zip": "19939",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "delaware-city",
+    "name": "Delaware City",
+    "zip": "19706",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "delmar",
+    "name": "Delmar",
+    "zip": "19940",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "zip": "19902",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "dover-base-housing",
+    "name": "Dover Base Housing",
+    "zip": "19901",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "edgemoor",
+    "name": "Edgemoor",
+    "zip": "19802",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "ellendale",
+    "name": "Ellendale",
+    "zip": "19941",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "elsmere",
+    "name": "Elsmere",
+    "zip": "19804",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "felton",
+    "name": "Felton",
+    "zip": "19943",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "frankford",
+    "name": "Frankford",
+    "zip": "19945",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "frederica",
+    "name": "Frederica",
+    "zip": "19946",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "georgetown",
+    "name": "Georgetown",
+    "zip": "19947",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "glasgow",
+    "name": "Glasgow",
+    "zip": "19701",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "19807",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "greenwood",
+    "name": "Greenwood",
+    "zip": "19950",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "harrington",
+    "name": "Harrington",
+    "zip": "19952",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "highland-acres",
+    "name": "Highland Acres",
+    "zip": "19901",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "hockessin",
+    "name": "Hockessin",
+    "zip": "19707",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "kent-acres",
+    "name": "Kent Acres",
+    "zip": "19901",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "laurel",
+    "name": "Laurel",
+    "zip": "19956",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "lewes",
+    "name": "Lewes",
+    "zip": "19958",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "lincoln",
+    "name": "Lincoln",
+    "zip": "19960",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "long-neck",
+    "name": "Long Neck",
+    "zip": "19966",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "middletown",
+    "name": "Middletown",
+    "zip": "19709",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "milford",
+    "name": "Milford",
+    "zip": "19963",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "millsboro",
+    "name": "Millsboro",
+    "zip": "19966",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "millville",
+    "name": "Millville",
+    "zip": "19945",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "milton",
+    "name": "Milton",
+    "zip": "19968",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "new-castle",
+    "name": "New Castle",
+    "zip": "19720",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "newark",
+    "name": "Newark",
+    "zip": "19713",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "newport",
+    "name": "Newport",
+    "zip": "19804",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "north-star",
+    "name": "North Star",
+    "zip": "19711",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "ocean-view",
+    "name": "Ocean View",
+    "zip": "19970",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "pike-creek",
+    "name": "Pike Creek",
+    "zip": "19808",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "pike-creek-valley",
+    "name": "Pike Creek Valley",
+    "zip": "19808",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "rehoboth-beach",
+    "name": "Rehoboth Beach",
+    "zip": "19971",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "rising-sun-lebanon",
+    "name": "Rising Sun-Lebanon",
+    "zip": "19934",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "riverview",
+    "name": "Riverview",
+    "zip": "19946",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "rodney-village",
+    "name": "Rodney Village",
+    "zip": "19904",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "seaford",
+    "name": "Seaford",
+    "zip": "19973",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "selbyville",
+    "name": "Selbyville",
+    "zip": "19975",
+    "county": "Sussex Co."
+  },
+  {
+    "slug": "smyrna",
+    "name": "Smyrna",
+    "zip": "19977",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "st-georges",
+    "name": "St. Georges",
+    "zip": "19720",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "townsend",
+    "name": "Townsend",
+    "zip": "19734",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "wilmington",
+    "name": "Wilmington",
+    "zip": "19802",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "wilmington-manor",
+    "name": "Wilmington Manor",
+    "zip": "19720",
+    "county": "New Castle Co."
+  },
+  {
+    "slug": "woodside-east",
+    "name": "Woodside East",
+    "zip": "19943",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "zip": "19934",
+    "county": "Kent Co."
+  }
+]

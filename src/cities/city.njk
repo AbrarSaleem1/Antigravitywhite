@@ -1,0 +1,499 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: cities
+  size: 1
+  alias: city
+permalink: "{{ city.stateSlug }}/{{ city.slug }}/index.html"
+eleventyComputed:
+  title: "Electrician in {{ city.name }}, {{ city.stateAbbr }} | Local Electrical Repair | {{ site.name }}"
+  metaDesc: "Need a trusted electrician in {{ city.name }}, {{ city.stateAbbr }}? We provide fast, reliable home electrical repairs, breaker panel upgrades, house rewiring, and 24/7 emergency dispatch."
+---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Electrician", "LocalBusiness"],
+  "name": "Electrician in {{ city.name }}, {{ city.stateAbbr }} - {{ site.name }}",
+  "description": "Licensed Electrical Repair Services in {{ city.name }}, {{ city.stateName }}. Same-day repairs for electrical panels, circuit breakers, house rewiring, outlets, lighting, and emergency dispatch.",
+  "telephone": "{{ site.phoneFormatted }}",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "{{ city.name }}",
+    "addressRegion": "{{ city.stateAbbr }}",
+    "postalCode": "{{ city.zip }}",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "url": "{{ site.domain }}/{{ city.stateSlug }}/{{ city.slug }}/",
+  "image": "{{ site.domain }}{{ site.heroImage }}",
+  "priceRange": "{{ site.priceRange }}"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.domain }}/" },
+    { "@type": "ListItem", "position": 2, "name": "{{ city.stateName }}", "item": "{{ site.domain }}/{{ city.stateSlug }}/" },
+    { "@type": "ListItem", "position": 3, "name": "{{ city.name }}", "item": "{{ site.domain }}/{{ city.stateSlug }}/{{ city.slug }}/" }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    {% for service in site.services %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "item": {
+        "@type": "Service",
+        "name": "{{ service.name }}",
+        "url": "{{ site.domain }}/services/{{ service.slug }}/",
+        "description": "{{ service.shortDesc }}"
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How quickly can a licensed electrician arrive at my home in {{ city.name }}?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For critical electrical emergencies such as sparking breaker panels, burning plastic smells, or sudden total power failure in {{ city.name }}, {{ city.stateAbbr }}, our emergency team provides immediate 24/7 priority response. For non-emergency repairs, lighting additions, and planned panel heavy-ups, we offer convenient same-day and next-day appointment slots."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does an electrician charge for residential repairs in {{ city.name }}?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We operate with 100% upfront flat-rate pricing. For smaller jobs like replacing a bad wall outlet or faulty switch, costs are very modest, while comprehensive projects like 200-amp panel upgrades or whole-home rewiring reflect equipment and permit requirements. Our electrician will thoroughly inspect your system and provide a firm, guaranteed quote before any work begins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are the lights in my {{ city.name }} home flickering or dimming?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Flickering lights in {{ city.name }} are commonly caused by a loose wire termination inside an outlet or junction box, an overloaded branch circuit, or voltage drops when major appliances cycle on. Having our licensed electrician inspect your wiring with digital diagnostic meters ensures loose connections are caught before they turn into hazardous electrical fires."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is old aluminum or cloth-insulated wiring common in {{ city.name }}, {{ city.stateName }}?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, many older neighborhoods across {{ city.name }} and {{ city.county }} were constructed between the 1950s and 1970s when cloth-covered conductors and aluminum branch wiring were prevalent. Over time, these materials degrade, loosen at terminals, and overheat. Our electricians inspect your concealed wiring and provide safe copper replacements or certified Copalum remediation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do if a wall outlet stops working completely in my {{ city.name }} residence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "First, inspect your main electrical panel to see if the corresponding circuit breaker has tripped, and check if any upstream GFCI outlet reset buttons in nearby bathrooms or kitchens have tripped. If that does not restore power, a back-stabbed wire connection has likely burned open inside a wall box. Call {{ site.name }} at {{ site.phoneFormatted }} for safe diagnostic testing."
+      }
+    }
+  ]
+}
+</script>
+
+<div class="breadcrumb-bar">
+  <div class="container">
+    <div class="bc-inner">
+      <i class="ph ph-house" style="font-size:13px"></i> <a href="/">Home</a> 
+      <span class="bc-sep">›</span> <a href="/{{ city.stateSlug }}/">{{ city.stateName }}</a> 
+      <span class="bc-sep">›</span> <span>{{ city.name }}</span>
+    </div>
+  </div>
+</div>
+
+<div class="rs-banner">
+  <div class="container">
+    <div class="banner-row">
+      <div class="banner-content-col">
+        <div class="banner-content">
+          <div class="sub-label"><i class="ph ph-lightning" style="font-size:14px"></i> Licensed Electricians in {{ city.name }}, {{ city.stateAbbr }}</div>
+          <h1 class="title">Electrician in <span>{{ city.name }}, {{ city.stateAbbr }}</span></h1>
+          <p class="description">
+            Need a reliable, certified local electrician in <strong>{{ city.name }}</strong>, <a href="/{{ city.stateSlug }}/" style="color:#38bdf8;text-decoration:none;font-weight:600">{{ city.stateName }}</a>? Call <strong>{{ site.name }}</strong> at <strong>{{ site.phoneFormatted }}</strong> for fast, dependable electrical service. We provide same-day residential electrical repairs, modern 200-amp breaker panel upgrades, whole-house copper rewiring, custom indoor and outdoor lighting installations, and 24/7 priority emergency troubleshooting throughout {{ city.name }}, {{ city.county }}, and surrounding communities.
+          </p>
+          <div class="btn-part">
+            <a class="readon orange" href="tel:{{ site.phoneTel }}"><i class="ph ph-phone-call" style="font-size:18px"></i> Call {{ site.phoneFormatted }} </a>
+            <a class="readon outline" href="/services/"><i class="ph ph-list-magnifying-glass" style="font-size:18px"></i> View All Services</a>
+          </div>
+          <div class="hero-features" style="display:flex;gap:18px;margin-top:24px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,0.85);font-weight:600">
+            <span><i class="ph ph-check-circle" style="color:var(--primary);margin-right:6px"></i>Serving {{ city.name }} & {{ city.county }}</span>
+            <span><i class="ph ph-check-circle" style="color:var(--primary);margin-right:6px"></i>Same-Day Appointments</span>
+            <span><i class="ph ph-check-circle" style="color:var(--primary);margin-right:6px"></i>100% Licensed & Insured</span>
+          </div>
+        </div>
+      </div>
+      <div class="banner-img-box">
+        <img src="{{ site.heroImage }}" alt="Professional Electrician in {{ city.name }}, {{ city.stateAbbr }} - {{ site.name }}" loading="eager" fetchpriority="high" decoding="async">
+        <div class="banner-badge">
+          <div class="big">LOCAL</div>
+          <div class="small">{{ city.name }} Electricians</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-services" style="padding: 70px 0;">
+  <div class="container">
+    <div class="sec-title4" style="text-align: center; max-width: 820px; margin: 0 auto 40px;">
+      <div class="sub-line" style="margin: 0 auto 12px;"></div>
+      <span class="sub-text"><i class="ph ph-sparkle" style="font-size:13px"></i> Neighborhood Service</span>
+      <h2>Professional Electrical Services in {{ city.name }}, {{ city.stateAbbr }}</h2>
+      <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+        Our licensed local electricians deliver complete electrical solutions designed to meet the unique power demands of homes throughout {{ city.name }}:
+      </p>
+    </div>
+    
+    <div class="services-row">
+      <div class="services-slider">
+        {% for service in site.services %}
+        <div class="services-item">
+          <a href="/services/{{ service.slug }}/" class="card-link" aria-label="{{ service.name }} in {{ city.name }}"></a>
+          <div class="services-icon-bar">
+            <div class="svc-icon"><i class="ph {{ service.icon }}"></i></div>
+            <strong style="font-size:14px;color:var(--primary);font-weight:700">{{ service.name }}</strong>
+          </div>
+          <div class="services-content">
+            <h3 class="title"><a href="/services/{{ service.slug }}/">{{ service.name }} in {{ city.name }}</a></h3>
+            <p class="description">{{ service.shortDesc }}</p>
+            <div class="services-btn">
+              <a href="tel:{{ site.phoneTel }}">
+                <span class="btn-text">Call {{ site.phoneFormatted }}</span>
+                <span class="arrow-icon"><i class="ph ph-arrow-right" style="font-size:12px"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      <div style="margin-top:40px;text-align:center">
+        <a href="/services/" class="readon orange" style="padding:14px 34px;font-size:15px">
+          <i class="ph ph-squares-four" style="font-size:18px"></i> View All Services
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-counter">
+  <div class="container">
+    <div class="counter-grid">
+      <div class="counter-list">
+        <div class="counter-text">
+          <div class="counter-icon"><i class="ph ph-lightning" style="font-size:26px;color:var(--primary)"></i></div>
+          <div class="counter-number">
+            <div class="count-row"><span class="rs-count">10,000</span><span class="prefix">+</span></div>
+            <h5 class="title">Homes Restored</h5>
+          </div>
+        </div>
+      </div>
+      <div class="counter-list">
+        <div class="counter-text">
+          <div class="counter-icon"><i class="ph ph-timer" style="font-size:26px;color:var(--primary)"></i></div>
+          <div class="counter-number">
+            <div class="count-row"><span class="rs-count">24</span><span class="prefix">/7</span></div>
+            <h5 class="title">Emergency Dispatch</h5>
+          </div>
+        </div>
+      </div>
+      <div class="counter-list">
+        <div class="counter-text">
+          <div class="counter-icon"><i class="ph ph-star" style="font-size:26px;color:#facc15"></i></div>
+          <div class="counter-number">
+            <div class="count-row"><span class="rs-count">100</span><span class="prefix">%</span></div>
+            <h5 class="title">Satisfaction Guaranteed</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-choose" style="background:var(--gray-bg); padding: 75px 0;">
+  <div class="container">
+    <div class="choose-grid">
+      <div class="choose-img">
+        <img src="{{ site.stateHeroImage }}" alt="Licensed Electrician Serving Homeowners in {{ city.name }}, {{ city.stateAbbr }}" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <div class="sec-title4">
+          <div class="sub-line"></div>
+          <span class="sub-text"><i class="ph ph-info" style="font-size:13px"></i> Local Community Focus</span>
+          <h2>Reliable Electrical Repairs in {{ city.name }}, {{ city.stateAbbr }}</h2>
+          <p>
+            Welcome to <strong>{{ site.name }}</strong>, your trusted licensed electrical contractor in <strong>{{ city.name }}</strong>, {{ city.stateName }}. Whether you are experiencing recurring circuit breaker trips, a buzzing main service panel, flickering lights throughout your living room, or dead wall plugs in your kitchen, our experienced local electricians arrive promptly to isolate the root problem accurately and make your property completely safe again.
+          </p>
+          <p>
+            Residential properties in {{ city.name }} and across {{ city.county }} encompass a diverse range of architectural styles, from established mid-century homes to newly built modern subdivisions. Older residences frequently struggle with undersized 100-amp electrical panels and ungrounded wiring circuits that were never intended to handle modern power loads such as Level 2 electric vehicle chargers, heat pumps, smart entertainment hubs, and high-wattage kitchen appliances.
+          </p>
+          <p>
+            Our master and journeyman electricians perform comprehensive load assessments, replace obsolete fuse boxes and hazardous recalled panels with modern 200-amp copper bus systems, and run new dedicated circuits. We provide convenient same-day appointments, punctual arrival, and 24/7 priority emergency dispatch so your household never has to endure hazardous electrical conditions.
+          </p>
+        </div>
+        <div class="about-mini">
+          <div class="mini-card">
+            <h4><i class="ph ph-house-line" style="font-size:16px"></i> Residential Electrical</h4>
+            <p>Complete home wiring, panel upgrades, lighting design, and safety inspections across {{ city.name }}.</p>
+          </div>
+          <div class="mini-card">
+            <h4><i class="ph ph-buildings" style="font-size:16px"></i> Commercial Electrical</h4>
+            <p>Dependable electrical repairs and tenant improvements to keep local {{ city.name }} businesses powered safely.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="padding: 75px 0;">
+  <div class="container">
+    <div style="max-width: 860px; margin: 0 auto;">
+      <div class="sec-title4" style="text-align: center; margin-bottom: 40px;">
+        <div class="sub-line" style="margin: 0 auto 12px;"></div>
+        <span class="sub-text"><i class="ph ph-shield-warning" style="font-size:13px"></i> Safety First</span>
+        <h2>Electrical Safety & Hazard Prevention Guide for {{ city.name }} Homeowners</h2>
+        <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+          Keeping your home safe from electrical fires and electrocution requires awareness of common household hazards. Here is what our electricians recommend for every homeowner in {{ city.name }}, {{ city.stateAbbr }}:
+        </p>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <div style="background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 24px; box-shadow: var(--shadow-sm);">
+          <h4 style="color: var(--primary); font-size: 17px; margin-bottom: 8px;">1. Never Ignore Sizzling, Buzzing, or Crackling Sounds</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            A healthy electrical system functions in complete silence. If you hear a distinct sizzle, buzzing, or snapping sound behind a wall switch or from your electrical panel in {{ city.name }}, electrical arcing is actively occurring. This produces intense localized heat that can ignite wall framing. Shut off the circuit at the breaker and contact our team immediately.
+          </p>
+        </div>
+
+        <div style="background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 24px; box-shadow: var(--shadow-sm);">
+          <h4 style="color: var(--primary); font-size: 17px; margin-bottom: 8px;">2. Upgrade Outdated Two-Prong Outlets to Grounded Receptacles</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Two-prong wall plugs lack an equipment grounding conductor. In the event of a short circuit inside an appliance, the electrical current will seek the path of least resistance—which could be through a person touching the metal case. We install modern three-prong grounded circuits with dedicated copper return paths.
+          </p>
+        </div>
+
+        <div style="background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 24px; box-shadow: var(--shadow-sm);">
+          <h4 style="color: var(--primary); font-size: 17px; margin-bottom: 8px;">3. Ensure All Wet Areas Feature Tested GFCI Protection</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Ground Fault Circuit Interrupters (GFCIs) are mandatory in bathrooms, kitchens, basements, garages, and outdoor locations throughout {{ city.name }}, {{ city.stateName }}. Test your GFCI reset buttons every month to verify that the internal safety trip mechanism cuts power instantly.
+          </p>
+        </div>
+
+        <div style="background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 24px; box-shadow: var(--shadow-sm);">
+          <h4 style="color: var(--primary); font-size: 17px; margin-bottom: 8px;">4. Protect Your Home with Whole-House Surge Protection</h4>
+          <p style="font-size: 14px; color: var(--text-body); line-height: 1.6; margin: 0;">
+            Transient voltage spikes caused by lightning storms or utility switching in {{ city.stateName }} can silently degrade circuit boards in high-end HVAC units, refrigerators, smart TVs, and computers. We install heavy-duty Type 2 surge protective devices directly inside your main service panel.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-choose" style="background:var(--gray-bg); padding: 75px 0;">
+  <div class="container">
+    <div class="choose-grid">
+      <div>
+        <div class="sec-title4">
+          <div class="sub-line"></div>
+          <span class="sub-text"><i class="ph ph-shield-check" style="font-size:13px"></i> The Local Advantage</span>
+          <h2>Why Homeowners in {{ city.name }} Choose Us</h2>
+          <div style="background:var(--white);padding:24px;border-radius:8px;border:1px solid var(--gray-200);margin-bottom:20px;box-shadow:var(--shadow-sm)">
+            <h4 style="display:flex;align-items:center;gap:8px;color:var(--text-dark);margin-bottom:10px;font-size:18px">
+              <span style="font-size:22px">💵</span> Transparent Flat-Rate Pricing
+            </h4>
+            <p style="margin-bottom:0; font-size:14px; color:var(--text-body); line-height:1.6;">
+              Nobody likes surprise invoices. Our electrician conducts a thorough on-site diagnosis and gives you an exact, written flat-rate quote before any work starts. You know the exact investment upfront, with zero travel surcharges or surprise overtime.
+            </p>
+          </div>
+          <p>
+            When you call {{ site.name }}, you are choosing licensed local electricians dedicated to superior craftsmanship, absolute safety, and honest communication. We specialize in residential and commercial electrical work, ensuring all wiring, lighting, and breaker panel upgrades meet strict municipal building codes and National Electrical Code standards.
+          </p>
+          <div style="margin-top:15px;padding:14px 16px;background:rgba(234,88,12,0.08);border-left:4px solid var(--orange);border-radius:6px">
+            <strong style="color:var(--orange);display:flex;align-items:center;gap:6px">
+              <i class="ph ph-warning-circle"></i>24/7 Emergency Electrical Safety Note:
+            </strong>
+            <span style="font-size:13.5px;color:var(--text-body);margin-top:4px;display:block">
+              If you detect sparking wall outlets, burning chemical odors from a breaker box, or downed wires in <strong>{{ city.name }}</strong>, turn off power at the main switch if safe to do so and call our emergency dispatch team immediately.
+            </span>
+          </div>
+        </div>
+        <div class="zip-section" style="margin-top: 24px;">
+          <h3><i class="ph ph-map-pin-line" style="font-size:15px"></i> Popular Zip Codes in {{ city.name }}</h3>
+          <div class="zip-wrap">
+            {% for z in city.popularZips %}
+            <span class="zip-pill">{{ z }}</span>
+            {% endfor %}
+          </div>
+        </div>
+        <div style="margin-top:26px">
+          <a class="readon orange" href="tel:{{ site.phoneTel }}"><i class="ph ph-phone-call" style="font-size:18px"></i> Call {{ site.phoneFormatted }}</a>
+        </div>
+      </div>
+      <div class="choose-img">
+        <img src="{{ site.stateHeroImage }}" alt="Top-rated Electrician in {{ city.name }}, {{ city.stateName }} specializing in residential wiring, panel upgrades, and emergency electrical service." loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-map">
+  <div class="container">
+    <div class="map-frame">
+      <iframe src="https://maps.google.com/maps?q={{ city.name }}%2C%20{{ city.stateAbbr }}%20USA&t=&z=12&ie=UTF8&iwloc=&output=embed" width="100%" height="360" style="border:0;display:block" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of {{ city.name }}, {{ city.stateAbbr }}"></iframe>
+    </div>
+  </div>
+</div>
+
+<div class="rs-faq" style="padding: 75px 0;">
+  <div class="container">
+    <div style="max-width: 860px; margin: 0 auto;">
+      <div class="sec-title4" style="text-align: center; margin-bottom: 40px;">
+        <div class="sub-line" style="margin: 0 auto 12px;"></div>
+        <span class="sub-text"><i class="ph ph-chat-circle-dots" style="font-size:13px"></i> Local Inquiries</span>
+        <h2>Frequently Asked Questions About Electricians in {{ city.name }}, {{ city.stateAbbr }}</h2>
+        <p style="font-size: 16px; color: var(--text-body); line-height: 1.7;">
+          Expert answers to common questions from homeowners in {{ city.name }} regarding home electrical repairs, circuit breakers, and wiring:
+        </p>
+      </div>
+
+      <div class="accordion">
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="true">
+            How quickly can a licensed electrician arrive at my home in {{ city.name }}? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>For critical electrical emergencies such as sparking breaker panels, burning plastic smells, or sudden total power failure in {{ city.name }}, {{ city.stateAbbr }}, our emergency team provides immediate 24/7 priority response. For non-emergency repairs, lighting additions, and planned panel heavy-ups, we offer convenient same-day and next-day appointment slots.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            How much does an electrician charge for residential repairs in {{ city.name }}? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>We operate with 100% upfront flat-rate pricing. For smaller jobs like replacing a bad wall outlet or faulty switch, costs are very modest, while comprehensive projects like 200-amp panel upgrades or whole-home rewiring reflect equipment and permit requirements. Our electrician will thoroughly inspect your system and provide a firm, guaranteed quote before any work begins.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            Why are the lights in my {{ city.name }} home flickering or dimming? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>Flickering lights in {{ city.name }} are commonly caused by a loose wire termination inside an outlet or junction box, an overloaded branch circuit, or voltage drops when major appliances cycle on. Having our licensed electrician inspect your wiring with digital diagnostic meters ensures loose connections are caught before they turn into hazardous electrical fires.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            Is old aluminum or cloth-insulated wiring common in {{ city.name }}, {{ city.stateName }}? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>Yes, many older neighborhoods across {{ city.name }} and {{ city.county }} were constructed between the 1950s and 1970s when cloth-covered conductors and aluminum branch wiring were prevalent. Over time, these materials degrade, loosen at terminals, and overheat. Our electricians inspect your concealed wiring and provide safe copper replacements or certified Copalum remediation.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-question" aria-expanded="false">
+            What should I do if a wall outlet stops working completely in my {{ city.name }} residence? <span class="acc-icon">+</span>
+          </button>
+          <div class="acc-answer">
+            <p>First, inspect your main electrical panel to see if the corresponding circuit breaker has tripped, and check if any upstream GFCI outlet reset buttons in nearby bathrooms or kitchens have tripped. If that does not restore power, a back-stabbed wire connection has likely burned open inside a wall box. Call {{ site.name }} at {{ site.phoneFormatted }} for safe diagnostic testing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="rs-testimonial" style="background: var(--gray-bg); padding: 75px 0;">
+  <div class="container">
+    <div class="sec-inner-title" style="text-align: center; margin-bottom: 40px;">
+      <span class="sub-text"><i class="ph ph-star" style="font-size:13px"></i> Local Feedback</span>
+      <h2>What Homeowners Say About Our Electricians in {{ city.name }}</h2>
+      <p style="color: var(--text-body); max-width: 600px; margin: 10px auto 0;">Real reviews from residential customers who trusted our licensed electricians for repairs, panel upgrades, and emergency service in {{ city.name }}.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-item">
+        <div class="testi-stars">★★★★★</div>
+        <p>"We needed security floodlights installed on our garage and recessed lighting across our kitchen in {{ city.name }}. {{ site.name }} dispatched a licensed electrician who arrived on time, gave an honest flat quote, and wired everything up cleanly without damaging our ceilings. Outstanding craftsmanship!"</p>
+        <div class="testi-author"><i class="ph ph-user-circle" style="font-size:14px;margin-right:4px"></i> Kevin L.</div>
+        <div class="testi-loc">{{ city.name }}, {{ city.stateAbbr }}</div>
+      </div>
+      <div class="testi-item">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Our main breaker box in {{ city.name }} began buzzing loudly and tripped every time we ran the clothes dryer. Their electrician came out the same afternoon, diagnosed a failing 50-amp double-pole breaker, and replaced it cleanly. Very professional and fair pricing."</p>
+        <div class="testi-author"><i class="ph ph-user-circle" style="font-size:14px;margin-right:4px"></i> Robert T.</div>
+        <div class="testi-loc">{{ city.name }}, {{ city.stateAbbr }}</div>
+      </div>
+      <div class="testi-item">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I thought a dead bedroom wall plug was going to be a massive rewiring expense. The electrician from {{ site.name }} tested the circuit, found a loose back-stabbed neutral connection, and pigtailed it securely. He only charged his basic visit fee. Very honest company in {{ city.name }}!"</p>
+        <div class="testi-author"><i class="ph ph-user-circle" style="font-size:14px;margin-right:4px"></i> Amanda V.</div>
+        <div class="testi-loc">{{ city.name }}, {{ city.stateAbbr }}</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="nearby-section" style="padding: 75px 0;">
+  <div class="container">
+    <div class="sec-title4" style="text-align: center; margin-bottom: 35px;">
+      <div class="sub-line" style="margin: 0 auto 12px;"></div>
+      <span class="sub-text"><i class="ph ph-map-trifold" style="font-size:14px"></i> Regional Network</span>
+      <h2>Nearby Service Areas in {{ city.stateName }}</h2>
+      <p style="font-size: 15px; color: var(--text-body);">Explore licensed residential electrical services in neighboring communities:</p>
+    </div>
+    <div class="nearby-links">
+      {% for near in city.nearby %}
+      <a href="/{{ city.stateSlug }}/{{ near.slug }}/" class="nearby-link">{{ near.name }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<div class="cta-strip">
+  <div class="container">
+    <h2>Need an Electrician in {{ city.name }}, {{ city.stateAbbr }}?</h2>
+    <p>Our licensed local electricians are available same day and respond to electrical emergencies 24/7 across {{ city.county }}.</p>
+    <a class="readon orange" href="tel:{{ site.phoneTel }}"><i class="ph ph-phone-call" style="font-size:18px"></i> {{ site.phoneFormatted }} — Call For Same-Day Help</a>
+  </div>
+</div>
+
+<script>
+  localStorage.setItem('userLoc', JSON.stringify({
+    stateName: "{{ city.stateName }}",
+    stateAbbr: "{{ city.stateAbbr }}",
+    stateSlug: "{{ city.stateSlug }}",
+    cityName: "{{ city.name }}",
+    citySlug: "{{ city.slug }}"
+  }));
+</script>

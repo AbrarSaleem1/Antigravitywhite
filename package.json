@@ -1,0 +1,14 @@
+{
+  "name": "localelectricalrepairpros",
+  "version": "1.0.0",
+  "description": "Local Electrical Repair Pros - Nationwide 11ty Site",
+  "main": ".eleventy.js",
+  "scripts": {
+    "build": "node build_all.js",
+    "build:state": "node build_all.js",
+    "serve": "node server.js"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

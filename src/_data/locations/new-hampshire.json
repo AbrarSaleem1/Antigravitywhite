@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "berlin",
+    "name": "Berlin",
+    "zip": "03570",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "center-ossipee",
+    "name": "Center Ossipee",
+    "zip": "03814",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "claremont",
+    "name": "Claremont",
+    "zip": "03743",
+    "county": "Sullivan Co."
+  },
+  {
+    "slug": "concord",
+    "name": "Concord",
+    "zip": "03303",
+    "county": "Merrimack Co."
+  },
+  {
+    "slug": "contoocook",
+    "name": "Contoocook",
+    "zip": "03229",
+    "county": "Merrimack Co."
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "zip": "03820",
+    "county": "Strafford Co."
+  },
+  {
+    "slug": "east-merrimack",
+    "name": "East Merrimack",
+    "zip": "03054",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "03235",
+    "county": "Merrimack Co."
+  },
+  {
+    "slug": "groveton",
+    "name": "Groveton",
+    "zip": "03582",
+    "county": "Coos Co."
+  },
+  {
+    "slug": "hampton-beach",
+    "name": "Hampton Beach",
+    "zip": "03842",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "keene",
+    "name": "Keene",
+    "zip": "03431",
+    "county": "Cheshire Co."
+  },
+  {
+    "slug": "klondike-corner",
+    "name": "Klondike Corner",
+    "zip": "03070",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "laconia",
+    "name": "Laconia",
+    "zip": "03246",
+    "county": "Belknap Co."
+  },
+  {
+    "slug": "lebanon",
+    "name": "Lebanon",
+    "zip": "03784",
+    "county": "Grafton Co."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "zip": "03109",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "mountain-lakes",
+    "name": "Mountain Lakes",
+    "zip": "03740",
+    "county": "Grafton Co."
+  },
+  {
+    "slug": "nashua",
+    "name": "Nashua",
+    "zip": "03062",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "north-conway",
+    "name": "North Conway",
+    "zip": "03860",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "north-haverhill",
+    "name": "North Haverhill",
+    "zip": "03774",
+    "county": "Grafton Co."
+  },
+  {
+    "slug": "north-walpole",
+    "name": "North Walpole",
+    "zip": "03609",
+    "county": "Cheshire Co."
+  },
+  {
+    "slug": "north-woodstock",
+    "name": "North Woodstock",
+    "zip": "03262",
+    "county": "Grafton Co."
+  },
+  {
+    "slug": "pinardville",
+    "name": "Pinardville",
+    "zip": "03045",
+    "county": "Hillsborough Co."
+  },
+  {
+    "slug": "portsmouth",
+    "name": "Portsmouth",
+    "zip": "03801",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "03839",
+    "county": "Strafford Co."
+  },
+  {
+    "slug": "sanbornville",
+    "name": "Sanbornville",
+    "zip": "03872",
+    "county": "Carroll Co."
+  },
+  {
+    "slug": "seabrook-beach",
+    "name": "Seabrook Beach",
+    "zip": "03874",
+    "county": "Rockingham Co."
+  },
+  {
+    "slug": "somersworth",
+    "name": "Somersworth",
+    "zip": "03878",
+    "county": "Strafford Co."
+  },
+  {
+    "slug": "south-hooksett",
+    "name": "South Hooksett",
+    "zip": "03106",
+    "county": "Merrimack Co."
+  },
+  {
+    "slug": "suncook",
+    "name": "Suncook",
+    "zip": "03275",
+    "county": "Merrimack Co."
+  },
+  {
+    "slug": "tilton-northfield",
+    "name": "Tilton Northfield",
+    "zip": "03276",
+    "county": "Belknap Co."
+  },
+  {
+    "slug": "west-swanzey",
+    "name": "West Swanzey",
+    "zip": "03446",
+    "county": "Cheshire Co."
+  },
+  {
+    "slug": "woodsville",
+    "name": "Woodsville",
+    "zip": "03785",
+    "county": "Grafton Co."
+  }
+]

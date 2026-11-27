@@ -1,0 +1,3266 @@
+[
+  {
+    "slug": "addison",
+    "name": "Addison",
+    "zip": "49220",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "adrian",
+    "name": "Adrian",
+    "zip": "49221",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "alanson",
+    "name": "Alanson",
+    "zip": "49706",
+    "county": "Emmet Co."
+  },
+  {
+    "slug": "albion",
+    "name": "Albion",
+    "zip": "49224",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "algonac",
+    "name": "Algonac",
+    "zip": "48001",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "allegan",
+    "name": "Allegan",
+    "zip": "49010",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "allen-park",
+    "name": "Allen Park",
+    "zip": "48101",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "allendale",
+    "name": "Allendale",
+    "zip": "49401",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "alma",
+    "name": "Alma",
+    "zip": "48801",
+    "county": "Gratiot Co."
+  },
+  {
+    "slug": "almont",
+    "name": "Almont",
+    "zip": "48003",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "alpena",
+    "name": "Alpena",
+    "zip": "49707",
+    "county": "Alpena Co."
+  },
+  {
+    "slug": "ann-arbor",
+    "name": "Ann Arbor",
+    "zip": "48103",
+    "county": "Washtenaw Co."
+  },
+  {
+    "slug": "argentine",
+    "name": "Argentine",
+    "zip": "48451",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "armada",
+    "name": "Armada",
+    "zip": "48005",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "athens",
+    "name": "Athens",
+    "zip": "49011",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "atlanta",
+    "name": "Atlanta",
+    "zip": "49709",
+    "county": "Montmorency Co."
+  },
+  {
+    "slug": "atlantic-mine",
+    "name": "Atlantic Mine",
+    "zip": "49905",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "attica",
+    "name": "Attica",
+    "zip": "48412",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "au-gres",
+    "name": "Au Gres",
+    "zip": "48703",
+    "county": "Arenac Co."
+  },
+  {
+    "slug": "au-sable",
+    "name": "Au Sable",
+    "zip": "48750",
+    "county": "Iosco Co."
+  },
+  {
+    "slug": "auburn",
+    "name": "Auburn",
+    "zip": "48611",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "auburn-hills",
+    "name": "Auburn Hills",
+    "zip": "48326",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "augusta",
+    "name": "Augusta",
+    "zip": "49012",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "bad-axe",
+    "name": "Bad Axe",
+    "zip": "48413",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "baldwin",
+    "name": "Baldwin",
+    "zip": "49304",
+    "county": "Lake Co."
+  },
+  {
+    "slug": "bangor",
+    "name": "Bangor",
+    "zip": "49013",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "baraga",
+    "name": "Baraga",
+    "zip": "49908",
+    "county": "Baraga Co."
+  },
+  {
+    "slug": "barnes-lake",
+    "name": "Barnes Lake",
+    "zip": "48461",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "baroda",
+    "name": "Baroda",
+    "zip": "49101",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "bath",
+    "name": "Bath",
+    "zip": "48808",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "battle-creek",
+    "name": "Battle Creek",
+    "zip": "49015",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "bay-city",
+    "name": "Bay City",
+    "zip": "48706",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "bay-port",
+    "name": "Bay Port",
+    "zip": "48720",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "bay-shore",
+    "name": "Bay Shore",
+    "zip": "49720",
+    "county": "Charlevoix Co."
+  },
+  {
+    "slug": "beaverton",
+    "name": "Beaverton",
+    "zip": "48612",
+    "county": "Gladwin Co."
+  },
+  {
+    "slug": "beecher",
+    "name": "Beecher",
+    "zip": "48458",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "beechwood",
+    "name": "Beechwood",
+    "zip": "49424",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "belding",
+    "name": "Belding",
+    "zip": "48809",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "bellaire",
+    "name": "Bellaire",
+    "zip": "49615",
+    "county": "Antrim Co."
+  },
+  {
+    "slug": "belleville",
+    "name": "Belleville",
+    "zip": "48111",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "bellevue",
+    "name": "Bellevue",
+    "zip": "49021",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "benton-harbor",
+    "name": "Benton Harbor",
+    "zip": "49022",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "benton-heights",
+    "name": "Benton Heights",
+    "zip": "49022",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "benzonia",
+    "name": "Benzonia",
+    "zip": "49616",
+    "county": "Benzie Co."
+  },
+  {
+    "slug": "berkley",
+    "name": "Berkley",
+    "zip": "48072",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "berrien-springs",
+    "name": "Berrien Springs",
+    "zip": "49103",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "bessemer",
+    "name": "Bessemer",
+    "zip": "49911",
+    "county": "Gogebic Co."
+  },
+  {
+    "slug": "beverly-hills",
+    "name": "Beverly Hills",
+    "zip": "48025",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "big-rapids",
+    "name": "Big Rapids",
+    "zip": "49307",
+    "county": "Mecosta Co."
+  },
+  {
+    "slug": "bingham-farms",
+    "name": "Bingham Farms",
+    "zip": "48025",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "birch-run",
+    "name": "Birch Run",
+    "zip": "48415",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "birmingham",
+    "name": "Birmingham",
+    "zip": "48009",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "blissfield",
+    "name": "Blissfield",
+    "zip": "49228",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "bloomfield-hills",
+    "name": "Bloomfield Hills",
+    "zip": "48304",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "bloomingdale",
+    "name": "Bloomingdale",
+    "zip": "49026",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "boyne-city",
+    "name": "Boyne City",
+    "zip": "49712",
+    "county": "Charlevoix Co."
+  },
+  {
+    "slug": "breckenridge",
+    "name": "Breckenridge",
+    "zip": "48615",
+    "county": "Gratiot Co."
+  },
+  {
+    "slug": "bridgeport",
+    "name": "Bridgeport",
+    "zip": "48722",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "bridgman",
+    "name": "Bridgman",
+    "zip": "49106",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "brighton",
+    "name": "Brighton",
+    "zip": "48116",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "britton",
+    "name": "Britton",
+    "zip": "49229",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "bronson",
+    "name": "Bronson",
+    "zip": "49028",
+    "county": "Branch Co."
+  },
+  {
+    "slug": "brooklyn",
+    "name": "Brooklyn",
+    "zip": "49230",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "brown-city",
+    "name": "Brown City",
+    "zip": "48416",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "brownlee-park",
+    "name": "Brownlee Park",
+    "zip": "49014",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "buchanan",
+    "name": "Buchanan",
+    "zip": "49107",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "buckley",
+    "name": "Buckley",
+    "zip": "49620",
+    "county": "Wexford Co."
+  },
+  {
+    "slug": "buena-vista",
+    "name": "Buena Vista",
+    "zip": "48601",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "burr-oak",
+    "name": "Burr Oak",
+    "zip": "49030",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "burt",
+    "name": "Burt",
+    "zip": "48457",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "burton",
+    "name": "Burton",
+    "zip": "48529",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "byron",
+    "name": "Byron",
+    "zip": "48418",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "byron-center",
+    "name": "Byron Center",
+    "zip": "49315",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "cadillac",
+    "name": "Cadillac",
+    "zip": "49601",
+    "county": "Wexford Co."
+  },
+  {
+    "slug": "caledonia",
+    "name": "Caledonia",
+    "zip": "49316",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "calumet",
+    "name": "Calumet",
+    "zip": "49913",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "camden",
+    "name": "Camden",
+    "zip": "49232",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "canadian-lakes",
+    "name": "Canadian Lakes",
+    "zip": "49346",
+    "county": "Mecosta Co."
+  },
+  {
+    "slug": "capac",
+    "name": "Capac",
+    "zip": "48014",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "carleton",
+    "name": "Carleton",
+    "zip": "48117",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "caro",
+    "name": "Caro",
+    "zip": "48723",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "carson-city",
+    "name": "Carson City",
+    "zip": "48811",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "caseville",
+    "name": "Caseville",
+    "zip": "48725",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "caspian",
+    "name": "Caspian",
+    "zip": "49915",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "cass-city",
+    "name": "Cass City",
+    "zip": "48726",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "cassopolis",
+    "name": "Cassopolis",
+    "zip": "49031",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "cedar-springs",
+    "name": "Cedar Springs",
+    "zip": "49319",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "cement-city",
+    "name": "Cement City",
+    "zip": "49233",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "center-line",
+    "name": "Center Line",
+    "zip": "48015",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "central-lake",
+    "name": "Central Lake",
+    "zip": "49622",
+    "county": "Antrim Co."
+  },
+  {
+    "slug": "centreville",
+    "name": "Centreville",
+    "zip": "49032",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "charlevoix",
+    "name": "Charlevoix",
+    "zip": "49720",
+    "county": "Charlevoix Co."
+  },
+  {
+    "slug": "charlotte",
+    "name": "Charlotte",
+    "zip": "48813",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "chassell",
+    "name": "Chassell",
+    "zip": "49916",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "cheboygan",
+    "name": "Cheboygan",
+    "zip": "49721",
+    "county": "Cheboygan Co."
+  },
+  {
+    "slug": "chelsea",
+    "name": "Chelsea",
+    "zip": "48118",
+    "county": "Washtenaw Co."
+  },
+  {
+    "slug": "chesaning",
+    "name": "Chesaning",
+    "zip": "48616",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "chums-corner",
+    "name": "Chums Corner",
+    "zip": "49685",
+    "county": "Grand Traverse Co."
+  },
+  {
+    "slug": "clare",
+    "name": "Clare",
+    "zip": "48617",
+    "county": "Clare Co."
+  },
+  {
+    "slug": "clawson",
+    "name": "Clawson",
+    "zip": "48017",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "climax",
+    "name": "Climax",
+    "zip": "49034",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "clinton",
+    "name": "Clinton",
+    "zip": "49236",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "clio",
+    "name": "Clio",
+    "zip": "48420",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "coldwater",
+    "name": "Coldwater",
+    "zip": "49036",
+    "county": "Branch Co."
+  },
+  {
+    "slug": "coleman",
+    "name": "Coleman",
+    "zip": "48618",
+    "county": "Midland Co."
+  },
+  {
+    "slug": "coloma",
+    "name": "Coloma",
+    "zip": "49038",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "colon",
+    "name": "Colon",
+    "zip": "49040",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "columbiaville",
+    "name": "Columbiaville",
+    "zip": "48421",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "comstock-northwest",
+    "name": "Comstock Northwest",
+    "zip": "49048",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "comstock-park",
+    "name": "Comstock Park",
+    "zip": "49321",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "concord",
+    "name": "Concord",
+    "zip": "49237",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "constantine",
+    "name": "Constantine",
+    "zip": "49042",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "coopersville",
+    "name": "Coopersville",
+    "zip": "49404",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "corunna",
+    "name": "Corunna",
+    "zip": "48817",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "croswell",
+    "name": "Croswell",
+    "zip": "48422",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "crystal",
+    "name": "Crystal",
+    "zip": "48818",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "crystal-falls",
+    "name": "Crystal Falls",
+    "zip": "49920",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "cutlerville",
+    "name": "Cutlerville",
+    "zip": "49548",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "dansville",
+    "name": "Dansville",
+    "zip": "48819",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "davison",
+    "name": "Davison",
+    "zip": "48423",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "dearborn",
+    "name": "Dearborn",
+    "zip": "48128",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "dearborn-heights",
+    "name": "Dearborn Heights",
+    "zip": "48127",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "decatur",
+    "name": "Decatur",
+    "zip": "49045",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "deckerville",
+    "name": "Deckerville",
+    "zip": "48427",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "deerfield",
+    "name": "Deerfield",
+    "zip": "49238",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "delton",
+    "name": "Delton",
+    "zip": "49046",
+    "county": "Barry Co."
+  },
+  {
+    "slug": "detroit",
+    "name": "Detroit",
+    "zip": "48209",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "detroit-beach",
+    "name": "Detroit Beach",
+    "zip": "48162",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "dewitt",
+    "name": "DeWitt",
+    "zip": "48820",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "dexter",
+    "name": "Dexter",
+    "zip": "48130",
+    "county": "Washtenaw Co."
+  },
+  {
+    "slug": "dimondale",
+    "name": "Dimondale",
+    "zip": "48821",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "dollar-bay",
+    "name": "Dollar Bay",
+    "zip": "49922",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "dorr",
+    "name": "Dorr",
+    "zip": "49323",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "douglas",
+    "name": "Douglas",
+    "zip": "49406",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "dowagiac",
+    "name": "Dowagiac",
+    "zip": "49047",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "dryden",
+    "name": "Dryden",
+    "zip": "48428",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "dundee",
+    "name": "Dundee",
+    "zip": "48131",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "durand",
+    "name": "Durand",
+    "zip": "48429",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "east-grand-rapids",
+    "name": "East Grand Rapids",
+    "zip": "49506",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "east-jordan",
+    "name": "East Jordan",
+    "zip": "49727",
+    "county": "Charlevoix Co."
+  },
+  {
+    "slug": "east-lansing",
+    "name": "East Lansing",
+    "zip": "48823",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "east-tawas",
+    "name": "East Tawas",
+    "zip": "48730",
+    "county": "Iosco Co."
+  },
+  {
+    "slug": "eastpointe",
+    "name": "Eastpointe",
+    "zip": "48021",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "eastwood",
+    "name": "Eastwood",
+    "zip": "49048",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "eaton-rapids",
+    "name": "Eaton Rapids",
+    "zip": "48827",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "eau-claire",
+    "name": "Eau Claire",
+    "zip": "49111",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "ecorse",
+    "name": "Ecorse",
+    "zip": "48229",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "edgemont-park",
+    "name": "Edgemont Park",
+    "zip": "48917",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "edmore",
+    "name": "Edmore",
+    "zip": "48829",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "edwardsburg",
+    "name": "Edwardsburg",
+    "zip": "49112",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "elk-rapids",
+    "name": "Elk Rapids",
+    "zip": "49629",
+    "county": "Antrim Co."
+  },
+  {
+    "slug": "elkton",
+    "name": "Elkton",
+    "zip": "48731",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "elsie",
+    "name": "Elsie",
+    "zip": "48831",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "escanaba",
+    "name": "Escanaba",
+    "zip": "49829",
+    "county": "Delta Co."
+  },
+  {
+    "slug": "essexville",
+    "name": "Essexville",
+    "zip": "48732",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "evart",
+    "name": "Evart",
+    "zip": "49631",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "fair-plain",
+    "name": "Fair Plain",
+    "zip": "49022",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "fairgrove",
+    "name": "Fairgrove",
+    "zip": "48733",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "farmington",
+    "name": "Farmington",
+    "zip": "48336",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "farmington-hills",
+    "name": "Farmington Hills",
+    "zip": "48336",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "farwell",
+    "name": "Farwell",
+    "zip": "48622",
+    "county": "Clare Co."
+  },
+  {
+    "slug": "fennville",
+    "name": "Fennville",
+    "zip": "49408",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "fenton",
+    "name": "Fenton",
+    "zip": "48430",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "ferndale",
+    "name": "Ferndale",
+    "zip": "48220",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "ferrysburg",
+    "name": "Ferrysburg",
+    "zip": "49456",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "flat-rock",
+    "name": "Flat Rock",
+    "zip": "48134",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "flint",
+    "name": "Flint",
+    "zip": "48502",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "flushing",
+    "name": "Flushing",
+    "zip": "48433",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "forest-hills",
+    "name": "Forest Hills",
+    "zip": "49301",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "fostoria",
+    "name": "Fostoria",
+    "zip": "48435",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "fowler",
+    "name": "Fowler",
+    "zip": "48835",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "fowlerville",
+    "name": "Fowlerville",
+    "zip": "48836",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "frankenmuth",
+    "name": "Frankenmuth",
+    "zip": "48734",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "frankfort",
+    "name": "Frankfort",
+    "zip": "49635",
+    "county": "Benzie Co."
+  },
+  {
+    "slug": "franklin",
+    "name": "Franklin",
+    "zip": "48025",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "fraser",
+    "name": "Fraser",
+    "zip": "48026",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "freeland",
+    "name": "Freeland",
+    "zip": "48623",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "freeport",
+    "name": "Freeport",
+    "zip": "49325",
+    "county": "Barry Co."
+  },
+  {
+    "slug": "fremont",
+    "name": "Fremont",
+    "zip": "49412",
+    "county": "Newaygo Co."
+  },
+  {
+    "slug": "fruitport",
+    "name": "Fruitport",
+    "zip": "49415",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "galesburg",
+    "name": "Galesburg",
+    "zip": "49053",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "garden-city",
+    "name": "Garden City",
+    "zip": "48135",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "gaylord",
+    "name": "Gaylord",
+    "zip": "49735",
+    "county": "Otsego Co."
+  },
+  {
+    "slug": "gibraltar",
+    "name": "Gibraltar",
+    "zip": "48173",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "gladstone",
+    "name": "Gladstone",
+    "zip": "49837",
+    "county": "Delta Co."
+  },
+  {
+    "slug": "gladwin",
+    "name": "Gladwin",
+    "zip": "48624",
+    "county": "Gladwin Co."
+  },
+  {
+    "slug": "gobles",
+    "name": "Gobles",
+    "zip": "49055",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "goodrich",
+    "name": "Goodrich",
+    "zip": "48438",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "grand-blanc",
+    "name": "Grand Blanc",
+    "zip": "48439",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "grand-haven",
+    "name": "Grand Haven",
+    "zip": "49417",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "grand-ledge",
+    "name": "Grand Ledge",
+    "zip": "48837",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "grand-rapids",
+    "name": "Grand Rapids",
+    "zip": "49546",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "grandville",
+    "name": "Grandville",
+    "zip": "49418",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "grant",
+    "name": "Grant",
+    "zip": "49327",
+    "county": "Newaygo Co."
+  },
+  {
+    "slug": "grass-lake",
+    "name": "Grass Lake",
+    "zip": "49240",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "grawn",
+    "name": "Grawn",
+    "zip": "49637",
+    "county": "Grand Traverse Co."
+  },
+  {
+    "slug": "grayling",
+    "name": "Grayling",
+    "zip": "49738",
+    "county": "Crawford Co."
+  },
+  {
+    "slug": "greenville",
+    "name": "Greenville",
+    "zip": "48838",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "greilickville",
+    "name": "Greilickville",
+    "zip": "49621",
+    "county": "Leelanau Co."
+  },
+  {
+    "slug": "grosse-pointe",
+    "name": "Grosse Pointe",
+    "zip": "48230",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "grosse-pointe-farms",
+    "name": "Grosse Pointe Farms",
+    "zip": "48236",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "grosse-pointe-park",
+    "name": "Grosse Pointe Park",
+    "zip": "48230",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "grosse-pointe-woods",
+    "name": "Grosse Pointe Woods",
+    "zip": "48236",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "gwinn",
+    "name": "Gwinn",
+    "zip": "49841",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "hamtramck",
+    "name": "Hamtramck",
+    "zip": "48211",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "hancock",
+    "name": "Hancock",
+    "zip": "49930",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "harbor-beach",
+    "name": "Harbor Beach",
+    "zip": "48441",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "harbor-springs",
+    "name": "Harbor Springs",
+    "zip": "49740",
+    "county": "Emmet Co."
+  },
+  {
+    "slug": "hardwood-acres",
+    "name": "Hardwood Acres",
+    "zip": "49650",
+    "county": "Benzie Co."
+  },
+  {
+    "slug": "harper-woods",
+    "name": "Harper Woods",
+    "zip": "48225",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "harrison",
+    "name": "Harrison",
+    "zip": "48625",
+    "county": "Clare Co."
+  },
+  {
+    "slug": "hart",
+    "name": "Hart",
+    "zip": "49420",
+    "county": "Oceana Co."
+  },
+  {
+    "slug": "hartford",
+    "name": "Hartford",
+    "zip": "49057",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "hartland",
+    "name": "Hartland",
+    "zip": "48353",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "harvey",
+    "name": "Harvey",
+    "zip": "49855",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "haslett",
+    "name": "Haslett",
+    "zip": "48840",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "hastings",
+    "name": "Hastings",
+    "zip": "49058",
+    "county": "Barry Co."
+  },
+  {
+    "slug": "hazel-park",
+    "name": "Hazel Park",
+    "zip": "48030",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "hemlock",
+    "name": "Hemlock",
+    "zip": "48626",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "hermansville",
+    "name": "Hermansville",
+    "zip": "49847",
+    "county": "Menominee Co."
+  },
+  {
+    "slug": "hesperia",
+    "name": "Hesperia",
+    "zip": "49421",
+    "county": "Oceana Co."
+  },
+  {
+    "slug": "highland-park",
+    "name": "Highland Park",
+    "zip": "48203",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "hillman",
+    "name": "Hillman",
+    "zip": "49746",
+    "county": "Montmorency Co."
+  },
+  {
+    "slug": "hillsdale",
+    "name": "Hillsdale",
+    "zip": "49242",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "holland",
+    "name": "Holland",
+    "zip": "49423",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "holly",
+    "name": "Holly",
+    "zip": "48442",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "holt",
+    "name": "Holt",
+    "zip": "48842",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "homer",
+    "name": "Homer",
+    "zip": "49245",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "hopkins",
+    "name": "Hopkins",
+    "zip": "49328",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "houghton",
+    "name": "Houghton",
+    "zip": "49931",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "houghton-lake",
+    "name": "Houghton Lake",
+    "zip": "48651",
+    "county": "Roscommon Co."
+  },
+  {
+    "slug": "howard-city",
+    "name": "Howard City",
+    "zip": "49329",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "howell",
+    "name": "Howell",
+    "zip": "48843",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "hubbard-lake",
+    "name": "Hubbard Lake",
+    "zip": "49747",
+    "county": "Alcona Co."
+  },
+  {
+    "slug": "hubbell",
+    "name": "Hubbell",
+    "zip": "49945",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "hudson",
+    "name": "Hudson",
+    "zip": "49247",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "hudsonville",
+    "name": "Hudsonville",
+    "zip": "49426",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "huntington-woods",
+    "name": "Huntington Woods",
+    "zip": "48070",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "ida",
+    "name": "Ida",
+    "zip": "48140",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "imlay-city",
+    "name": "Imlay City",
+    "zip": "48444",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "indian-river",
+    "name": "Indian River",
+    "zip": "49749",
+    "county": "Cheboygan Co."
+  },
+  {
+    "slug": "inkster",
+    "name": "Inkster",
+    "zip": "48141",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "ionia",
+    "name": "Ionia",
+    "zip": "48846",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "iron-mountain",
+    "name": "Iron Mountain",
+    "zip": "49801",
+    "county": "Dickinson Co."
+  },
+  {
+    "slug": "iron-river",
+    "name": "Iron River",
+    "zip": "49935",
+    "county": "Iron Co."
+  },
+  {
+    "slug": "ironwood",
+    "name": "Ironwood",
+    "zip": "49938",
+    "county": "Gogebic Co."
+  },
+  {
+    "slug": "ishpeming",
+    "name": "Ishpeming",
+    "zip": "49849",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "ithaca",
+    "name": "Ithaca",
+    "zip": "48847",
+    "county": "Gratiot Co."
+  },
+  {
+    "slug": "jackson",
+    "name": "Jackson",
+    "zip": "49201",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "jenison",
+    "name": "Jenison",
+    "zip": "49428",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "jonesville",
+    "name": "Jonesville",
+    "zip": "49250",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "k-i-sawyer",
+    "name": "K. I. Sawyer",
+    "zip": "49841",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "kalamazoo",
+    "name": "Kalamazoo",
+    "zip": "49001",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "kalkaska",
+    "name": "Kalkaska",
+    "zip": "49646",
+    "county": "Kalkaska Co."
+  },
+  {
+    "slug": "keego-harbor",
+    "name": "Keego Harbor",
+    "zip": "48320",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "kent-city",
+    "name": "Kent City",
+    "zip": "49330",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "kentwood",
+    "name": "Kentwood",
+    "zip": "49512",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "kincheloe",
+    "name": "Kincheloe",
+    "zip": "49788",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "kingsford",
+    "name": "Kingsford",
+    "zip": "49802",
+    "county": "Dickinson Co."
+  },
+  {
+    "slug": "kingsley",
+    "name": "Kingsley",
+    "zip": "49649",
+    "county": "Grand Traverse Co."
+  },
+  {
+    "slug": "lanse",
+    "name": "L'Anse",
+    "zip": "49946",
+    "county": "Baraga Co."
+  },
+  {
+    "slug": "laingsburg",
+    "name": "Laingsburg",
+    "zip": "48848",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "lake-city",
+    "name": "Lake City",
+    "zip": "49651",
+    "county": "Missaukee Co."
+  },
+  {
+    "slug": "lake-fenton",
+    "name": "Lake Fenton",
+    "zip": "48430",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "lake-isabella",
+    "name": "Lake Isabella",
+    "zip": "48893",
+    "county": "Isabella Co."
+  },
+  {
+    "slug": "lake-leann",
+    "name": "Lake LeAnn",
+    "zip": "49249",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "lake-linden",
+    "name": "Lake Linden",
+    "zip": "49945",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "lake-michigan-beach",
+    "name": "Lake Michigan Beach",
+    "zip": "49038",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "lake-odessa",
+    "name": "Lake Odessa",
+    "zip": "48849",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "lake-orion",
+    "name": "Lake Orion",
+    "zip": "48362",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "lake-victoria",
+    "name": "Lake Victoria",
+    "zip": "48848",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "lakeport",
+    "name": "Lakeport",
+    "zip": "48059",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "lakes-of-the-north",
+    "name": "Lakes of the North",
+    "zip": "49730",
+    "county": "Antrim Co."
+  },
+  {
+    "slug": "lakeview",
+    "name": "Lakeview",
+    "zip": "48850",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "lakewood-club",
+    "name": "Lakewood Club",
+    "zip": "49457",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "lambertville",
+    "name": "Lambertville",
+    "zip": "48144",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "lamont",
+    "name": "Lamont",
+    "zip": "49430",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "lansing",
+    "name": "Lansing",
+    "zip": "48912",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "lapeer",
+    "name": "Lapeer",
+    "zip": "48446",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "lathrup-village",
+    "name": "Lathrup Village",
+    "zip": "48076",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "laurium",
+    "name": "Laurium",
+    "zip": "49913",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "lawrence",
+    "name": "Lawrence",
+    "zip": "49064",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "lawton",
+    "name": "Lawton",
+    "zip": "49065",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "leslie",
+    "name": "Leslie",
+    "zip": "49251",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "level-park-oak-park",
+    "name": "Level Park-Oak Park",
+    "zip": "49017",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "lewiston",
+    "name": "Lewiston",
+    "zip": "49756",
+    "county": "Montmorency Co."
+  },
+  {
+    "slug": "lexington",
+    "name": "Lexington",
+    "zip": "48450",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "lincoln-park",
+    "name": "Lincoln Park",
+    "zip": "48146",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "linden",
+    "name": "Linden",
+    "zip": "48451",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "litchfield",
+    "name": "Litchfield",
+    "zip": "49252",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "livonia",
+    "name": "Livonia",
+    "zip": "48152",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "lowell",
+    "name": "Lowell",
+    "zip": "49331",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "ludington",
+    "name": "Ludington",
+    "zip": "49431",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "luna-pier",
+    "name": "Luna Pier",
+    "zip": "48157",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "lyons",
+    "name": "Lyons",
+    "zip": "48851",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "mackinac-island",
+    "name": "Mackinac Island",
+    "zip": "49757",
+    "county": "Mackinac Co."
+  },
+  {
+    "slug": "mackinaw-city",
+    "name": "Mackinaw City",
+    "zip": "49701",
+    "county": "Emmet Co."
+  },
+  {
+    "slug": "madison-heights",
+    "name": "Madison Heights",
+    "zip": "48071",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "mancelona",
+    "name": "Mancelona",
+    "zip": "49659",
+    "county": "Antrim Co."
+  },
+  {
+    "slug": "manchester",
+    "name": "Manchester",
+    "zip": "48158",
+    "county": "Washtenaw Co."
+  },
+  {
+    "slug": "manistee",
+    "name": "Manistee",
+    "zip": "49660",
+    "county": "Manistee Co."
+  },
+  {
+    "slug": "manistique",
+    "name": "Manistique",
+    "zip": "49854",
+    "county": "Schoolcraft Co."
+  },
+  {
+    "slug": "manitou-beach-devils-lake",
+    "name": "Manitou Beach-Devils Lake",
+    "zip": "49253",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "manton",
+    "name": "Manton",
+    "zip": "49663",
+    "county": "Wexford Co."
+  },
+  {
+    "slug": "maple-rapids",
+    "name": "Maple Rapids",
+    "zip": "48835",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "marcellus",
+    "name": "Marcellus",
+    "zip": "49067",
+    "county": "Cass Co."
+  },
+  {
+    "slug": "marine-city",
+    "name": "Marine City",
+    "zip": "48039",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "marion",
+    "name": "Marion",
+    "zip": "49665",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "marlette",
+    "name": "Marlette",
+    "zip": "48453",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "marquette",
+    "name": "Marquette",
+    "zip": "49855",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "marshall",
+    "name": "Marshall",
+    "zip": "49068",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "martin",
+    "name": "Martin",
+    "zip": "49070",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "marysville",
+    "name": "Marysville",
+    "zip": "48040",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "mason",
+    "name": "Mason",
+    "zip": "48854",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "mattawan",
+    "name": "Mattawan",
+    "zip": "49071",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "maybee",
+    "name": "Maybee",
+    "zip": "48159",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "mayville",
+    "name": "Mayville",
+    "zip": "48744",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "mcbain",
+    "name": "McBain",
+    "zip": "49657",
+    "county": "Missaukee Co."
+  },
+  {
+    "slug": "melvindale",
+    "name": "Melvindale",
+    "zip": "48122",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "memphis",
+    "name": "Memphis",
+    "zip": "48041",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "mendon",
+    "name": "Mendon",
+    "zip": "49072",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "menominee",
+    "name": "Menominee",
+    "zip": "49858",
+    "county": "Menominee Co."
+  },
+  {
+    "slug": "merrill",
+    "name": "Merrill",
+    "zip": "48637",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "metamora",
+    "name": "Metamora",
+    "zip": "48455",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "michigan-center",
+    "name": "Michigan Center",
+    "zip": "49254",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "middletown",
+    "name": "Middletown",
+    "zip": "48867",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "middleville",
+    "name": "Middleville",
+    "zip": "49333",
+    "county": "Barry Co."
+  },
+  {
+    "slug": "midland",
+    "name": "Midland",
+    "zip": "48642",
+    "county": "Midland Co."
+  },
+  {
+    "slug": "milan",
+    "name": "Milan",
+    "zip": "48160",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "milford",
+    "name": "Milford",
+    "zip": "48381",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "millers-lake",
+    "name": "Millers Lake",
+    "zip": "48421",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "millington",
+    "name": "Millington",
+    "zip": "48746",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "mio",
+    "name": "Mio",
+    "zip": "48647",
+    "county": "Oscoda Co."
+  },
+  {
+    "slug": "monroe",
+    "name": "Monroe",
+    "zip": "48162",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "montague",
+    "name": "Montague",
+    "zip": "49437",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "montrose",
+    "name": "Montrose",
+    "zip": "48457",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "morenci",
+    "name": "Morenci",
+    "zip": "49256",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "morley",
+    "name": "Morley",
+    "zip": "49336",
+    "county": "Mecosta Co."
+  },
+  {
+    "slug": "morrice",
+    "name": "Morrice",
+    "zip": "48857",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "mount-clemens",
+    "name": "Mount Clemens",
+    "zip": "48043",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "mount-morris",
+    "name": "Mount Morris",
+    "zip": "48458",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "mount-pleasant",
+    "name": "Mount Pleasant",
+    "zip": "48858",
+    "county": "Isabella Co."
+  },
+  {
+    "slug": "muir",
+    "name": "Muir",
+    "zip": "48860",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "munising",
+    "name": "Munising",
+    "zip": "49862",
+    "county": "Alger Co."
+  },
+  {
+    "slug": "muskegon",
+    "name": "Muskegon",
+    "zip": "49442",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "muskegon-heights",
+    "name": "Muskegon Heights",
+    "zip": "49444",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "napoleon",
+    "name": "Napoleon",
+    "zip": "49201",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "nashville",
+    "name": "Nashville",
+    "zip": "49073",
+    "county": "Barry Co."
+  },
+  {
+    "slug": "negaunee",
+    "name": "Negaunee",
+    "zip": "49866",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "new-baltimore",
+    "name": "New Baltimore",
+    "zip": "48047",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "new-buffalo",
+    "name": "New Buffalo",
+    "zip": "49117",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "new-haven",
+    "name": "New Haven",
+    "zip": "48048",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "new-lothrop",
+    "name": "New Lothrop",
+    "zip": "48460",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "newaygo",
+    "name": "Newaygo",
+    "zip": "49337",
+    "county": "Newaygo Co."
+  },
+  {
+    "slug": "newberry",
+    "name": "Newberry",
+    "zip": "49868",
+    "county": "Luce Co."
+  },
+  {
+    "slug": "niles",
+    "name": "Niles",
+    "zip": "49120",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "north-adams",
+    "name": "North Adams",
+    "zip": "49262",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "north-branch",
+    "name": "North Branch",
+    "zip": "48461",
+    "county": "Lapeer Co."
+  },
+  {
+    "slug": "north-muskegon",
+    "name": "North Muskegon",
+    "zip": "49445",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "northview",
+    "name": "Northview",
+    "zip": "49525",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "northville",
+    "name": "Northville",
+    "zip": "48167",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "norton-shores",
+    "name": "Norton Shores",
+    "zip": "49441",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "norway",
+    "name": "Norway",
+    "zip": "49870",
+    "county": "Dickinson Co."
+  },
+  {
+    "slug": "novi",
+    "name": "Novi",
+    "zip": "48377",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "oak-park",
+    "name": "Oak Park",
+    "zip": "48237",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "okemos",
+    "name": "Okemos",
+    "zip": "48864",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "olivet",
+    "name": "Olivet",
+    "zip": "49076",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "onaway",
+    "name": "Onaway",
+    "zip": "49765",
+    "county": "Presque Isle Co."
+  },
+  {
+    "slug": "onsted",
+    "name": "Onsted",
+    "zip": "49265",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "ontonagon",
+    "name": "Ontonagon",
+    "zip": "49953",
+    "county": "Ontonagon Co."
+  },
+  {
+    "slug": "ortonville",
+    "name": "Ortonville",
+    "zip": "48462",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "oscoda",
+    "name": "Oscoda",
+    "zip": "48750",
+    "county": "Iosco Co."
+  },
+  {
+    "slug": "ossineke",
+    "name": "Ossineke",
+    "zip": "49766",
+    "county": "Alpena Co."
+  },
+  {
+    "slug": "otisville",
+    "name": "Otisville",
+    "zip": "48463",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "otsego",
+    "name": "Otsego",
+    "zip": "49078",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "ovid",
+    "name": "Ovid",
+    "zip": "48866",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "owosso",
+    "name": "Owosso",
+    "zip": "48867",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "oxford",
+    "name": "Oxford",
+    "zip": "48371",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "parchment",
+    "name": "Parchment",
+    "zip": "49004",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "parkdale",
+    "name": "Parkdale",
+    "zip": "49660",
+    "county": "Manistee Co."
+  },
+  {
+    "slug": "parma",
+    "name": "Parma",
+    "zip": "49269",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "paw-paw",
+    "name": "Paw Paw",
+    "zip": "49079",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "paw-paw-lake",
+    "name": "Paw Paw Lake",
+    "zip": "49098",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "pearl-beach",
+    "name": "Pearl Beach",
+    "zip": "48001",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "peck",
+    "name": "Peck",
+    "zip": "48466",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "pellston",
+    "name": "Pellston",
+    "zip": "49769",
+    "county": "Emmet Co."
+  },
+  {
+    "slug": "pentwater",
+    "name": "Pentwater",
+    "zip": "49449",
+    "county": "Oceana Co."
+  },
+  {
+    "slug": "perrinton",
+    "name": "Perrinton",
+    "zip": "48871",
+    "county": "Gratiot Co."
+  },
+  {
+    "slug": "perry",
+    "name": "Perry",
+    "zip": "48872",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "petersburg",
+    "name": "Petersburg",
+    "zip": "49270",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "petoskey",
+    "name": "Petoskey",
+    "zip": "49770",
+    "county": "Emmet Co."
+  },
+  {
+    "slug": "pewamo",
+    "name": "Pewamo",
+    "zip": "48873",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "pigeon",
+    "name": "Pigeon",
+    "zip": "48755",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "pinckney",
+    "name": "Pinckney",
+    "zip": "48169",
+    "county": "Livingston Co."
+  },
+  {
+    "slug": "pinconning",
+    "name": "Pinconning",
+    "zip": "48650",
+    "county": "Bay Co."
+  },
+  {
+    "slug": "pittsford",
+    "name": "Pittsford",
+    "zip": "49271",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "plainwell",
+    "name": "Plainwell",
+    "zip": "49080",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "pleasant-ridge",
+    "name": "Pleasant Ridge",
+    "zip": "48069",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "plymouth",
+    "name": "Plymouth",
+    "zip": "48170",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "pontiac",
+    "name": "Pontiac",
+    "zip": "48342",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "port-austin",
+    "name": "Port Austin",
+    "zip": "48467",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "port-huron",
+    "name": "Port Huron",
+    "zip": "48060",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "port-sanilac",
+    "name": "Port Sanilac",
+    "zip": "48469",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "portage",
+    "name": "Portage",
+    "zip": "49002",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "portland",
+    "name": "Portland",
+    "zip": "48875",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "potterville",
+    "name": "Potterville",
+    "zip": "48876",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "presque-isle-harbor",
+    "name": "Presque Isle Harbor",
+    "zip": "49777",
+    "county": "Presque Isle Co."
+  },
+  {
+    "slug": "prudenville",
+    "name": "Prudenville",
+    "zip": "48651",
+    "county": "Roscommon Co."
+  },
+  {
+    "slug": "quincy",
+    "name": "Quincy",
+    "zip": "49082",
+    "county": "Branch Co."
+  },
+  {
+    "slug": "quinnesec",
+    "name": "Quinnesec",
+    "zip": "49876",
+    "county": "Dickinson Co."
+  },
+  {
+    "slug": "rapid-city",
+    "name": "Rapid City",
+    "zip": "49676",
+    "county": "Kalkaska Co."
+  },
+  {
+    "slug": "ravenna",
+    "name": "Ravenna",
+    "zip": "49451",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "reading",
+    "name": "Reading",
+    "zip": "49274",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "reed-city",
+    "name": "Reed City",
+    "zip": "49677",
+    "county": "Osceola Co."
+  },
+  {
+    "slug": "reese",
+    "name": "Reese",
+    "zip": "48757",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "republic",
+    "name": "Republic",
+    "zip": "49879",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "richland",
+    "name": "Richland",
+    "zip": "49083",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "richmond",
+    "name": "Richmond",
+    "zip": "48062",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "river-rouge",
+    "name": "River Rouge",
+    "zip": "48218",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "riverview",
+    "name": "Riverview",
+    "zip": "48193",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "robin-glen-indiantown",
+    "name": "Robin Glen-Indiantown",
+    "zip": "48601",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "rochester",
+    "name": "Rochester",
+    "zip": "48307",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "rochester-hills",
+    "name": "Rochester Hills",
+    "zip": "48306",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "rockford",
+    "name": "Rockford",
+    "zip": "49341",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "rockwood",
+    "name": "Rockwood",
+    "zip": "48173",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "rogers-city",
+    "name": "Rogers City",
+    "zip": "49779",
+    "county": "Presque Isle Co."
+  },
+  {
+    "slug": "romeo",
+    "name": "Romeo",
+    "zip": "48065",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "romulus",
+    "name": "Romulus",
+    "zip": "48242",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "roosevelt-park",
+    "name": "Roosevelt Park",
+    "zip": "49441",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "roscommon",
+    "name": "Roscommon",
+    "zip": "48653",
+    "county": "Roscommon Co."
+  },
+  {
+    "slug": "rose-city",
+    "name": "Rose City",
+    "zip": "48654",
+    "county": "Ogemaw Co."
+  },
+  {
+    "slug": "roseville",
+    "name": "Roseville",
+    "zip": "48066",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "royal-oak",
+    "name": "Royal Oak",
+    "zip": "48067",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "ruby",
+    "name": "Ruby",
+    "zip": "48049",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "saginaw",
+    "name": "Saginaw",
+    "zip": "48602",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "saline",
+    "name": "Saline",
+    "zip": "48176",
+    "county": "Washtenaw Co."
+  },
+  {
+    "slug": "sand-lake",
+    "name": "Sand Lake",
+    "zip": "48748",
+    "county": "Iosco Co."
+  },
+  {
+    "slug": "sandusky",
+    "name": "Sandusky",
+    "zip": "48471",
+    "county": "Sanilac Co."
+  },
+  {
+    "slug": "sanford",
+    "name": "Sanford",
+    "zip": "48657",
+    "county": "Midland Co."
+  },
+  {
+    "slug": "saranac",
+    "name": "Saranac",
+    "zip": "48881",
+    "county": "Ionia Co."
+  },
+  {
+    "slug": "saugatuck",
+    "name": "Saugatuck",
+    "zip": "49453",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "sault-ste-marie",
+    "name": "Sault Ste. Marie",
+    "zip": "49783",
+    "county": "Chippewa Co."
+  },
+  {
+    "slug": "schoolcraft",
+    "name": "Schoolcraft",
+    "zip": "49087",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "scottville",
+    "name": "Scottville",
+    "zip": "49454",
+    "county": "Mason Co."
+  },
+  {
+    "slug": "sebewaing",
+    "name": "Sebewaing",
+    "zip": "48759",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "shelby",
+    "name": "Shelby",
+    "zip": "49455",
+    "county": "Oceana Co."
+  },
+  {
+    "slug": "shepherd",
+    "name": "Shepherd",
+    "zip": "48883",
+    "county": "Isabella Co."
+  },
+  {
+    "slug": "sheridan",
+    "name": "Sheridan",
+    "zip": "48884",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "shields",
+    "name": "Shields",
+    "zip": "48609",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "shoreham",
+    "name": "Shoreham",
+    "zip": "49085",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "shorewood-tower-hills-harbert",
+    "name": "Shorewood-Tower Hills-Harbert",
+    "zip": "49115",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "skidway-lake",
+    "name": "Skidway Lake",
+    "zip": "48610",
+    "county": "Ogemaw Co."
+  },
+  {
+    "slug": "south-boardman",
+    "name": "South Boardman",
+    "zip": "49680",
+    "county": "Kalkaska Co."
+  },
+  {
+    "slug": "south-gull-lake",
+    "name": "South Gull Lake",
+    "zip": "49083",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "south-haven",
+    "name": "South Haven",
+    "zip": "49090",
+    "county": "Van Buren Co."
+  },
+  {
+    "slug": "south-lyon",
+    "name": "South Lyon",
+    "zip": "48178",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "south-monroe",
+    "name": "South Monroe",
+    "zip": "48161",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "south-range",
+    "name": "South Range",
+    "zip": "49963",
+    "county": "Houghton Co."
+  },
+  {
+    "slug": "south-rockwood",
+    "name": "South Rockwood",
+    "zip": "48179",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "southfield",
+    "name": "Southfield",
+    "zip": "48033",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "southgate",
+    "name": "Southgate",
+    "zip": "48195",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "sparta",
+    "name": "Sparta",
+    "zip": "49345",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "spring-arbor",
+    "name": "Spring Arbor",
+    "zip": "49283",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "spring-lake",
+    "name": "Spring Lake",
+    "zip": "49456",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "springfield",
+    "name": "Springfield",
+    "zip": "49037",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "springport",
+    "name": "Springport",
+    "zip": "49284",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "st-charles",
+    "name": "St. Charles",
+    "zip": "48655",
+    "county": "Saginaw Co."
+  },
+  {
+    "slug": "st-clair",
+    "name": "St. Clair",
+    "zip": "48079",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "st-clair-shores",
+    "name": "St. Clair Shores",
+    "zip": "48081",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "st-helen",
+    "name": "St. Helen",
+    "zip": "48656",
+    "county": "Roscommon Co."
+  },
+  {
+    "slug": "st-ignace",
+    "name": "St. Ignace",
+    "zip": "49781",
+    "county": "Mackinac Co."
+  },
+  {
+    "slug": "st-johns",
+    "name": "St. Johns",
+    "zip": "48879",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "st-joseph",
+    "name": "St. Joseph",
+    "zip": "49085",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "st-louis",
+    "name": "St. Louis",
+    "zip": "48880",
+    "county": "Gratiot Co."
+  },
+  {
+    "slug": "standish",
+    "name": "Standish",
+    "zip": "48658",
+    "county": "Arenac Co."
+  },
+  {
+    "slug": "stanton",
+    "name": "Stanton",
+    "zip": "48888",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "stephenson",
+    "name": "Stephenson",
+    "zip": "49887",
+    "county": "Menominee Co."
+  },
+  {
+    "slug": "sterling-heights",
+    "name": "Sterling Heights",
+    "zip": "48310",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "stevensville",
+    "name": "Stevensville",
+    "zip": "49127",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "stockbridge",
+    "name": "Stockbridge",
+    "zip": "49285",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "stony-point",
+    "name": "Stony Point",
+    "zip": "48166",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "sturgis",
+    "name": "Sturgis",
+    "zip": "49091",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "sunfield",
+    "name": "Sunfield",
+    "zip": "48890",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "suttons-bay",
+    "name": "Suttons Bay",
+    "zip": "49682",
+    "county": "Leelanau Co."
+  },
+  {
+    "slug": "swartz-creek",
+    "name": "Swartz Creek",
+    "zip": "48473",
+    "county": "Genesee Co."
+  },
+  {
+    "slug": "sylvan-lake",
+    "name": "Sylvan Lake",
+    "zip": "48320",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "tawas-city",
+    "name": "Tawas City",
+    "zip": "48763",
+    "county": "Iosco Co."
+  },
+  {
+    "slug": "taylor",
+    "name": "Taylor",
+    "zip": "48180",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "tecumseh",
+    "name": "Tecumseh",
+    "zip": "49286",
+    "county": "Lenawee Co."
+  },
+  {
+    "slug": "tekonsha",
+    "name": "Tekonsha",
+    "zip": "49092",
+    "county": "Calhoun Co."
+  },
+  {
+    "slug": "temperance",
+    "name": "Temperance",
+    "zip": "48182",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "three-oaks",
+    "name": "Three Oaks",
+    "zip": "49128",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "three-rivers",
+    "name": "Three Rivers",
+    "zip": "49093",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "traverse-city",
+    "name": "Traverse City",
+    "zip": "49686",
+    "county": "Grand Traverse Co."
+  },
+  {
+    "slug": "trenton",
+    "name": "Trenton",
+    "zip": "48183",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "trowbridge-park",
+    "name": "Trowbridge Park",
+    "zip": "49855",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "troy",
+    "name": "Troy",
+    "zip": "48098",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "trufant",
+    "name": "Trufant",
+    "zip": "49347",
+    "county": "Montcalm Co."
+  },
+  {
+    "slug": "twin-lake",
+    "name": "Twin Lake",
+    "zip": "49457",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "ubly",
+    "name": "Ubly",
+    "zip": "48475",
+    "county": "Huron Co."
+  },
+  {
+    "slug": "union-city",
+    "name": "Union City",
+    "zip": "49094",
+    "county": "Branch Co."
+  },
+  {
+    "slug": "unionville",
+    "name": "Unionville",
+    "zip": "48767",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "utica",
+    "name": "Utica",
+    "zip": "48315",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "vandercook-lake",
+    "name": "Vandercook Lake",
+    "zip": "49201",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "vassar",
+    "name": "Vassar",
+    "zip": "48768",
+    "county": "Tuscola Co."
+  },
+  {
+    "slug": "vermontville",
+    "name": "Vermontville",
+    "zip": "49096",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "vernon",
+    "name": "Vernon",
+    "zip": "48429",
+    "county": "Shiawassee Co."
+  },
+  {
+    "slug": "vicksburg",
+    "name": "Vicksburg",
+    "zip": "49097",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "vineyard-lake",
+    "name": "Vineyard Lake",
+    "zip": "49230",
+    "county": "Jackson Co."
+  },
+  {
+    "slug": "wacousta",
+    "name": "Wacousta",
+    "zip": "48822",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "wakefield",
+    "name": "Wakefield",
+    "zip": "49968",
+    "county": "Gogebic Co."
+  },
+  {
+    "slug": "waldron",
+    "name": "Waldron",
+    "zip": "49288",
+    "county": "Hillsdale Co."
+  },
+  {
+    "slug": "walker",
+    "name": "Walker",
+    "zip": "49534",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "walled-lake",
+    "name": "Walled Lake",
+    "zip": "48390",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "warren",
+    "name": "Warren",
+    "zip": "48092",
+    "county": "Macomb Co."
+  },
+  {
+    "slug": "watervliet",
+    "name": "Watervliet",
+    "zip": "49098",
+    "county": "Berrien Co."
+  },
+  {
+    "slug": "waverly",
+    "name": "Waverly",
+    "zip": "48917",
+    "county": "Eaton Co."
+  },
+  {
+    "slug": "wayland",
+    "name": "Wayland",
+    "zip": "49348",
+    "county": "Allegan Co."
+  },
+  {
+    "slug": "wayne",
+    "name": "Wayne",
+    "zip": "48184",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "webberville",
+    "name": "Webberville",
+    "zip": "48892",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "weidman",
+    "name": "Weidman",
+    "zip": "48893",
+    "county": "Isabella Co."
+  },
+  {
+    "slug": "west-branch",
+    "name": "West Branch",
+    "zip": "48661",
+    "county": "Ogemaw Co."
+  },
+  {
+    "slug": "west-ishpeming",
+    "name": "West Ishpeming",
+    "zip": "49849",
+    "county": "Marquette Co."
+  },
+  {
+    "slug": "west-monroe",
+    "name": "West Monroe",
+    "zip": "48161",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "westland",
+    "name": "Westland",
+    "zip": "48185",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "westphalia",
+    "name": "Westphalia",
+    "zip": "48894",
+    "county": "Clinton Co."
+  },
+  {
+    "slug": "westwood",
+    "name": "Westwood",
+    "zip": "49006",
+    "county": "Kalamazoo Co."
+  },
+  {
+    "slug": "white-cloud",
+    "name": "White Cloud",
+    "zip": "49349",
+    "county": "Newaygo Co."
+  },
+  {
+    "slug": "white-pigeon",
+    "name": "White Pigeon",
+    "zip": "49099",
+    "county": "St. Joseph Co."
+  },
+  {
+    "slug": "whitehall",
+    "name": "Whitehall",
+    "zip": "49461",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "whitmore-lake",
+    "name": "Whitmore Lake",
+    "zip": "48189",
+    "county": "Washtenaw Co."
+  },
+  {
+    "slug": "williamston",
+    "name": "Williamston",
+    "zip": "48895",
+    "county": "Ingham Co."
+  },
+  {
+    "slug": "wixom",
+    "name": "Wixom",
+    "zip": "48393",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "wolf-lake",
+    "name": "Wolf Lake",
+    "zip": "49442",
+    "county": "Muskegon Co."
+  },
+  {
+    "slug": "wolverine-lake",
+    "name": "Wolverine Lake",
+    "zip": "48390",
+    "county": "Oakland Co."
+  },
+  {
+    "slug": "woodhaven",
+    "name": "Woodhaven",
+    "zip": "48183",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "woodland",
+    "name": "Woodland",
+    "zip": "48897",
+    "county": "Barry Co."
+  },
+  {
+    "slug": "woodland-beach",
+    "name": "Woodland Beach",
+    "zip": "48162",
+    "county": "Monroe Co."
+  },
+  {
+    "slug": "wyandotte",
+    "name": "Wyandotte",
+    "zip": "48192",
+    "county": "Wayne Co."
+  },
+  {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "zip": "49509",
+    "county": "Kent Co."
+  },
+  {
+    "slug": "yale",
+    "name": "Yale",
+    "zip": "48097",
+    "county": "St. Clair Co."
+  },
+  {
+    "slug": "ypsilanti",
+    "name": "Ypsilanti",
+    "zip": "48198",
+    "county": "Washtenaw Co."
+  },
+  {
+    "slug": "zeeland",
+    "name": "Zeeland",
+    "zip": "49464",
+    "county": "Ottawa Co."
+  },
+  {
+    "slug": "zilwaukee",
+    "name": "Zilwaukee",
+    "zip": "48604",
+    "county": "Saginaw Co."
+  }
+]
