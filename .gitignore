@@ -6,3 +6,4 @@ Thumbs.db
 scratch_*.csv
 scratch_*.js
 prune_cities_by_population.js
+push_to_github.bat
